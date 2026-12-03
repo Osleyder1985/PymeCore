@@ -1,99 +1,120 @@
 # Plan de trabajo para la constitución de PymeCore
 
 - **Fecha de actualización:** 3 de diciembre de 2026.
-- **Estado general:** preparación y validación previa a la solicitud de constitución.
-- **Titularidad definida:** el promotor será el socio único fundador. Se analizará la modalidad SURL, sujeta a validación normativa.
-- **Regla de control:** ninguna tarea se considerará completada sin evidencia documental verificable. Las actividades CNAE no se considerarán autorizadas por el mero hecho de figurar en el catálogo.
+- **Estado general:** preparación del expediente de constitución.
+- **Titularidad:** un socio fundador, por decisión expresa del promotor.
+- **Forma societaria proyectada:** Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.), conforme a la denominación y requisitos que resulten del texto legal vigente.
+- **Criterio de planificación:** separar los requisitos de constitución de las licencias y condiciones necesarias para iniciar operaciones. No convertir automáticamente las autorizaciones sectoriales de todas las actividades CNAE en requisitos previos de constitución.
 
-## 1. Decisiones ya expresadas
+## 1. Decisiones ya adoptadas
 
-- [x] Diseñar PymeCore como una empresa diversificada con siete líneas estratégicas y despliegue gradual.
-- [x] Confirmar que el promotor será el socio único fundador.
-- [x] Adoptar como referencia de trabajo el CNAE preliminar facilitado y cotejado, sin inventar códigos ni descripciones.
-- [ ] Confirmar con la normativa vigente la forma societaria SURL y sus requisitos concretos.
+- [x] Diseñar PymeCore como empresa diversificada con siete líneas estratégicas y despliegue gradual.
+- [x] Definir un socio único fundador.
+- [x] Adoptar como referencia el CNAE preliminar facilitado y cotejado, sin inventar códigos ni descripciones.
+- [x] Aprobar una selección empresarial de 29 códigos CNAE, registrada en el documento rector de selección.
+- [x] Incorporar 4520, 4610 y 7730 a esa selección por decisión expresa del promotor.
+- [x] Mantener 7710 en reserva jurídica, fuera de la selección activa.
+- [x] Mantener 5310 y 4620 fuera de la selección activa.
+- [x] Completar una revisión jurídica documental preliminar de las 29 actividades. Esta revisión sirve para delimitar el objeto social y planificar operaciones; no equivale a licencias ni a un dictamen vinculante.
 
-## 2. Pendientes prioritarios
+## 2. Prioridad inmediata: expediente de constitución
 
-### A. Conciliación de actividades y objeto social
-- [x] Conciliar documentalmente el catálogo de referencia de 39 códigos con la selección empresarial activa, actualmente de 29 códigos.
-- [x] Separar los 7 códigos expresamente excluidos de los 3 códigos que permanecen fuera de la selección (7710 en reserva jurídica).
-- [x] Evaluar estratégicamente y revisar preliminarmente el marco sectorial de los seis códigos que inicialmente estaban pendientes.
-- [x] Obtener decisión expresa e incorporar 4520, 4610 y 7730 a la selección empresarial (aprobado por el promotor el 3 de diciembre de 2026).
-- [x] Mantener 7710 en reserva jurídica, fuera de la selección activa, hasta confirmar por escrito su viabilidad y autorizaciones sectoriales.
-- [x] Recomendar no incorporar por ahora 5310 ni 4620; reconsiderarlos solo si se define un servicio postal no básico licenciado o una línea agropecuaria concreta.
-- [ ] Cotejar las 29 actividades seleccionadas y sus descripciones literalmente con el archivo CNAE PRELIMINAR.csv, nivel Clase.
-- [x] Realizar revisión jurídica documental preliminar de los 29 códigos frente al Decreto 160/2026 y las normas sectoriales identificadas; resultado registrado en REVISION_JURIDICA_29_ACTIVIDADES_PYMECORE.md.
-- [ ] Obtener respuestas escritas y licencias sectoriales para las actividades condicionadas o pendientes; la revisión documental no sustituye estas autorizaciones.
-- [ ] Seleccionar la actividad principal y las actividades secundarias jurídicamente admisibles.
-- [ ] Redactar y validar la propuesta de objeto social.
+### A. Datos del socio único y estructura societaria
 
-### B. Datos del socio único y estructura societaria
-- [x] Número de socios: uno, por decisión expresa del promotor.
+- [x] Número de socios: uno.
 - [ ] Reunir los datos identificativos y documentos exigibles del socio único.
-- [ ] Confirmar nacionalidad, residencia y demás condiciones que exija el procedimiento, sin presumirlas.
-- [ ] Definir capital social, aportes dinerarios y/o en especie, titularidad, valoración y procedencia lícita.
-- [ ] Designar administrador y, si corresponde, representante; definir facultades.
-- [ ] Elegir denominación legal y comprobar su disponibilidad.
-- [ ] Definir domicilio social y acreditar el derecho de uso del inmueble o local.
-- [ ] Confirmar requisitos legales y documentales específicos de la SURL.
+- [ ] Comprobar las condiciones legales aplicables al socio fundador y las posibles incompatibilidades o impedimentos.
+- [ ] Preparar la carta de designación/representación que corresponda al procedimiento para socio único.
+- [ ] Preparar la declaración escrita de antecedentes penales exigida por el procedimiento.
+- [ ] Definir capital social y aportaciones dinerarias o no dinerarias, titularidad, valoración y procedencia lícita.
+- [ ] Definir administrador, facultades y representación.
 
-### C. Proyecto empresarial y viabilidad
-- [ ] Precisar productos, servicios, clientes y mercado objetivo.
-- [ ] Identificar proveedores y vías de abastecimiento legalmente habilitadas.
-- [ ] Definir establecimientos, almacenes, bases operativas y alcance territorial.
-- [ ] Determinar flota, equipos, herramientas, tecnología e infraestructura.
-- [ ] Elaborar presupuesto de inversión y capital de trabajo.
-- [ ] Preparar proyecciones de ventas, costes, gastos, flujo de caja y resultados.
-- [ ] Calcular márgenes, punto de equilibrio y necesidades de financiación.
-- [ ] Preparar análisis de riesgos y plan de implementación gradual por líneas.
+### B. Identidad legal y domicilio
 
-### D. Estatutos y expediente de constitución
-- [ ] Verificar la lista vigente de documentos y requisitos de la plataforma y autoridad competente.
-- [ ] Preparar estatutos ajustados a la modalidad societaria confirmada.
-- [ ] Definir objeto social, capital, administración, representación, ejercicio económico y reglas de distribución de utilidades.
-- [ ] Preparar formularios, declaraciones y documentos de respaldo.
-- [ ] Revisar consistencia entre perfil, CNAE, plan de negocio, estatutos y solicitud.
-- [ ] Presentar la solicitud y atender las subsanaciones que se requieran.
-- [ ] Cumplir el procedimiento bancario de aportaciones de capital.
-- [ ] Formalizar ante notario e inscribir en el Registro Mercantil, conforme al procedimiento aplicable.
+- [ ] Proponer la denominación legal con la forma societaria correspondiente y comprobar su disponibilidad.
+- [ ] Definir domicilio social.
+- [ ] Reunir evidencia del derecho de uso del inmueble y comprobar su compatibilidad para el domicilio declarado.
+- [ ] Comprobar si la ubicación activa una autorización especial de la Oficina del Historiador/Conservador o de la Zona Especial de Desarrollo Mariel; solo se tramitará si corresponde.
 
-### E. Licencias, registros y cumplimiento sectorial
-- [x] Crear la matriz preliminar por actividad con estado, requisitos y autoridad a consultar; registrada en REVISION_JURIDICA_29_ACTIVIDADES_PYMECORE.md.
-- [ ] Completar la matriz con respuestas escritas, números de licencia, permisos y evidencias efectivamente obtenidas.
-- [ ] Tramitar las licencias de comercio mayorista/minorista y las inscripciones correspondientes en el Registro Central Comercial para cada establecimiento y moneda, cuando se definan.
-- [ ] Verificar por separado transporte de mercancías propias y transporte para terceros.
-- [ ] Verificar almacenamiento propio y prestación de almacenamiento a terceros.
-- [ ] Verificar mensajería y paquetería.
-- [ ] Verificar compraventa, alquiler y servicios relacionados con vehículos y motocicletas.
-- [ ] Verificar importación, comercialización y trazabilidad de partes y componentes.
-- [ ] Verificar instalaciones y servicios técnicos y las habilitaciones profesionales requeridas.
-- [ ] Verificar requisitos sanitarios y especiales para alimentos, bebidas, tabaco y otras mercancías reguladas.
-- [ ] No iniciar ninguna actividad condicionada sin obtener previamente las autorizaciones exigibles.
+### C. Actividad principal y objeto social
 
-### F. Organización, personal y sistemas
+- [x] Conservar como referencia la selección empresarial aprobada de 29 códigos CNAE.
+- [ ] Elegir una actividad principal que represente el núcleo real del negocio y sea jurídicamente admisible.
+- [ ] Seleccionar las actividades complementarias que deban constar en la solicitud; no es necesario incluir indiscriminadamente los 29 códigos.
+- [ ] Redactar el proyecto empresarial y la propuesta de objeto social con operaciones concretas, evitando fórmulas que parezcan habilitar actividades prohibidas o no autorizadas.
+- [ ] Verificar consistencia entre actividad principal, actividades complementarias, proyecto empresarial, CNAE y estatutos.
+
+**Importante:** la selección de 29 códigos es una decisión de planificación empresarial. No obliga a solicitar todos como objeto social inicial ni significa que todos puedan comenzar a ejercerse inmediatamente. Los códigos 7710, 5310 y 4620 no se incorporan por esta actualización.
+
+### D. Estatutos y presentación
+
+- [ ] Preparar el proyecto de estatutos de la S.U.R.L. conforme al Decreto-Ley 88/2024 actualizado por el Decreto-Ley 133/2026.
+- [ ] Incluir denominación, domicilio, objeto, capital, aportaciones, administración, representación, ejercicio económico, decisiones del socio único, utilidades/pérdidas, transmisión, sucesión, disolución y demás extremos legales.
+- [ ] Confirmar la lista de campos y documentos exigidos por la Plataforma de Actores Económicos al momento de presentar.
+- [ ] Preparar y revisar el expediente digital.
+- [ ] Presentar la solicitud y atender posibles subsanaciones.
+- [ ] Tras la aprobación, cumplir el procedimiento bancario de depósito del capital, si corresponde según la composición de aportes.
+- [ ] Completar la certificación bancaria, el trámite notarial, la escritura pública y la inscripción en el Registro Mercantil.
+
+### E. Información empresarial necesaria para la solicitud
+
+- [ ] Definir número inicial de trabajadores.
+- [ ] Definir número de establecimientos que se declararán en la solicitud.
+- [ ] Precisar los productos y servicios centrales, clientes previstos y funcionamiento básico del negocio, en el nivel de detalle que exija la plataforma.
+- [ ] Preparar un presupuesto inicial razonable y la justificación de los aportes de capital.
+
+## 3. Fase posterior: preparación para iniciar operaciones
+
+Estas tareas no se tratarán como bloqueos generales de la constitución, salvo que una norma o la autoridad competente exija expresamente alguna como condición del objeto social o de la solicitud. Se completarán antes de iniciar la actividad concreta a la que correspondan.
+
+- [ ] Tramitar licencias comerciales e inscripciones en el Registro Central Comercial para los establecimientos y modalidades que se vayan a operar.
+- [ ] Verificar requisitos sanitarios, de conservación y trazabilidad para alimentos, bebidas, tabaco y mercancías reguladas.
+- [ ] Obtener las licencias de transporte que correspondan y distinguir transporte propio de servicios a terceros.
+- [ ] Verificar requisitos de almacenamiento propio y almacenamiento prestado a terceros.
+- [ ] Obtener la licencia postal no básica que corresponda antes de prestar mensajería, si se decide desarrollar esa línea.
+- [ ] Verificar autorizaciones específicas antes de comercializar vehículos, motocicletas, combustibles o productos restringidos.
+- [ ] Verificar habilitaciones técnicas y profesionales antes de prestar instalaciones, mantenimiento o reparación.
+- [ ] Verificar seguros, condiciones técnicas, personal, equipos y demás requisitos propios de cada línea.
+- [ ] Registrar las licencias, permisos, certificados y evidencias obtenidos en la matriz jurídica del repositorio.
+- [ ] No iniciar ninguna operación condicionada hasta contar con las autorizaciones exigibles.
+
+La revisión jurídica de los 29 códigos permanece como documento de referencia. No se tramitarán ahora consultas sectoriales generales por el solo hecho de que una actividad esté en la selección.
+
+## 4. Fase de organización y puesta en marcha
+
 - [ ] Definir organigrama inicial y responsabilidades.
-- [ ] Determinar plantilla inicial, perfiles, salarios y modalidad contractual.
-- [ ] Preparar procedimientos de contratación, nómina, seguridad y salud en el trabajo.
-- [ ] Definir sistema contable, control de caja, bancos, inventarios y activos.
-- [ ] Preparar calendario tributario, obligaciones laborales y reportes.
-- [ ] Implantar controles internos, gestión documental y archivo de evidencias.
+- [ ] Determinar plantilla, perfiles, remuneración y modalidades contractuales.
+- [ ] Preparar nómina, seguridad y salud en el trabajo y obligaciones laborales.
+- [ ] Implantar contabilidad, control de caja, bancos, inventarios y activos.
+- [ ] Preparar calendario tributario y reportes.
+- [ ] Implantar controles internos y gestión documental.
+- [ ] Contratar proveedores y servicios esenciales.
+- [ ] Preparar locales, almacenes, vehículos, equipos y sistemas según la primera línea que vaya a operar.
+- [ ] Ejecutar una puesta en marcha gradual, solo después de completar los requisitos de esa línea.
 
-### G. Inicio de operaciones
-- [ ] Abrir y habilitar las cuentas bancarias requeridas.
-- [ ] Obtener registros, licencias y autorizaciones aplicables.
-- [ ] Contratar servicios esenciales y proveedores.
-- [ ] Preparar locales, almacenes, vehículos, equipos y sistemas.
-- [ ] Ejecutar una puesta en marcha limitada y gradual.
-- [ ] Revisar indicadores y autorizar la expansión de cada línea solo después de validar su viabilidad y cumplimiento.
+## 5. Bloqueos reales para avanzar con la solicitud
 
-## 3. Bloqueos que deben resolverse antes de cerrar la solicitud
+1. Definir y documentar los datos del socio único, sus condiciones legales y la representación para el trámite.
+2. Elegir denominación y domicilio social.
+3. Elegir actividad principal y actividades complementarias admisibles y redactar el objeto social.
+4. Definir capital y aportaciones.
+5. Designar administrador y establecer sus facultades.
+6. Preparar el proyecto de estatutos y los documentos exigidos por la plataforma.
+7. Definir trabajadores y establecimientos que se declararán.
+8. Verificar si el domicilio requiere alguna autorización territorial especial.
 
-1. La confirmación sectorial de 7710 antes de cualquier incorporación; los códigos 4520, 4610 y 7730 ya fueron aprobados para la selección empresarial, sujetos a validación jurídica y licencias.
-2. La validación jurídica de la modalidad SURL y de los requisitos vigentes.
-3. La selección definitiva de la actividad principal y el objeto social.
-4. La definición de capital, aportes, administrador, denominación y domicilio.
-5. La preparación del proyecto empresarial y del plan económico-financiero.
+**No son bloqueos generales de la constitución:** obtener ahora todas las licencias de operación de los 29 códigos, recibir respuestas sectoriales sobre cada actividad o decidir la fecha de inicio de todas las líneas. Esas gestiones se vincularán a la actividad que efectivamente se vaya a iniciar, salvo exigencia expresa para la aprobación del objeto social.
 
-## 4. Criterio para actualizar el plan
+## 6. Documento operativo de referencia
 
-Cada tarea pasará a completada únicamente cuando exista un documento, dato confirmado o evidencia verificable en el repositorio. Las decisiones nuevas se registrarán con fecha y se reflejarán en todos los documentos afectados. Este plan es una herramienta de gestión y no sustituye el procedimiento ni la lista oficial de requisitos de constitución.
+Consultar el [Checklist del expediente de constitución de PymeCore](../02-constitucion-mipyme/CHECKLIST_EXPEDIENTE_CONSTITUCION_PYMECORE.md), que organiza los datos, documentos, estatutos y secuencia de presentación.
+
+También son documentos rectores:
+- [Matriz de constitución DL 88 / DL 133 de 2026](../02-constitucion-mipyme/MATRIZ_CONSTITUCION_DL88_DL133_2026.md).
+- [Perfil empresarial preliminar](../02-constitucion-mipyme/PERFIL_EMPRESARIAL_PRELIMINAR.md).
+- [Selección empresarial CNAE PymeCore](../01-marco-juridico/clasificaciones/cnae/SELECCION_EMPRESARIAL_CNAE_PYMECORE.md).
+- [Revisión jurídica de las 29 actividades](../01-marco-juridico/clasificaciones/cnae/REVISION_JURIDICA_29_ACTIVIDADES_PYMECORE.md).
+
+## 7. Criterio de actualización
+
+Cada tarea pasará a completada únicamente cuando exista un documento, dato confirmado o evidencia verificable. Las decisiones nuevas se registrarán con fecha y se reflejarán en los documentos afectados. Este plan y el checklist son herramientas internas de gestión: no sustituyen la normativa, los formularios oficiales ni las instrucciones vigentes de la Plataforma de Actores Económicos, el banco, la notaría o el Registro Mercantil.
