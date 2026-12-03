@@ -49,7 +49,7 @@ Esta matriz evalúa una **MiPyme privada**, no un trabajador por cuenta propia. 
 
 ## 3. Comercio minorista
 
-**Criterio adoptado para PymeCore:** se excluyen de la selección propuesta todos los códigos cuya denominación CNAE identifica la venta «en comercios especializados». Se conservan las modalidades no especializadas (4711 y 4719), los puestos y mercados (4781, 4782 y 4789) La clase 4799 y la venta por correo/Internet (4791) se excluyen por decisión del promotor. Esta exclusión es una decisión de alcance del proyecto, no una declaración de que esas actividades estén prohibidas por ley. Los códigos especializados se mantienen fuera de la selección, aunque puedan aparecer en otras fuentes CNAE.
+**Criterio adoptado para PymeCore:** se excluyen en general los códigos minoristas de comercios especializados, pero se incorpora expresamente la excepción 4774 (venta al por menor de artículos de segunda mano). Se conservan las modalidades no especializadas (4711 y 4719) y los puestos y mercados (4781, 4782 y 4789). Los códigos 4791 y 4799 se excluyen por decisión del promotor. La exclusión es una decisión de alcance del proyecto, no una declaración de prohibición legal.
 
 | Código | Denominación CNAE del archivo del proyecto | Relación con el proyecto | Lectura del Decreto 160/2026 para MiPyme privada |
 |---|---|---|---|
@@ -57,7 +57,7 @@ Esta matriz evalúa una **MiPyme privada**, no un trabajador por cuenta propia. 
 | 4719 | Otras actividades de venta al por menor en comercios no especializados | Tienda de surtido amplio sin predominio alimentario | Permitida en principio para productos autorizados. |
 | 4781 | Venta al por menor de alimentos, bebidas y tabaco en puestos de venta y mercados | Venta de alimentos, bebidas y tabaco en mercados/puestos | Permitida en principio; comprobar las condiciones específicas para tabaco y bebidas alcohólicas. |
 | 4782 | Venta al por menor de productos textiles, prendas de vestir y calzado en puestos de venta y mercados | Ropa y calzado en puestos/mercados | Permitida en principio. |
-| 4789 | Venta al por menor de otros productos en puestos de venta y mercados | Otros productos en puestos/mercados | Permitida en principio para productos autorizados. |
+| 4789 | Venta al por menor de otros productos en puestos de venta y mercados | Otros productos en puestos/mercados | Permitida en principio para productos autorizados. |\n| 4774 | Venta al por menor de artículos de segunda mano | Venta minorista de artículos usados; excepción expresa al criterio general de excluir comercios especializados | Incorporada por decisión del promotor; verificar procedencia, trazabilidad y restricciones según el tipo de artículo. |
 
 **Nota sobre tabaco:** la extracción CNAE del proyecto no permitió verificar una clase independiente 4723. No se incorpora ese código a la matriz como código confirmado. La restricción expresa del numeral 26 se refiere a la venta mayorista de tabaco torcido y en rama; no debe ampliarse automáticamente a toda venta minorista de cualquier producto de tabaco sin localizar la norma sectorial aplicable.
 
@@ -142,7 +142,7 @@ La exclusión de 3510 no elimina del catálogo la comercialización de equipos s
 4. La comercialización de medios de transporte, metales, minerales, combustibles y otros productos restringidos debe someterse a las normas especiales correspondientes (numeral 25 y disposiciones sectoriales).
 5. Los servicios transitarios, agentes de aduanas y de buques y documentos de transporte están expresamente no autorizados a actores económicos no estatales (numeral 32). No debe descartarse automáticamente toda actividad logística de 5229 sin separar las operaciones.
 7. El transporte terrestre de pasajeros y carga, el almacenamiento, la manipulación de carga y la mensajería no aparecen expresamente en el Anexo Único revisado; eso no elimina la necesidad de licencias y autorizaciones sectoriales.
-8. La selección minorista de PymeCore excluye los comercios especializados y los códigos 4791 y 4799 por decisión del promotor; conserva 4711, 4719, 4781, 4782 y 4789.
+8. La selección minorista de PymeCore conserva 4711, 4719, 4781, 4782 y 4789 y añade 4774 como excepción expresa al criterio general de excluir comercios especializados; 4791 y 4799 permanecen excluidos.
 9. La venta de equipos solares no equivale a generar y comercializar electricidad. La generación renovable tiene previsión propia en el numeral 21.
 
 
@@ -157,7 +157,7 @@ La exclusión de 3510 no elimina del catálogo la comercialización de equipos s
 
 ## 12. Fuentes normativas y documentales
 
-- **Decisión de alcance comercial de PymeCore (3 de diciembre de 2026):** excluir de la selección de actividades minoristas los códigos CNAE de comercios especializados: 4721, 4722, 4730, 4741, 4742, 4751, 4752, 4753, 4759, 4763, 4771 y 4773. Se mantienen 4711, 4719, 4781, 4782 y 4789 para análisis y validación oficial; 4791 y 4799 quedan excluidos por decisión del promotor. También se excluyen 4921 y 4922; se conserva 4923 para transporte de carga.
+- **Decisión de alcance comercial de PymeCore (3 de diciembre de 2026):** se excluyen en general los códigos minoristas de comercios especializados: 4721, 4722, 4730, 4741, 4742, 4751, 4752, 4753, 4759, 4763, 4771 y 4773; se incorpora expresamente 4774 como excepción. Se conservan 4711, 4719, 4781, 4782 y 4789; 4791 y 4799 quedan excluidos por decisión del promotor. También se excluyen 4921 y 4922; se conserva 4923 para transporte de carga.
 - **Decreto 160/2026**, Consejo de Ministros, Gaceta Oficial No. 62 Ordinaria, 28 de julio de 2026, GOC-2026-412-O62; especialmente arts. 3, 4 y 5 y Anexo Único, numerales 21, 23–27, 29, 32 y 33.
 - **Decreto 167/2026**, Consejo de Ministros, Gaceta Oficial No. 69 Ordinaria, 28 de agosto de 2026, GOC-2026-467-O69; regulación del comercio interior mayorista y minorista.
 - **Decreto 168/2026**, Consejo de Ministros, Gaceta Oficial No. 69 Ordinaria, 28 de agosto de 2026, GOC-2026-468-O69; Registro Central Comercial.
@@ -183,3 +183,31 @@ El promotor solicitó añadir los códigos de su última relación que no estaba
 **Efecto sobre el criterio minorista:** el código 4774 queda seleccionado a pesar de estar dentro del grupo 477, que corresponde a venta minorista de otros productos en comercios especializados. Esta incorporación expresa modifica parcialmente la decisión anterior de excluir todos los códigos minoristas especializados. No se incorporan por ello los demás códigos especializados.
 
 **Advertencia jurídica:** la inclusión de estos códigos en la selección empresarial no equivale a autorización administrativa. En particular, 4645 y 4661 requieren comprobación sectorial previa. La clase 4653 describe comercio de maquinaria/equipos/materiales agropecuarios, no producción agropecuaria. Las denominaciones se basan en la extracción CNAE preliminar del repositorio y deben cotejarse con la versión oficial vigente.
+
+
+## 14. Catálogo empresarial consolidado y conteo corregido
+
+La selección empresarial vigente de PymeCore comprende **32 códigos CNAE**. Se corrige el conteo anterior: el bloque mayorista contiene **16 códigos**, no 17. El total se distribuye así:
+
+| Bloque | Códigos seleccionados | Cantidad |
+|---|---|---:|
+| Comercio al por mayor | 4630, 4641, 4642, 4643, 4644, 4645, 4646, 4647, 4649, 4651, 4652, 4653, 4659, 4661, 4663, 4690 | 16 |
+| Comercio al por menor | 4711, 4719, 4774, 4781, 4782, 4789 | 6 |
+| Vehículos y motocicletas | 4510, 4530, 4540 | 3 |
+| Transporte terrestre de carga | 4923 | 1 |
+| Almacenamiento y logística | 5210, 5224, 5320 | 3 |
+| Instalaciones técnicas | 4321, 4322, 4329 | 3 |
+| **Total** | **32 códigos únicos** | **32** |
+
+### Reglas de lectura y reservas
+
+- 4774 es una excepción expresa a la exclusión general de comercios minoristas especializados.
+- 4653 se selecciona para comercialización de maquinaria, equipos y materiales agropecuarios, no para producción o servicios agropecuarios.
+- 4661 se incorpora con reserva y no habilita por sí solo la comercialización de combustibles.
+- 4645 requiere comprobación sanitaria y de canales autorizados.
+- 4540 comprende venta, mantenimiento y reparación de motocicletas; la prestación de los servicios incluidos en la clase debe comprobarse separadamente.
+- 4923 es transporte de carga; 4921 y 4922 están excluidos.
+- Las clases generales de reparación retiradas continúan fuera de la selección.
+- 3510 permanece excluido; la comercialización e instalación de equipos solares no equivale a generación o distribución de electricidad.
+
+**Control de consistencia:** este apartado resume la selección empresarial decidida por el promotor. Las tablas analíticas anteriores pueden contener códigos de referencia o excluidos para explicar la clasificación y el marco jurídico; su mera aparición en esas tablas no los convierte en actividades seleccionadas. Las denominaciones se basan en el CNAE preliminar del repositorio y requieren cotejo con la nomenclatura oficial vigente.

@@ -38,8 +38,8 @@ Se pretende evaluar y, cuando resulte autorizado:
 
 - Comercio mayorista.
 - Comercio minorista no especializado en establecimientos de surtido amplio, cuando la clasificación oficial y las reglas comerciales lo permitan.
-- No se prevé incluir actividades minoristas clasificadas específicamente como «comercio en establecimientos especializados».
-- Se mantienen para análisis separado los puestos y mercados y las modalidades minoristas no realizadas en comercios, puestos o mercados que permanezcan en la selección.
+- Se excluyen en general las actividades minoristas clasificadas como «comercio en establecimientos especializados», con una excepción expresa: 4774 (venta al por menor de artículos de segunda mano).
+- Se mantienen las modalidades minoristas no especializadas (4711 y 4719) y los puestos y mercados (4781, 4782 y 4789). Los códigos 4791 y 4799 quedan excluidos por decisión del promotor.
 - Comercialización en establecimientos físicos.
 - Comercialización por canales digitales, a distancia o mediante pedidos, conforme a las reglas aplicables.
 - Venta a personas naturales y jurídicas, dentro de los segmentos de clientes permitidos.
@@ -63,14 +63,13 @@ La posibilidad de utilizar cada vía no se presume. Se verificará por separado 
 
 Se desea evaluar la incorporación de:
 
-- Transporte terrestre de pasajeros.
-- Transporte terrestre de cargas y mercancías.
+- Transporte terrestre de cargas y mercancías (código seleccionado 4923).
 - Transporte de mercancías propias como parte de la actividad comercial.
 - Transporte de mercancías de terceros como servicio independiente, si se autoriza.
 - Distribución y entrega a domicilio.
 - Operaciones con vehículos ligeros, motocicletas, camionetas, camiones y otros medios autorizados.
 
-El transporte de pasajeros y el transporte de cargas se tratarán como actividades diferenciadas. También se distinguirá el traslado de mercancías propias del servicio de transporte prestado a terceros. Cada modalidad requiere comprobación de su régimen, licencias, permisos, condiciones técnicas, seguros y demás obligaciones.
+El transporte de pasajeros (4921 y 4922) fue retirado de la selección. Se conserva el transporte de carga por carretera (4923). También se distinguirá el traslado de mercancías propias del servicio de transporte prestado a terceros. Cada modalidad requiere comprobación de su régimen, licencias, permisos, condiciones técnicas, seguros y demás obligaciones.
 
 ## 6. Almacenamiento, manipulación y logística
 
@@ -97,8 +96,9 @@ Se desea incorporar, cuando la normativa y las habilitaciones profesionales lo p
 - Instalación de equipos de climatización, ventilación y refrigeración.
 - Instalación de equipos eléctricos, electrónicos y sistemas energéticos.
 - Montaje de paneles solares, inversores, baterías y componentes.
-- Servicios técnicos, mantenimiento y reparación de equipos.
 - Instalación de partes, piezas y accesorios.
+
+No se incorpora una línea general de reparación de equipos: las clases CNAE de reparación retiradas en el apartado 13 permanecen excluidas. El código 4540, solicitado expresamente, comprende en su denominación CNAE la venta, mantenimiento y reparación de motocicletas y sus partes; cualquier prestación de mantenimiento o reparación de motocicletas deberá delimitarse y validarse por separado.
 
 La autorización para comercializar un equipo no se considerará autorización automática para instalarlo, repararlo o prestar servicios técnicos sobre él. Se comprobarán los requisitos específicos de cada servicio.
 
@@ -111,12 +111,11 @@ Antes de incorporarlas al proyecto de constitución o iniciar operaciones, se co
 - Cigarros y tabacos: restricciones, requisitos y controles particulares.
 - Vehículos, motocicletas y bicicletas: reglas de comercialización, adquisición, importación, registro y circulación que correspondan.
 - Partes, piezas y componentes: restricciones por tipo de producto y uso.
-- Transporte de pasajeros: habilitación, condiciones técnicas, seguridad y demás requisitos sectoriales.
 - Transporte de cargas: autorizaciones, documentación, condiciones de operación y distinción entre carga propia y servicio a terceros.
 - Almacenamiento y logística para terceros: alcance de la actividad y permisos aplicables.
 - Comercio mayorista y minorista: actividades admitidas, establecimientos y licencia comercial.
 - Comercio electrónico y ventas a distancia: condiciones de contratación, cobro, entrega y protección al consumidor.
-- Instalación, mantenimiento y reparación: habilitaciones técnicas y profesionales.
+- Instalación: habilitaciones técnicas y profesionales. Las reparaciones generales de equipos permanecen fuera de la selección, sin perjuicio del alcance incluido en la clase 4540, que exige análisis separado.
 - Importación y contratación internacional: sujetos habilitados, canales, productos y documentación.
 
 ## 9. Criterios para formular el objeto social
@@ -137,11 +136,11 @@ Para ello:
 ### Decisiones expresadas por el promotor
 
 - Desea una MiPyme privada con alcance comercial amplio.
-- Pretende operar en comercio mayorista y minorista, excluyendo de la selección minorista los códigos CNAE de comercios especializados.
-- Mantiene para análisis el comercio minorista no especializado, puestos y mercados y venta por Internet/a distancia.
+- Pretende operar en comercio mayorista y minorista; excluye en general los comercios minoristas especializados, con la excepción expresa del código 4774.
+- Mantiene 4711, 4719, 4781, 4782 y 4789; excluye 4791 y 4799.
 - Desea abarcar todas las familias de mercancías enumeradas en este documento.
 - Desea utilizar todas las vías de abastecimiento que sean legalmente posibles, sin depender de una sola fuente.
-- Desea evaluar transporte terrestre de pasajeros y cargas.
+- Selecciona transporte terrestre de carga por carretera (4923); excluye el transporte de pasajeros (4921 y 4922).
 - Desea desarrollar almacenamiento, selección, clasificación y distribución de mercancías.
 - Desea ofrecer entregas, instalación, montaje y servicios técnicos cuando estén autorizados.
 
@@ -159,9 +158,9 @@ Para ello:
 
 ## 11. Decisión de alcance sobre comercios minoristas especializados
 
-Con fecha 3 de diciembre de 2026, el promotor decidió no incorporar a la selección de actividades de la MiPyme las actividades minoristas cuya denominación CNAE corresponde expresamente a comercios especializados. En consecuencia, la matriz de trabajo excluye de la selección los códigos 4721, 4722, 4730, 4741, 4742, 4751, 4752, 4753, 4759, 4763, 4771 y 4773.
+Con fecha 3 de diciembre de 2026, el promotor decidió excluir en general las actividades minoristas cuya denominación CNAE corresponde a comercios especializados. La exclusión comprende los códigos 4721, 4722, 4730, 4741, 4742, 4751, 4752, 4753, 4759, 4763, 4771 y 4773. Posteriormente, el mismo día, incorporó expresamente el código 4774 como excepción para la venta minorista de artículos de segunda mano.
 
-Esta decisión no supone que esas actividades estén prohibidas por la legislación; responde al alcance comercial elegido para el proyecto. Se mantienen para análisis los comercios no especializados (4711 y 4719) y los puestos y mercados (4781, 4782 y 4789), pendientes de cotejo con la CNAE oficial vigente y de los requisitos comerciales aplicables. Se excluyen 4791 y 4799 por decisión del promotor.
+Esta decisión no supone que esas actividades estén prohibidas por la legislación; responde al alcance comercial elegido para el proyecto. Se seleccionan los comercios no especializados (4711 y 4719), los puestos y mercados (4781, 4782 y 4789) y la excepción 4774. Se excluyen 4791 y 4799 por decisión del promotor. Esta delimitación es una decisión empresarial, no una declaración de prohibición legal.
 
 ## 12. Regla de actualización
 
@@ -185,3 +184,30 @@ De esa relación ya constaban en el catálogo 4630, 4641, 4649, 4651, 4652, 4659
 El código 4774 se incorpora por decisión expresa del promotor, como excepción al criterio anterior de excluir el comercio minorista especializado: corresponde a la venta al por menor de artículos de segunda mano. Los códigos 4653 (maquinaria y materiales agropecuarios) y 4661 (combustibles) se incorporan como actividades comerciales, no como autorización para desarrollar producción agropecuaria ni para operar combustibles sin las habilitaciones correspondientes.
 
 La incorporación al catálogo expresa el alcance empresarial pretendido y no acredita por sí misma que la actividad o cada mercancía esté autorizada. Deben verificarse especialmente los requisitos sectoriales de productos farmacéuticos y medicinales (4645), combustibles (4661), mercancías agropecuarias (4653) y artículos de segunda mano (4774).
+
+
+## 15. Catálogo empresarial consolidado y conteo corregido
+
+A fecha de 3 de diciembre de 2026, la selección de PymeCore comprende **32 códigos CNAE** distribuidos en seis bloques. El conteo se corrigió en esta actualización: comercio mayorista suma 16 códigos (no 17) y el total general es 32 (no 33).
+
+| Bloque | Códigos seleccionados | Cantidad |
+|---|---|---:|
+| Comercio al por mayor | 4630, 4641, 4642, 4643, 4644, 4645, 4646, 4647, 4649, 4651, 4652, 4653, 4659, 4661, 4663, 4690 | 16 |
+| Comercio al por menor | 4711, 4719, 4774, 4781, 4782, 4789 | 6 |
+| Vehículos y motocicletas | 4510, 4530, 4540 | 3 |
+| Transporte terrestre de carga | 4923 | 1 |
+| Almacenamiento y logística | 5210, 5224, 5320 | 3 |
+| Instalaciones técnicas | 4321, 4322, 4329 | 3 |
+| **Total** | **32 códigos únicos** | **32** |
+
+### Límites y notas para interpretar el catálogo
+
+- El código 4774 es la única excepción incorporada expresamente al criterio de excluir el comercio minorista especializado.
+- El código 4653 se selecciona para comercializar maquinaria, equipos y materiales agropecuarios; no incorpora producción ni prestación de servicios agropecuarios.
+- El código 4661 se mantiene con reserva expresa por la regulación especial de combustibles.
+- El código 4645 queda sujeto a las normas sanitarias y a los canales autorizados para productos farmacéuticos y medicinales.
+- El código 4540 incluye en su denominación CNAE venta, mantenimiento y reparación de motocicletas. La selección del código no sustituye la comprobación de las condiciones para prestar mantenimiento o reparación.
+- Los códigos de reparación general retirados en el apartado 13 continúan excluidos.
+- El código 4923 corresponde a carga por carretera; los códigos 4921 y 4922 de transporte de pasajeros están excluidos.
+- La venta de equipos solares, inversores y baterías y su instalación no equivalen a generar, transmitir o distribuir electricidad; el código 3510 permanece excluido.
+- Este catálogo es la selección empresarial de trabajo, no una licencia ni un dictamen de admisibilidad definitiva. Los códigos y denominaciones requieren cotejo con la fuente CNAE oficial vigente.
