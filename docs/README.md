@@ -1,29 +1,26 @@
-# DOC — Documentación de PymeCore
+# Índice documental de PymeCore
 
-Esta es la carpeta central de documentación del proyecto. Los documentos jurídicos, administrativos, constitutivos, financieros, operativos y sus derivados se organizan aquí.
+Este directorio reúne la documentación de trabajo para la preparación, constitución y gestión de la MiPyme privada.
 
-## Estructura
+## Áreas documentales
 
-| Carpeta | Contenido |
-|---|---|
-| `00_GESTION_DEL_PROYECTO/` | Gobierno del proyecto, inventario y metodología documental |
-| `01_MARCO_JURIDICO/` | Gacetas Oficiales, normas, índice jurídico y clasificación CNAE |
-| `02_CONSTITUCION_DE_LA_MIPYME/` | Expediente y proceso de constitución |
-| `03_DOCUMENTACION_LEGAL/` | Estatutos, acuerdos, contratos y documentos societarios |
-| `04_ESTRUCTURA_ORGANIZATIVA/` | Organización, funciones y responsabilidades |
-| `05_GESTION_ECONOMICA_Y_FINANCIERA/` | Plan de negocio, inversión, presupuesto y finanzas |
-| `06_CONTABILIDAD_Y_TRIBUTACION/` | Contabilidad, obligaciones fiscales y evidencias |
-| `07_RECURSOS_HUMANOS/` | Contratación, expedientes y gestión laboral |
-| `08_OPERACIONES_Y_COMERCIALIZACION/` | Procesos, compras, ventas y prestación de servicios |
-| `09_TRAMITES_Y_AUTORIZACIONES/` | Trámites, licencias y permisos |
-| `10_MODELOS_Y_PLANTILLAS/` | Modelos internos y formularios |
-| `11_SEGUIMIENTO_Y_CONTROL/` | Cronograma, cumplimiento e incidencias |
-| `12_ARCHIVO_HISTORICO/` | Versiones anteriores y documentación histórica |
-| `13_EXTRACCION_DOCUMENTAL/` | Copias de control, extracción de textos y datos derivados |
+- [00. Gestión del proyecto](00-gestion-del-proyecto/README.md)
+- [01. Marco jurídico](01-marco-juridico/README.md)
+- [02. Constitución de la MiPyme](02-constitucion-mipyme/README.md)
+- [03. Documentación legal](03-documentacion-legal/README.md)
+- [04. Estructura organizativa](04-estructura-organizativa/README.md)
+- [05. Gestión económica y financiera](05-gestion-economica-financiera/README.md)
+- [06. Contabilidad y tributación](06-contabilidad-tributacion/README.md)
+- [07. Recursos humanos](07-recursos-humanos/README.md)
+- [08. Operaciones y comercialización](08-operaciones-comercializacion/README.md)
+- [09. Trámites y autorizaciones](09-tramites-autorizaciones/README.md)
+- [10. Modelos y plantillas](10-modelos-plantillas/README.md)
+- [11. Seguimiento y control](11-seguimiento-control/README.md)
+- [12. Archivo histórico](12-archivo-historico/README.md)
+- [13. Extracción documental](13-extraccion-documental/README.md)
 
-## Criterios de conservación
+## Regla de organización
 
-- Los archivos originales se trasladan conservando su contenido binario.
-- Los documentos extraídos o generados se mantienen separados de las fuentes.
-- Una extracción técnica no equivale a validación jurídica.
-- Las automatizaciones de GitHub permanecen en `.github/`, fuera de esta carpeta.
+Las carpetas funcionales utilizan minúsculas, sin tildes y con guiones medios. Los nombres originales de documentos fuente se conservan cuando son necesarios para su identificación y trazabilidad.
+
+La metodología se encuentra en [Gestión documental basada en normas ISO](00-gestion-del-proyecto/METODOLOGIA_GESTION_DOCUMENTAL_ISO.md).

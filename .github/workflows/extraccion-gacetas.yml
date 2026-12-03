@@ -5,7 +5,7 @@ on:
     paths:
       - '.github/workflows/extraccion-gacetas.yml'
       - 'docs/01-marco-juridico/gacetas-oficiales/**/*.pdf'
-      - 'docs/01-marco-juridico/clasificaciones/CNAE/CNAE.xlsx'
+      - 'docs/01-marco-juridico/clasificaciones/cnae/CNAE.xlsx'
   workflow_dispatch:
 
 permissions:
@@ -36,10 +36,10 @@ jobs:
           import fitz
 
           root = Path(".")
-          base = root / "docs" / "13_EXTRACCION_docsUMENTAL"
-          copies = base / "PDF_IDENTICOS"
-          texts = base / "TEXTOS_EXTRAIDOS"
-          cnae_dir = base / "CNAE_EXTRAIDO"
+          base = root / "docs" / "13-extraccion-documental"
+          copies = base / "pdf-identicos"
+          texts = base / "textos-extraidos"
+          cnae_dir = base / "cnae-extraido"
           copies.mkdir(parents=True, exist_ok=True)
           texts.mkdir(parents=True, exist_ok=True)
           cnae_dir.mkdir(parents=True, exist_ok=True)
@@ -55,7 +55,7 @@ jobs:
               return h.hexdigest()
 
           records = []
-          gacetas_dir = root / "docs" / "01_MARCO_JURIDICO" / "GACETAS_OFICIALES"
+          gacetas_dir = root / "docs" / "01-marco-juridico" / "gacetas-oficiales"
           for src in sorted(gacetas_dir.glob("*/*.pdf")):
               if src.name in excluded:
                   continue
@@ -106,7 +106,7 @@ jobs:
 
           # Extraer todas las hojas del libro CNAE.xlsx sin modificar el original.
           from openpyxl import load_workbook
-          workbook_path = root / "docs" / "01_MARCO_JURIDICO" / "CLASIFICACIONES" / "CNAE" / "CNAE.xlsx"
+          workbook_path = root / "docs" / "01-marco-juridico" / "clasificaciones" / "cnae" / "CNAE.xlsx"
           if workbook_path.exists():
               wb = load_workbook(workbook_path, read_only=True, data_only=False)
               summary = []
@@ -130,7 +130,7 @@ jobs:
           else:
               raise SystemExit(f"ERROR: no se encontró el libro CNAE en {workbook_path}.")
 
-          manifest = root / "docs" / "13_EXTRACCION_docsUMENTAL" / "CONTROL_DE_INTEGRIDAD.csv"
+          manifest = root / "docs" / "13-extraccion-documental" / "CONTROL_DE_INTEGRIDAD.csv"
           with manifest.open("w", newline="", encoding="utf-8-sig") as f:
               writer = csv.DictWriter(f, fieldnames=list(records[0].keys()) if records else [])
               if records:

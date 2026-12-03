@@ -1,7 +1,7 @@
 id,ruta,formato,tamano_bytes,blob_sha,clasificacion_provisional,estado_revision
 "docs-001","README.md","Markdown","3295","e5be9de940ef7a285ba19c48bcfaac891f147f2c","Gestión del repositorio","Revisado; guía general"
 "docs-002","docs/00-gestion-del-proyecto/README.md","Markdown","562","71ba6e6f3885e37e847ccdfff7d82775ece43ce4","Gestión del proyecto","Revisado"
-"docs-003","docs/00-gestion-del-proyecto/METODOLOGIA_GESTION_docsUMENTAL_ISO.md","Markdown","5972","2114b68f5df46fb81f27cf30bef851444b8fbed3","Metodología documental","Revisado"
+"docs-003","docs/00-gestion-del-proyecto/METODOLOGIA_GESTION_DOCUMENTAL_ISO.md","Markdown","5972","2114b68f5df46fb81f27cf30bef851444b8fbed3","Metodología documental","Revisado"
 "docs-004","docs/01-marco-juridico/README.md","Markdown","1071","139a64f42e931b9dce710d7d8ba8216021899b99","Marco jurídico","Revisado"
 "docs-005","docs/01-marco-juridico/INDICE_NORMATIVO.csv","CSV","162","d330409f8b135656d39a55cd315aa40cbd704ebc","Índice normativo","Plantilla vacía; requiere completar con fuentes"
 "docs-006","docs/02-constitucion-mipyme/README.md","Markdown","610","06f7eb51a01ffb042fb500847cb6c6817aebfcb1","Constitución","Revisado"

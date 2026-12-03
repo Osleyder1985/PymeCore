@@ -41,7 +41,7 @@ Centralizar la legislación aplicable, los documentos de constitución, los trá
 ## Metodología y normas ISO
 La organización documental se guiará principalmente por **ISO 15489-1:2016**, complementada por ISO 23081-1:2017 (metadatos), ISO 30301:2019 (sistema de gestión documental), ISO/IEC 27001:2022 (seguridad de la información) e ISO 9001:2015 (control de la información documentada). Esta adopción es una guía metodológica y no una declaración de certificación o conformidad.
 
-- [Metodología de gestión documental basada en normas ISO](docs/00-gestion-del-proyecto/METODOLOGIA_GESTION_docsUMENTAL_ISO.md)
+- [Metodología de gestión documental basada en normas ISO](docs/00-gestion-del-proyecto/METODOLOGIA_GESTION_DOCUMENTAL_ISO.md)
 
 ## Estado inicial
 La estructura es una base de trabajo. El inventario jurídico y la aplicabilidad de cada norma deben completarse mediante comprobación de fuentes oficiales. No se han inventado referencias legales ni se han marcado normas como vigentes sin verificación.
