@@ -15,8 +15,8 @@
 | Declaración de antecedentes penales | Pendiente | Preparar la declaración escrita exigida para los socios fundadores, según el procedimiento aplicable. |
 | Denominación legal | Pendiente | Proponer nombre que incluya la forma societaria correcta y comprobar disponibilidad. |
 | Domicilio social | Pendiente | Definir dirección y reunir evidencia del derecho de uso y los documentos que solicite la autoridad. |
-| Actividad principal | Pendiente | Elegir una actividad principal jurídicamente admisible, coherente con el negocio real y con la selección CNAE aprobada. |
-| Actividades complementarias | Pendiente | Seleccionar solo las que deban figurar en el proyecto de constitución y sean admisibles; no es obligatorio convertir los 29 códigos seleccionados en una lista indiscriminada del objeto social. |
+| Actividad principal | Definida en el proyecto | CNAE 4690 — Venta al por mayor no especializada. Confirmar que su inclusión y redacción sean admitidas en el procedimiento de constitución. |
+| Actividades secundarias | Definidas en el proyecto | Los otros 28 códigos de la selección empresarial activa. Verificar su admisibilidad en el objeto social; la decisión empresarial no sustituye la aprobación de la autoridad. |
 | Proyecto empresarial | Pendiente | Describir actividad principal, actividades complementarias, productos/servicios, clientes y funcionamiento previsto, con el alcance que exija la plataforma. |
 | Establecimientos y trabajadores | Pendiente | Declarar número y datos requeridos. Si no habrá establecimientos adicionales al domicilio social, consignarlo de forma coherente con la plataforma. |
 | Proyecto de estatutos | Pendiente | Preparar estatutos adecuados a la S.U.R.L. y a los datos definitivos de la empresa. |
@@ -50,7 +50,7 @@ Estas autorizaciones solo se incorporan al expediente si la ubicación concreta 
 
 ## 4. Secuencia de presentación y formalización
 
-1. Completar datos del socio, denominación, domicilio, actividad principal, actividades complementarias, trabajadores y establecimientos.
+1. Completar datos del socio, denominación, domicilio, actividad principal (4690), las 28 actividades secundarias seleccionadas, trabajadores y establecimientos.
 2. Preparar carta de designación/representación, declaración de antecedentes penales y proyecto de estatutos, además de los documentos adicionales que exija la plataforma.
 3. Revisar consistencia entre proyecto empresarial, CNAE, objeto social, estatutos y solicitud.
 4. Presentar la solicitud en la Plataforma de Actores Económicos.
@@ -74,7 +74,7 @@ La permanencia del código 7710 en reserva jurídica, y la exclusión de 5310 y 
 
 1. Denominación legal propuesta.
 2. Domicilio social y situación del inmueble.
-3. Actividad principal y actividades complementarias que se solicitarán.
+3. Actividad principal (4690) y las 28 actividades secundarias definidas; comprobar su admisibilidad y redactar el objeto social.
 4. Capital social y composición de los aportes.
 5. Administrador y facultades.
 6. Número inicial de trabajadores y establecimientos.
@@ -90,3 +90,13 @@ La permanencia del código 7710 en reserva jurídica, y la exclusión de 5310 y 
 ---
 
 **Control documental:** checklist interno preliminar. No es formulario oficial ni garantiza que la plataforma no solicite otros datos o documentos.
+
+
+## 8. Decisión empresarial sobre actividad principal y actividades secundarias
+
+Con fecha 3 de diciembre de 2026, el promotor confirmó una actividad principal y todas las demás actividades de la selección empresarial activa como secundarias:
+
+- **Principal:** CNAE 4690 — VENTA AL POR MAYOR NO ESPECIALIZADA.
+- **Secundarias:** los otros 28 códigos de la selección activa, relacionados en el [registro de decisión](../00-gestion-del-proyecto/DECISION_ACTIVIDAD_PRINCIPAL_Y_SECUNDARIAS_PYMECORE.md).
+
+La estructura comprende 29 actividades en total. La inclusión definitiva en la solicitud y en los estatutos queda sujeta a la admisibilidad legal y a los requisitos del procedimiento. No implica que todas se ejercerán desde el primer día.
