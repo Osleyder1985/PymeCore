@@ -31,7 +31,6 @@
 | `goc-2026-es12.pdf` | Resolución 469/2025 de la Aduana General: certificación de Operador Económico Autorizado a favor de ZEDAL S.A., área Wajay. | Específica de la entidad beneficiaria. No es un requisito general para MiPymes. |
 | `goc-2026-es24_0.pdf` | Resoluciones 1, 2 y 3/2025 del Estado Mayor Nacional de la Defensa Civil sobre procedimientos y centros de gestión de reducción del riesgo de desastre y protección de la población. | No es norma de constitución. Puede servir como contexto para planes de emergencia, seguridad y continuidad, sujeto a determinar obligaciones concretas de la entidad. |
 | `goc-2026-o94.pdf` | Además de las normas de innovación indicadas arriba, incluye normas de organización de la Academia de Ciencias. | La norma institucional de la Academia no se presume aplicable a una MiPyme común. |
-| `goc-2026-o12` | No existe archivo con esta ruta en el árbol inventariado. | No crear registro documental: no confundir la Extraordinaria 12 con otros números. |
 
 ## 4. Gacetas expresamente excluidas por instrucción del proyecto
 
