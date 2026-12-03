@@ -1,0 +1,19 @@
+# 01. Marco jurídico
+
+## Organización
+- GACETAS_OFICIALES/: ejemplares originales descargados.
+- LEYES/, DECRETOS_LEYES/, DECRETOS/, RESOLUCIONES/: clasificación por tipo normativo.
+- NORMATIVAS_COMPLEMENTARIAS/: instrucciones, reglamentos y disposiciones relacionadas.
+- `INDICE_NORMATIVO.csv`: inventario maestro de normas.
+
+## Ficha mínima por norma
+Número | Año | Tipo | Fecha de publicación | Título | Órgano emisor | Materia | Artículos relevantes | Estado de vigencia | Modifica/deroga | Fuente oficial | Archivo local | Observaciones.
+
+## Verificación
+Comprobar texto íntegro, fecha, alcance, modificaciones, derogaciones y vigencia. Una norma mencionada en otra disposición no debe darse por vigente automáticamente.
+
+## Gacetas excluidas del alcance
+No incorporar como documentación necesaria las Gacetas Ordinarias 69, 73, 78 y 95 de 2026, conforme a la instrucción del proyecto.
+
+## Precaución
+No completar el índice con números o títulos inferidos. Registrar como pendiente todo dato que aún no se haya confirmado en una fuente oficial.
