@@ -2,17 +2,17 @@
 
 - **Estado:** catálogo empresarial de trabajo; pendiente de validación jurídica y administrativa.
 - **Fecha de elaboración:** 3 de diciembre de 2026.
-- **Fuente de clasificación utilizada:** `docs/01-marco-juridico/clasificaciones/cnae/CNAE.xlsx`.
-- **Extracción consultada:** `docs/13-extraccion-documental/cnae-extraido/CNAE PRELIMINAR.csv`.
-- **Versión de la fuente:** hoja identificada como **CNAE PRELIMINAR** y **VERSIÓN DE TRABAJO**.
+- **Fuente de clasificación:** libro `docs/01-marco-juridico/clasificaciones/cnae/CNAE.xlsx`.
+- **Hoja:** «CNAE PRELIMINAR».
+- **Extracción cotejada:** `docs/13-extraccion-documental/cnae-extraido/CNAE PRELIMINAR.csv`, identificada como «VERSIÓN DE TRABAJO».
 
-## Criterio de uso
+## Criterio de transcripción
 
-Este catálogo utiliza exclusivamente los registros de nivel **Clase** presentes en la extracción del libro `CNAE.xlsx`. La columna «Descripción exacta según CNAE preliminar» reproduce la denominación de la columna DESCRIPCIÓN de esa extracción, respetando su contenido. No se sustituyen las descripciones por las del libro CNAE 2021.
+La tercera columna reproduce literalmente el contenido de la columna `DESCRIPCIÓN` del registro cuyo nivel es `Clase` y cuyo `CODIGO` coincide con cada código indicado. No se corrige, resume, moderniza ni sustituye el texto de la fuente. Se conserva incluso cualquier particularidad ortográfica o de redacción que aparezca en ella.
 
-El catálogo activo de PymeCore comprende exclusivamente los 26 códigos seleccionados que aparecen como registros de nivel Clase en el archivo CNAE preliminar consultado. No se incorporan códigos por inferencia, secuencia numérica ni equivalencia con otras clasificaciones.
+La segunda columna es la actividad prevista por PymeCore: una formulación interna de la intención empresarial, no una denominación oficial del CNAE.
 
-## Catálogo en tres columnas
+## Catálogo
 
 | Código de la actividad | Actividad prevista por PymeCore | Descripción exacta según CNAE preliminar |
 |---:|---|---|
@@ -28,7 +28,7 @@ El catálogo activo de PymeCore comprende exclusivamente los 26 códigos selecci
 | 4690 | Comercio mayorista no especializado | VENTA AL POR MAYOR NO ESPECIALIZADA |
 | 4711 | Comercio minorista en establecimientos no especializados con predominio de alimentos, bebidas o tabaco | VENTA AL POR MENOR EN COMERCIOS NO ESPECIALIZADOS CON PREDOMINIO DE LA VENTA DE ALIMENTOS, BEBIDAS O TABACO |
 | 4719 | Otras actividades de comercio minorista en establecimientos no especializados | OTRAS ACTIVIDADES DE VENTA AL POR MENOR EN COMERCIOS NO ESPECIALIZADOS |
-| 4774 | Comercio minorista de artículos de segunda mano | VENTA AL POR MENOR DE ARTÍCULOS DE SEGUNDA MANO |
+| 4774 | Comercio minorista de artículos de segunda mano | VENTA AL POR MENOR DE ARTÍCULOS DE SEGUNDA MANO  |
 | 4781 | Comercio minorista de alimentos, bebidas y tabaco en puestos de venta y mercados | VENTA AL POR MENOR DE ALIMENTOS, BEBIDAS Y TABACO EN PUESTOS DE VENTA Y MERCADOS |
 | 4782 | Comercio minorista de textiles, prendas de vestir y calzado en puestos de venta y mercados | VENTA AL POR MENOR DE PRODUCTOS TEXTILES, PRENDAS DE VESTIR Y CALZADO EN PUESTOS DE VENTA Y MERCADOS |
 | 4789 | Comercio minorista de otros productos en puestos de venta y mercados | VENTA AL POR MENOR DE OTROS PRODUCTOS EN PUESTOS DE VENTA Y MERCADOS |
@@ -43,28 +43,25 @@ El catálogo activo de PymeCore comprende exclusivamente los 26 códigos selecci
 | 4322 | Instalaciones de fontanería y aire acondicionado | INSTALACIONES DE FONTANERÍA Y AIRE ACONDICIONADO |
 | 4329 | Otras instalaciones de obras de construcción | OTRAS INSTALACIONES OBRAS DE CONSTRUCCIÓN |
 
-## Resultado del cotejo documental
+## Resultado del cotejo
 
-| Resultado | Cantidad | Códigos |
-|---|---:|---|
-| Códigos con registro de nivel Clase en el CNAE preliminar | 26 | 4630, 4641, 4649, 4651, 4652, 4653, 4659, 4661, 4663, 4690, 4711, 4719, 4774, 4781, 4782, 4789, 4510, 4530, 4540, 4923, 5210, 5224, 5320, 4321, 4322, 4329 |
-| **Total de códigos incluidos en el catálogo** | **26** | |
+- **26 de 26 códigos** fueron localizados en el CSV como registros de nivel `Clase`.
+- Para cada uno se copió la celda `DESCRIPCIÓN` correspondiente a su `CODIGO`.
+- Los códigos 4642, 4643, 4644, 4645, 4646 y 4647 no forman parte del catálogo activo: fueron retirados por no aparecer como registros de nivel Clase en el CSV preliminar consultado.
+- No se utilizó la nomenclatura CNAE 2021 para completar ni modificar las descripciones.
 
 ## Notas y límites
 
-1. **CNAE preliminar es la fuente de trabajo adoptada para este catálogo.** El libro contiene la indicación «VERSIÓN DE TRABAJO»; por tanto, no se presenta aquí como nomenclatura consolidada ni se afirma por este documento su vigencia normativa.
-2. El libro `2021_nomenclatura_cnae.xlsx` se conserva como antecedente documental y no se utiliza para completar, corregir o sustituir las descripciones de esta tabla.
-3. Los códigos 4642, 4643, 4644, 4645, 4646 y 4647 fueron retirados del catálogo activo por decisión del promotor, al no aparecer como registros de nivel Clase en el CNAE preliminar consultado. Su mención se conserva únicamente en la documentación histórica de trazabilidad; no forman parte de las actividades de PymeCore.
-4. La actividad prevista por PymeCore expresa la intención empresarial y no es una transcripción literal de la clasificación.
-5. La presencia de un código en el archivo CNAE no significa que la actividad esté autorizada para una MiPyme privada. Deben comprobarse el Decreto 160/2026, sus anexos, las normas sectoriales, las licencias, los registros y las autorizaciones aplicables.
-6. En particular, las actividades de vehículos y motocicletas (4510 y 4540), componentes automotores (4530), combustibles (4661), transporte remunerado (4923), almacenamiento especializado (5210), mensajería postal (5320) e instalaciones técnicas (4321, 4322 y 4329) conservan las reservas sectoriales recogidas en los informes jurídicos de PymeCore.
+1. La fuente está identificada como «CNAE PRELIMINAR» y «VERSIÓN DE TRABAJO»; este catálogo no la presenta como nomenclatura consolidada ni afirma por sí mismo su vigencia normativa.
+2. La presencia de un código en el archivo CNAE no significa que la actividad esté autorizada para una MiPyme privada. Deben comprobarse el Decreto 160/2026, sus anexos, las normas sectoriales, las licencias, los registros y las autorizaciones aplicables.
+3. La actividad prevista por PymeCore puede ajustarse conforme al objeto empresarial, pero la descripción exacta CNAE debe permanecer como transcripción de la fuente.
+4. Los códigos retirados se conservan únicamente en la documentación histórica de trazabilidad y no deben mostrarse como selección activa.
 
 ## Trazabilidad
 
 - Libro de referencia: `docs/01-marco-juridico/clasificaciones/cnae/CNAE.xlsx`.
-- CSV de extracción: `docs/13-extraccion-documental/cnae-extraido/CNAE PRELIMINAR.csv`.
-- Informe jurídico: `docs/01-marco-juridico/clasificaciones/cnae/INFORME_VALIDACION_JURIDICA_CATALOGO_CNAE.md`.
+- Hoja de referencia: «CNAE PRELIMINAR».
+- CSV de cotejo: `docs/13-extraccion-documental/cnae-extraido/CNAE PRELIMINAR.csv`.
 - Registro histórico de retiro de los códigos 4642–4647: `docs/01-marco-juridico/clasificaciones/cnae/ALERTA_CODIGOS_4642_4647.md`.
-- Perfil empresarial y decisiones del promotor: `docs/02-constitucion-mipyme/PERFIL_EMPRESARIAL_PRELIMINAR.md`.
 
-**Control:** documento de trabajo. Cualquier cambio de código, descripción, alcance empresarial o estado de validación debe quedar documentado y cotejado contra la versión de la fuente utilizada.
+**Control:** cualquier cambio en códigos o denominaciones debe cotejarse contra la versión de la fuente aquí identificada.
