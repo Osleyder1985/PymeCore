@@ -37,5 +37,10 @@ Centralizar la legislación aplicable, los documentos de constitución, los trá
 ## Exclusiones expresas
 Por instrucción del proyecto, no se incorporarán como documentación necesaria las Gacetas Ordinarias **No. 69, 73, 78 y 95 de 2026**. Esta exclusión es un criterio de alcance del proyecto y no constituye una conclusión general sobre su contenido o vigencia.
 
+## Metodología y normas ISO
+La organización documental se guiará principalmente por **ISO 15489-1:2016**, complementada por ISO 23081-1:2017 (metadatos), ISO 30301:2019 (sistema de gestión documental) e ISO/IEC 27001:2022 (seguridad de la información). Esta adopción es una guía metodológica y no una declaración de certificación o conformidad.
+
+- [Metodología de gestión documental basada en normas ISO](00_GESTION_DEL_PROYECTO/METODOLOGIA_GESTION_DOCUMENTAL_ISO.md)
+
 ## Estado inicial
 La estructura es una base de trabajo. El inventario jurídico y la aplicabilidad de cada norma deben completarse mediante comprobación de fuentes oficiales. No se han inventado referencias legales ni se han marcado normas como vigentes sin verificación.
