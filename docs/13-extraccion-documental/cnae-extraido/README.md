@@ -10,7 +10,7 @@
 - Hoja `CNAE PRELIMINAR`: 6 738 filas y 7 columnas
 - Hoja `Hoja1`: 7 filas y 1 columna
 - Formato de salida: CSV UTF-8 con BOM
-- Flujo: https://github.com/Osleyder1985/PymeCore/actions/runs/47035199384
+- Flujo: https://github.com/Osleyder1985/PymeCore/actions/runs/47129783524
 
 ## Archivos generados
 
