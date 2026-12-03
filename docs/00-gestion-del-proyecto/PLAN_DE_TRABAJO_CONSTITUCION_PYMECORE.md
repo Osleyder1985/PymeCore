@@ -22,7 +22,8 @@
 - [x] Mantener 7710 en reserva jurídica, fuera de la selección activa, hasta confirmar por escrito su viabilidad y autorizaciones sectoriales.
 - [x] Recomendar no incorporar por ahora 5310 ni 4620; reconsiderarlos solo si se define un servicio postal no básico licenciado o una línea agropecuaria concreta.
 - [ ] Cotejar las 29 actividades seleccionadas y sus descripciones literalmente con el archivo CNAE PRELIMINAR.csv, nivel Clase.
-- [ ] Contrastar individualmente las actividades con el Decreto 160/2026 y las normas sectoriales vigentes.
+- [x] Realizar revisión jurídica documental preliminar de los 29 códigos frente al Decreto 160/2026 y las normas sectoriales identificadas; resultado registrado en REVISION_JURIDICA_29_ACTIVIDADES_PYMECORE.md.
+- [ ] Obtener respuestas escritas y licencias sectoriales para las actividades condicionadas o pendientes; la revisión documental no sustituye estas autorizaciones.
 - [ ] Seleccionar la actividad principal y las actividades secundarias jurídicamente admisibles.
 - [ ] Redactar y validar la propuesta de objeto social.
 
@@ -57,8 +58,9 @@
 - [ ] Formalizar ante notario e inscribir en el Registro Mercantil, conforme al procedimiento aplicable.
 
 ### E. Licencias, registros y cumplimiento sectorial
-- [ ] Crear una matriz por actividad con autoridad competente, licencia, registro, permiso, requisitos y evidencia.
-- [ ] Verificar comercio mayorista y minorista y Registro Central Comercial.
+- [x] Crear la matriz preliminar por actividad con estado, requisitos y autoridad a consultar; registrada en REVISION_JURIDICA_29_ACTIVIDADES_PYMECORE.md.
+- [ ] Completar la matriz con respuestas escritas, números de licencia, permisos y evidencias efectivamente obtenidas.
+- [ ] Tramitar las licencias de comercio mayorista/minorista y las inscripciones correspondientes en el Registro Central Comercial para cada establecimiento y moneda, cuando se definan.
 - [ ] Verificar por separado transporte de mercancías propias y transporte para terceros.
 - [ ] Verificar almacenamiento propio y prestación de almacenamiento a terceros.
 - [ ] Verificar mensajería y paquetería.
