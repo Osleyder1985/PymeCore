@@ -6,7 +6,7 @@ Esta carpeta conserva los libros de clasificación de actividades económicas de
 
 - [Catálogo de actividades económicas de PymeCore](CATALOGO_ACTIVIDADES_MIPYME_PYMECORE.md) — tabla de tres columnas (código, actividad prevista y descripción exacta) elaborada a partir de la extracción del libro `CNAE.xlsx`.
 - **Fuente de trabajo adoptada:** `CNAE.xlsx`, hoja identificada como «CNAE PRELIMINAR» y «VERSIÓN DE TRABAJO».
-- **Alcance del cotejo:** 26 de los 32 códigos seleccionados aparecen como registros de nivel Clase; los códigos 4642–4647 quedan pendientes y no se presentan con denominaciones inventadas.
+- **Alcance del cotejo:** el catálogo contiene únicamente 26 códigos que aparecen como registros de nivel Clase en el archivo CNAE preliminar.
 - El libro CNAE 2021 se conserva como antecedente documental, pero no se utiliza para determinar las descripciones de este catálogo.
 
 ## Archivo original de referencia

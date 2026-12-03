@@ -175,53 +175,28 @@ Este documento es una línea base de planificación. Toda modificación futura d
 
 En la actualización de 3 de diciembre de 2026, el promotor decidió retirar del catálogo empresarial los códigos CNAE 4791, 4799, 4921, 4922, 5229, 5221, 3312, 3313, 3314, 3315, 3319, 3320, 9511, 9512, 9521, 9522, 9524, 9529, 3510. Esta decisión delimita la selección de actividades de PymeCore y no significa que todos esos códigos estén prohibidos legalmente. La matriz CNAE del proyecto recoge el detalle y la identificación de las actividades retiradas.
 
-## 14. Ampliación del catálogo comercial por decisión del promotor
+## 14. Catálogo empresarial cotejado con el CNAE disponible
 
-En la actualización del 3 de diciembre de 2026, el promotor solicitó incorporar al catálogo, cuando no estuvieran ya incluidos, los códigos 4630, 4641, 4642, 4643, 4644, 4645, 4646, 4647, 4649, 4651, 4652, 4653, 4659, 4661, 4663, 4690, 4711, 4719, 4774, 4781, 4782, 4789, 4510, 4530 y 4540.
+Tras el cotejo del archivo `docs/13-extraccion-documental/cnae-extraido/CNAE PRELIMINAR.csv`, el catálogo empresarial de PymeCore queda limitado a **26 códigos** que aparecen como registros de nivel `Clase` en esa fuente.
 
-De esa relación ya constaban en el catálogo 4630, 4641, 4649, 4651, 4652, 4659, 4663, 4690, 4711, 4719, 4781, 4782, 4789, 4510, 4530 y 4540. Se incorporan como nuevas selecciones los códigos **4642, 4643, 4644, 4645, 4646, 4647, 4653, 4661 y 4774**.
+Los códigos 4642, 4643, 4644, 4645, 4646 y 4647 se retiran de la selección operativa porque no aparecen como clases en el CNAE preliminar consultado. No se les asignan actividades ni denominaciones. Las menciones anteriores a esos códigos en borradores y registros de decisiones quedan superadas por esta corrección y no deben utilizarse en el objeto social, estatutos ni solicitudes administrativas.
 
-El código 4774 se incorpora por decisión expresa del promotor, como excepción al criterio anterior de excluir el comercio minorista especializado: corresponde a la venta al por menor de artículos de segunda mano. Los códigos 4653 (maquinaria y materiales agropecuarios) y 4661 (combustibles) se incorporan como actividades comerciales, no como autorización para desarrollar producción agropecuaria ni para operar combustibles sin las habilitaciones correspondientes.
-
-La incorporación al catálogo expresa el alcance empresarial pretendido y no acredita por sí misma que la actividad o cada mercancía esté autorizada. Deben verificarse especialmente los requisitos sectoriales de productos farmacéuticos y medicinales (4645), combustibles (4661), mercancías agropecuarias (4653) y artículos de segunda mano (4774).
-
-
-## 15. Catálogo empresarial consolidado y conteo corregido
-
-A fecha de 3 de diciembre de 2026, la selección de PymeCore comprende **32 códigos CNAE** distribuidos en seis bloques. El conteo se corrigió en esta actualización: comercio mayorista suma 16 códigos (no 17) y el total general es 32 (no 33).
-
-| Bloque | Códigos seleccionados | Cantidad |
+| Bloque | Códigos incluidos | Cantidad |
 |---|---|---:|
-| Comercio al por mayor | 4630, 4641, 4642, 4643, 4644, 4645, 4646, 4647, 4649, 4651, 4652, 4653, 4659, 4661, 4663, 4690 | 16 |
+| Comercio al por mayor | 4630, 4641, 4649, 4651, 4652, 4653, 4659, 4661, 4663, 4690 | 10 |
 | Comercio al por menor | 4711, 4719, 4774, 4781, 4782, 4789 | 6 |
 | Vehículos y motocicletas | 4510, 4530, 4540 | 3 |
 | Transporte terrestre de carga | 4923 | 1 |
 | Almacenamiento y logística | 5210, 5224, 5320 | 3 |
 | Instalaciones técnicas | 4321, 4322, 4329 | 3 |
-| **Total** | **32 códigos únicos** | **32** |
+| **Total** | **26 códigos** | **26** |
 
-### Límites y notas para interpretar el catálogo
+### Regla obligatoria de inclusión
 
-- El código 4774 es la única excepción incorporada expresamente al criterio de excluir el comercio minorista especializado.
-- El código 4653 se selecciona para comercializar maquinaria, equipos y materiales agropecuarios; no incorpora producción ni prestación de servicios agropecuarios.
-- El código 4661 se mantiene con reserva expresa por la regulación especial de combustibles.
-- El código 4645 queda sujeto a las normas sanitarias y a los canales autorizados para productos farmacéuticos y medicinales.
-- El código 4540 incluye en su denominación CNAE venta, mantenimiento y reparación de motocicletas. La selección del código no sustituye la comprobación de las condiciones para prestar mantenimiento o reparación.
-- Los códigos de reparación general retirados en el apartado 13 continúan excluidos.
-- El código 4923 corresponde a carga por carretera; los códigos 4921 y 4922 de transporte de pasajeros están excluidos.
-- La venta de equipos solares, inversores y baterías y su instalación no equivalen a generar, transmitir o distribuir electricidad; el código 3510 permanece excluido.
-- Este catálogo es la selección empresarial de trabajo, no una licencia ni un dictamen de admisibilidad definitiva. Los códigos y denominaciones requieren cotejo con la fuente CNAE oficial vigente.
+1. Solo se incluirán códigos que existan expresamente como registros de nivel `Clase` en el CNAE de referencia adoptado para PymeCore.
+2. No se crearán códigos ni actividades por continuidad numérica, analogía, traducción o consulta de nomenclaturas extranjeras.
+3. La descripción se transcribirá de la fuente CNAE, sin inventar ni ampliar su alcance.
+4. Si un código no aparece en la fuente, quedará fuera del catálogo hasta que exista evidencia documental de ONEI que acredite su existencia y denominación.
+5. La inclusión en el CNAE no equivale a autorización jurídica para ejercer la actividad; se mantienen las validaciones sectoriales y administrativas correspondientes.
 
-## 16. Reserva documental sobre los códigos 4642–4647
-
-Los códigos 4642, 4643, 4644, 4645, 4646 y 4647 fueron solicitados para ampliar el catálogo comercial. No obstante, su existencia y denominaciones quedan **pendientes de cotejo con el nomenclador cubano original de ONEI**. La CIIU Rev. 4, referencia declarada por la Resolución 109/2021, estructura el grupo 464 en las clases 4641 y 4649; no muestra las clases 4642–4647. Esto no permite descartar posibles desgloses nacionales, pero impide presentar como confirmadas las denominaciones actuales del borrador.
-
-Hasta cerrar la incidencia documental, estos seis códigos se conservan como solicitudes del promotor pendientes de validación y no deben trasladarse como códigos confirmados a los estatutos ni a la solicitud de constitución. Consultar `docs/01-marco-juridico/clasificaciones/cnae/ALERTA_CODIGOS_4642_4647.md` y el informe de control documental.
-
-### 16.1. Resultado de auditoría del material CNAE disponible
-
-La extracción `docs/13-extraccion-documental/cnae-extraido/CNAE PRELIMINAR.csv` contiene registros de clase para 4641 y 4649, pero no para 4642–4647. Las notas de 4641 y 4649 incluyen varias de las familias de mercancías que motivaron la solicitud de esos seis códigos. Por tanto, el catálogo de 32 códigos sigue reflejando la selección inicial del promotor, pero **no debe entenderse que los 32 estén confirmados como clases válidas**: seis de ellos (4642–4647) quedan pendientes de cotejo oficial y no deben presentarse como códigos confirmados. La reclasificación provisional de los alcances comerciales se documenta en `docs/01-marco-juridico/clasificaciones/cnae/ALERTA_CODIGOS_4642_4647.md`.
-
-### 16.2. Cotejo de presencia de los 32 códigos en el archivo preliminar
-
-La revisión de los registros de nivel `Clase` del CSV extraído encontró 399 clases distintas. De los 32 códigos del catálogo, 26 aparecen en el libro preliminar y seis no aparecen: 4642–4647. En consecuencia, la selección inicial de 32 códigos se conserva como registro de la decisión del promotor, pero el catálogo operativo candidato debe tratarse provisionalmente como **26 códigos presentes en el libro + 6 solicitudes pendientes**, hasta que ONEI confirme la nomenclatura oficial. Esta cifra de 26 tampoco equivale a una validación jurídica de las actividades ni a una autorización para ejercerlas.
+**Fuente de cotejo:** `CNAE.xlsx`, hoja identificada como «CNAE PRELIMINAR» / «VERSIÓN DE TRABAJO», y su extracción `CNAE PRELIMINAR.csv`. El carácter preliminar de la fuente debe quedar visible en toda utilización del catálogo.

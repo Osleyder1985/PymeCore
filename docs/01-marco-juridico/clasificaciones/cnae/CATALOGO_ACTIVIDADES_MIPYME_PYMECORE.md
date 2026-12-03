@@ -10,7 +10,7 @@
 
 Este catálogo utiliza exclusivamente los registros de nivel **Clase** presentes en la extracción del libro `CNAE.xlsx`. La columna «Descripción exacta según CNAE preliminar» reproduce la denominación de la columna DESCRIPCIÓN de esa extracción, respetando su contenido. No se sustituyen las descripciones por las del libro CNAE 2021.
 
-La selección empresarial de PymeCore comprende 32 códigos solicitados por el promotor. La comprobación del archivo preliminar encontró 26 códigos con registro de clase y seis códigos (4642–4647) sin registro de clase. Para estos seis últimos no se inventa una denominación: se conserva la solicitud del promotor y se deja pendiente su identificación y cotejo con ONEI.
+El catálogo de PymeCore comprende exclusivamente los 26 códigos que aparecen como registros de nivel Clase en el archivo CNAE preliminar consultado. No se incorporan códigos por inferencia, secuencia numérica ni equivalencia con otras clasificaciones.
 
 ## Catálogo en tres columnas
 
@@ -18,12 +18,6 @@ La selección empresarial de PymeCore comprende 32 códigos solicitados por el p
 |---:|---|---|
 | 4630 | Comercio mayorista de alimentos, bebidas y tabaco | VENTA AL POR MAYOR DE ALIMENTOS, BEBIDAS Y TABACO |
 | 4641 | Comercio mayorista de productos textiles, prendas de vestir y calzado | VENTA AL POR MAYOR DE PRODUCTOS TEXTILES, PRENDAS DE VESTIR Y CALZADO |
-| 4642 | Alcance comercial solicitado por el promotor; pendiente de identificar y validar | **No aparece como registro de Clase en el CNAE preliminar** |
-| 4643 | Alcance comercial solicitado por el promotor; pendiente de identificar y validar | **No aparece como registro de Clase en el CNAE preliminar** |
-| 4644 | Alcance comercial solicitado por el promotor; pendiente de identificar y validar | **No aparece como registro de Clase en el CNAE preliminar** |
-| 4645 | Alcance comercial solicitado por el promotor; pendiente de identificar y validar | **No aparece como registro de Clase en el CNAE preliminar** |
-| 4646 | Alcance comercial solicitado por el promotor; pendiente de identificar y validar | **No aparece como registro de Clase en el CNAE preliminar** |
-| 4647 | Alcance comercial solicitado por el promotor; pendiente de identificar y validar | **No aparece como registro de Clase en el CNAE preliminar** |
 | 4649 | Comercio mayorista de otros enseres domésticos | VENTA AL POR MAYOR DE OTROS ENSERES DOMÉSTICOS |
 | 4651 | Comercio mayorista de ordenadores, equipos periféricos y programas informáticos | VENTA AL POR MAYOR DE ORDENADORES, EQUIPO PERIFÉRICO Y PROGRAMAS INFORMÁTICOS |
 | 4652 | Comercio mayorista de equipos, partes y piezas electrónicos y de telecomunicaciones | VENTA AL POR MAYOR DE EQUIPO, PARTES Y PIEZAS ELECTRÓNICOS Y DE TELECOMUNICACIONES |
