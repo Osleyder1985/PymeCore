@@ -12,6 +12,7 @@
 - [x] Definir un socio único fundador.
 - [x] Adoptar como referencia el CNAE preliminar facilitado y cotejado, sin inventar códigos ni descripciones.
 - [x] Aprobar una selección empresarial de 29 códigos CNAE, registrada en el documento rector de selección.
+- [x] Definir CNAE 4690 como actividad principal y los otros 28 códigos de la selección como actividades secundarias.
 - [x] Incorporar 4520, 4610 y 7730 a esa selección por decisión expresa del promotor.
 - [x] Mantener 7710 en reserva jurídica, fuera de la selección activa.
 - [x] Mantener 5310 y 4620 fuera de la selección activa.
@@ -96,7 +97,7 @@ La revisión jurídica de los 29 códigos permanece como documento de referencia
 
 1. Definir y documentar los datos del socio único, sus condiciones legales y la representación para el trámite.
 2. Elegir denominación y domicilio social.
-3. Elegir actividad principal y actividades complementarias admisibles y redactar el objeto social.
+3. Verificar la admisibilidad de la actividad principal 4690 y de las 28 actividades secundarias definidas, y redactar el objeto social.
 4. Definir capital y aportaciones.
 5. Designar administrador y establecer sus facultades.
 6. Preparar el proyecto de estatutos y los documentos exigidos por la plataforma.
@@ -118,3 +119,15 @@ También son documentos rectores:
 ## 7. Criterio de actualización
 
 Cada tarea pasará a completada únicamente cuando exista un documento, dato confirmado o evidencia verificable. Las decisiones nuevas se registrarán con fecha y se reflejarán en los documentos afectados. Este plan y el checklist son herramientas internas de gestión: no sustituyen la normativa, los formularios oficiales ni las instrucciones vigentes de la Plataforma de Actores Económicos, el banco, la notaría o el Registro Mercantil.
+
+
+## 8. Decisión registrada sobre la jerarquía de actividades
+
+El 3 de diciembre de 2026, el promotor confirmó que PymeCore tendrá una sola actividad principal y las restantes 28 actividades de la selección activa como secundarias:
+
+- **Actividad principal:** 4690 — Venta al por mayor no especializada.
+- **Actividades secundarias:** 4630, 4641, 4649, 4651, 4652, 4653, 4659, 4661, 4663, 4711, 4719, 4774, 4781, 4782, 4789, 4510, 4520, 4530, 4540, 4610, 4923, 5210, 5224, 5320, 4321, 4322, 4329 y 7730.
+
+No existe una actividad secundaria de rango preferente. La decisión queda documentada en [Registro de decisión: actividad principal y actividades secundarias](DECISION_ACTIVIDAD_PRINCIPAL_Y_SECUNDARIAS_PYMECORE.md).
+
+La decisión empresarial no equivale a aprobación administrativa del objeto social ni a autorización para iniciar operaciones sujetas a licencia. La tarea pendiente es comprobar la admisibilidad de la relación en el trámite de constitución y ajustar la redacción requerida.
