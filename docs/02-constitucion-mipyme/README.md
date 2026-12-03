@@ -6,6 +6,7 @@ Organizar aquí el expediente y la secuencia de constitución de PymeCore.
 
 - [Checklist del expediente de constitución de PymeCore](CHECKLIST_EXPEDIENTE_CONSTITUCION_PYMECORE.md) — lista práctica de datos, documentos, estatutos y pasos para la solicitud; debe contrastarse con la plataforma y los requisitos oficiales vigentes.
 - [Matriz normativa de constitución DL 88 / DL 133 de 2026](MATRIZ_CONSTITUCION_DL88_DL133_2026.md) — análisis preliminar del Decreto-Ley 88/2024 actualizado por el Decreto-Ley 133/2026 y del procedimiento complementario.
+- [Propuesta de actividad principal y objeto social](PROPUESTA_ACTIVIDAD_PRINCIPAL_Y_OBJETO_SOCIAL.md) — recomendación preliminar de 4690 como actividad principal y 4719 como actividad comercial complementaria principal; pendiente de aprobación expresa del promotor.
 - [Perfil empresarial preliminar](PERFIL_EMPRESARIAL_PRELIMINAR.md) — decisiones y alcance empresarial registrados; debe utilizarse para definir la actividad principal y redactar el objeto social.
 - [Modelo Empresarial Integral de PymeCore](MODELO_EMPRESARIAL_INTEGRAL_PYMECORE.md) — propuesta de estructura diversificada, siete líneas de negocio, relaciones operativas, organización funcional y desarrollo por etapas.
 
