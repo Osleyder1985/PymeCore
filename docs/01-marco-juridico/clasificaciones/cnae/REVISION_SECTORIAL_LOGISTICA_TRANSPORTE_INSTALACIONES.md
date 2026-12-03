@@ -2,7 +2,7 @@
 
 - **Proyecto:** PymeCore
 - **Fecha:** 3 de diciembre de 2026
-- **Estado:** análisis preliminar basado en las normas identificadas; requiere cotejo final con los PDF oficiales y consulta a los organismos rectores.
+- **Estado:** análisis sectorial complementario. Para la clasificación consolidada de los 29 códigos, consultar [REVISION_JURIDICA_29_ACTIVIDADES_PYMECORE.md](REVISION_JURIDICA_29_ACTIVIDADES_PYMECORE.md), que precisa especialmente el alcance de 5320 y los requisitos de 4520 y 5224. Requiere cotejo final con los PDF oficiales y consulta a los organismos rectores.
 - **Códigos:** 4923, 5210, 5224, 5320, 4321, 4322 y 4329. Incluye correcciones relevantes para 4510, 4530 y 4540.
 
 ## 1. Transporte terrestre de carga — CNAE 4923
