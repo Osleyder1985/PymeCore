@@ -69,6 +69,7 @@ Esta matriz evalúa una **MiPyme privada**, no un trabajador por cuenta propia. 
 | Código | Denominación CNAE del archivo del proyecto | Relación con el proyecto | Lectura del Decreto 160/2026 para MiPyme privada |
 |---|---|---|---|
 | 4510 | Venta de vehículos automotores | Venta mayorista y minorista de automóviles, camiones y otros vehículos automotores | Condicionada / autorización sectorial: el numeral 25 incluye los medios de transporte entre los productos sujetos a normas especiales. |
+| 4520 | Mantenimiento y reparación de vehículos automotores | Mantenimiento y reparación de automóviles y otros vehículos automotores | Incorporada a la selección empresarial; antes de operar, verificar habilitación del taller, personal técnico, seguridad, gestión de residuos y permisos ambientales y sectoriales aplicables. |
 | 4530 | Venta de partes, piezas y accesorios para vehículos automotores | Repuestos, motores, transmisiones, baterías, neumáticos y accesorios de automóviles | Pendiente de delimitación: la clase abarca repuestos de vehículos; comprobar si alguna pieza o mercancía tiene control especial. |
 | 4540 | Venta, mantenimiento y reparación de motocicletas y sus partes, piezas y accesorios | Motocicletas, ciclomotores, piezas y mantenimiento/reparación | Condicionada / autorización sectorial para comercialización de motocicletas como medios de transporte; mantenimiento y reparación deben verificarse por separado. |
 | 4649 | Venta al por mayor de otros enseres domésticos | La nota de clase incluye bicicletas y sus partes, piezas y accesorios | Permitida en principio para bicicletas y sus partes, conforme a la nota de clase. |
@@ -178,21 +179,25 @@ De aquella ampliación se mantienen en la selección activa únicamente los cód
 
 ## 14. Catálogo empresarial consolidado y conteo corregido
 
-La selección empresarial vigente de PymeCore comprende **26 códigos CNAE** que aparecen como registros de nivel `Clase` en el archivo CNAE preliminar:
+La selección empresarial vigente de PymeCore comprende **29 códigos CNAE** que aparecen como registros de nivel `Clase` en el archivo CNAE preliminar, según la decisión expresa del promotor del 3 de diciembre de 2026:
 
 | Bloque | Códigos seleccionados | Cantidad |
 |---|---|---:|
-| Comercio al por mayor | 4630, 4641, 4649, 4651, 4652, 4653, 4659, 4661, 4663, 4690 | 10 |
+| Comercio al por mayor e intermediación | 4610, 4630, 4641, 4649, 4651, 4652, 4653, 4659, 4661, 4663, 4690 | 11 |
 | Comercio al por menor | 4711, 4719, 4774, 4781, 4782, 4789 | 6 |
-| Vehículos y motocicletas | 4510, 4530, 4540 | 3 |
+| Vehículos y motocicletas | 4510, 4520, 4530, 4540 | 4 |
 | Transporte terrestre de carga | 4923 | 1 |
 | Almacenamiento y logística | 5210, 5224, 5320 | 3 |
 | Instalaciones técnicas | 4321, 4322, 4329 | 3 |
-| **Total** | **26 códigos únicos** | **26** |
+| Alquiler de maquinaria y equipos | 7730 | 1 |
+| **Total** | **29 códigos únicos** | **29** |
 
 ### Reglas de lectura y reservas
 
 - 4774 es una excepción expresa a la exclusión general de comercios minoristas especializados.
+- 4610, 4520 y 7730 se incorporaron a la selección por decisión expresa del promotor; su inclusión no sustituye la validación jurídica ni las licencias correspondientes.
+- 7730 se limita al alquiler y arrendamiento de maquinaria, equipo y bienes tangibles; antes de operar deben definirse las familias de equipos y comprobarse las condiciones de seguridad, mantenimiento, certificación y seguros.
+- 7710 permanece en reserva jurídica y fuera de la selección activa hasta obtener confirmación sectorial escrita.
 - 4653 se selecciona para comercialización de maquinaria, equipos y materiales agropecuarios, no para producción o servicios agropecuarios.
 - 4661 se mantiene con reserva y no habilita por sí solo la comercialización de combustibles.
 - 4540 comprende venta, mantenimiento y reparación de motocicletas; la prestación de los servicios incluidos en la clase debe comprobarse separadamente.
