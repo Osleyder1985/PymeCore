@@ -20,7 +20,7 @@ Fuentes públicas consultadas:
 
 ## 2. Estado del archivo conservado en PymeCore
 
-Archivo: `docs/01-marco-juridico/clasificaciones/CNAE/CNAE.xlsx`
+Archivo: `docs/01-marco-juridico/clasificaciones/cnae/CNAE.xlsx`
 
 Datos documentales registrados:
 

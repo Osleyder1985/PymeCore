@@ -15,7 +15,7 @@ Centralizar la legislación aplicable, los documentos de constitución, los trá
 ## Estructura
 - [Índice general de documentación](docs/README.md)
 - [Gacetas Oficiales originales](docs/01-marco-juridico/gacetas-oficiales/)
-- [Clasificación CNAE (archivo fuente y versión de trabajo)](docs/01-marco-juridico/clasificaciones/CNAE/README.md)
+- [Clasificación CNAE (archivo fuente y versión de trabajo)](docs/01-marco-juridico/clasificaciones/cnae/README.md)
 - [00. Gestión del proyecto](docs/00-gestion-del-proyecto/README.md)
 - [01. Marco jurídico](docs/01-marco-juridico/README.md)
 - [02. Constitución de la MiPyme](docs/02-constitucion-mipyme/README.md)

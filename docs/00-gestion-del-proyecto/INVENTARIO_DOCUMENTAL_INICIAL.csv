@@ -16,7 +16,7 @@ id,ruta,formato,tamano_bytes,blob_sha,clasificacion_provisional,estado_revision
 "docs-015","docs/11-seguimiento-control/README.md","Markdown","310","9fb6a3c5438fa3565acae782f73f9933632c8256","Seguimiento","Revisado"
 "docs-016","docs/11-seguimiento-control/MATRIZ_DE_CUMPLIMIENTO.csv","CSV","120","e64f79d05396e08b9b9ed4edc476bfd7bb217be6","Cumplimiento","Plantilla vacía; requiere completar"
 "docs-017","docs/12-archivo-historico/README.md","Markdown","271","4d6c6e3110b0d7554ebbdf86603a98aa2a907c88","Archivo histórico","Revisado"
-"docs-018","docs/01-marco-juridico/clasificaciones/CNAE/CNAE.xlsx","XLSX","367868","b26ee366f00943b937a870919d74df75215a66d1","Clasificación económica","Extraído técnicamente; documento de trabajo preliminar; original preservado"
+"docs-018","docs/01-marco-juridico/clasificaciones/cnae/CNAE.xlsx","XLSX","367868","b26ee366f00943b937a870919d74df75215a66d1","Clasificación económica","Extraído técnicamente; documento de trabajo preliminar; original preservado"
 "docs-019","docs/01-marco-juridico/gacetas-oficiales/2024/goc-2024-o5-_0.pdf","PDF","529498","0a565114b639b813e8cfc9a892dedb3793a1dd11","Gaceta Oficial 2024","Texto extraído; análisis jurídico pendiente"
 "docs-020","docs/01-marco-juridico/gacetas-oficiales/2024/goc-2024-o78_0.pdf","PDF","1028038","06cd20dd7b40900cfd506ecea44d051a09c74b6f","Gaceta Oficial 2024","Texto extraído; análisis jurídico pendiente"
 "docs-021","docs/01-marco-juridico/gacetas-oficiales/2025/goc-2025-o99_1.pdf","PDF","852803","102f2a578a375ce20088c79758833a60185db792","Gaceta Oficial 2025","Texto extraído; análisis jurídico pendiente"
