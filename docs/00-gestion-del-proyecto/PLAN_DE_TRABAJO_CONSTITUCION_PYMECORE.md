@@ -15,8 +15,9 @@
 ## 2. Pendientes prioritarios
 
 ### A. Conciliación de actividades y objeto social
-- [ ] Resolver la discrepancia entre el catálogo CNAE de 39 códigos y la selección de 26 códigos que aparece en el perfil empresarial.
-- [ ] Revisar los registros de exclusión y las decisiones posteriores para identificar qué selección expresó realmente el promotor; no inferir una lista definitiva.
+- [x] Conciliar documentalmente el catálogo de referencia de 39 códigos con la selección empresarial activa de 26 códigos.
+- [x] Separar los 7 códigos expresamente excluidos de los 6 códigos que permanecen pendientes de decisión.
+- [ ] Resolver expresamente el destino de los seis códigos pendientes: 4520, 5310, 7710, 4610, 4620 y 7730.
 - [ ] Cotejar cada código y su descripción literalmente con el archivo CNAE PRELIMINAR.csv, nivel Clase.
 - [ ] Contrastar individualmente las actividades con el Decreto 160/2026 y las normas sectoriales vigentes.
 - [ ] Seleccionar la actividad principal y las actividades secundarias jurídicamente admisibles.
@@ -82,7 +83,7 @@
 
 ## 3. Bloqueos que deben resolverse antes de cerrar la solicitud
 
-1. La discrepancia de 39 códigos frente a 26 códigos en los documentos CNAE.
+1. La decisión expresa sobre los seis códigos CNAE pendientes y la validación jurídica individual de los 26 códigos seleccionados.
 2. La validación jurídica de la modalidad SURL y de los requisitos vigentes.
 3. La selección definitiva de la actividad principal y el objeto social.
 4. La definición de capital, aportes, administrador, denominación y domicilio.
