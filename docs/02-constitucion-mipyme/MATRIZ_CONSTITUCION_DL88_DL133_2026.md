@@ -35,11 +35,38 @@ Fuentes de consulta:
 | Administración | DL 88 actualizado, arts. 83 y 88 | Se detallan funciones de administración: patrimonio, contratos, cuentas, contabilidad, estados financieros, propuestas de utilidades, libro de socios, plan anual, beneficiario final y control interno. Se establecen incompatibilidades para administradores. | Diseñar órgano de administración, poderes, firmas bancarias, controles y declaraciones de beneficiario final. |
 | Conflictos | DL 88 actualizado, art. 100 | Los conflictos entre socios y empresa, laborales y con terceros se someten a los cauces previstos en la legislación vigente. | Incorporar mecanismos internos de prevención y solución sin contradecir la competencia de los tribunales y la legislación laboral. |
 
-## 3. Datos que todavía no se deben dar por cerrados
+## 3. Procedimiento administrativo y bancario complementario verificado
 
-1. Plazos exactos, anexos, formularios, subsanaciones y documentos exigidos por la Resolución 2/2026 del INAEN.
-2. Procedimiento bancario operativo, bancos habilitados, comprobantes y canal electrónico para aportaciones dinerarias conforme a la Resolución 98/2026 del BCC.
-3. Requisitos documentales de cada socio y de la persona administradora, incluyendo declaraciones y certificaciones.
+La Resolución 2/2026 del INAEN y la Resolución 98/2026 del BCC concretan el procedimiento. Los pasos que se desprenden de sus textos son:
+
+1. **Designación del representante:** los aspirantes a socios fundadores designan a uno de ellos o a un representante. La designación se presenta en la plataforma mediante carta firmada que contiene los datos generales de cada aspirante (Res. 2/2026, art. 4).
+2. **Solicitud digital:** la presentación se realiza mediante la Plataforma de Actores Económicos. Se informan los datos de los socios; actividad principal y otras actividades; domicilio social; número de establecimientos y trabajadores; carta de designación; declaración escrita de antecedentes penales; y proyecto de estatutos (art. 5).
+3. **Autorizaciones territoriales especiales:** se requiere autorización previa de las oficinas del Historiador o Conservador en zonas priorizadas para conservación; y autorización de la Oficina de la Zona Especial de Desarrollo Mariel si el negocio se ubica en su perímetro (arts. 6 y 7).
+4. **Revisión y subsanación:** la Dirección de Desarrollo Municipal puede suspender la solicitud si faltan requisitos, datos o documentos. Debe notificar para corregir. La resolución contempla denegación cuando los socios sean reincidentes o multirreincidentes con deudas pendientes de cumplimiento fiscal o bancario (art. 8).
+5. **Plazo de decisión:** la Dirección de Desarrollo Municipal dispone de hasta veinte (20) días hábiles desde que recibe la solicitud para aprobarla o denegarla. La aprobación se certifica digitalmente en la plataforma (arts. 9 a 12).
+6. **Aportación dineraria:** notificada la aprobación, la plataforma comunica el documento a las instituciones financieras. Se abre de oficio una cuenta de depósito a la vista; el banco tiene hasta cinco (5) días hábiles para abrirla. Los socios disponen de hasta cinco (5) días hábiles para depositar el capital social por las vías establecidas (Res. 2/2026, art. 17; Res. 98/2026, arts. 1 y 2).
+7. **Certificación del depósito:** realizado el depósito total, el banco emite certificación digital que se incorpora al expediente. La cuenta de depósito a la vista solo acredita las aportaciones, no admite movimientos ordinarios ni genera intereses; el banco cobra comisiones fijas (Res. 98/2026, arts. 3 y 4).
+8. **Trámite notarial:** el expediente digital se remite a Justicia y se asigna a una notaría. La escritura pública debe autorizarse en un plazo de hasta veinte (20) días desde la recepción del expediente digital, conforme a la Resolución 2/2026 (arts. 20 a 23).
+9. **Inscripción y cuenta corriente:** tras la constitución e inscripción en el Registro Mercantil, se solicita la apertura de la cuenta corriente y la transferencia del saldo de la cuenta de depósito a la vista. La cuenta corriente se abre en un plazo de hasta siete (7) días hábiles desde la firma del contrato de adhesión. La empresa opera su cuenta corriente en un solo banco (Res. 98/2026, arts. 6 a 8).
+10. **Modificaciones posteriores:** los cambios de actividad principal, domicilio y apertura de establecimientos se tramitan por plataforma y tienen un plazo de hasta diez (10) días hábiles para aprobación (Res. 2/2026, art. 13).
+
+### Documentos e información que debemos preparar
+
+- Datos de identidad y generales de cada socio fundador.
+- Carta firmada de designación del socio representante o representante autorizado.
+- Declaración escrita de antecedentes penales de los socios.
+- Propuesta de actividad principal y actividades complementarias, con su descripción real y fundamento de admisibilidad.
+- Domicilio social, total de establecimientos y número de trabajadores previsto.
+- Proyecto de estatutos.
+- Evidencia de titularidad y licitud de fondos para aportaciones dinerarias; relación y valoración de bienes/derechos si hay aportaciones no dinerarias.
+- Autorización del Historiador/Conservador o de la Zona Especial de Desarrollo Mariel, solo si corresponde por ubicación.
+- Documentación adicional que requiera la plataforma, el banco, la notaría o el Registro Mercantil.
+
+## 4. Datos que todavía no se deben dar por cerrados
+
+1. La lista dinámica de documentos y campos que la Plataforma de Actores Económicos solicite en el momento de presentar; la plataforma puede exigir datos adicionales conforme a la legislación vigente.
+2. Los bancos autorizados concretos y sus requisitos de debida diligencia, comisiones y vías de pago en la fecha de depósito.
+3. Requisitos documentales de cada socio y de la persona administradora que no aparezcan expresamente en el resumen de las normas.
 4. Requisitos del domicilio social, título de ocupación y compatibilidad urbanística.
 5. Disponibilidad y aprobación de la denominación.
 6. Licencias y registros sectoriales de comercio, almacenes, transporte, instalaciones técnicas y productos sujetos a control.
@@ -54,16 +81,17 @@ Fuentes de consulta:
 - Venta de equipos solares no equivale a generación o comercialización de energía eléctrica; venta de equipos de telecomunicación no equivale a operar redes o prestar telecomunicaciones.
 - El objeto social debe describir operaciones lícitas y autorizadas, y no limitarse a enumerar códigos CNAE.
 
-## 5. Secuencia de preparación recomendada
+## 5. Secuencia de preparación recomendada para PymeCore
 
-1. Identificar socios fundadores, participación, administrador y beneficiario final.
-2. Definir domicilio social y evidencia de uso del inmueble.
-3. Elegir actividad principal y actividades complementarias tras cerrar la matriz CNAE–Decreto 160.
-4. Preparar proyecto empresarial, denominación y estatutos.
-5. Definir aportaciones dinerarias/no dinerarias y obtener las evidencias de titularidad y licitud.
-6. Aplicar la Resolución 98/2026 del BCC para aportaciones en dinero.
-7. Completar el expediente conforme a la Resolución 2/2026 del INAEN y presentar por la Plataforma de Actores Económicos.
-8. Tras la certificación, formalizar e inscribir los actos y establecimientos que correspondan y tramitar licencias sectoriales antes de operar.
+1. Identificar socios fundadores, participaciones, administrador y beneficiario final; revisar incompatibilidades y deudas fiscales/bancarias.
+2. Definir domicilio social y evidencia de uso del inmueble; comprobar si la ubicación requiere autorización patrimonial o de la Zona Especial de Desarrollo Mariel.
+3. Elegir actividad principal y actividades complementarias después de cerrar la matriz CNAE–Decreto 160 y las restricciones sectoriales.
+4. Preparar proyecto empresarial, denominación y estatutos completos.
+5. Definir aportaciones dinerarias y no dinerarias; reunir evidencia de titularidad, valoración y licitud.
+6. Presentar la solicitud digital con la carta de designación, datos, declaraciones y proyecto de estatutos.
+7. Tras la aprobación, completar el depósito del capital dentro del plazo previsto y obtener la certificación bancaria.
+8. Formalizar escritura pública e inscripción en el Registro Mercantil; completar la apertura de la cuenta corriente.
+9. Tramitar licencias y registros sectoriales y habilitar establecimientos antes de iniciar las operaciones correspondientes.
 
 ## 6. Fuentes y estado de verificación
 
