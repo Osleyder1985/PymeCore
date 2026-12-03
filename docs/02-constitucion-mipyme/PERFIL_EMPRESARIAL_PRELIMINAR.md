@@ -190,6 +190,6 @@ La conciliación documental distingue el catálogo de referencia de la selecció
 
 La selección activa de 29 códigos es: 4630, 4641, 4649, 4651, 4652, 4653, 4659, 4661, 4663, 4690, 4711, 4719, 4774, 4781, 4782, 4789, 4510, 4520, 4530, 4540, 4610, 4923, 5210, 5224, 5320, 4321, 4322, 4329 y 7730.
 
-Esta conciliación corrige la contradicción entre el conteo del catálogo y la selección empresarial. No cambia las descripciones oficiales ni convierte la selección en autorización para ejercer las actividades. La validación jurídica individual y la redacción definitiva del objeto social continúan pendientes.
+La selección empresarial queda ampliada a 29 códigos por decisión expresa del promotor. Esta actualización corrige la diferencia entre el catálogo de referencia y la selección activa; no cambia las descripciones oficiales ni convierte la selección en autorización para ejercer las actividades. La validación jurídica individual y la redacción definitiva del objeto social continúan pendientes.
 
 **Fuente de cotejo:** `CNAE.xlsx`, hoja «CNAE PRELIMINAR» / «VERSIÓN DE TRABAJO», y su extracción `CNAE PRELIMINAR.csv`. Se mantiene la regla de no inventar códigos ni descripciones y de no utilizar CNAE 2021 para completar esta fuente.
