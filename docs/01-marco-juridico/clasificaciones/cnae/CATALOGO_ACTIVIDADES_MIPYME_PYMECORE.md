@@ -79,3 +79,10 @@ La segunda columna es la actividad prevista por PymeCore: una formulación inter
 - Registro histórico de retiro de los códigos 4642–4647: `docs/01-marco-juridico/clasificaciones/cnae/ALERTA_CODIGOS_4642_4647.md`.
 
 **Control:** cualquier cambio en códigos o denominaciones debe cotejarse contra la versión de la fuente aquí identificada.
+
+
+## Selección empresarial vigente y códigos no seleccionados
+
+El catálogo de 39 códigos es el universo de clases cotejadas en la fuente preliminar; **no significa que los 39 estén seleccionados por PymeCore**. La selección documental activa es de 26 códigos. Siete códigos están expresamente excluidos y seis permanecen pendientes de decisión. La relación detallada, con los códigos y su estado individual, se encuentra en [Selección empresarial CNAE de PymeCore: conciliación documental](SELECCION_EMPRESARIAL_CNAE_PYMECORE.md).
+
+No formular el objeto social ni la solicitud utilizando los 39 códigos como si fueran una selección aprobada. La selección de 26 tampoco equivale a autorización jurídica o administrativa.
