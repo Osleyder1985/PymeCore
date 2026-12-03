@@ -6,7 +6,7 @@
 - **Fuente CNAE del proyecto:** `docs/13-extraccion-documental/cnae-extraido/CNAE PRELIMINAR.csv`, extraído del libro `CNAE.xlsx`.
 - **Advertencia:** El libro CNAE del repositorio está identificado como «VERSIÓN DE TRABAJO» y «CNAE PRELIMINAR». Los códigos y nombres se reproducen de esa extracción; no se certifica que sea la versión oficial vigente.
 
-> **Incidencia abierta:** los códigos 4642–4647 y las denominaciones atribuidas a ellos no están verificados contra el nomenclador cubano original de ONEI. La CIIU Rev. 4 usada como referencia por la Resolución 109/2021 solo presenta 4641 y 4649 en el grupo 464. Esto no descarta una adaptación nacional, pero impide certificar los códigos añadidos sin consultar el fichero oficial. Véase [Alerta de verificación de códigos 4642–4647](../clasificaciones/cnae/ALERTA_CODIGOS_4642_4647.md). La auditoría del archivo `CNAE PRELIMINAR.csv` del propio repositorio encontró registros de clase para 4641 y 4649, pero ninguno para 4642–4647; las notas de 4641/4649 contienen buena parte de los alcances comerciales que motivaron esas solicitudes. Mientras no se cierre la incidencia con el nomenclador oficial de ONEI, las filas y menciones 4642–4647 son solicitudes del promotor pendientes de validación, no códigos confirmados. El detalle está en [Alerta de verificación de códigos 4642–4647](../clasificaciones/cnae/ALERTA_CODIGOS_4642_4647.md).
+> **Control de códigos retirados:** los códigos 4642–4647 no aparecen como registros de nivel Clase en el CNAE preliminar consultado y fueron retirados del catálogo activo por decisión del promotor. No deben tratarse como actividades seleccionadas ni como códigos confirmados. El registro histórico de la comprobación y del retiro se conserva en [ALERTA_CODIGOS_4642_4647.md](../clasificaciones/cnae/ALERTA_CODIGOS_4642_4647.md). La selección activa se limita a los 26 códigos documentados en el catálogo vigente.
 
 ## 1. Criterio jurídico aplicado
 
@@ -169,53 +169,39 @@ La exclusión de 3510 no elimina del catálogo la comercialización de equipos s
 - **Resoluciones 15, 23 y 24/2026 del MINCIN**, Gaceta Oficial No. 69 Ordinaria; flexibilización del comercio mayorista, clasificador de establecimientos comerciales y requisitos técnicos para actividades comerciales.
 - Libro CNAE.xlsx del repositorio PymeCore y su extracción preliminar CSV, ambos sujetos a verificación por su carácter de versión de trabajo.
 
-## 13. Ampliación del catálogo por decisión del promotor (3 de diciembre de 2026)
+## 13. Registro histórico de ampliaciones y depuración
 
-El promotor solicitó añadir los códigos de su última relación que no estaban ya en la selección. Se incorporan **4642, 4643, 4644, 4645, 4646, 4647, 4653, 4661 y 4774**. Los demás códigos de la relación ya estaban incluidos en las tablas de los apartados 2, 3 y 4.
+En una selección preliminar del 3 de diciembre de 2026 se propuso añadir 4642, 4643, 4644, 4645, 4646 y 4647, junto con 4653, 4661 y 4774. El cotejo posterior del archivo CNAE preliminar mostró que 4642–4647 no aparecen como registros de nivel Clase. Por decisión del promotor, esos seis códigos quedaron retirados y no forman parte de la selección vigente. Se conserva el detalle únicamente para trazabilidad en [ALERTA_CODIGOS_4642_4647.md](../clasificaciones/cnae/ALERTA_CODIGOS_4642_4647.md).
 
-| Código | Denominación CNAE de referencia | Alcance comercial y observaciones preliminares |
-|---|---|---|
-| 4642 | Venta al por mayor de prendas de vestir y calzado | Comercio mayorista de ropa, prendas y calzado. |
-| 4643 | Venta al por mayor de aparatos eléctricos de uso doméstico | Comercio mayorista de electrodomésticos y aparatos eléctricos domésticos. |
-| 4644 | Venta al por mayor de porcelana, cristalería y artículos de limpieza | Comercio mayorista de vajillas, cristalería y productos/utensilios de limpieza comprendidos en la clase. |
-| 4645 | Venta al por mayor de productos farmacéuticos y medicinales | Incorporado al catálogo, pero sujeto a regulación sanitaria, registros, licencias y canales autorizados; no presumir habilitación para comercializar cualquier producto de salud. |
-| 4646 | Venta al por mayor de otros productos domésticos | Comercio mayorista de los productos domésticos que la nota CNAE asigne a esta clase; verificar el detalle de la clase en la versión oficial. |
-| 4647 | Venta al por mayor de muebles, alfombras y aparatos de iluminación | Comercio mayorista de mobiliario, alfombras, luminarias y artículos comprendidos en la clase. |
-| 4653 | Venta al por mayor de maquinaria, equipo y materiales agropecuarios | Se incorpora únicamente como comercialización de maquinaria, equipos y materiales; no supone incluir producción, explotación ni servicios agropecuarios. Verificar controles de productos concretos. |
-| 4661 | Venta al por mayor de combustibles sólidos, líquidos y gaseosos y productos conexos | Incorporado con reserva expresa: actividad condicionada a las normas especiales, autorizaciones, licencias y canales de suministro aplicables a combustibles. No iniciar operaciones por la sola inclusión en el catálogo. |
-| 4774 | Venta al por menor de artículos de segunda mano | Venta minorista de artículos usados. Se incorpora por petición expresa como excepción al criterio previo de excluir el comercio minorista especializado; requiere comprobar las reglas de procedencia, trazabilidad y comercialización por tipo de artículo. |
-
-**Efecto sobre el criterio minorista:** el código 4774 queda seleccionado a pesar de estar dentro del grupo 477, que corresponde a venta minorista de otros productos en comercios especializados. Esta incorporación expresa modifica parcialmente la decisión anterior de excluir todos los códigos minoristas especializados. No se incorporan por ello los demás códigos especializados.
-
-**Advertencia jurídica:** la inclusión de estos códigos en la selección empresarial no equivale a autorización administrativa. En particular, 4645 y 4661 requieren comprobación sectorial previa. La clase 4653 describe comercio de maquinaria/equipos/materiales agropecuarios, no producción agropecuaria. Las denominaciones se basan en la extracción CNAE preliminar del repositorio y deben cotejarse con la versión oficial vigente.
+De aquella ampliación se mantienen en la selección activa únicamente los códigos que sí constan como clases en el CNAE preliminar y fueron incorporados al catálogo: 4653, 4661 y 4774. Sus condiciones jurídicas y sectoriales se analizan en las secciones correspondientes de esta matriz y del informe jurídico.
 
 
 ## 14. Catálogo empresarial consolidado y conteo corregido
 
-La selección empresarial vigente de PymeCore comprende **32 códigos CNAE**. Se corrige el conteo anterior: el bloque mayorista contiene **16 códigos**, no 17. El total se distribuye así:
+La selección empresarial vigente de PymeCore comprende **26 códigos CNAE** que aparecen como registros de nivel `Clase` en el archivo CNAE preliminar:
 
 | Bloque | Códigos seleccionados | Cantidad |
 |---|---|---:|
-| Comercio al por mayor | 4630, 4641, 4642, 4643, 4644, 4645, 4646, 4647, 4649, 4651, 4652, 4653, 4659, 4661, 4663, 4690 | 16 |
+| Comercio al por mayor | 4630, 4641, 4649, 4651, 4652, 4653, 4659, 4661, 4663, 4690 | 10 |
 | Comercio al por menor | 4711, 4719, 4774, 4781, 4782, 4789 | 6 |
 | Vehículos y motocicletas | 4510, 4530, 4540 | 3 |
 | Transporte terrestre de carga | 4923 | 1 |
 | Almacenamiento y logística | 5210, 5224, 5320 | 3 |
 | Instalaciones técnicas | 4321, 4322, 4329 | 3 |
-| **Total** | **32 códigos únicos** | **32** |
+| **Total** | **26 códigos únicos** | **26** |
 
 ### Reglas de lectura y reservas
 
 - 4774 es una excepción expresa a la exclusión general de comercios minoristas especializados.
 - 4653 se selecciona para comercialización de maquinaria, equipos y materiales agropecuarios, no para producción o servicios agropecuarios.
-- 4661 se incorpora con reserva y no habilita por sí solo la comercialización de combustibles.
-- 4645 requiere comprobación sanitaria y de canales autorizados.
+- 4661 se mantiene con reserva y no habilita por sí solo la comercialización de combustibles.
 - 4540 comprende venta, mantenimiento y reparación de motocicletas; la prestación de los servicios incluidos en la clase debe comprobarse separadamente.
 - 4923 es transporte de carga; 4921 y 4922 están excluidos.
 - Las clases generales de reparación retiradas continúan fuera de la selección.
 - 3510 permanece excluido; la comercialización e instalación de equipos solares no equivale a generación o distribución de electricidad.
+- 4642–4647 están retirados del catálogo activo y solo aparecen en el registro histórico de la depuración.
 
-**Control de consistencia:** este apartado resume la selección empresarial decidida por el promotor. Las tablas analíticas anteriores pueden contener códigos de referencia o excluidos para explicar la clasificación y el marco jurídico; su mera aparición en esas tablas no los convierte en actividades seleccionadas. Las denominaciones se basan en el CNAE preliminar del repositorio y requieren cotejo con la nomenclatura oficial vigente.
+**Control de consistencia:** este apartado resume la selección empresarial vigente. Las tablas analíticas anteriores pueden contener códigos de referencia o excluidos para explicar la clasificación y el marco jurídico; su mera aparición no los convierte en actividades seleccionadas. Las denominaciones se basan en el CNAE preliminar del repositorio y requieren cotejo con la nomenclatura oficial vigente.
 
 
 ## 15. Actualización jurídica transversal: régimen comercial de 2026
