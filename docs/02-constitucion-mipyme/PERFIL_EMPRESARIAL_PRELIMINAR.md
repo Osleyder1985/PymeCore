@@ -179,28 +179,17 @@ Este documento es una línea base de planificación. Toda modificación futura d
 
 En la actualización de 3 de diciembre de 2026, el promotor decidió retirar del catálogo empresarial los códigos CNAE 4791, 4799, 4921, 4922, 5229, 5221, 3312, 3313, 3314, 3315, 3319, 3320, 9511, 9512, 9521, 9522, 9524, 9529, 3510. Esta decisión delimita la selección de actividades de PymeCore y no significa que todos esos códigos estén prohibidos legalmente. La matriz CNAE del proyecto recoge el detalle y la identificación de las actividades retiradas.
 
-## 14. Catálogo empresarial cotejado con el CNAE disponible
+## 14. Selección empresarial CNAE conciliada
 
-Tras el cotejo del archivo `docs/13-extraccion-documental/cnae-extraido/CNAE PRELIMINAR.csv`, el catálogo empresarial de PymeCore queda limitado a **26 códigos** que aparecen como registros de nivel `Clase` en esa fuente.
+La conciliación documental distingue el catálogo de referencia de la selección empresarial:
 
-Los códigos 4642, 4643, 4644, 4645, 4646 y 4647 se retiran de la selección operativa porque no aparecen como clases en el CNAE preliminar consultado. No se les asignan actividades ni denominaciones. Las menciones anteriores a esos códigos en borradores y registros de decisiones quedan superadas por esta corrección y no deben utilizarse en el objeto social, estatutos ni solicitudes administrativas.
+- **39 códigos** constan en el catálogo de referencia y fueron localizados como registros de nivel `Clase` en el CSV CNAE preliminar consultado.
+- **26 códigos** constituyen la selección empresarial documental activa de PymeCore, según el listado expreso de este apartado, ahora desarrollado y controlado en [Selección empresarial CNAE de PymeCore: conciliación documental](../01-marco-juridico/clasificaciones/cnae/SELECCION_EMPRESARIAL_CNAE_PYMECORE.md).
+- **7 códigos** permanecen excluidos por decisiones expresas: 4791, 4799, 4921, 4922, 5221, 5229 y 3320.
+- **6 códigos** permanecen pendientes de decisión y no forman parte de la selección activa: 4520, 5310, 7710, 4610, 4620 y 7730.
 
-| Bloque | Códigos incluidos | Cantidad |
-|---|---|---:|
-| Comercio al por mayor | 4630, 4641, 4649, 4651, 4652, 4653, 4659, 4661, 4663, 4690 | 10 |
-| Comercio al por menor | 4711, 4719, 4774, 4781, 4782, 4789 | 6 |
-| Vehículos y motocicletas | 4510, 4530, 4540 | 3 |
-| Transporte terrestre de carga | 4923 | 1 |
-| Almacenamiento y logística | 5210, 5224, 5320 | 3 |
-| Instalaciones técnicas | 4321, 4322, 4329 | 3 |
-| **Total** | **26 códigos** | **26** |
+La selección activa de 26 códigos es: 4630, 4641, 4649, 4651, 4652, 4653, 4659, 4661, 4663, 4690, 4711, 4719, 4774, 4781, 4782, 4789, 4510, 4530, 4540, 4923, 5210, 5224, 5320, 4321, 4322 y 4329.
 
-### Regla obligatoria de inclusión
+Esta conciliación corrige la contradicción entre el conteo del catálogo y la selección empresarial. No cambia las descripciones oficiales ni convierte la selección en autorización para ejercer las actividades. La validación jurídica individual y la redacción definitiva del objeto social continúan pendientes.
 
-1. Solo se incluirán códigos que existan expresamente como registros de nivel `Clase` en el CNAE de referencia adoptado para PymeCore.
-2. No se crearán códigos ni actividades por continuidad numérica, analogía, traducción o consulta de nomenclaturas extranjeras.
-3. La descripción se transcribirá de la fuente CNAE, sin inventar ni ampliar su alcance.
-4. Si un código no aparece en la fuente, quedará fuera del catálogo hasta que exista evidencia documental de ONEI que acredite su existencia y denominación.
-5. La inclusión en el CNAE no equivale a autorización jurídica para ejercer la actividad; se mantienen las validaciones sectoriales y administrativas correspondientes.
-
-**Fuente de cotejo:** `CNAE.xlsx`, hoja identificada como «CNAE PRELIMINAR» / «VERSIÓN DE TRABAJO», y su extracción `CNAE PRELIMINAR.csv`. El carácter preliminar de la fuente debe quedar visible en toda utilización del catálogo.
+**Fuente de cotejo:** `CNAE.xlsx`, hoja «CNAE PRELIMINAR» / «VERSIÓN DE TRABAJO», y su extracción `CNAE PRELIMINAR.csv`. Se mantiene la regla de no inventar códigos ni descripciones y de no utilizar CNAE 2021 para completar esta fuente.
