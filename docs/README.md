@@ -19,6 +19,11 @@ Este directorio reúne la documentación de trabajo para la preparación, consti
 - [12. Archivo histórico](12-archivo-historico/README.md)
 - [13. Extracción documental](13-extraccion-documental/README.md)
 
+## Decisiones y modelo empresarial
+
+- [Decisión estratégica de diversificación](00-gestion-del-proyecto/DECISION_MODELO_EMPRESARIAL_DIVERSIFICADO.md)
+- [Modelo Empresarial Integral de PymeCore](02-constitucion-mipyme/MODELO_EMPRESARIAL_INTEGRAL_PYMECORE.md)
+
 ## Regla de organización
 
 Las carpetas funcionales utilizan minúsculas, sin tildes y con guiones medios. Los nombres originales de documentos fuente se conservan cuando son necesarios para su identificación y trazabilidad.
