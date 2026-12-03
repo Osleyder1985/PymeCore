@@ -106,7 +106,7 @@ jobs:
 
           # Extraer todas las hojas del libro CNAE.xlsx sin modificar el original.
           from openpyxl import load_workbook
-          workbook_path = root / "01_MARCO_JURIDICO" / "CLASIFICACIONES" / "CNAE" / "CNAE.xlsx"
+          workbook_path = root / "DOC" / "01_MARCO_JURIDICO" / "CLASIFICACIONES" / "CNAE" / "CNAE.xlsx"
           if workbook_path.exists():
               wb = load_workbook(workbook_path, read_only=True, data_only=False)
               summary = []
@@ -130,7 +130,7 @@ jobs:
           else:
               raise SystemExit(f"ERROR: no se encontró el libro CNAE en {workbook_path}.")
 
-          manifest = root / "13_EXTRACCION_DOCUMENTAL" / "CONTROL_DE_INTEGRIDAD.csv"
+          manifest = root / "DOC" / "13_EXTRACCION_DOCUMENTAL" / "CONTROL_DE_INTEGRIDAD.csv"
           with manifest.open("w", newline="", encoding="utf-8-sig") as f:
               writer = csv.DictWriter(f, fieldnames=list(records[0].keys()) if records else [])
               if records:
