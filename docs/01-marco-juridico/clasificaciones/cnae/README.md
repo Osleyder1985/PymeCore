@@ -21,3 +21,8 @@ La incorporación de los códigos 4642–4647 y las denominaciones asignadas en 
 
 - [Informe de validación jurídica preliminar del catálogo CNAE](INFORME_VALIDACION_JURIDICA_CATALOGO_CNAE.md) — revisión de las 26 clases presentes en la extracción, marco comercial de 2026, requisitos de licencia y riesgos sectoriales.
 - [Matriz de correspondencia CNAE y Decreto 160/2026](../../matrices/MATRIZ_CNAE_DECRETO_160_2026.md) — matriz principal y actualización del régimen comercial y de vehículos.
+
+
+## Revisión sectorial complementaria
+
+- [Transporte, logística, mensajería e instalaciones](REVISION_SECTORIAL_LOGISTICA_TRANSPORTE_INSTALACIONES.md) — requisitos y autorizaciones adicionales para 4923, 5210, 5224, 5320, 4321, 4322 y 4329; precisión normativa sobre 4510, 4530 y 4540.

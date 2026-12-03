@@ -246,3 +246,22 @@ Por ello, **4510 y 4540 no deben considerarse actividades abiertas a cualquier M
 El detalle por código, con condiciones y asuntos pendientes, se desarrolla en [Informe de validación jurídica preliminar del catálogo CNAE](../clasificaciones/cnae/INFORME_VALIDACION_JURIDICA_CATALOGO_CNAE.md).
 
 Esta matriz continúa siendo una herramienta de cribado. No es una licencia, autorización sectorial ni dictamen jurídico. El estado «permitida en principio» significa únicamente que no se ha identificado una prohibición literal aplicable en el Anexo del Decreto 160; no exime de los requisitos comerciales, técnicos, sanitarios, de transporte, ambientales, aduaneros o de otra naturaleza.
+
+
+## 18. Resultado de revisión sectorial complementaria
+
+El detalle de requisitos de transporte, logística, mensajería e instalaciones está en [REVISION_SECTORIAL_LOGISTICA_TRANSPORTE_INSTALACIONES.md](../clasificaciones/cnae/REVISION_SECTORIAL_LOGISTICA_TRANSPORTE_INSTALACIONES.md).
+
+| Código | Resultado de revisión complementaria |
+|---|---|
+| 4923 | Transporte remunerado de carga a terceros sujeto a Licencia de Operación de Transporte (DL 168 y Res. 140/2024); agencias de carga autorizadas y contrato territorial cuando corresponda. |
+| 5210 | Almacén propio o contratado para comercio mayorista categorizado al menos con primer nivel tecnológico (Res. 24/2026); depósito a terceros y depósitos especiales requieren análisis separado. |
+| 5224 | Manipulación ordinaria condicionada por carga, equipos, seguridad y recinto; no habilita operaciones portuarias/aeroportuarias o aduaneras especiales. |
+| 5320 | Diferenciar reparto local de servicio postal/mensajería rápida; DL 30/2021 exige licencia postal para operadores de servicios no básicos y agentes transitarios comprendidos. |
+| 4321 | Candidata condicionada a alcance técnico, calificación, normas eléctricas, permisos y pruebas. |
+| 4322 | Candidata condicionada a requisitos de climatización, refrigerantes, seguridad y normas técnicas. |
+| 4329 | Mantener en espera hasta identificar servicios concretos de la clase. |
+| 4510, 4540 | Bloqueadas para operación comercial ordinaria de MiPyme sin autorización expresa; régimen nominal de comercializadoras bajo Decreto 163/2026 y Res. 104/2026 y 17/2026. |
+| 4530 | El art. 27.1 del Decreto 163/2026 exige autorización MINCEX/MINCIN para importación y comercialización de partes/piezas automotoras comprendidas. Delimitar accesorios ajenos a ese alcance. |
+
+La Gaceta 65/2026 se registra en docs/01-marco-juridico/gacetas-oficiales/2026/GOC_2026_O65_FICHA.md. El PDF oficial original no está aún archivado en el repositorio.

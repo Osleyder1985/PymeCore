@@ -159,3 +159,24 @@ El promotor debe decidir después qué actividades desea mantener realmente, una
 - `docs/01-marco-juridico/clasificaciones/cnae/ALERTA_CODIGOS_4642_4647.md`.
 
 **Nota de fuentes:** la identificación de artículos y el análisis se han apoyado en los textos de lectura localizados de las normas y en los PDF de Gaceta conservados en el repositorio. Antes de una decisión operativa, cotejar el artículo y sus disposiciones finales directamente en el PDF oficial, confirmar vigencia y consultar al organismo rector. La revisión sectorial de transporte, sanidad, combustibles, telecomunicaciones, almacenamiento especial y habilitaciones técnicas continúa abierta.
+
+
+## 6. Revisión sectorial complementaria y corrección de alcance
+
+La revisión específica de transporte, logística, mensajería e instalaciones está desarrollada en [Revisión sectorial complementaria](REVISION_SECTORIAL_LOGISTICA_TRANSPORTE_INSTALACIONES.md). Sus conclusiones principales son:
+
+- **4923:** el transporte remunerado de carga a terceros requiere Licencia de Operación de Transporte conforme al Decreto-Ley 168 y su Reglamento (Resolución 140/2024). El art. 14 del Reglamento establece el canal de agencias de carga autorizadas y contrato de operación territorial cuando corresponda. Diferenciarlo del transporte propio auxiliar.
+- **5210:** para comercio mayorista, el almacén propio o contratado debe estar categorizado al menos con primer nivel tecnológico (Resolución 24/2026, Resuelvo Sexto). Diferenciar inventario propio, depósito a terceros y depósitos aduaneros/fiscales o de mercancías especiales.
+- **5224:** delimitar manipulación ordinaria de carga frente a operaciones en puertos, aeropuertos, terminales o recintos especiales; revisar equipos, capacitación, seguridad y permisos del administrador del recinto.
+- **5320:** diferenciar reparto local/entrega a domicilio de la prestación de servicios postales no básicos o mensajería rápida. El Decreto-Ley 30/2021 regula licencia de operación postal para operadores de servicios no básicos y agentes transitarios que presten esos servicios (arts. 9–11).
+- **4321, 4322 y 4329:** se mantienen como candidatas condicionadas a definición de los servicios, competencia técnica, permisos de obra, normas eléctricas/construcción y requisitos ambientales o de refrigerantes. 4329 no debe describirse como autorización genérica residual.
+
+### Corrección jurídica importante sobre el código 4530
+
+El art. 27.1 del Decreto 163/2026 establece que la importación y comercialización de motores, bloques, carrocerías, cabinas, chasis, cuadros de motos y las partes y piezas de vehículos comprendidas en su alcance se realiza solo por personas jurídicas autorizadas por MINCEX y MINCIN, así como por modalidades de inversión extranjera cuyo objeto aprobado lo prevea. Por tanto, **4530 no es simplemente una actividad pendiente de clasificar por tipo de repuesto**: los componentes incluidos en el art. 27 quedan sujetos a autorización expresa. Para accesorios o productos que no sean partes/piezas integrantes del vehículo, debe comprobarse la definición aplicable antes de extender la restricción.
+
+### Precisión sobre 4510 y 4540
+
+El Decreto 163/2026 y las Resoluciones 104/2026 y 17/2026 establecen autorizaciones nominales para importación y comercialización. El art. 7.1 del Decreto 163 se refiere a comercializadoras estatales o con participación estatal autorizadas y a modalidades de inversión extranjera que lo prevean en su objeto aprobado. La Resolución 17 identifica las entidades comercializadoras autorizadas y exige Licencia Comercial del Registro Central Comercial. Una MiPyme privada ordinaria no debe incluir la compraventa comercial de vehículos o motocicletas en su plan operativo sin acreditar que encaja en una autorización expresa o modalidad legalmente habilitada.
+
+La Gaceta 65/2026 está registrada en [su ficha documental](../../gacetas-oficiales/2026/GOC_2026_O65_FICHA.md); el PDF oficial original todavía está pendiente de incorporarse al repositorio. El análisis consultó una reproducción de lectura de tercero, que no sustituye el original oficial.
