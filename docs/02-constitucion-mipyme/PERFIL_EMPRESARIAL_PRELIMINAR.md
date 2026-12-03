@@ -150,7 +150,7 @@ Para ello:
 
 ### Pendiente de definir o comprobar
 
-- Actividad principal y actividades secundarias finalmente admisibles.
+- Confirmar en el trámite de constitución la admisibilidad de la estructura de actividades ya definida: 4690 como principal y los otros 28 códigos seleccionados como secundarios.
 - Capital social y aportes del socio único; administrador y representante; denominación legal y domicilio. La condición de socio único ya está definida por decisión del promotor.
 - Ubicación y características de establecimientos, almacenes y bases de transporte.
 - Flota y medios de transporte previstos.
@@ -193,3 +193,15 @@ La selección activa de 29 códigos es: 4630, 4641, 4649, 4651, 4652, 4653, 4659
 La selección empresarial queda ampliada a 29 códigos por decisión expresa del promotor. Esta actualización corrige la diferencia entre el catálogo de referencia y la selección activa; no cambia las descripciones oficiales ni convierte la selección en autorización para ejercer las actividades. La validación jurídica individual y la redacción definitiva del objeto social continúan pendientes.
 
 **Fuente de cotejo:** `CNAE.xlsx`, hoja «CNAE PRELIMINAR» / «VERSIÓN DE TRABAJO», y su extracción `CNAE PRELIMINAR.csv`. Se mantiene la regla de no inventar códigos ni descripciones y de no utilizar CNAE 2021 para completar esta fuente.
+
+
+## 15. Decisión sobre actividad principal y actividades secundarias
+
+Con fecha 3 de diciembre de 2026, el promotor confirmó que PymeCore tendrá una única actividad principal y todas las demás actividades de la selección empresarial activa como secundarias:
+
+- **Actividad principal:** CNAE 4690 — VENTA AL POR MAYOR NO ESPECIALIZADA.
+- **Actividades secundarias:** 4630, 4641, 4649, 4651, 4652, 4653, 4659, 4661, 4663, 4711, 4719, 4774, 4781, 4782, 4789, 4510, 4520, 4530, 4540, 4610, 4923, 5210, 5224, 5320, 4321, 4322, 4329 y 7730.
+
+La decisión comprende 1 actividad principal y 28 secundarias, para un total de 29. No se establece una actividad secundaria de rango preferente. La relación y las descripciones oficiales se encuentran en el [registro rector de selección CNAE](../01-marco-juridico/clasificaciones/cnae/SELECCION_EMPRESARIAL_CNAE_PYMECORE.md) y en el [registro de decisión](../00-gestion-del-proyecto/DECISION_ACTIVIDAD_PRINCIPAL_Y_SECUNDARIAS_PYMECORE.md).
+
+Esta definición empresarial sustituye el estado anterior de «actividad principal y complementarias pendientes». La admisibilidad de su incorporación al objeto social debe comprobarse en el procedimiento de constitución. No equivale a autorización para iniciar todas las operaciones ni elimina licencias sectoriales.
