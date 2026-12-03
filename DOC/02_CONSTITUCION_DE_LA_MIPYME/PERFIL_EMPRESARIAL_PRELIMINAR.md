@@ -175,3 +175,13 @@ Este documento es una línea base de planificación. Toda modificación futura d
 ## 13. Decisión de exclusión de actividades CNAE
 
 En la actualización de 3 de diciembre de 2026, el promotor decidió retirar del catálogo empresarial los códigos CNAE 4791, 4799, 4921, 4922, 5229, 5221, 3312, 3313, 3314, 3315, 3319, 3320, 9511, 9512, 9521, 9522, 9524, 9529, 3510. Esta decisión delimita la selección de actividades de PymeCore y no significa que todos esos códigos estén prohibidos legalmente. La matriz CNAE del proyecto recoge el detalle y la identificación de las actividades retiradas.
+
+## 14. Ampliación del catálogo comercial por decisión del promotor
+
+En la actualización del 3 de diciembre de 2026, el promotor solicitó incorporar al catálogo, cuando no estuvieran ya incluidos, los códigos 4630, 4641, 4642, 4643, 4644, 4645, 4646, 4647, 4649, 4651, 4652, 4653, 4659, 4661, 4663, 4690, 4711, 4719, 4774, 4781, 4782, 4789, 4510, 4530 y 4540.
+
+De esa relación ya constaban en el catálogo 4630, 4641, 4649, 4651, 4652, 4659, 4663, 4690, 4711, 4719, 4781, 4782, 4789, 4510, 4530 y 4540. Se incorporan como nuevas selecciones los códigos **4642, 4643, 4644, 4645, 4646, 4647, 4653, 4661 y 4774**.
+
+El código 4774 se incorpora por decisión expresa del promotor, como excepción al criterio anterior de excluir el comercio minorista especializado: corresponde a la venta al por menor de artículos de segunda mano. Los códigos 4653 (maquinaria y materiales agropecuarios) y 4661 (combustibles) se incorporan como actividades comerciales, no como autorización para desarrollar producción agropecuaria ni para operar combustibles sin las habilitaciones correspondientes.
+
+La incorporación al catálogo expresa el alcance empresarial pretendido y no acredita por sí misma que la actividad o cada mercancía esté autorizada. Deben verificarse especialmente los requisitos sectoriales de productos farmacéuticos y medicinales (4645), combustibles (4661), mercancías agropecuarias (4653) y artículos de segunda mano (4774).

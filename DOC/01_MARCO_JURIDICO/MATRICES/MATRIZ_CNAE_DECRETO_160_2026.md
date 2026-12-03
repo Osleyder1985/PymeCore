@@ -163,3 +163,23 @@ La exclusión de 3510 no elimina del catálogo la comercialización de equipos s
 - **Decreto 168/2026**, Consejo de Ministros, Gaceta Oficial No. 69 Ordinaria, 28 de agosto de 2026, GOC-2026-468-O69; Registro Central Comercial.
 - **Resoluciones 15, 23 y 24/2026 del MINCIN**, Gaceta Oficial No. 69 Ordinaria; flexibilización del comercio mayorista, clasificador de establecimientos comerciales y requisitos técnicos para actividades comerciales.
 - Libro CNAE.xlsx del repositorio PymeCore y su extracción preliminar CSV, ambos sujetos a verificación por su carácter de versión de trabajo.
+
+## 13. Ampliación del catálogo por decisión del promotor (3 de diciembre de 2026)
+
+El promotor solicitó añadir los códigos de su última relación que no estaban ya en la selección. Se incorporan **4642, 4643, 4644, 4645, 4646, 4647, 4653, 4661 y 4774**. Los demás códigos de la relación ya estaban incluidos en las tablas de los apartados 2, 3 y 4.
+
+| Código | Denominación CNAE de referencia | Alcance comercial y observaciones preliminares |
+|---|---|---|
+| 4642 | Venta al por mayor de prendas de vestir y calzado | Comercio mayorista de ropa, prendas y calzado. |
+| 4643 | Venta al por mayor de aparatos eléctricos de uso doméstico | Comercio mayorista de electrodomésticos y aparatos eléctricos domésticos. |
+| 4644 | Venta al por mayor de porcelana, cristalería y artículos de limpieza | Comercio mayorista de vajillas, cristalería y productos/utensilios de limpieza comprendidos en la clase. |
+| 4645 | Venta al por mayor de productos farmacéuticos y medicinales | Incorporado al catálogo, pero sujeto a regulación sanitaria, registros, licencias y canales autorizados; no presumir habilitación para comercializar cualquier producto de salud. |
+| 4646 | Venta al por mayor de otros productos domésticos | Comercio mayorista de los productos domésticos que la nota CNAE asigne a esta clase; verificar el detalle de la clase en la versión oficial. |
+| 4647 | Venta al por mayor de muebles, alfombras y aparatos de iluminación | Comercio mayorista de mobiliario, alfombras, luminarias y artículos comprendidos en la clase. |
+| 4653 | Venta al por mayor de maquinaria, equipo y materiales agropecuarios | Se incorpora únicamente como comercialización de maquinaria, equipos y materiales; no supone incluir producción, explotación ni servicios agropecuarios. Verificar controles de productos concretos. |
+| 4661 | Venta al por mayor de combustibles sólidos, líquidos y gaseosos y productos conexos | Incorporado con reserva expresa: actividad condicionada a las normas especiales, autorizaciones, licencias y canales de suministro aplicables a combustibles. No iniciar operaciones por la sola inclusión en el catálogo. |
+| 4774 | Venta al por menor de artículos de segunda mano | Venta minorista de artículos usados. Se incorpora por petición expresa como excepción al criterio previo de excluir el comercio minorista especializado; requiere comprobar las reglas de procedencia, trazabilidad y comercialización por tipo de artículo. |
+
+**Efecto sobre el criterio minorista:** el código 4774 queda seleccionado a pesar de estar dentro del grupo 477, que corresponde a venta minorista de otros productos en comercios especializados. Esta incorporación expresa modifica parcialmente la decisión anterior de excluir todos los códigos minoristas especializados. No se incorporan por ello los demás códigos especializados.
+
+**Advertencia jurídica:** la inclusión de estos códigos en la selección empresarial no equivale a autorización administrativa. En particular, 4645 y 4661 requieren comprobación sectorial previa. La clase 4653 describe comercio de maquinaria/equipos/materiales agropecuarios, no producción agropecuaria. Las denominaciones se basan en la extracción CNAE preliminar del repositorio y deben cotejarse con la versión oficial vigente.
