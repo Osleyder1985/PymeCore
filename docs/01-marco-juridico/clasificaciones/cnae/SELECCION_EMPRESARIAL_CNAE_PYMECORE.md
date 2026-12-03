@@ -83,6 +83,7 @@ Los tres códigos anteriores no forman parte de la selección empresarial activa
 
 ## 6. Documentos que deben permanecer sincronizados
 
+- [Revisión jurídica individual de las 29 actividades seleccionadas](REVISION_JURIDICA_29_ACTIVIDADES_PYMECORE.md) — estado preliminar, condiciones y consultas sectoriales.
 - [Catálogo de actividades económicas de PymeCore](CATALOGO_ACTIVIDADES_MIPYME_PYMECORE.md).
 - [Perfil empresarial preliminar](../../../02-constitucion-mipyme/PERFIL_EMPRESARIAL_PRELIMINAR.md).
 - [Matriz de correspondencia CNAE y Decreto 160/2026](../../matrices/MATRIZ_CNAE_DECRETO_160_2026.md).
