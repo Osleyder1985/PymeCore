@@ -24,15 +24,11 @@ La extracción tabular está en `docs/13-extraccion-documental/cnae-extraido/`. 
 
 La clasificación CNAE sirve como referencia para identificar actividades. No determina por sí sola si una actividad está autorizada para una MiPyme privada. Cada descripción debe cotejarse con el Decreto 160/2026, sus anexos, las licencias y los requisitos sectoriales aplicables.
 
-## Discrepancia documental pendiente de reconciliación
+## Selección empresarial CNAE conciliada
 
-Se detectó una diferencia entre documentos del repositorio:
+La diferencia entre los 39 códigos del catálogo y los 26 códigos del perfil ha sido conciliada documentalmente. Los 39 códigos permanecen como catálogo de referencia cotejado; la selección empresarial documental activa se limita a 26 códigos. De los otros 13, siete tienen exclusión expresa y seis quedan pendientes de decisión, sin considerarse seleccionados.
 
-- El catálogo `CATALOGO_ACTIVIDADES_MIPYME_PYMECORE.md` contiene 39 filas de códigos.
-- El perfil empresarial `docs/02-constitucion-mipyme/PERFIL_EMPRESARIAL_PRELIMINAR.md`, en su apartado 14, declara una selección de 26 códigos y presenta una tabla con ese total.
-- El catálogo de 39 también contiene códigos que el perfil, en su apartado 13, registra como retirados de la selección.
-
-Por tanto, no debe suponerse que el catálogo de 39 códigos sea la selección empresarial vigente ni que los 26 códigos del perfil representen necesariamente la última decisión. Antes de redactar el objeto social o cualquier solicitud, debe realizarse una conciliación explícita entre el promotor, el catálogo y el perfil, dejando un único listado activo y un historial de retiros. Esta actualización no modifica ni decide esa selección.
+Consultar [Selección empresarial CNAE de PymeCore: conciliación documental](SELECCION_EMPRESARIAL_CNAE_PYMECORE.md) para el listado completo y el estado individual. Este documento es la referencia para mantener sincronizados el catálogo, el perfil y la matriz. La selección no equivale a autorización jurídica o administrativa.
 
 ## Registro histórico: retiro de los códigos 4642–4647
 
