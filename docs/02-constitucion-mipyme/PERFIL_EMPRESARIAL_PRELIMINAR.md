@@ -5,6 +5,10 @@
 - **Fecha de registro:** 2 de diciembre de 2026.
 - **Naturaleza del documento:** Recoge las intenciones y decisiones expresadas durante la planificación. No constituye una autorización administrativa, dictamen jurídico ni objeto social aprobado.
 
+## Decisión sobre la titularidad
+
+El promotor confirma que será el **socio único fundador** de la MiPyme. La modalidad societaria que se analizará en consecuencia es la SURL, pendiente de confirmación jurídica conforme a la normativa vigente. No se ha completado todavía la información sobre capital social, aportes, administración, representación, denominación legal ni domicilio.
+
 ## 1. Propósito y alcance general
 
 Se proyecta constituir una MiPyme privada en Cuba con un alcance empresarial amplio, orientada principalmente a la comercialización mayorista y minorista de mercancías, complementada por actividades de transporte terrestre, logística, almacenamiento, distribución, instalación y servicios técnicos.
@@ -147,7 +151,7 @@ Para ello:
 ### Pendiente de definir o comprobar
 
 - Actividad principal y actividades secundarias finalmente admisibles.
-- Socios, participaciones, capital social, administración y domicilio.
+- Capital social y aportes del socio único; administrador y representante; denominación legal y domicilio. La condición de socio único ya está definida por decisión del promotor.
 - Ubicación y características de establecimientos, almacenes y bases de transporte.
 - Flota y medios de transporte previstos.
 - Segmentos de clientes y alcance territorial de las operaciones.
