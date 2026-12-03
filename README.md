@@ -12,6 +12,12 @@ Centralizar la legislación aplicable, los documentos de constitución, los trá
 4. Distinguir entre normas verificadas, normas pendientes de comprobar y documentos internos.
 5. No considerar una norma vigente ni aplicable hasta comprobar su publicación oficial, vigencia y modificaciones.
 
+## Modelo empresarial
+
+PymeCore se planifica como una empresa diversificada desde su concepción, con siete líneas estratégicas y una implementación gradual. Consulta el [Modelo Empresarial Integral de PymeCore](docs/02-constitucion-mipyme/MODELO_EMPRESARIAL_INTEGRAL_PYMECORE.md) y el [registro de la decisión estratégica](docs/00-gestion-del-proyecto/DECISION_MODELO_EMPRESARIAL_DIVERSIFICADO.md).
+
+La referencia a un modelo diversificado o «grupo empresarial» es estratégica y no presupone una forma societaria de holding o filiales. La estructura jurídica, el objeto social y la autorización de cada actividad están pendientes de validación.
+
 ## Estructura
 - [Índice general de documentación](docs/README.md)
 - [Gacetas Oficiales originales](docs/01-marco-juridico/gacetas-oficiales/)
