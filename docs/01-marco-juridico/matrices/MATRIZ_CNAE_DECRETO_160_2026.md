@@ -69,7 +69,7 @@ Esta matriz evalúa una **MiPyme privada**, no un trabajador por cuenta propia. 
 | Código | Denominación CNAE del archivo del proyecto | Relación con el proyecto | Lectura del Decreto 160/2026 para MiPyme privada |
 |---|---|---|---|
 | 4510 | Venta de vehículos automotores | Venta mayorista y minorista de automóviles, camiones y otros vehículos automotores | Condicionada / autorización sectorial: el numeral 25 incluye los medios de transporte entre los productos sujetos a normas especiales. |
-| 4520 | Mantenimiento y reparación de vehículos automotores | Mantenimiento y reparación de automóviles y otros vehículos automotores | Incorporada a la selección empresarial; antes de operar, verificar habilitación del taller, personal técnico, seguridad, gestión de residuos y permisos ambientales y sectoriales aplicables. |
+| 4520 | Mantenimiento y reparación de vehículos automotores | Mantenimiento y reparación de automóviles y otros vehículos automotores | Requiere Licencia de Operación de Transporte y comprobante para el taller de mantenimiento y reparación de medios de transporte automotor, conforme a la Res. 140/2024; además, requisitos técnicos, ambientales y de seguridad. |
 | 4530 | Venta de partes, piezas y accesorios para vehículos automotores | Repuestos, motores, transmisiones, baterías, neumáticos y accesorios de automóviles | Pendiente de delimitación: la clase abarca repuestos de vehículos; comprobar si alguna pieza o mercancía tiene control especial. |
 | 4540 | Venta, mantenimiento y reparación de motocicletas y sus partes, piezas y accesorios | Motocicletas, ciclomotores, piezas y mantenimiento/reparación | Condicionada / autorización sectorial para comercialización de motocicletas como medios de transporte; mantenimiento y reparación deben verificarse por separado. |
 | 4649 | Venta al por mayor de otros enseres domésticos | La nota de clase incluye bicicletas y sus partes, piezas y accesorios | Permitida en principio para bicicletas y sus partes, conforme a la nota de clase. |
@@ -79,23 +79,23 @@ Esta matriz evalúa una **MiPyme privada**, no un trabajador por cuenta propia. 
 
 | Código | Denominación CNAE del archivo del proyecto | Relación con el proyecto | Lectura del Decreto 160/2026 para MiPyme privada |
 |---|---|---|---|
-| 4923 | Transporte de carga por carretera | Transporte de mercancías propias o de terceros por carretera | No aparece expresamente en el Anexo Único; permitido en principio, sujeto a autorizaciones, requisitos de vehículos, carga y operación. Distinguir transporte propio de servicio a terceros. |
+| 4923 | Transporte de carga por carretera | Transporte de mercancías propias o de terceros por carretera | La prestación remunerada de transporte de carga a terceros requiere Licencia de Operación de Transporte conforme al DL 168 y la Res. 140/2024 del MITRANS; delimitar medios, carga, rutas, alcance y modalidad. |
 
 ## 6. Almacenamiento, logística, manipulación y distribución
 
 | Código | Denominación CNAE del archivo del proyecto | Relación con el proyecto | Lectura del Decreto 160/2026 para MiPyme privada |
 |---|---|---|---|
 | 5210 | Almacenamiento y depósito | Almacenes propios, depósitos, cámaras frigoríficas y conservación de mercancías | No aparece expresamente en el Anexo Único; permitido en principio, sujeto a condiciones sanitarias, ambientales, de seguridad y de almacenamiento según mercancía. |
-| 5224 | Manipulación de carga | Carga, descarga, estiba y desestiba | No aparece expresamente en el Anexo Único; permitida en principio, sujeta a seguridad laboral y reglas del lugar/mercancía. |
-| 5320 | Actividades de mensajería | Recogida, clasificación, transporte y entrega de paquetes; entregas a domicilio | No aparece expresamente en el Anexo Único. El numeral 33 reserva el servicio postal universal (5310), que no debe confundirse automáticamente con mensajería (5320). Permitida en principio, sujeta a las reglas sectoriales. |
+| 5224 | Manipulación de carga | Carga, descarga, estiba y desestiba | Condicionada al tipo de servicio, carga, equipos y recinto. Si constituye servicio auxiliar o conexo del transporte, verificar licencia o consulta al MITRANS; no habilita terminales, puertos ni recintos aduaneros. |
+| 5320 | Actividades de mensajería | Recogida, clasificación, transporte y entrega de paquetes; entregas a domicilio | La mensajería rápida y otros servicios postales no básicos requieren licencia operativa conforme al DL 30/2021; el servicio postal universal (5310) está reservado al Operador Designado. |
 
 ## 7. Instalación, mantenimiento y reparación técnica
 
 | Código | Denominación CNAE del archivo del proyecto | Relación con el proyecto | Lectura del Decreto 160/2026 para MiPyme privada |
 |---|---|---|---|
 | 4321 | Instalaciones eléctricas | Instalaciones eléctricas, sistemas, cableado y conexión de equipos | No aparece expresamente en el Anexo Único para la instalación eléctrica ordinaria; permitida en principio, sujeta a certificación y requisitos técnicos. |
-| 4322 | Instalaciones de fontanería y aire acondicionado | Instalación, mantenimiento y reparación de climatización, ventilación y aire acondicionado; incluye colectores solares no eléctricos según notas de clase | No aparece expresamente en el Anexo Único para las operaciones descritas; permitida en principio, sujeta a habilitaciones técnicas. |
-| 4329 | Otras instalaciones de obras de construcción | Otras instalaciones técnicas incorporadas a edificios | Permitida en principio para actividades lícitas; definir el servicio concreto y comprobar requisitos de construcción. |
+| 4322 | Instalaciones de fontanería y aire acondicionado | Instalación, mantenimiento y reparación de climatización, ventilación y aire acondicionado; incluye colectores solares no eléctricos según notas de clase | Condicionada a delimitar trabajos y comprobar habilitación del personal, normas técnicas, seguridad, ambiente, construcción y manejo de refrigerantes o gases cuando corresponda. |
+| 4329 | Otras instalaciones de obras de construcción | Otras instalaciones técnicas incorporadas a edificios | Condicionada a identificar los trabajos concretos y verificar normas de construcción, seguridad, certificación, permisos del inmueble y habilitación profesional. |
 
 **Observación sobre la extracción:** en algunas filas del CSV, la columna de código y la columna de agrupación aparecen desalineadas (por ejemplo, códigos 9512 y 9522–9529). La denominación se ha asociado al código de actividad de cuatro dígitos de la columna «CODIGO», no al campo de agrupación. Este punto debe corregirse y cotejarse en la extracción antes de generar un catálogo definitivo.
 
