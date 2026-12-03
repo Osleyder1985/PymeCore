@@ -9,11 +9,11 @@
 
 El catálogo de referencia contiene 39 códigos existentes como registros de nivel Clase en la extracción consultada. Por decisión expresa del promotor, la selección empresarial documental activa se amplía de 26 a **29 códigos**. Esta selección no equivale a autorización jurídica, licencia ni aprobación administrativa.
 
-Los otros 13 códigos se separan en dos grupos:
+Los otros 10 códigos se distribuyen en dos grupos:
 - 7 códigos con exclusión expresa documentada.
-- 6 códigos que constan en el catálogo, pero no fueron incluidos en la selección de 26 y tampoco tienen una exclusión expresa identificada. Permanecen pendientes de decisión; no se consideran seleccionados.
+- 3 códigos fuera de la selección: 5310 y 4620 no se incorporan; 7710 queda en reserva jurídica.
 
-## 2. Selección empresarial activa: 26 códigos
+## 2. Selección empresarial activa: 29 códigos
 
 | Código | Actividad prevista por PymeCore | Descripción exacta según CNAE preliminar |
 | 4630 | Comercio mayorista de alimentos, bebidas y tabaco | VENTA AL POR MAYOR DE ALIMENTOS, BEBIDAS Y TABACO |
@@ -78,7 +78,7 @@ Los tres códigos anteriores no forman parte de la selección empresarial activa
 4. Los tres códigos del apartado 4 permanecen fuera de la selección; 7710 está en reserva jurídica y no puede tratarse como aprobado.
 5. Las descripciones oficiales se transcriben literalmente de la fuente CNAE preliminar. Las actividades previstas son formulaciones internas de PymeCore.
 6. La existencia de una clase en el CNAE no demuestra que la actividad esté permitida, licenciada o autorizada para una MiPyme privada.
-7. Antes de formular el objeto social, cada uno de los 26 códigos debe contrastarse con el Decreto 160/2026, las normas sectoriales, los requisitos de licencia y las condiciones de operación.
+7. Antes de formular el objeto social, cada uno de los 29 códigos debe contrastarse con el Decreto 160/2026, las normas sectoriales, los requisitos de licencia y las condiciones de operación.
 8. No utilizar CNAE 2021 para completar, inventar o corregir códigos o descripciones de la fuente de trabajo adoptada.
 
 ## 6. Documentos que deben permanecer sincronizados
@@ -90,7 +90,7 @@ Los tres códigos anteriores no forman parte de la selección empresarial activa
 **Conclusión:** el catálogo conserva 39 códigos de referencia; la selección empresarial activa comprende 29 códigos; 7 están expresamente excluidos y 3 quedan fuera de la selección, con 7710 en reserva jurídica. La validación legal de cada actividad y el objeto social continúan pendientes.
 
 
-## 7. Evaluación de los seis códigos pendientes
+## 7. Evaluación de los seis códigos inicialmente pendientes
 
 La evaluación estratégica y jurídica preliminar se documenta en [EVALUACION_SEIS_CODIGOS_PENDIENTES.md](EVALUACION_SEIS_CODIGOS_PENDIENTES.md). La evaluación recomendó incorporar 4520, 4610 y 7730; mantener 7710 en reserva jurídica; y no incorporar 5310 ni 4620. El promotor aprobó expresamente la incorporación de los tres candidatos el 3 de diciembre de 2026.
 
