@@ -71,7 +71,7 @@ Esta matriz evalúa una **MiPyme privada**, no un trabajador por cuenta propia. 
 | 4530 | Venta de partes, piezas y accesorios para vehículos automotores | Repuestos, motores, transmisiones, baterías, neumáticos y accesorios de automóviles | Pendiente de delimitación: la clase abarca repuestos de vehículos; comprobar si alguna pieza o mercancía tiene control especial. |
 | 4540 | Venta, mantenimiento y reparación de motocicletas y sus partes, piezas y accesorios | Motocicletas, ciclomotores, piezas y mantenimiento/reparación | Condicionada / autorización sectorial para comercialización de motocicletas como medios de transporte; mantenimiento y reparación deben verificarse por separado. |
 | 4649 | Venta al por mayor de otros enseres domésticos | La nota de clase incluye bicicletas y sus partes, piezas y accesorios | Permitida en principio para bicicletas y sus partes, conforme a la nota de clase. |
-| 4763 | Venta al por menor de equipo de deporte en comercios especializados | La nota de exclusiones del archivo remite aquí la venta minorista de bicicletas y sus partes | Permitida en principio; confirmar la nota de clase en el CNAE oficial definitivo. |
+| 4763 | Venta al por menor de equipo de deporte en comercios especializados | La nota de exclusiones del archivo remite aquí la venta minorista de bicicletas y sus partes; se conserva solo como referencia de clasificación, no como actividad seleccionada | **Excluida de la selección de PymeCore** por corresponder a comercio minorista especializado; confirmar la nota de clase en el CNAE oficial definitivo. |
 
 ## 5. Transporte de pasajeros y mercancías
 
@@ -132,6 +132,7 @@ Esta matriz evalúa una **MiPyme privada**, no un trabajador por cuenta propia. 
 5. Los servicios transitarios, agentes de aduanas y de buques y documentos de transporte están expresamente no autorizados a actores económicos no estatales (numeral 32). No debe descartarse automáticamente toda actividad logística de 5229 sin separar las operaciones.
 6. La explotación de terminales e infraestructuras de transporte de la clase 5221 puede requerir concesión, arrendamiento u otro derecho sobre activos estatales (numeral 29).
 7. El transporte terrestre de pasajeros y carga, el almacenamiento, la manipulación de carga y la mensajería no aparecen expresamente en el Anexo Único revisado; eso no elimina la necesidad de licencias y autorizaciones sectoriales.
+8. La selección minorista de PymeCore excluye los comercios especializados y conserva las modalidades no especializadas, puestos/mercados y venta a distancia, según el criterio documentado en la sección 3.
 9. La venta de equipos solares no equivale a generar y comercializar electricidad. La generación renovable tiene previsión propia en el numeral 21.
 
 
