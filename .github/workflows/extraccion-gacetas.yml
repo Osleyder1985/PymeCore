@@ -1,0 +1,126 @@
+name: Copias identicas y extraccion de Gacetas
+
+on:
+  push:
+    paths:
+      - '.github/workflows/extraccion-gacetas.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  procesar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Preparar herramientas PDF y OCR
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-spa
+          python -m pip install --upgrade pip
+          python -m pip install pymupdf
+
+      - name: Crear copias exactas, extraer texto y verificar integridad
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib, json, shutil, csv
+          import fitz
+
+          root = Path(".")
+          copies = root / "13_EXTRACCION_DOCUMENTAL" / "PDF_IDENTICOS"
+          texts = root / "13_EXTRACCION_DOCUMENTAL" / "TEXTOS_EXTRAIDOS"
+          copies.mkdir(parents=True, exist_ok=True)
+          texts.mkdir(parents=True, exist_ok=True)
+
+          excluded = {
+              "goc-2026-o69_0.pdf",
+              "goc-2026-o73_0.pdf",
+              "goc-2026-o78.pdf",
+              "goc-2026-o95.pdf",
+          }
+
+          def sha256(path):
+              h = hashlib.sha256()
+              with open(path, "rb") as f:
+                  for chunk in iter(lambda: f.read(1024 * 1024), b""):
+                      h.update(chunk)
+              return h.hexdigest()
+
+          records = []
+          for src in sorted(root.glob("*.pdf")):
+              if src.name in excluded:
+                  continue
+              digest_src = sha256(src)
+              dst = copies / src.name
+              shutil.copyfile(src, dst)
+              digest_copy = sha256(dst)
+              identical = digest_src == digest_copy
+
+              doc = fitz.open(src)
+              page_texts = []
+              ocr_pages = []
+              for number, page in enumerate(doc, start=1):
+                  text = page.get_text("text").strip()
+                  method = "texto_embebido"
+                  if len(text) < 30:
+                      pix = page.get_pixmap(matrix=fitz.Matrix(2, 2), alpha=False)
+                      import pytesseract
+                      from PIL import Image
+                      import io
+                      image = Image.open(io.BytesIO(pix.tobytes("png")))
+                      text = pytesseract.image_to_string(image, lang="spa+eng").strip()
+                      method = "OCR"
+                      ocr_pages.append(number)
+                  page_texts.append(
+                      f"\n\n{'='*24}\nPAGINA {number} | METODO: {method}\n{'='*24}\n{text}"
+                  )
+
+              out = texts / (src.stem + ".txt")
+              out.write_text(
+                  f"FUENTE: {src.name}\nSHA256_PDF_ORIGINAL: {digest_src}\n"
+                  f"COPIA_IDENTICA: {'SI' if identical else 'NO'}\n"
+                  + "".join(page_texts),
+                  encoding="utf-8"
+              )
+              records.append({
+                  "archivo": src.name,
+                  "bytes_original": src.stat().st_size,
+                  "sha256_original": digest_src,
+                  "sha256_copia": digest_copy,
+                  "copia_identica": identical,
+                  "paginas": len(doc),
+                  "paginas_ocr": ";".join(map(str, ocr_pages)),
+                  "texto_extraido": str(out.relative_to(root)),
+              })
+              doc.close()
+
+          manifest = root / "13_EXTRACCION_DOCUMENTAL" / "CONTROL_DE_INTEGRIDAD.csv"
+          with manifest.open("w", newline="", encoding="utf-8-sig") as f:
+              writer = csv.DictWriter(f, fieldnames=list(records[0].keys()) if records else [])
+              if records:
+                  writer.writeheader()
+                  writer.writerows(records)
+
+          if any(not r["copia_identica"] for r in records):
+              raise SystemExit("ERROR: al menos una copia PDF no coincide byte por byte.")
+          print(json.dumps({"procesados": len(records), "excluidos": sorted(excluded)}, ensure_ascii=False))
+          PY
+
+      - name: Guardar resultados en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 13_EXTRACCION_DOCUMENTAL
+          if git diff --cached --quiet; then
+            echo "No hay cambios que guardar."
+          else
+            git commit -m "Añade copias PDF idénticas y extracción de Gacetas"
+            git push
+          fi
