@@ -11,3 +11,7 @@ Esta carpeta conserva el libro fuente de clasificación de actividades económic
 El libro contiene una hoja denominada **CNAE PRELIMINAR** y la indicación **VERSIÓN DE TRABAJO**. No debe tratarse como una clasificación oficial, definitiva o vigente sin confirmación de la autoridad competente.
 
 La extracción tabular está en `docs/13-extraccion-documental/cnae-extraido/`. La clasificación CNAE sirve como referencia para identificar actividades, pero no determina por sí sola si una actividad está autorizada para una MiPyme privada. Cada descripción debe cotejarse con el Decreto 160/2026, sus anexos, las licencias y los requisitos sectoriales aplicables.
+
+## Incidencia abierta: códigos 4642–4647
+
+La incorporación de los códigos 4642–4647 y las denominaciones asignadas en documentos de trabajo está **pendiente de cotejo con el nomenclador cubano original de ONEI**. La CIIU Rev. 4, referencia declarada por la Resolución 109/2021, solo presenta 4641 y 4649 dentro del grupo 464. Esta referencia internacional no permite descartar posibles desgloses nacionales, pero sí obliga a no certificar esos códigos ni sus denominaciones antes de recuperar el fichero oficial. Véase [Alerta de verificación de códigos 4642–4647](ALERTA_CODIGOS_4642_4647.md).
