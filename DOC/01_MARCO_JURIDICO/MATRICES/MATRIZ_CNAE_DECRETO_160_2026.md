@@ -49,7 +49,7 @@ Esta matriz evalúa una **MiPyme privada**, no un trabajador por cuenta propia. 
 
 ## 3. Comercio minorista
 
-**Criterio adoptado para PymeCore:** se excluyen de la selección propuesta todos los códigos cuya denominación CNAE identifica la venta «en comercios especializados». Se conservan las modalidades no especializadas (4711 y 4719), los puestos y mercados (4781, 4782 y 4789) y otras modalidades minoristas fuera de establecimientos, puestos o mercados (4799). La venta por correo/Internet (4791) se excluye por decisión del promotor. Esta exclusión es una decisión de alcance del proyecto, no una declaración de que esas actividades estén prohibidas por ley. Los códigos especializados se mantienen fuera de la selección, aunque puedan aparecer en otras fuentes CNAE.
+**Criterio adoptado para PymeCore:** se excluyen de la selección propuesta todos los códigos cuya denominación CNAE identifica la venta «en comercios especializados». Se conservan las modalidades no especializadas (4711 y 4719), los puestos y mercados (4781, 4782 y 4789) La clase 4799 y la venta por correo/Internet (4791) se excluyen por decisión del promotor. Esta exclusión es una decisión de alcance del proyecto, no una declaración de que esas actividades estén prohibidas por ley. Los códigos especializados se mantienen fuera de la selección, aunque puedan aparecer en otras fuentes CNAE.
 
 | Código | Denominación CNAE del archivo del proyecto | Relación con el proyecto | Lectura del Decreto 160/2026 para MiPyme privada |
 |---|---|---|---|
@@ -58,7 +58,6 @@ Esta matriz evalúa una **MiPyme privada**, no un trabajador por cuenta propia. 
 | 4781 | Venta al por menor de alimentos, bebidas y tabaco en puestos de venta y mercados | Venta de alimentos, bebidas y tabaco en mercados/puestos | Permitida en principio; comprobar las condiciones específicas para tabaco y bebidas alcohólicas. |
 | 4782 | Venta al por menor de productos textiles, prendas de vestir y calzado en puestos de venta y mercados | Ropa y calzado en puestos/mercados | Permitida en principio. |
 | 4789 | Venta al por menor de otros productos en puestos de venta y mercados | Otros productos en puestos/mercados | Permitida en principio para productos autorizados. |
-| 4799 | Otras actividades de venta al por menor no realizadas en comercios, puestos de venta o mercados | Otras modalidades de venta minorista | Permitida en principio para productos autorizados; precisar modalidad concreta. |
 
 **Nota sobre tabaco:** la extracción CNAE del proyecto no permitió verificar una clase independiente 4723. No se incorpora ese código a la matriz como código confirmado. La restricción expresa del numeral 26 se refiere a la venta mayorista de tabaco torcido y en rama; no debe ampliarse automáticamente a toda venta minorista de cualquier producto de tabaco sin localizar la norma sectorial aplicable.
 
@@ -76,8 +75,6 @@ Esta matriz evalúa una **MiPyme privada**, no un trabajador por cuenta propia. 
 
 | Código | Denominación CNAE del archivo del proyecto | Relación con el proyecto | Lectura del Decreto 160/2026 para MiPyme privada |
 |---|---|---|---|
-| 4921 | Transporte urbano y suburbano de pasajeros por vía terrestre | Transporte de pasajeros en rutas urbanas/suburbanas | No aparece expresamente en el Anexo Único del Decreto 160; permitido en principio, sujeto a licencias, rutas, vehículos y autorizaciones del transporte. |
-| 4922 | Otras actividades de transporte de pasajeros por vía terrestre | Taxis, autobuses, excursiones, transporte contratado y escolar/empresarial | No aparece expresamente en el Anexo Único; permitido en principio, sujeto a habilitaciones sectoriales. |
 | 4923 | Transporte de carga por carretera | Transporte de mercancías propias o de terceros por carretera | No aparece expresamente en el Anexo Único; permitido en principio, sujeto a autorizaciones, requisitos de vehículos, carga y operación. Distinguir transporte propio de servicio a terceros. |
 
 ## 6. Almacenamiento, logística, manipulación y distribución
@@ -115,6 +112,9 @@ En la actualización de 3 de diciembre de 2026, el promotor decidió retirar del
 | Código | Actividad retirada del catálogo |
 |---|---|
 | 4791 | Venta al por menor por correo y por Internet |
+| 4799 | Otras actividades de venta al por menor no realizadas en comercios, puestos de venta o mercados |
+| 4921 | Transporte urbano y suburbano de pasajeros por vía terrestre |
+| 4922 | Otras actividades de transporte de pasajeros por vía terrestre |
 | 5221 | Actividades de servicios vinculadas al transporte terrestre |
 | 5229 | Otras actividades de apoyo al transporte |
 | 3312 | Reparación de maquinaria |
@@ -142,7 +142,7 @@ La exclusión de 3510 no elimina del catálogo la comercialización de equipos s
 4. La comercialización de medios de transporte, metales, minerales, combustibles y otros productos restringidos debe someterse a las normas especiales correspondientes (numeral 25 y disposiciones sectoriales).
 5. Los servicios transitarios, agentes de aduanas y de buques y documentos de transporte están expresamente no autorizados a actores económicos no estatales (numeral 32). No debe descartarse automáticamente toda actividad logística de 5229 sin separar las operaciones.
 7. El transporte terrestre de pasajeros y carga, el almacenamiento, la manipulación de carga y la mensajería no aparecen expresamente en el Anexo Único revisado; eso no elimina la necesidad de licencias y autorizaciones sectoriales.
-8. La selección minorista de PymeCore excluye los comercios especializados y conserva las modalidades no especializadas, puestos/mercados y venta a distancia, según el criterio documentado en la sección 3.
+8. La selección minorista de PymeCore excluye los comercios especializados y los códigos 4791 y 4799 por decisión del promotor; conserva 4711, 4719, 4781, 4782 y 4789.
 9. La venta de equipos solares no equivale a generar y comercializar electricidad. La generación renovable tiene previsión propia en el numeral 21.
 
 
@@ -157,7 +157,7 @@ La exclusión de 3510 no elimina del catálogo la comercialización de equipos s
 
 ## 12. Fuentes normativas y documentales
 
-- **Decisión de alcance comercial de PymeCore (3 de diciembre de 2026):** excluir de la selección de actividades minoristas los códigos CNAE de comercios especializados: 4721, 4722, 4730, 4741, 4742, 4751, 4752, 4753, 4759, 4763, 4771 y 4773. Se mantienen 4711, 4719, 4781, 4782, 4789 y 4799 para análisis y validación oficial; 4791 queda excluido por decisión del promotor.
+- **Decisión de alcance comercial de PymeCore (3 de diciembre de 2026):** excluir de la selección de actividades minoristas los códigos CNAE de comercios especializados: 4721, 4722, 4730, 4741, 4742, 4751, 4752, 4753, 4759, 4763, 4771 y 4773. Se mantienen 4711, 4719, 4781, 4782 y 4789 para análisis y validación oficial; 4791 y 4799 quedan excluidos por decisión del promotor. También se excluyen 4921 y 4922; se conserva 4923 para transporte de carga.
 - **Decreto 160/2026**, Consejo de Ministros, Gaceta Oficial No. 62 Ordinaria, 28 de julio de 2026, GOC-2026-412-O62; especialmente arts. 3, 4 y 5 y Anexo Único, numerales 21, 23–27, 29, 32 y 33.
 - **Decreto 167/2026**, Consejo de Ministros, Gaceta Oficial No. 69 Ordinaria, 28 de agosto de 2026, GOC-2026-467-O69; regulación del comercio interior mayorista y minorista.
 - **Decreto 168/2026**, Consejo de Ministros, Gaceta Oficial No. 69 Ordinaria, 28 de agosto de 2026, GOC-2026-468-O69; Registro Central Comercial.

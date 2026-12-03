@@ -39,7 +39,7 @@ Se pretende evaluar y, cuando resulte autorizado:
 - Comercio mayorista.
 - Comercio minorista no especializado en establecimientos de surtido amplio, cuando la clasificación oficial y las reglas comerciales lo permitan.
 - No se prevé incluir actividades minoristas clasificadas específicamente como «comercio en establecimientos especializados».
-- Se mantienen para análisis separado los puestos y mercados y la venta por correo/Internet u otras modalidades no realizadas en comercios, puestos o mercados.
+- Se mantienen para análisis separado los puestos y mercados y las modalidades minoristas no realizadas en comercios, puestos o mercados que permanezcan en la selección.
 - Comercialización en establecimientos físicos.
 - Comercialización por canales digitales, a distancia o mediante pedidos, conforme a las reglas aplicables.
 - Venta a personas naturales y jurídicas, dentro de los segmentos de clientes permitidos.
@@ -161,7 +161,7 @@ Para ello:
 
 Con fecha 3 de diciembre de 2026, el promotor decidió no incorporar a la selección de actividades de la MiPyme las actividades minoristas cuya denominación CNAE corresponde expresamente a comercios especializados. En consecuencia, la matriz de trabajo excluye de la selección los códigos 4721, 4722, 4730, 4741, 4742, 4751, 4752, 4753, 4759, 4763, 4771 y 4773.
 
-Esta decisión no supone que esas actividades estén prohibidas por la legislación; responde al alcance comercial elegido para el proyecto. Se mantienen para análisis los comercios no especializados (4711 y 4719), los puestos y mercados (4781, 4782 y 4789) y las modalidades de venta a distancia/Internet (4791 y 4799), pendientes de cotejo con la CNAE oficial vigente y de los requisitos comerciales aplicables.
+Esta decisión no supone que esas actividades estén prohibidas por la legislación; responde al alcance comercial elegido para el proyecto. Se mantienen para análisis los comercios no especializados (4711 y 4719) y los puestos y mercados (4781, 4782 y 4789), pendientes de cotejo con la CNAE oficial vigente y de los requisitos comerciales aplicables. Se excluyen 4791 y 4799 por decisión del promotor.
 
 ## 12. Regla de actualización
 
@@ -174,4 +174,4 @@ Este documento es una línea base de planificación. Toda modificación futura d
 
 ## 13. Decisión de exclusión de actividades CNAE
 
-En la actualización de 3 de diciembre de 2026, el promotor decidió retirar del catálogo empresarial los códigos CNAE 4791, 5229, 5221, 3312, 3313, 3314, 3315, 3319, 3320, 9511, 9512, 9521, 9522, 9524, 9529, 3510. Esta decisión delimita la selección de actividades de PymeCore y no significa que todos esos códigos estén prohibidos legalmente. La matriz CNAE del proyecto recoge el detalle y la identificación de las actividades retiradas.
+En la actualización de 3 de diciembre de 2026, el promotor decidió retirar del catálogo empresarial los códigos CNAE 4791, 4799, 4921, 4922, 5229, 5221, 3312, 3313, 3314, 3315, 3319, 3320, 9511, 9512, 9521, 9522, 9524, 9529, 3510. Esta decisión delimita la selección de actividades de PymeCore y no significa que todos esos códigos estén prohibidos legalmente. La matriz CNAE del proyecto recoge el detalle y la identificación de las actividades retiradas.
