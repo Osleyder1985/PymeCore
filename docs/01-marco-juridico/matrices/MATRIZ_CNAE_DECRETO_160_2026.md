@@ -6,7 +6,7 @@
 - **Fuente CNAE del proyecto:** `docs/13-extraccion-documental/cnae-extraido/CNAE PRELIMINAR.csv`, extraído del libro `CNAE.xlsx`.
 - **Advertencia:** El libro CNAE del repositorio está identificado como «VERSIÓN DE TRABAJO» y «CNAE PRELIMINAR». Los códigos y nombres se reproducen de esa extracción; no se certifica que sea la versión oficial vigente.
 
-> **Control de códigos retirados:** los códigos 4642–4647 no aparecen como registros de nivel Clase en el CNAE preliminar consultado y fueron retirados del catálogo activo por decisión del promotor. No deben tratarse como actividades seleccionadas ni como códigos confirmados. El registro histórico de la comprobación y del retiro se conserva en [ALERTA_CODIGOS_4642_4647.md](../clasificaciones/cnae/ALERTA_CODIGOS_4642_4647.md). La selección activa se limita a los 26 códigos documentados en el catálogo vigente.
+> **Control de códigos retirados:** los códigos 4642–4647 no aparecen como registros de nivel Clase en el CNAE preliminar consultado y fueron retirados del catálogo activo por decisión del promotor. No deben tratarse como actividades seleccionadas ni como códigos confirmados. El registro histórico de la comprobación y del retiro se conserva en [ALERTA_CODIGOS_4642_4647.md](../clasificaciones/cnae/ALERTA_CODIGOS_4642_4647.md). La selección empresarial documental activa se limita a los 26 códigos del registro [SELECCION_EMPRESARIAL_CNAE_PYMECORE.md](../clasificaciones/cnae/SELECCION_EMPRESARIAL_CNAE_PYMECORE.md). El catálogo de referencia contiene 39 códigos; siete están excluidos y seis pendientes de decisión. Los códigos pendientes no deben evaluarse como actividades seleccionadas.
 
 ## 1. Criterio jurídico aplicado
 
