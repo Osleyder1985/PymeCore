@@ -10,7 +10,7 @@
 
 Este catálogo utiliza exclusivamente los registros de nivel **Clase** presentes en la extracción del libro `CNAE.xlsx`. La columna «Descripción exacta según CNAE preliminar» reproduce la denominación de la columna DESCRIPCIÓN de esa extracción, respetando su contenido. No se sustituyen las descripciones por las del libro CNAE 2021.
 
-El catálogo de PymeCore comprende exclusivamente los 26 códigos que aparecen como registros de nivel Clase en el archivo CNAE preliminar consultado. No se incorporan códigos por inferencia, secuencia numérica ni equivalencia con otras clasificaciones.
+El catálogo activo de PymeCore comprende exclusivamente los 26 códigos seleccionados que aparecen como registros de nivel Clase en el archivo CNAE preliminar consultado. No se incorporan códigos por inferencia, secuencia numérica ni equivalencia con otras clasificaciones.
 
 ## Catálogo en tres columnas
 
@@ -48,14 +48,13 @@ El catálogo de PymeCore comprende exclusivamente los 26 códigos que aparecen c
 | Resultado | Cantidad | Códigos |
 |---|---:|---|
 | Códigos con registro de nivel Clase en el CNAE preliminar | 26 | 4630, 4641, 4649, 4651, 4652, 4653, 4659, 4661, 4663, 4690, 4711, 4719, 4774, 4781, 4782, 4789, 4510, 4530, 4540, 4923, 5210, 5224, 5320, 4321, 4322, 4329 |
-| Solicitudes sin registro de nivel Clase en el archivo preliminar | 6 | 4642, 4643, 4644, 4645, 4646, 4647 |
 | **Total de códigos incluidos en el catálogo** | **26** | |
 
 ## Notas y límites
 
 1. **CNAE preliminar es la fuente de trabajo adoptada para este catálogo.** El libro contiene la indicación «VERSIÓN DE TRABAJO»; por tanto, no se presenta aquí como nomenclatura consolidada ni se afirma por este documento su vigencia normativa.
 2. El libro `2021_nomenclatura_cnae.xlsx` se conserva como antecedente documental y no se utiliza para completar, corregir o sustituir las descripciones de esta tabla.
-3. Los códigos 4642–4647 se mantienen como solicitudes del promotor, no como clases confirmadas. No deben trasladarse como códigos CNAE confirmados a estatutos o solicitudes administrativas hasta obtener cotejo documental suficiente.
+3. Los códigos 4642, 4643, 4644, 4645, 4646 y 4647 fueron retirados del catálogo activo por decisión del promotor, al no aparecer como registros de nivel Clase en el CNAE preliminar consultado. Su mención se conserva únicamente en la documentación histórica de trazabilidad; no forman parte de las actividades de PymeCore.
 4. La actividad prevista por PymeCore expresa la intención empresarial y no es una transcripción literal de la clasificación.
 5. La presencia de un código en el archivo CNAE no significa que la actividad esté autorizada para una MiPyme privada. Deben comprobarse el Decreto 160/2026, sus anexos, las normas sectoriales, las licencias, los registros y las autorizaciones aplicables.
 6. En particular, las actividades de vehículos y motocicletas (4510 y 4540), componentes automotores (4530), combustibles (4661), transporte remunerado (4923), almacenamiento especializado (5210), mensajería postal (5320) e instalaciones técnicas (4321, 4322 y 4329) conservan las reservas sectoriales recogidas en los informes jurídicos de PymeCore.
@@ -65,7 +64,7 @@ El catálogo de PymeCore comprende exclusivamente los 26 códigos que aparecen c
 - Libro de referencia: `docs/01-marco-juridico/clasificaciones/cnae/CNAE.xlsx`.
 - CSV de extracción: `docs/13-extraccion-documental/cnae-extraido/CNAE PRELIMINAR.csv`.
 - Informe jurídico: `docs/01-marco-juridico/clasificaciones/cnae/INFORME_VALIDACION_JURIDICA_CATALOGO_CNAE.md`.
-- Incidencia 4642–4647: `docs/01-marco-juridico/clasificaciones/cnae/ALERTA_CODIGOS_4642_4647.md`.
+- Registro histórico de retiro de los códigos 4642–4647: `docs/01-marco-juridico/clasificaciones/cnae/ALERTA_CODIGOS_4642_4647.md`.
 - Perfil empresarial y decisiones del promotor: `docs/02-constitucion-mipyme/PERFIL_EMPRESARIAL_PRELIMINAR.md`.
 
 **Control:** documento de trabajo. Cualquier cambio de código, descripción, alcance empresarial o estado de validación debe quedar documentado y cotejado contra la versión de la fuente utilizada.
