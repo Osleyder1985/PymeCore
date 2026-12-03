@@ -23,7 +23,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y tesseract-ocr tesseract-ocr-spa
           python -m pip install --upgrade pip
-          python -m pip install pymupdf pillow pytesseract
+          python -m pip install pymupdf pillow pytesseract openpyxl
 
       - name: Crear copias exactas, extraer texto y verificar integridad
         shell: bash
@@ -34,10 +34,13 @@ jobs:
           import fitz
 
           root = Path(".")
-          copies = root / "13_EXTRACCION_DOCUMENTAL" / "PDF_IDENTICOS"
-          texts = root / "13_EXTRACCION_DOCUMENTAL" / "TEXTOS_EXTRAIDOS"
+          base = root / "13_EXTRACCION_DOCUMENTAL"
+          copies = base / "PDF_IDENTICOS"
+          texts = base / "TEXTOS_EXTRAIDOS"
+          cnae_dir = base / "CNAE_EXTRAIDO"
           copies.mkdir(parents=True, exist_ok=True)
           texts.mkdir(parents=True, exist_ok=True)
+          cnae_dir.mkdir(parents=True, exist_ok=True)
 
           # Para esta revisión se procesan también las cuatro Gacetas antes excluidas.
           excluded = set()
@@ -96,6 +99,32 @@ jobs:
                   "texto_extraido": str(out.relative_to(root)),
               })
               doc.close()
+
+          # Extraer todas las hojas del libro CNAE.xlsx sin modificar el original.
+          from openpyxl import load_workbook
+          workbook_path = root / "CNAE.xlsx"
+          if workbook_path.exists():
+              wb = load_workbook(workbook_path, read_only=True, data_only=False)
+              summary = []
+              for ws in wb.worksheets:
+                  out_csv = cnae_dir / (ws.title.replace("/", "_") + ".csv")
+                  with out_csv.open("w", newline="", encoding="utf-8-sig") as f:
+                      writer = csv.writer(f)
+                      for row in ws.iter_rows(values_only=True):
+                          writer.writerow(["" if value is None else value for value in row])
+                  summary.append({
+                      "hoja": ws.title,
+                      "filas": ws.max_row,
+                      "columnas": ws.max_column,
+                      "archivo_csv": str(out_csv.relative_to(root))
+                  })
+              (cnae_dir / "INVENTARIO_HOJAS.json").write_text(
+                  json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8"
+              )
+              wb.close()
+              print(json.dumps({"cnae_hojas": summary}, ensure_ascii=False))
+          else:
+              raise SystemExit("ERROR: no se encontró CNAE.xlsx en la raíz.")
 
           manifest = root / "13_EXTRACCION_DOCUMENTAL" / "CONTROL_DE_INTEGRIDAD.csv"
           with manifest.open("w", newline="", encoding="utf-8-sig") as f:
