@@ -17,7 +17,10 @@
 ### A. Conciliación de actividades y objeto social
 - [x] Conciliar documentalmente el catálogo de referencia de 39 códigos con la selección empresarial activa de 26 códigos.
 - [x] Separar los 7 códigos expresamente excluidos de los 6 códigos que permanecen pendientes de decisión.
-- [ ] Resolver expresamente el destino de los seis códigos pendientes: 4520, 5310, 7710, 4610, 4620 y 7730.
+- [x] Evaluar estratégicamente y revisar preliminarmente el marco sectorial de los seis códigos pendientes.
+- [ ] Obtener decisión expresa sobre los candidatos 4520, 4610 y 7730.
+- [ ] Mantener 7710 bloqueado hasta confirmar por escrito su viabilidad y autorizaciones sectoriales.
+- [x] Recomendar no incorporar por ahora 5310 ni 4620; reconsiderarlos solo si se define un servicio postal no básico licenciado o una línea agropecuaria concreta.
 - [ ] Cotejar cada código y su descripción literalmente con el archivo CNAE PRELIMINAR.csv, nivel Clase.
 - [ ] Contrastar individualmente las actividades con el Decreto 160/2026 y las normas sectoriales vigentes.
 - [ ] Seleccionar la actividad principal y las actividades secundarias jurídicamente admisibles.
@@ -83,7 +86,7 @@
 
 ## 3. Bloqueos que deben resolverse antes de cerrar la solicitud
 
-1. La decisión expresa sobre los seis códigos CNAE pendientes y la validación jurídica individual de los 26 códigos seleccionados.
+1. La decisión expresa sobre los candidatos 4520, 4610 y 7730; y la confirmación sectorial de 7710 antes de cualquier incorporación.
 2. La validación jurídica de la modalidad SURL y de los requisitos vigentes.
 3. La selección definitiva de la actividad principal y el objeto social.
 4. La definición de capital, aportes, administrador, denominación y domicilio.
