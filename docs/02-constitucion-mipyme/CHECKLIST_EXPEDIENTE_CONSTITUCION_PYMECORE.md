@@ -100,3 +100,15 @@ Con fecha 3 de diciembre de 2026, el promotor confirmó una actividad principal 
 - **Secundarias:** los otros 28 códigos de la selección activa, relacionados en el [registro de decisión](../00-gestion-del-proyecto/DECISION_ACTIVIDAD_PRINCIPAL_Y_SECUNDARIAS_PYMECORE.md).
 
 La estructura comprende 29 actividades en total. La inclusión definitiva en la solicitud y en los estatutos queda sujeta a la admisibilidad legal y a los requisitos del procedimiento. No implica que todas se ejercerán desde el primer día.
+
+
+## 9. Decisión sobre el nombre empresarial
+
+El 3 de diciembre de 2026, el promotor eligió **JABEZ** como nombre de la empresa y el lema **«Bendecidos para crecer y protegidos para avanzar»**. La denominación legal propuesta es **JABEZ SURL**.
+
+- [x] Nombre empresarial elegido: JABEZ.
+- [x] Lema elegido: «Bendecidos para crecer y protegidos para avanzar».
+- [ ] Comprobar disponibilidad y admisibilidad de la denominación JABEZ SURL.
+- [ ] Obtener la aprobación o reserva oficial de la denominación por la autoridad competente.
+
+La elección empresarial está adoptada; su uso como denominación legal queda condicionado al trámite oficial. No se considera registrada ni reservada por esta decisión interna.
