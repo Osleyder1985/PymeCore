@@ -4,8 +4,8 @@ on:
   push:
     paths:
       - '.github/workflows/extraccion-gacetas.yml'
-      - '01_MARCO_JURIDICO/GACETAS_OFICIALES/**/*.pdf'
-      - '01_MARCO_JURIDICO/CLASIFICACIONES/CNAE/CNAE.xlsx'
+      - 'DOC/01_MARCO_JURIDICO/GACETAS_OFICIALES/**/*.pdf'
+      - 'DOC/01_MARCO_JURIDICO/CLASIFICACIONES/CNAE/CNAE.xlsx'
   workflow_dispatch:
 
 permissions:
@@ -36,7 +36,7 @@ jobs:
           import fitz
 
           root = Path(".")
-          base = root / "13_EXTRACCION_DOCUMENTAL"
+          base = root / "DOC" / "13_EXTRACCION_DOCUMENTAL"
           copies = base / "PDF_IDENTICOS"
           texts = base / "TEXTOS_EXTRAIDOS"
           cnae_dir = base / "CNAE_EXTRAIDO"
@@ -55,7 +55,7 @@ jobs:
               return h.hexdigest()
 
           records = []
-          gacetas_dir = root / "01_MARCO_JURIDICO" / "GACETAS_OFICIALES"
+          gacetas_dir = root / "DOC" / "01_MARCO_JURIDICO" / "GACETAS_OFICIALES"
           for src in sorted(gacetas_dir.glob("*/*.pdf")):
               if src.name in excluded:
                   continue
@@ -146,7 +146,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add 13_EXTRACCION_DOCUMENTAL
+          git add DOC/13_EXTRACCION_DOCUMENTAL
           if git diff --cached --quiet; then
             echo "No hay cambios que guardar."
           else

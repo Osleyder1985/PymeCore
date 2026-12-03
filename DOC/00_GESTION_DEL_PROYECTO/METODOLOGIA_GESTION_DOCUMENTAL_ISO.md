@@ -69,7 +69,7 @@ No todos los campos serán aplicables a todos los documentos. Los datos desconoc
 - Diferenciar publicación original, modificaciones, derogaciones, correcciones y normas complementarias.
 - No concluir que una norma está vigente por el solo hecho de estar publicada.
 - Relacionar cada requisito de constitución y funcionamiento con la disposición y artículo que lo fundamentan.
-- Respetar el alcance definido por el proyecto: las Gacetas Ordinarias 69, 73, 78 y 95 de 2026 quedan excluidas de la recopilación solicitada. La exclusión es una decisión de alcance documental, no una afirmación sobre su contenido o vigencia.
+- Conservar todas las Gacetas incorporadas al repositorio, incluidas las Ordinarias 69, 73, 78 y 95 de 2026. Su pertinencia se determina mediante análisis jurídico según la actividad concreta de la MiPyme; no excluir ejemplares en bloque por una decisión preliminar.
 
 ## 7. Seguridad y publicación
 
