@@ -216,3 +216,33 @@ La selección empresarial vigente de PymeCore comprende **32 códigos CNAE**. Se
 - 3510 permanece excluido; la comercialización e instalación de equipos solares no equivale a generación o distribución de electricidad.
 
 **Control de consistencia:** este apartado resume la selección empresarial decidida por el promotor. Las tablas analíticas anteriores pueden contener códigos de referencia o excluidos para explicar la clasificación y el marco jurídico; su mera aparición en esas tablas no los convierte en actividades seleccionadas. Las denominaciones se basan en el CNAE preliminar del repositorio y requieren cotejo con la nomenclatura oficial vigente.
+
+
+## 15. Actualización jurídica transversal: régimen comercial de 2026
+
+La evaluación de las actividades comerciales debe complementarse con las normas publicadas en la Gaceta Ordinaria 69/2026:
+
+- **Decreto 167/2026, GOC-2026-467-O69:** regula el comercio interior mayorista y minorista. Se aplica a personas naturales y jurídicas (art. 2); exige que el comercio sea ejercido por comercializadores debidamente autorizados (art. 6), que se cumpla el clasificador de establecimientos (art. 9) y establece obligaciones de protección al consumidor, garantías, información, calidad, quejas y controles (art. 16).
+- **Decreto 168/2026, GOC-2026-468-O69:** actualiza la organización y funcionamiento del Registro Central Comercial. La inclusión de una actividad en el objeto social no sustituye la inscripción/licencia comercial del establecimiento o espacio comercial correspondiente.
+- **Resolución 15/2026 MINCIN, GOC-2026-470-O69:** deroga expresamente las Resoluciones 56/2024 y 18/2025. No deben citarse como régimen vigente de comercio mayorista.
+- **Resolución 23/2026 MINCIN, GOC-2026-471-O69:** aprueba el clasificador de establecimientos comerciales; la tipología del establecimiento debe determinarse por la actividad y los grupos de productos, no solo por el código CNAE.
+- **Resolución 24/2026 MINCIN, GOC-2026-472-O69:** exige canales de pago electrónico, permisos y licencias, correspondencia con el objeto social, identificador visual (con excepción para determinados puntos de venta), instrumentos de medición certificados y condiciones para comprobar bienes. Para comercio mayorista exige almacén propio o contratado categorizado al menos con primer nivel tecnológico. Para comercio minorista establece requisitos adicionales de información al consumidor y manipulación de gases refrigerantes cuando corresponda.
+
+**Efecto práctico:** todas las actividades comerciales 4630, 4641, 4649, 4651, 4652, 4653, 4661, 4663, 4690, 4711, 4719, 4774, 4781, 4782 y 4789 deben evaluarse también bajo el régimen de licencia comercial, establecimiento y requisitos técnicos. El Decreto 160 no sustituye este régimen.
+
+## 16. Advertencia reforzada sobre vehículos y motocicletas
+
+La evaluación anterior de 4510 y 4540 como actividades condicionadas por normas especiales debe considerarse reforzada por el marco específico de vehículos publicado en la Gaceta Ordinaria 65/2026:
+
+- Decreto 163/2026, sobre transmisión de propiedad, comercialización e importación de vehículos de motor, remolques y semirremolques.
+- Resolución 104/2026 del MINCEX, sobre entidades autorizadas para importar y comercializar vehículos y componentes.
+- Resolución 17/2026 del MINCIN, que identifica entidades autorizadas para comercializar vehículos y determinados componentes; asigna también la comercialización de ciclomotores, motocicletas y triciclos a entidades expresamente identificadas.
+- Resolución 52/2026 del MITRANS, sobre regulaciones complementarias de comercialización, importación, fabricación, ensamblaje y desarme.
+
+Por ello, **4510 y 4540 no deben considerarse actividades abiertas a cualquier MiPyme por la sola inclusión en el CNAE o en el objeto social**. Mantenerlas en el historial de selección, pero bloquear su incorporación al plan operativo hasta acreditar autorización sectorial expresa o una modalidad contractual legalmente habilitada. Para 4530, clasificar los repuestos por producto y distinguir piezas ordinarias de motores, bloques, carrocerías, cabinas, chasis, cuadros de motocicletas y otros componentes regulados.
+
+## 17. Estado de la validación sectorial
+
+El detalle por código, con condiciones y asuntos pendientes, se desarrolla en [Informe de validación jurídica preliminar del catálogo CNAE](../clasificaciones/cnae/INFORME_VALIDACION_JURIDICA_CATALOGO_CNAE.md).
+
+Esta matriz continúa siendo una herramienta de cribado. No es una licencia, autorización sectorial ni dictamen jurídico. El estado «permitida en principio» significa únicamente que no se ha identificado una prohibición literal aplicable en el Anexo del Decreto 160; no exime de los requisitos comerciales, técnicos, sanitarios, de transporte, ambientales, aduaneros o de otra naturaleza.
