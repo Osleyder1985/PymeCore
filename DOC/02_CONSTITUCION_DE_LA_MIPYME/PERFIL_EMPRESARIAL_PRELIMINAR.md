@@ -37,7 +37,9 @@ La expresión «todo tipo de artículos» refleja la amplitud comercial deseada;
 Se pretende evaluar y, cuando resulte autorizado:
 
 - Comercio mayorista.
-- Comercio minorista.
+- Comercio minorista no especializado en establecimientos de surtido amplio, cuando la clasificación oficial y las reglas comerciales lo permitan.
+- No se prevé incluir actividades minoristas clasificadas específicamente como «comercio en establecimientos especializados».
+- Se mantienen para análisis separado los puestos y mercados y la venta por correo/Internet u otras modalidades no realizadas en comercios, puestos o mercados.
 - Comercialización en establecimientos físicos.
 - Comercialización por canales digitales, a distancia o mediante pedidos, conforme a las reglas aplicables.
 - Venta a personas naturales y jurídicas, dentro de los segmentos de clientes permitidos.
@@ -135,7 +137,8 @@ Para ello:
 ### Decisiones expresadas por el promotor
 
 - Desea una MiPyme privada con alcance comercial amplio.
-- Pretende operar en comercio mayorista y minorista.
+- Pretende operar en comercio mayorista y minorista, excluyendo de la selección minorista los códigos CNAE de comercios especializados.
+- Mantiene para análisis el comercio minorista no especializado, puestos y mercados y venta por Internet/a distancia.
 - Desea abarcar todas las familias de mercancías enumeradas en este documento.
 - Desea utilizar todas las vías de abastecimiento que sean legalmente posibles, sin depender de una sola fuente.
 - Desea evaluar transporte terrestre de pasajeros y cargas.
@@ -154,7 +157,13 @@ Para ello:
 - Licencias, registros, permisos y habilitaciones exigibles por actividad.
 - Viabilidad económica, inversión, financiación y plan de negocio.
 
-## 11. Regla de actualización
+## 11. Decisión de alcance sobre comercios minoristas especializados
+
+Con fecha 3 de diciembre de 2026, el promotor decidió no incorporar a la selección de actividades de la MiPyme las actividades minoristas cuya denominación CNAE corresponde expresamente a comercios especializados. En consecuencia, la matriz de trabajo excluye de la selección los códigos 4721, 4722, 4730, 4741, 4742, 4751, 4752, 4753, 4759, 4763, 4771 y 4773.
+
+Esta decisión no supone que esas actividades estén prohibidas por la legislación; responde al alcance comercial elegido para el proyecto. Se mantienen para análisis los comercios no especializados (4711 y 4719), los puestos y mercados (4781, 4782 y 4789) y las modalidades de venta a distancia/Internet (4791 y 4799), pendientes de cotejo con la CNAE oficial vigente y de los requisitos comerciales aplicables.
+
+## 12. Regla de actualización
 
 Este documento es una línea base de planificación. Toda modificación futura debe conservar la trazabilidad de las decisiones. Las conclusiones jurídicas se documentarán por separado, citando la fuente oficial, la disposición, el artículo y el estado de vigencia comprobado. No se presentará una intención empresarial como una actividad aprobada ni una extracción documental como validación jurídica.
 

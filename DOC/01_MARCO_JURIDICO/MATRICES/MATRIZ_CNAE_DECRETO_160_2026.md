@@ -49,22 +49,12 @@ Esta matriz evalúa una **MiPyme privada**, no un trabajador por cuenta propia. 
 
 ## 3. Comercio minorista
 
+**Criterio adoptado para PymeCore:** se excluyen de la selección propuesta todos los códigos cuya denominación CNAE identifica la venta «en comercios especializados». Se conservan las modalidades no especializadas (4711 y 4719), los puestos y mercados (4781, 4782 y 4789) y la venta a distancia/Internet (4791 y 4799), porque son modalidades clasificatorias distintas. Esta exclusión es una decisión de alcance del proyecto, no una declaración de que esas actividades estén prohibidas por ley. Los códigos especializados se mantienen fuera de la selección, aunque puedan aparecer en otras fuentes CNAE.
+
 | Código | Denominación CNAE del archivo del proyecto | Relación con el proyecto | Lectura del Decreto 160/2026 para MiPyme privada |
 |---|---|---|---|
 | 4711 | Venta al por menor en comercios no especializados con predominio de la venta de alimentos, bebidas o tabaco | Tienda general con predominio de alimentos, bebidas o tabaco | Permitida en principio; productos de tabaco y bebidas alcohólicas requieren comprobar sus normas específicas. |
 | 4719 | Otras actividades de venta al por menor en comercios no especializados | Tienda de surtido amplio sin predominio alimentario | Permitida en principio para productos autorizados. |
-| 4721 | Venta al por menor de alimentos en comercios especializados | Tienda especializada de alimentos | Permitida en principio; sujeta a requisitos sanitarios, almacenamiento, conservación y trazabilidad. |
-| 4722 | Venta al por menor de bebidas en comercios especializados | Tienda especializada de bebidas | Permitida en principio; bebidas alcohólicas sujetas a régimen específico. |
-| 4730 | Venta al por menor de combustibles para vehículos automotores en comercios especializados | Combustibles para vehículos | Condicionada / autorización sectorial; el numeral 27 regula transporte por tuberías y explotación de gasolineras, además de las normas especiales de servicentros. |
-| 4741 | Venta al por menor de ordenadores, equipo periférico, programas informáticos y equipo de telecomunicaciones en comercios especializados | Computadoras, impresoras, periféricos y telefonía | Permitida en principio; no habilita servicios de telecomunicaciones. |
-| 4742 | Venta al por menor de equipo de sonido y de video en comercios especializados | Electrónica de consumo, audio y vídeo | Permitida en principio. |
-| 4751 | Venta al por menor de productos textiles en comercios especializados | Textiles y telas | Permitida en principio. |
-| 4752 | Venta al por menor de artículos de ferretería, pinturas y productos de vidrio en comercios especializados | Ferretería, pinturas, vidrio y materiales de construcción | Permitida en principio; revisar productos sujetos a control. |
-| 4753 | Venta al por menor de tapices, alfombras y cubrimientos para paredes y pisos en comercios especializados | Revestimientos y artículos para el hogar | Permitida en principio. |
-| 4759 | Venta al por menor de aparatos eléctricos de uso doméstico, muebles, equipo de iluminación y otros enseres domésticos en comercios especializados | Electrodomésticos, muebles, iluminación y hogar | Permitida en principio. |
-| 4763 | Venta al por menor de equipo de deporte en comercios especializados | El archivo remite a esta clase la venta minorista de bicicletas y sus piezas; confirmar alcance en las notas de clase | Permitida en principio; confirmar clasificación de bicicletas en la versión oficial definitiva. |
-| 4771 | Venta al por menor de prendas de vestir, calzado y artículos de cuero en comercios especializados | Ropa, calzado, confecciones y accesorios | Permitida en principio. |
-| 4773 | Venta al por menor de otros productos nuevos en comercios especializados | Otros artículos nuevos de uso personal, doméstico y comercial | Permitida en principio para mercancías autorizadas; no incluye automáticamente mercancías restringidas. |
 | 4781 | Venta al por menor de alimentos, bebidas y tabaco en puestos de venta y mercados | Venta de alimentos, bebidas y tabaco en mercados/puestos | Permitida en principio; comprobar las condiciones específicas para tabaco y bebidas alcohólicas. |
 | 4782 | Venta al por menor de productos textiles, prendas de vestir y calzado en puestos de venta y mercados | Ropa y calzado en puestos/mercados | Permitida en principio. |
 | 4789 | Venta al por menor de otros productos en puestos de venta y mercados | Otros productos en puestos/mercados | Permitida en principio para productos autorizados. |
@@ -129,8 +119,6 @@ Esta matriz evalúa una **MiPyme privada**, no un trabajador por cuenta propia. 
 |---|---|---|---|
 | 4659 | Venta al por mayor de otros tipos de maquinaria y equipo | Posible clasificación de inversores, equipos y maquinaria energética | Permitida en principio para la venta de equipos; comprobar clasificación específica de cada producto. |
 | 4652 | Venta al por mayor de equipo, partes y piezas electrónicos y de telecomunicaciones | Componentes electrónicos de sistemas energéticos | Permitida en principio para mercancías; no autoriza servicios de telecomunicaciones. |
-| 4759 | Venta al por menor de aparatos eléctricos de uso doméstico, muebles, equipo de iluminación y otros enseres domésticos en comercios especializados | Posible encaje minorista de ciertos equipos eléctricos y domésticos | Permitida en principio; confirmar clasificación por producto. |
-| 4773 | Venta al por menor de otros productos nuevos en comercios especializados | Posible encaje residual de equipos no clasificados en otra clase | Pendiente de delimitación por producto. |
 | 4321 | Instalaciones eléctricas | Instalación y conexión de paneles fotovoltaicos y sistemas eléctricos | Permitida en principio para instalación eléctrica ordinaria, sujeta a requisitos técnicos. |
 | 4322 | Instalaciones de fontanería y aire acondicionado | Instalación de colectores solares térmicos no eléctricos, según notas CNAE | Permitida en principio para esa instalación, sujeta a requisitos técnicos. |
 | 3510 | Generación, transmisión y distribución de energía eléctrica | Generación y comercialización de electricidad con fuentes renovables, si se pretende vender energía y no solo equipos | Condicionada: el numeral 21 permite la generación con fuentes renovables y su comercialización por actores no estatales, pero no la gestión de la red nacional salvo los supuestos previstos. Este código no debe confundirse con venta/instalación de equipos. |
@@ -144,8 +132,8 @@ Esta matriz evalúa una **MiPyme privada**, no un trabajador por cuenta propia. 
 5. Los servicios transitarios, agentes de aduanas y de buques y documentos de transporte están expresamente no autorizados a actores económicos no estatales (numeral 32). No debe descartarse automáticamente toda actividad logística de 5229 sin separar las operaciones.
 6. La explotación de terminales e infraestructuras de transporte de la clase 5221 puede requerir concesión, arrendamiento u otro derecho sobre activos estatales (numeral 29).
 7. El transporte terrestre de pasajeros y carga, el almacenamiento, la manipulación de carga y la mensajería no aparecen expresamente en el Anexo Único revisado; eso no elimina la necesidad de licencias y autorizaciones sectoriales.
-8. La venta de equipos solares no equivale a generar y comercializar electricidad. La generación renovable tiene previsión propia en el numeral 21.
-9. Ningún código de esta matriz debe copiarse directamente al objeto social sin cotejar el CNAE oficial vigente, la descripción literal de la actividad y las normas sectoriales.
+9. La venta de equipos solares no equivale a generar y comercializar electricidad. La generación renovable tiene previsión propia en el numeral 21.
+
 
 ## 10. Verificaciones pendientes antes de cerrar el objeto social
 
@@ -159,6 +147,7 @@ Esta matriz evalúa una **MiPyme privada**, no un trabajador por cuenta propia. 
 
 ## 11. Fuentes normativas y documentales
 
+- **Decisión de alcance comercial de PymeCore (3 de diciembre de 2026):** excluir de la selección de actividades minoristas los códigos CNAE de comercios especializados: 4721, 4722, 4730, 4741, 4742, 4751, 4752, 4753, 4759, 4763, 4771 y 4773. Se mantienen 4711, 4719, 4781, 4782, 4789, 4791 y 4799 para análisis y validación oficial.
 - **Decreto 160/2026**, Consejo de Ministros, Gaceta Oficial No. 62 Ordinaria, 28 de julio de 2026, GOC-2026-412-O62; especialmente arts. 3, 4 y 5 y Anexo Único, numerales 21, 23–27, 29, 32 y 33.
 - **Decreto 167/2026**, Consejo de Ministros, Gaceta Oficial No. 69 Ordinaria, 28 de agosto de 2026, GOC-2026-467-O69; regulación del comercio interior mayorista y minorista.
 - **Decreto 168/2026**, Consejo de Ministros, Gaceta Oficial No. 69 Ordinaria, 28 de agosto de 2026, GOC-2026-468-O69; Registro Central Comercial.
