@@ -1,0 +1,3 @@
+﻿archivo,ruta_original,bytes,sha256,git_blob_sha,procedencia_declarada,sitio_origen,fecha_registro
+CNAE.xlsx,docs/01-marco-juridico/clasificaciones/cnae/CNAE.xlsx,367868,41e800e2cb157a79785733e1b37b87c91c4379881aae42522d79fd6a984e29e4,b26ee366f00943b937a870919d74df75215a66d1,"Descarga directa del sitio oficial de ONEI, según confirmación del responsable del proyecto",https://www.onei.gob.cu/,2026-12-03
+2021_nomenclatura_cnae.xlsx,docs/01-marco-juridico/clasificaciones/cnae/2021_nomenclatura_cnae.xlsx,43503,c644879b2be41f03593cf911e178ae3a2e8890e8db80fa71d069e12e06fbf19b,03e6d169406596245ddccfa2ef97bbb69a81d50e,"Descarga directa del sitio oficial de ONEI, según confirmación del responsable del proyecto",https://www.onei.gob.cu/,2026-12-03
