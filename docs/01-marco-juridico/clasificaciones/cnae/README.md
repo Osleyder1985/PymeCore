@@ -15,3 +15,9 @@ La extracción tabular está en `docs/13-extraccion-documental/cnae-extraido/`. 
 ## Incidencia abierta: códigos 4642–4647
 
 La incorporación de los códigos 4642–4647 y las denominaciones asignadas en documentos de trabajo está **pendiente de cotejo con el nomenclador cubano original de ONEI**. La CIIU Rev. 4, referencia declarada por la Resolución 109/2021, solo presenta 4641 y 4649 dentro del grupo 464. Esta referencia internacional no permite descartar posibles desgloses nacionales, pero sí obliga a no certificar esos códigos ni sus denominaciones antes de recuperar el fichero oficial. Véase [Alerta de verificación de códigos 4642–4647](ALERTA_CODIGOS_4642_4647.md).
+
+
+## Validación jurídica preliminar del catálogo
+
+- [Informe de validación jurídica preliminar del catálogo CNAE](INFORME_VALIDACION_JURIDICA_CATALOGO_CNAE.md) — revisión de las 26 clases presentes en la extracción, marco comercial de 2026, requisitos de licencia y riesgos sectoriales.
+- [Matriz de correspondencia CNAE y Decreto 160/2026](../../matrices/MATRIZ_CNAE_DECRETO_160_2026.md) — matriz principal y actualización del régimen comercial y de vehículos.
