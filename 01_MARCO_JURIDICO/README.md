@@ -2,6 +2,7 @@
 
 ## Organización
 - GACETAS_OFICIALES/: ejemplares originales descargados.
+- CLASIFICACIONES/CNAE/: libro fuente de la clasificación económica y su documentación.
 - LEYES/, DECRETOS_LEYES/, DECRETOS/, RESOLUCIONES/: clasificación por tipo normativo.
 - NORMATIVAS_COMPLEMENTARIAS/: instrucciones, reglamentos y disposiciones relacionadas.
 - `INDICE_NORMATIVO.csv`: inventario maestro de normas.

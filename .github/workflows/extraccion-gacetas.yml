@@ -4,6 +4,8 @@ on:
   push:
     paths:
       - '.github/workflows/extraccion-gacetas.yml'
+      - '01_MARCO_JURIDICO/GACETAS_OFICIALES/**/*.pdf'
+      - '01_MARCO_JURIDICO/CLASIFICACIONES/CNAE/CNAE.xlsx'
   workflow_dispatch:
 
 permissions:
@@ -53,7 +55,7 @@ jobs:
               return h.hexdigest()
 
           records = []
-          gacetas_dir = base / "GACETAS_OFICIALES"
+          gacetas_dir = root / "01_MARCO_JURIDICO" / "GACETAS_OFICIALES"
           for src in sorted(gacetas_dir.glob("*/*.pdf")):
               if src.name in excluded:
                   continue
@@ -104,7 +106,7 @@ jobs:
 
           # Extraer todas las hojas del libro CNAE.xlsx sin modificar el original.
           from openpyxl import load_workbook
-          workbook_path = root / "CNAE.xlsx"
+          workbook_path = root / "01_MARCO_JURIDICO" / "CLASIFICACIONES" / "CNAE" / "CNAE.xlsx"
           if workbook_path.exists():
               wb = load_workbook(workbook_path, read_only=True, data_only=False)
               summary = []
@@ -126,7 +128,7 @@ jobs:
               wb.close()
               print(json.dumps({"cnae_hojas": summary}, ensure_ascii=False))
           else:
-              raise SystemExit("ERROR: no se encontró CNAE.xlsx en la raíz.")
+              raise SystemExit(f"ERROR: no se encontró el libro CNAE en {workbook_path}.")
 
           manifest = root / "13_EXTRACCION_DOCUMENTAL" / "CONTROL_DE_INTEGRIDAD.csv"
           with manifest.open("w", newline="", encoding="utf-8-sig") as f:
