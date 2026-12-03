@@ -236,7 +236,7 @@ Por ello, **4510 y 4540 no deben considerarse actividades abiertas a cualquier M
 
 ## 17. Estado de la validación sectorial
 
-El detalle por código, con condiciones y asuntos pendientes, se desarrolla en [Informe de validación jurídica preliminar del catálogo CNAE](../clasificaciones/cnae/INFORME_VALIDACION_JURIDICA_CATALOGO_CNAE.md).
+El detalle consolidado y vigente de los 29 códigos, con su clasificación preliminar y las consultas necesarias, se desarrolla en [Revisión jurídica individual de las 29 actividades seleccionadas](../clasificaciones/cnae/REVISION_JURIDICA_29_ACTIVIDADES_PYMECORE.md). El [Informe de validación jurídica preliminar del catálogo CNAE](../clasificaciones/cnae/INFORME_VALIDACION_JURIDICA_CATALOGO_CNAE.md) se conserva como antecedente de la primera revisión.
 
 Esta matriz continúa siendo una herramienta de cribado. No es una licencia, autorización sectorial ni dictamen jurídico. El estado «permitida en principio» significa únicamente que no se ha identificado una prohibición literal aplicable en el Anexo del Decreto 160; no exime de los requisitos comerciales, técnicos, sanitarios, de transporte, ambientales, aduaneros o de otra naturaleza.
 
@@ -250,11 +250,16 @@ El detalle de requisitos de transporte, logística, mensajería e instalaciones 
 | 4923 | Transporte remunerado de carga a terceros sujeto a Licencia de Operación de Transporte (DL 168 y Res. 140/2024); agencias de carga autorizadas y contrato territorial cuando corresponda. |
 | 5210 | Almacén propio o contratado para comercio mayorista categorizado al menos con primer nivel tecnológico (Res. 24/2026); depósito a terceros y depósitos especiales requieren análisis separado. |
 | 5224 | Manipulación ordinaria condicionada por carga, equipos, seguridad y recinto; no habilita operaciones portuarias/aeroportuarias o aduaneras especiales. |
-| 5320 | Diferenciar reparto local de servicio postal/mensajería rápida; DL 30/2021 exige licencia postal para operadores de servicios no básicos y agentes transitarios comprendidos. |
+| 5320 | La mensajería rápida y los envíos postales no básicos requieren licencia operativa conforme al DL 30/2021; el servicio postal universal (5310) está reservado al Operador Designado. |
 | 4321 | Candidata condicionada a alcance técnico, calificación, normas eléctricas, permisos y pruebas. |
 | 4322 | Candidata condicionada a requisitos de climatización, refrigerantes, seguridad y normas técnicas. |
-| 4329 | Mantener en espera hasta identificar servicios concretos de la clase. |
+| 4329 | Condicionada a delimitar cada instalación concreta y confirmar requisitos de construcción, seguridad, certificación y permisos del inmueble. |
 | 4510, 4540 | Bloqueadas para operación comercial ordinaria de MiPyme sin autorización expresa; régimen nominal de comercializadoras bajo Decreto 163/2026 y Res. 104/2026 y 17/2026. |
 | 4530 | El art. 27.1 del Decreto 163/2026 exige autorización MINCEX/MINCIN para importación y comercialización de partes/piezas automotoras comprendidas. Delimitar accesorios ajenos a ese alcance. |
+
+| 4520 | La reparación y mantenimiento de medios de transporte requiere Licencia de Operación de Transporte y comprobante para el taller, según Res. 140/2024. |
+| 4610 | Intermediación comercial comprendida en el Decreto 167/2026; requiere delimitar contratos y tramitar licencia comercial correspondiente, sin invadir servicios transitarios, aduaneros o de agentes de buques. |
+| 4661 | Pendiente de criterio escrito del organismo sectorial: el silencio del Anexo del Decreto 160/2026 no habilita la comercialización de combustibles. |
+| 7730 | Permitida en principio para maquinaria y bienes tangibles no reservados; definir equipos y requisitos de seguridad, inspección, mantenimiento y seguro. Excluir vehículos de transporte (7710). |
 
 La Gaceta 65/2026 se registra en docs/01-marco-juridico/gacetas-oficiales/2026/GOC_2026_O65_FICHA.md. El PDF oficial original no está aún archivado en el repositorio.
