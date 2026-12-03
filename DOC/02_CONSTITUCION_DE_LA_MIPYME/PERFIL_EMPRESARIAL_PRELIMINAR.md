@@ -170,3 +170,8 @@ Este documento es una línea base de planificación. Toda modificación futura d
 ---
 
 **Documento de trabajo de PymeCore.** Elaborado a partir de las actividades expresamente planteadas por el promotor en la conversación de planificación. Pendiente de revisión jurídica, técnica y económica.
+
+
+## 13. Decisión de exclusión de actividades CNAE
+
+En la actualización de 3 de diciembre de 2026, el promotor decidió retirar del catálogo empresarial los códigos CNAE 4791, 5229, 5221, 3312, 3313, 3314, 3315, 3319, 3320, 9511, 9512, 9521, 9522, 9524, 9529, 3510. Esta decisión delimita la selección de actividades de PymeCore y no significa que todos esos códigos estén prohibidos legalmente. La matriz CNAE del proyecto recoge el detalle y la identificación de las actividades retiradas.

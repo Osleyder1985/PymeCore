@@ -49,7 +49,7 @@ Esta matriz evalúa una **MiPyme privada**, no un trabajador por cuenta propia. 
 
 ## 3. Comercio minorista
 
-**Criterio adoptado para PymeCore:** se excluyen de la selección propuesta todos los códigos cuya denominación CNAE identifica la venta «en comercios especializados». Se conservan las modalidades no especializadas (4711 y 4719), los puestos y mercados (4781, 4782 y 4789) y la venta a distancia/Internet (4791 y 4799), porque son modalidades clasificatorias distintas. Esta exclusión es una decisión de alcance del proyecto, no una declaración de que esas actividades estén prohibidas por ley. Los códigos especializados se mantienen fuera de la selección, aunque puedan aparecer en otras fuentes CNAE.
+**Criterio adoptado para PymeCore:** se excluyen de la selección propuesta todos los códigos cuya denominación CNAE identifica la venta «en comercios especializados». Se conservan las modalidades no especializadas (4711 y 4719), los puestos y mercados (4781, 4782 y 4789) y otras modalidades minoristas fuera de establecimientos, puestos o mercados (4799). La venta por correo/Internet (4791) se excluye por decisión del promotor. Esta exclusión es una decisión de alcance del proyecto, no una declaración de que esas actividades estén prohibidas por ley. Los códigos especializados se mantienen fuera de la selección, aunque puedan aparecer en otras fuentes CNAE.
 
 | Código | Denominación CNAE del archivo del proyecto | Relación con el proyecto | Lectura del Decreto 160/2026 para MiPyme privada |
 |---|---|---|---|
@@ -58,7 +58,6 @@ Esta matriz evalúa una **MiPyme privada**, no un trabajador por cuenta propia. 
 | 4781 | Venta al por menor de alimentos, bebidas y tabaco en puestos de venta y mercados | Venta de alimentos, bebidas y tabaco en mercados/puestos | Permitida en principio; comprobar las condiciones específicas para tabaco y bebidas alcohólicas. |
 | 4782 | Venta al por menor de productos textiles, prendas de vestir y calzado en puestos de venta y mercados | Ropa y calzado en puestos/mercados | Permitida en principio. |
 | 4789 | Venta al por menor de otros productos en puestos de venta y mercados | Otros productos en puestos/mercados | Permitida en principio para productos autorizados. |
-| 4791 | Venta al por menor por correo y por Internet | Comercio electrónico y pedidos digitales con entrega física | Permitida en principio; requiere cumplir las reglas comerciales, de protección al consumidor, facturación y registro aplicables. |
 | 4799 | Otras actividades de venta al por menor no realizadas en comercios, puestos de venta o mercados | Otras modalidades de venta minorista | Permitida en principio para productos autorizados; precisar modalidad concreta. |
 
 **Nota sobre tabaco:** la extracción CNAE del proyecto no permitió verificar una clase independiente 4723. No se incorpora ese código a la matriz como código confirmado. La restricción expresa del numeral 26 se refiere a la venta mayorista de tabaco torcido y en rama; no debe ampliarse automáticamente a toda venta minorista de cualquier producto de tabaco sin localizar la norma sectorial aplicable.
@@ -86,30 +85,16 @@ Esta matriz evalúa una **MiPyme privada**, no un trabajador por cuenta propia. 
 | Código | Denominación CNAE del archivo del proyecto | Relación con el proyecto | Lectura del Decreto 160/2026 para MiPyme privada |
 |---|---|---|---|
 | 5210 | Almacenamiento y depósito | Almacenes propios, depósitos, cámaras frigoríficas y conservación de mercancías | No aparece expresamente en el Anexo Único; permitido en principio, sujeto a condiciones sanitarias, ambientales, de seguridad y de almacenamiento según mercancía. |
-| 5221 | Actividades de servicios vinculadas al transporte terrestre | Servicios en terminales, estaciones y otras instalaciones terrestres | Condicionada: el numeral 29 exige, para explotación de terminales, estaciones, carreteras, peajes, puentes y túneles, concesión, arrendamiento u otro derecho sobre activos estatales. No todas las actividades de la clase son necesariamente explotación de esas infraestructuras. |
 | 5224 | Manipulación de carga | Carga, descarga, estiba y desestiba | No aparece expresamente en el Anexo Único; permitida en principio, sujeta a seguridad laboral y reglas del lugar/mercancía. |
-| 5229 | Otras actividades de apoyo al transporte | Coordinación logística, transitarios, gestión de envíos y documentación de transporte | No autorizada en el alcance literal del numeral 32 para servicios transitarios, agentes de aduanas y de buques y documentos de transporte. El código es amplio: separar planificación y apoyo logístico ordinario de los servicios expresamente reservados antes de concluir sobre cada subactividad. |
 | 5320 | Actividades de mensajería | Recogida, clasificación, transporte y entrega de paquetes; entregas a domicilio | No aparece expresamente en el Anexo Único. El numeral 33 reserva el servicio postal universal (5310), que no debe confundirse automáticamente con mensajería (5320). Permitida en principio, sujeta a las reglas sectoriales. |
 
 ## 7. Instalación, mantenimiento y reparación técnica
 
 | Código | Denominación CNAE del archivo del proyecto | Relación con el proyecto | Lectura del Decreto 160/2026 para MiPyme privada |
 |---|---|---|---|
-| 3312 | Reparación de maquinaria | Mantenimiento y reparación de maquinaria y equipo comercial/industrial; incluye refrigeración comercial en las notas de clase | No aparece expresamente en el Anexo Único para el alcance descrito; permitido en principio, salvo equipos/sectores sometidos a regulación especial. |
-| 3313 | Reparación de equipo electrónico y óptico | Reparación de equipos electrónicos y de medición especializados | Permitida en principio para equipos no reservados; comprobar habilitaciones técnicas de equipos regulados. |
-| 3314 | Reparación de equipo eléctrico | Motores, transformadores, baterías, generadores y equipos eléctricos | Permitida en principio; distinguir reparación de equipos de la operación de redes eléctricas reservadas. |
-| 3315 | Reparación de equipo de transporte, excepto vehículos automotores | Reparación de equipos de transporte distintos de vehículos automotores | Permitida en principio, sujeta a habilitaciones específicas del equipo. |
-| 3319 | Reparación de otros tipos de equipo | Reparaciones de equipos no clasificados en otras clases | Permitida en principio dentro de su alcance real; excluir armas y equipos sometidos a prohibición o control. |
-| 3320 | Instalación de maquinaria y equipo industriales | Montaje e instalación especializada de maquinaria y equipos industriales | Permitida en principio; la instalación integrada a edificios puede corresponder a clases de construcción y requerir habilitaciones adicionales. |
 | 4321 | Instalaciones eléctricas | Instalaciones eléctricas, sistemas, cableado y conexión de equipos | No aparece expresamente en el Anexo Único para la instalación eléctrica ordinaria; permitida en principio, sujeta a certificación y requisitos técnicos. |
 | 4322 | Instalaciones de fontanería y aire acondicionado | Instalación, mantenimiento y reparación de climatización, ventilación y aire acondicionado; incluye colectores solares no eléctricos según notas de clase | No aparece expresamente en el Anexo Único para las operaciones descritas; permitida en principio, sujeta a habilitaciones técnicas. |
 | 4329 | Otras instalaciones de obras de construcción | Otras instalaciones técnicas incorporadas a edificios | Permitida en principio para actividades lícitas; definir el servicio concreto y comprobar requisitos de construcción. |
-| 9511 | Reparación de ordenadores y equipo periférico | Computadoras, portátiles, impresoras, pantallas y periféricos | Permitida en principio. |
-| 9512 | Reparación de equipo de comunicaciones | Teléfonos, celulares, módems y equipos de comunicación | Permitida en principio para reparación de equipos; no autoriza operar redes ni prestar servicios públicos de telecomunicaciones, restringidos en los numerales 39 y 40. |
-| 9521 | Reparación de aparatos electrónicos de consumo | Televisores, radios, reproductores y electrónica doméstica | Permitida en principio. |
-| 9522 | Reparación de aparatos de uso doméstico y equipo doméstico y de jardinería | Refrigeradores, cocinas, lavadoras, secadoras y aires acondicionados domésticos | Permitida en principio; los sistemas centrales de aire acondicionado se remiten a 4322. |
-| 9524 | Reparación de muebles y accesorios domésticos | Reparación, restauración y montaje de muebles | Permitida en principio. |
-| 9529 | Reparación de otros efectos personales y enseres domésticos | Reparación de bicicletas y otros efectos personales | Permitida en principio dentro del alcance de la clase. |
 
 **Observación sobre la extracción:** en algunas filas del CSV, la columna de código y la columna de agrupación aparecen desalineadas (por ejemplo, códigos 9512 y 9522–9529). La denominación se ha asociado al código de actividad de cuatro dígitos de la columna «CODIGO», no al campo de agrupación. Este punto debe corregirse y cotejarse en la extracción antes de generar un catálogo definitivo.
 
@@ -121,34 +106,58 @@ Esta matriz evalúa una **MiPyme privada**, no un trabajador por cuenta propia. 
 | 4652 | Venta al por mayor de equipo, partes y piezas electrónicos y de telecomunicaciones | Componentes electrónicos de sistemas energéticos | Permitida en principio para mercancías; no autoriza servicios de telecomunicaciones. |
 | 4321 | Instalaciones eléctricas | Instalación y conexión de paneles fotovoltaicos y sistemas eléctricos | Permitida en principio para instalación eléctrica ordinaria, sujeta a requisitos técnicos. |
 | 4322 | Instalaciones de fontanería y aire acondicionado | Instalación de colectores solares térmicos no eléctricos, según notas CNAE | Permitida en principio para esa instalación, sujeta a requisitos técnicos. |
-| 3510 | Generación, transmisión y distribución de energía eléctrica | Generación y comercialización de electricidad con fuentes renovables, si se pretende vender energía y no solo equipos | Condicionada: el numeral 21 permite la generación con fuentes renovables y su comercialización por actores no estatales, pero no la gestión de la red nacional salvo los supuestos previstos. Este código no debe confundirse con venta/instalación de equipos. |
 
-## 9. Conclusiones provisionales para la MiPyme
+
+## 9. Códigos excluidos por decisión del promotor
+
+En la actualización de 3 de diciembre de 2026, el promotor decidió retirar del catálogo de actividades de PymeCore los siguientes códigos CNAE. No forman parte de la selección empresarial actual; su exclusión responde al alcance elegido y no constituye, por sí sola, una declaración de prohibición legal:
+
+| Código | Actividad retirada del catálogo |
+|---|---|
+| 4791 | Venta al por menor por correo y por Internet |
+| 5221 | Actividades de servicios vinculadas al transporte terrestre |
+| 5229 | Otras actividades de apoyo al transporte |
+| 3312 | Reparación de maquinaria |
+| 3313 | Reparación de equipo electrónico y óptico |
+| 3314 | Reparación de equipo eléctrico |
+| 3315 | Reparación de equipo de transporte, excepto vehículos automotores |
+| 3319 | Reparación de otros tipos de equipo |
+| 3320 | Instalación de maquinaria y equipo industriales |
+| 9511 | Reparación de ordenadores y equipo periférico |
+| 9512 | Reparación de equipo de comunicaciones |
+| 9521 | Reparación de aparatos electrónicos de consumo |
+| 9522 | Reparación de aparatos de uso doméstico y equipo doméstico y de jardinería |
+| 9524 | Reparación de muebles y accesorios domésticos |
+| 9529 | Reparación de otros efectos personales y enseres domésticos |
+| 3510 | Generación, transmisión y distribución de energía eléctrica |
+
+La exclusión de 3510 no elimina del catálogo la comercialización de equipos solares, inversores, baterías ni las actividades de instalación eléctrica que se mantengan en otras clases CNAE. Del mismo modo, retirar las clases de reparación no elimina automáticamente las actividades de instalación que continúan incluidas en el catálogo, como 4321, 4322 y 4329.
+
+---
+## 10. Conclusiones provisionales para la MiPyme
 
 1. La mayor parte de las actividades comerciales ordinarias que se han definido no aparece prohibida de forma general en el Anexo Único del Decreto 160/2026. Se consideran permitidas en principio por el artículo 3.2, sin perjuicio de licencias, requisitos técnicos y controles de mercancías.
 2. La MiPyme privada debe distinguirse de los trabajadores por cuenta propia: la limitación general del numeral 25 al comercio mayorista se formula para trabajadores por cuenta propia, no para MiPymes privadas.
 3. La venta mayorista de tabaco torcido y en rama sí está expresamente no autorizada a actores económicos no estatales (numeral 26).
 4. La comercialización de medios de transporte, metales, minerales, combustibles y otros productos restringidos debe someterse a las normas especiales correspondientes (numeral 25 y disposiciones sectoriales).
 5. Los servicios transitarios, agentes de aduanas y de buques y documentos de transporte están expresamente no autorizados a actores económicos no estatales (numeral 32). No debe descartarse automáticamente toda actividad logística de 5229 sin separar las operaciones.
-6. La explotación de terminales e infraestructuras de transporte de la clase 5221 puede requerir concesión, arrendamiento u otro derecho sobre activos estatales (numeral 29).
 7. El transporte terrestre de pasajeros y carga, el almacenamiento, la manipulación de carga y la mensajería no aparecen expresamente en el Anexo Único revisado; eso no elimina la necesidad de licencias y autorizaciones sectoriales.
 8. La selección minorista de PymeCore excluye los comercios especializados y conserva las modalidades no especializadas, puestos/mercados y venta a distancia, según el criterio documentado en la sección 3.
 9. La venta de equipos solares no equivale a generar y comercializar electricidad. La generación renovable tiene previsión propia en el numeral 21.
 
 
-## 10. Verificaciones pendientes antes de cerrar el objeto social
+## 11. Verificaciones pendientes antes de cerrar el objeto social
 
 - Obtener/cotejar la versión oficial vigente del Clasificador Nacional de Actividades Económicas y corregir la extracción CSV.
 - Comprobar en el original de la Gaceta Oficial No. 62/2026 el texto íntegro y la paginación del Decreto 160/2026 y su Anexo Único.
 - Revisar las normas sectoriales para comercio de alimentos, bebidas alcohólicas, tabaco, combustibles, vehículos y repuestos.
 - Revisar los permisos de transporte de pasajeros y carga, almacenamiento, manipulación de mercancías y mensajería.
-- Delimitar qué servicios de 5229 se pretenden realizar, excluyendo los transitarios, agentes de aduanas/buques y documentos de transporte expresamente no autorizados.
 - Revisar el Registro Central Comercial y la licencia de cada establecimiento físico o virtual conforme al Decreto 168/2026 y las disposiciones complementarias.
 - Revisar las normas técnicas, sanitarias, ambientales, eléctricas, de construcción y de seguridad aplicables a cada servicio de instalación y reparación.
 
-## 11. Fuentes normativas y documentales
+## 12. Fuentes normativas y documentales
 
-- **Decisión de alcance comercial de PymeCore (3 de diciembre de 2026):** excluir de la selección de actividades minoristas los códigos CNAE de comercios especializados: 4721, 4722, 4730, 4741, 4742, 4751, 4752, 4753, 4759, 4763, 4771 y 4773. Se mantienen 4711, 4719, 4781, 4782, 4789, 4791 y 4799 para análisis y validación oficial.
+- **Decisión de alcance comercial de PymeCore (3 de diciembre de 2026):** excluir de la selección de actividades minoristas los códigos CNAE de comercios especializados: 4721, 4722, 4730, 4741, 4742, 4751, 4752, 4753, 4759, 4763, 4771 y 4773. Se mantienen 4711, 4719, 4781, 4782, 4789 y 4799 para análisis y validación oficial; 4791 queda excluido por decisión del promotor.
 - **Decreto 160/2026**, Consejo de Ministros, Gaceta Oficial No. 62 Ordinaria, 28 de julio de 2026, GOC-2026-412-O62; especialmente arts. 3, 4 y 5 y Anexo Único, numerales 21, 23–27, 29, 32 y 33.
 - **Decreto 167/2026**, Consejo de Ministros, Gaceta Oficial No. 69 Ordinaria, 28 de agosto de 2026, GOC-2026-467-O69; regulación del comercio interior mayorista y minorista.
 - **Decreto 168/2026**, Consejo de Ministros, Gaceta Oficial No. 69 Ordinaria, 28 de agosto de 2026, GOC-2026-468-O69; Registro Central Comercial.
