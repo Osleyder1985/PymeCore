@@ -17,3 +17,7 @@ No incorporar como documentación necesaria las Gacetas Ordinarias 69, 73, 78 y 
 
 ## Precaución
 No completar el índice con números o títulos inferidos. Registrar como pendiente todo dato que aún no se haya confirmado en una fuente oficial.
+
+## Análisis de las Gacetas del repositorio
+
+Consultar [`ANALISIS_PRELIMINAR_GACETAS.md`](ANALISIS_PRELIMINAR_GACETAS.md) para la clasificación preliminar de las ediciones conservadas y la pertinencia de sus normas. El índice de normas identificadas está en [`INDICE_NORMATIVO.csv`](INDICE_NORMATIVO.csv). La clasificación no sustituye el cotejo de los PDF oficiales ni la verificación de vigencia.
