@@ -221,3 +221,7 @@ Hasta cerrar la incidencia documental, estos seis códigos se conservan como sol
 ### 16.1. Resultado de auditoría del material CNAE disponible
 
 La extracción `docs/13-extraccion-documental/cnae-extraido/CNAE PRELIMINAR.csv` contiene registros de clase para 4641 y 4649, pero no para 4642–4647. Las notas de 4641 y 4649 incluyen varias de las familias de mercancías que motivaron la solicitud de esos seis códigos. Por tanto, el catálogo de 32 códigos sigue reflejando la selección inicial del promotor, pero **no debe entenderse que los 32 estén confirmados como clases válidas**: seis de ellos (4642–4647) quedan pendientes de cotejo oficial y no deben presentarse como códigos confirmados. La reclasificación provisional de los alcances comerciales se documenta en `docs/01-marco-juridico/clasificaciones/cnae/ALERTA_CODIGOS_4642_4647.md`.
+
+### 16.2. Cotejo de presencia de los 32 códigos en el archivo preliminar
+
+La revisión de los registros de nivel `Clase` del CSV extraído encontró 399 clases distintas. De los 32 códigos del catálogo, 26 aparecen en el libro preliminar y seis no aparecen: 4642–4647. En consecuencia, la selección inicial de 32 códigos se conserva como registro de la decisión del promotor, pero el catálogo operativo candidato debe tratarse provisionalmente como **26 códigos presentes en el libro + 6 solicitudes pendientes**, hasta que ONEI confirme la nomenclatura oficial. Esta cifra de 26 tampoco equivale a una validación jurídica de las actividades ni a una autorización para ejercerlas.
