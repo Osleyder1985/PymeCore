@@ -3,6 +3,11 @@
 ## Propósito
 Definir alcance, objetivos, responsables, tareas, decisiones y control de cambios del proyecto de creación de la MiPyme.
 
+## Documentos de gestión
+
+- [Decisión: modelo empresarial diversificado](DECISION_MODELO_EMPRESARIAL_DIVERSIFICADO.md) — acuerdo estratégico del promotor de diseñar PymeCore con siete líneas de negocio y despliegue gradual.
+- [Inventario documental inicial](INVENTARIO_DOCUMENTAL_INICIAL.csv) — fotografía histórica del inventario inicial y de las huellas registradas en ese momento.
+
 ## Documentos de gestión previstos
 Los siguientes documentos están contemplados para completar esta área; sus nombres indican la estructura deseada y no significan que los archivos ya estén creados:
 - `alcance-y-objetivos.md`: objetivos, actividad económica prevista y límites.
@@ -14,5 +19,4 @@ Los siguientes documentos están contemplados para completar esta área; sus nom
 Toda decisión relevante debe quedar fechada y vinculada a sus documentos de respaldo.
 
 ## Inventario documental
-
-Consultar [`INVENTARIO_DOCUMENTAL_INICIAL.csv`](INVENTARIO_DOCUMENTAL_INICIAL.csv) como fotografía histórica del inventario inicial y de las huellas registradas en ese momento. **No es un inventario exhaustivo ni una relación actualizada de todos los archivos de la rama `main`**; sus huellas no deben utilizarse para verificar versiones posteriores. La clasificación es provisional y no implica que el contenido binario de PDF o XLSX haya sido revisado jurídicamente.
+El inventario CSV es una fotografía histórica, no una relación exhaustiva ni actualizada de todos los archivos de la rama `main`; sus huellas no deben utilizarse para verificar versiones posteriores. La clasificación es provisional y no implica que el contenido binario de PDF o XLSX haya sido revisado jurídicamente.
