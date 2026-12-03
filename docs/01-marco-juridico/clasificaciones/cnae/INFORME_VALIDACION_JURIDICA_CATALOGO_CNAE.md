@@ -4,7 +4,7 @@
 - **Fecha de revisión:** 3 de diciembre de 2026
 - **Estado:** revisión jurídica preliminar; no constituye dictamen ni autorización administrativa.
 - **Universo examinado:** 26 códigos de clase presentes en el CSV CNAE preliminar del repositorio.
-- **Pendientes de nomenclatura:** 4642, 4643, 4644, 4645, 4646 y 4647 permanecen fuera de las 26 clases confirmadas en la extracción y sujetos a cotejo con ONEI.
+- **Códigos retirados del catálogo activo:** 4642, 4643, 4644, 4645, 4646 y 4647, por no aparecer como registros de nivel Clase en el CNAE preliminar consultado.
 - **Norma marco:** Decreto 160/2026, GOC-2026-412-O62, y marco comercial actualizado por Decreto 167/2026 y Decreto 168/2026, ambos publicados en GOC-2026-467-O69 y GOC-2026-468-O69, respectivamente.
 
 > **Regla fundamental:** que un código aparezca en el CNAE preliminar o que una actividad no esté expresamente mencionada en el Anexo del Decreto 160/2026 no significa que exista licencia para ejercerla. El artículo 3 del Decreto 160 mantiene la exigencia de permisos, licencias, certificaciones y límites sectoriales; su artículo 5 ordena interpretar literalmente el Anexo y da prevalencia a la descripción de la actividad sobre el código CNAE.
@@ -132,7 +132,7 @@ El catálogo de 26 clases presentes en la extracción puede mantenerse como **ca
 
 - **Prioridad 1 — validar antes de redactar el objeto social definitivo:** 4630, 4641, 4649, 4651, 4652, 4653, 4659, 4663, 4690, 4711, 4719, 4774, 4781, 4782 y 4789. Deben definirse productos y establecimientos, obtener licencia comercial y revisar permisos sectoriales.
 - **Prioridad 2 — mantener bloqueados hasta resolver autorización o alcance:** 4661 (combustibles), 4510 (vehículos), 4540 (motocicletas), 4530 (componentes), 4923 (transporte remunerado), 5210 (depósitos especiales), 5224 (manipulación en recintos especiales), 5320 (delimitación postal) y 4321/4322/4329 (habilitaciones técnicas y construcción).
-- **Pendiente de nomenclatura:** 4642–4647 no deben incorporarse como clases confirmadas hasta obtener el nomenclador oficial ONEI.
+- **Códigos retirados:** 4642–4647 no forman parte del catálogo activo de PymeCore. Su retiro se documenta en `ALERTA_CODIGOS_4642_4647.md`.
 
 El promotor debe decidir después qué actividades desea mantener realmente, una vez conocidas las restricciones y costes de habilitación. No conviene incluir una lista extensa en el objeto social si no existe una ruta legal y operativa para cada actividad.
 
