@@ -36,7 +36,8 @@ Por decisión del promotor, los códigos 4642–4647 fueron retirados del catál
 
 ## Validación jurídica preliminar del catálogo
 
-- [Informe de validación jurídica preliminar del catálogo CNAE](INFORME_VALIDACION_JURIDICA_CATALOGO_CNAE.md) — revisión del marco comercial de 2026, requisitos de licencia y riesgos sectoriales.
+- [Revisión jurídica individual de las 29 actividades seleccionadas](REVISION_JURIDICA_29_ACTIVIDADES_PYMECORE.md) — documento de referencia actualizado, con clasificación preliminar por actividad, requisitos y consultas pendientes.
+- [Informe de validación jurídica preliminar del catálogo CNAE](INFORME_VALIDACION_JURIDICA_CATALOGO_CNAE.md) — antecedente de análisis del catálogo; debe leerse junto con la revisión individual de 29 actividades.
 - [Matriz de correspondencia CNAE y Decreto 160/2026](../../matrices/MATRIZ_CNAE_DECRETO_160_2026.md) — matriz principal y actualización del régimen comercial y de vehículos.
 - [Revisión sectorial complementaria](REVISION_SECTORIAL_LOGISTICA_TRANSPORTE_INSTALACIONES.md) — requisitos adicionales para transporte, logística, mensajería e instalaciones.
 
