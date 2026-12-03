@@ -1,0 +1,92 @@
+# Checklist del expediente de constitución de PymeCore
+
+- **Fecha de preparación:** 3 de diciembre de 2026.
+- **Estado:** instrumento de trabajo para organizar la solicitud; debe contrastarse con los campos y documentos que muestre la Plataforma de Actores Económicos al presentar.
+- **Modalidad proyectada:** Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.), sujeta a confirmar la denominación y configuración exactas conforme al texto legal vigente.
+- **Socios fundadores:** uno, por decisión expresa del promotor.
+
+## 1. Datos y documentos que deben prepararse para la solicitud
+
+| Elemento | Estado | Qué falta |
+|---|---|---|
+| Identidad y datos generales del socio único | Pendiente | Reunir los datos y documentos de identidad que solicite la plataforma. |
+| Condiciones legales del socio | Pendiente | Comprobar mayoría de edad, residencia/nacionalidad y posibles incompatibilidades o impedimentos conforme a la norma vigente. |
+| Representación para la solicitud | Pendiente | Preparar la carta de designación del representante o la documentación que corresponda al socio único, según la Resolución 2/2026 y la plataforma. |
+| Declaración de antecedentes penales | Pendiente | Preparar la declaración escrita exigida para los socios fundadores, según el procedimiento aplicable. |
+| Denominación legal | Pendiente | Proponer nombre que incluya la forma societaria correcta y comprobar disponibilidad. |
+| Domicilio social | Pendiente | Definir dirección y reunir evidencia del derecho de uso y los documentos que solicite la autoridad. |
+| Actividad principal | Pendiente | Elegir una actividad principal jurídicamente admisible, coherente con el negocio real y con la selección CNAE aprobada. |
+| Actividades complementarias | Pendiente | Seleccionar solo las que deban figurar en el proyecto de constitución y sean admisibles; no es obligatorio convertir los 29 códigos seleccionados en una lista indiscriminada del objeto social. |
+| Proyecto empresarial | Pendiente | Describir actividad principal, actividades complementarias, productos/servicios, clientes y funcionamiento previsto, con el alcance que exija la plataforma. |
+| Establecimientos y trabajadores | Pendiente | Declarar número y datos requeridos. Si no habrá establecimientos adicionales al domicilio social, consignarlo de forma coherente con la plataforma. |
+| Proyecto de estatutos | Pendiente | Preparar estatutos adecuados a la S.U.R.L. y a los datos definitivos de la empresa. |
+| Capital social y aportaciones | Pendiente de definir | Determinar cuantía, aportaciones dinerarias o no dinerarias, titularidad y valoración. Preparar evidencia del origen lícito y la documentación bancaria aplicable. |
+| Administrador y facultades | Pendiente | Definir administrador, facultades, representación y régimen de firma conforme a la ley y estatutos. |
+
+## 2. Contenido mínimo a resolver en los estatutos
+
+Tomar como base el artículo 33 del Decreto-Ley 88/2024, en su texto actualizado por el Decreto-Ley 133/2026, y verificar el texto oficial integrado. Los estatutos deben abordar, según corresponda:
+
+- Denominación, domicilio y duración.
+- Objeto social y actividad principal.
+- Fecha o regla de inicio de operaciones y cierre del ejercicio económico.
+- Capital social, aportaciones y participación del socio único.
+- Órgano de administración, designación, facultades, representación y responsabilidad.
+- Reglas de adopción y documentación de decisiones del socio único.
+- Distribución de utilidades y tratamiento de pérdidas.
+- Transmisión de participaciones, sucesión y continuidad societaria.
+- Disolución y liquidación.
+- Libros societarios y conservación de documentos.
+
+La redacción definitiva debe ajustarse a la norma y al modelo o requisitos notariales vigentes; esta lista no sustituye una revisión jurídica de los estatutos.
+
+## 3. Autorizaciones especiales que dependen de la ubicación
+
+Comprobar si el domicilio social se encuentra:
+- En una zona sometida a autorización de la Oficina del Historiador o Conservador.
+- Dentro del perímetro de la Zona Especial de Desarrollo Mariel.
+
+Estas autorizaciones solo se incorporan al expediente si la ubicación concreta activa el supuesto legal. No presumir que aplican.
+
+## 4. Secuencia de presentación y formalización
+
+1. Completar datos del socio, denominación, domicilio, actividad principal, actividades complementarias, trabajadores y establecimientos.
+2. Preparar carta de designación/representación, declaración de antecedentes penales y proyecto de estatutos, además de los documentos adicionales que exija la plataforma.
+3. Revisar consistencia entre proyecto empresarial, CNAE, objeto social, estatutos y solicitud.
+4. Presentar la solicitud en la Plataforma de Actores Económicos.
+5. Atender subsanaciones o requerimientos de la Dirección de Desarrollo Municipal.
+6. Tras la aprobación, completar la apertura de la cuenta de depósito a la vista y efectuar la aportación dineraria en los plazos y formas establecidos por la Resolución 2/2026 del INAEN y la Resolución 98/2026 del BCC, si corresponde a la estructura de aportes elegida.
+7. Obtener la certificación bancaria del depósito y completar la remisión del expediente a la notaría.
+8. Otorgar la escritura pública y completar la inscripción en el Registro Mercantil.
+9. Después de la inscripción, completar la apertura/activación de la cuenta corriente y los registros posteriores que correspondan.
+
+Los plazos, documentos y pasos bancarios deben verificarse contra el texto oficial y las instrucciones efectivas de la plataforma y del banco al momento de tramitar.
+
+## 5. Lo que no debe bloquear la presentación por defecto
+
+Las licencias, autorizaciones y certificaciones para operar transporte, mensajería, comercialización de vehículos, combustibles, almacenes especializados, instalaciones técnicas u otras actividades condicionadas se gestionarán en la fase correspondiente, antes de iniciar esas operaciones, salvo que una norma o la autoridad de constitución las exija expresamente como condición para aprobar el objeto social o la solicitud.
+
+La revisión jurídica de los 29 códigos sirve para seleccionar y redactar correctamente las actividades. No significa que haya que obtener ahora todas las licencias de explotación ni que deban iniciarse todas las líneas a la vez.
+
+La permanencia del código 7710 en reserva jurídica, y la exclusión de 5310 y 4620, no impiden por sí solas avanzar con la constitución sobre la base de las actividades admisibles que se seleccionen.
+
+## 6. Datos que PymeCore debe decidir a continuación
+
+1. Denominación legal propuesta.
+2. Domicilio social y situación del inmueble.
+3. Actividad principal y actividades complementarias que se solicitarán.
+4. Capital social y composición de los aportes.
+5. Administrador y facultades.
+6. Número inicial de trabajadores y establecimientos.
+7. Datos identificativos y documentos del socio único.
+
+## 7. Referencias internas
+
+- [Matriz de constitución DL 88 / DL 133 de 2026](MATRIZ_CONSTITUCION_DL88_DL133_2026.md).
+- [Perfil empresarial preliminar](PERFIL_EMPRESARIAL_PRELIMINAR.md).
+- [Selección empresarial CNAE PymeCore](../01-marco-juridico/clasificaciones/cnae/SELECCION_EMPRESARIAL_CNAE_PYMECORE.md).
+- [Plan de trabajo para la constitución](../00-gestion-del-proyecto/PLAN_DE_TRABAJO_CONSTITUCION_PYMECORE.md).
+
+---
+
+**Control documental:** checklist interno preliminar. No es formulario oficial ni garantiza que la plataforma no solicite otros datos o documentos.
