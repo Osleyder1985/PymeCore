@@ -3,9 +3,9 @@
 ## Organización
 - gacetas-oficiales/: ejemplares originales descargados.
 - clasificaciones/cnae/: libro fuente de la clasificación económica y su documentación.
-- leyes/, decretos-leyes/, decretos/, resoluciones/: clasificación por tipo normativo.
-- normativas-complementarias/: instrucciones, reglamentos y disposiciones relacionadas.
-- `INDICE_NORMATIVO.csv`: inventario maestro de normas.
+- `matrices/`: análisis y cruces normativos de trabajo.
+- `ANALISIS_PRELIMINAR_GACETAS.md`: clasificación inicial de pertinencia de las ediciones conservadas.
+- `INDICE_NORMATIVO.csv`: índice maestro de normas identificadas; su contenido debe completarse y verificarse.
 
 ## Ficha mínima por norma
 Número | Año | Tipo | Fecha de publicación | Título | Órgano emisor | Materia | Artículos relevantes | Estado de vigencia | Modifica/deroga | Fuente oficial | Archivo local | Observaciones.
