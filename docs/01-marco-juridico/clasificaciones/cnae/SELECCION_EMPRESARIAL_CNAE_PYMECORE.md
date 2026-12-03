@@ -88,3 +88,10 @@ No incluir estos seis códigos en el objeto social ni en la solicitud como activ
 - [Matriz de correspondencia CNAE y Decreto 160/2026](../../matrices/MATRIZ_CNAE_DECRETO_160_2026.md).
 
 **Conclusión:** queda resuelta la contradicción de conteo entre «39 códigos catalogados» y «26 códigos seleccionados». Los 39 se conservan como catálogo de referencia; 26 son la selección documental activa; 7 están excluidos y 6 quedan pendientes de decisión. La aprobación jurídica de actividades y el objeto social continúan pendientes.
+
+
+## 7. Evaluación de los seis códigos pendientes
+
+La evaluación estratégica y jurídica preliminar se documenta en [EVALUACION_SEIS_CODIGOS_PENDIENTES.md](EVALUACION_SEIS_CODIGOS_PENDIENTES.md). La recomendación es proponer 4520, 4610 y 7730 como candidatos para ampliar la selección; mantener 7710 en reserva jurídica; y no incorporar por ahora 5310 ni 4620.
+
+**Importante:** esta recomendación no modifica por sí sola la selección empresarial activa de 26 códigos. Los tres candidatos solo pasarán a formar parte de la selección cuando el promotor lo confirme expresamente. 7710 permanece bloqueado hasta obtener confirmación sectorial.
