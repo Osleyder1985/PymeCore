@@ -21,9 +21,9 @@ La extracción tabular está en `docs/13-extraccion-documental/cnae-extraido/`. 
 ## Estado y uso
 La clasificación CNAE sirve como referencia para identificar actividades. No determina por sí sola si una actividad está autorizada para una MiPyme privada. Cada descripción debe cotejarse con el Decreto 160/2026, sus anexos, las licencias y los requisitos sectoriales aplicables.
 
-## Incidencia abierta: códigos 4642–4647
+## Registro histórico: retiro de los códigos 4642–4647
 
-La extracción del libro preliminar contiene registros de clase para 4641 y 4649, pero no para 4642–4647. La ausencia se limita a lo observado en el archivo disponible; no se declara que esos códigos sean inexistentes en cualquier nomenclatura cubana. Véase [Alerta de verificación de códigos 4642–4647](ALERTA_CODIGOS_4642_4647.md).
+Por decisión del promotor, los códigos 4642–4647 fueron retirados del catálogo activo porque no aparecen como registros de nivel Clase en el CNAE preliminar consultado. La documentación histórica de la comprobación y del retiro se conserva en [Registro de verificación y retiro de códigos 4642–4647](ALERTA_CODIGOS_4642_4647.md). No deben tratarse como actividades seleccionadas ni incorporarse al catálogo vigente.
 
 ## Validación jurídica preliminar del catálogo
 
