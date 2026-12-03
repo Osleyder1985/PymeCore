@@ -12,8 +12,8 @@ Número | Año | Tipo | Fecha de publicación | Título | Órgano emisor | Mater
 ## Verificación
 Comprobar texto íntegro, fecha, alcance, modificaciones, derogaciones y vigencia. Una norma mencionada en otra disposición no debe darse por vigente automáticamente.
 
-## Gacetas excluidas del alcance
-No incorporar como documentación necesaria las Gacetas Ordinarias 69, 73, 78 y 95 de 2026, conforme a la instrucción del proyecto.
+## Gacetas Oficiales originales
+Los ejemplares originales se conservan en `GACETAS_OFICIALES/`, organizados por año. No se excluye ninguna edición del inventario por decisión general; su pertinencia se determina mediante análisis jurídico y según la actividad concreta de la MiPyme.
 
 ## Precaución
 No completar el índice con números o títulos inferidos. Registrar como pendiente todo dato que aún no se haya confirmado en una fuente oficial.

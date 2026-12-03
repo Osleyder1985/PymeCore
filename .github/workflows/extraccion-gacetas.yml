@@ -53,7 +53,8 @@ jobs:
               return h.hexdigest()
 
           records = []
-          for src in sorted(root.glob("*.pdf")):
+          gacetas_dir = base / "GACETAS_OFICIALES"
+          for src in sorted(gacetas_dir.glob("*/*.pdf")):
               if src.name in excluded:
                   continue
               digest_src = sha256(src)
@@ -90,6 +91,7 @@ jobs:
               )
               records.append({
                   "archivo": src.name,
+              "ruta_original": str(src.relative_to(root)),
                   "bytes_original": src.stat().st_size,
                   "sha256_original": digest_src,
                   "sha256_copia": digest_copy,

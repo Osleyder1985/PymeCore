@@ -13,6 +13,7 @@ Centralizar la legislación aplicable, los documentos de constitución, los trá
 5. No considerar una norma vigente ni aplicable hasta comprobar su publicación oficial, vigencia y modificaciones.
 
 ## Estructura
+- [Gacetas Oficiales originales](01_MARCO_JURIDICO/GACETAS_OFICIALES/)
 - [00. Gestión del proyecto](00_GESTION_DEL_PROYECTO/README.md)
 - [01. Marco jurídico](01_MARCO_JURIDICO/README.md)
 - [02. Constitución de la MiPyme](02_CONSTITUCION_DE_LA_MIPYME/README.md)
@@ -26,6 +27,7 @@ Centralizar la legislación aplicable, los documentos de constitución, los trá
 - [10. Modelos y plantillas](10_MODELOS_Y_PLANTILLAS/README.md)
 - [11. Seguimiento y control](11_SEGUIMIENTO_Y_CONTROL/README.md)
 - [12. Archivo histórico](12_ARCHIVO_HISTORICO/README.md)
+- [13. Extracción documental](13_EXTRACCION_DOCUMENTAL/README.md)
 
 ## Criterios documentales
 - **Fuente primaria:** Gaceta Oficial, organismo emisor u otra publicación oficial.
@@ -33,9 +35,6 @@ Centralizar la legislación aplicable, los documentos de constitución, los trá
 - **Trazabilidad:** toda conclusión jurídica debe señalar la norma y el artículo que la respalda.
 - **Integridad:** no sobrescribir los originales; guardar versiones y registrar cambios.
 - **Separación:** identificar claramente documentos oficiales, análisis internos y plantillas.
-
-## Exclusiones expresas
-Por instrucción del proyecto, no se incorporarán como documentación necesaria las Gacetas Ordinarias **No. 69, 73, 78 y 95 de 2026**. Esta exclusión es un criterio de alcance del proyecto y no constituye una conclusión general sobre su contenido o vigencia.
 
 ## Metodología y normas ISO
 La organización documental se guiará principalmente por **ISO 15489-1:2016**, complementada por ISO 23081-1:2017 (metadatos), ISO 30301:2019 (sistema de gestión documental) e ISO/IEC 27001:2022 (seguridad de la información). Esta adopción es una guía metodológica y no una declaración de certificación o conformidad.
