@@ -124,3 +124,5 @@ jobs:
             git commit -m "Añade copias PDF idénticas y extracción de Gacetas"
             git push
           fi
+
+# Verificacion de activacion automatica del flujo.
