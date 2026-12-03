@@ -49,7 +49,7 @@ El catálogo de PymeCore comprende exclusivamente los 26 códigos que aparecen c
 |---|---:|---|
 | Códigos con registro de nivel Clase en el CNAE preliminar | 26 | 4630, 4641, 4649, 4651, 4652, 4653, 4659, 4661, 4663, 4690, 4711, 4719, 4774, 4781, 4782, 4789, 4510, 4530, 4540, 4923, 5210, 5224, 5320, 4321, 4322, 4329 |
 | Solicitudes sin registro de nivel Clase en el archivo preliminar | 6 | 4642, 4643, 4644, 4645, 4646, 4647 |
-| **Total de códigos seleccionados por el promotor** | **32** | |
+| **Total de códigos incluidos en el catálogo** | **26** | |
 
 ## Notas y límites
 
