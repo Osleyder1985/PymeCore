@@ -81,3 +81,7 @@ Obtener el ZIP directamente de ONEI (o una copia oficial cuya procedencia pueda 
 - matriz jurídica actualizada con trazabilidad a la clase y al numeral del Decreto 160/2026.
 
 **Estado final de este informe:** referencia normativa identificada; fuente oficial de datos pendiente de recuperación; cotejo código por código no ejecutado; ninguna discrepancia se considera resuelta por inferencia.
+
+### Resultado de auditoría del grupo 464 en la extracción del repositorio
+
+La revisión de `docs/13-extraccion-documental/cnae-extraido/CNAE PRELIMINAR.csv` identificó registros de tipo `Clase` para 4641 y 4649, pero ninguno para 4642–4647. Las notas de 4641 abarcan textiles, prendas de vestir y calzado; las de 4649 incluyen aparatos domésticos, muebles, iluminación, vajilla, cristalería y productos farmacéuticos y medicinales, entre otros. Este resultado describe el contenido del libro preliminar conservado en el repositorio; no lo convierte en fuente oficial ni excluye una posible adaptación nacional. Se documentó el detalle y la reclasificación provisional en `ALERTA_CODIGOS_4642_4647.md`. La validación definitiva requiere el nomenclador oficial de ONEI.
