@@ -205,3 +205,10 @@ Con fecha 3 de diciembre de 2026, el promotor confirmó que PymeCore tendrá una
 La decisión comprende 1 actividad principal y 28 secundarias, para un total de 29. No se establece una actividad secundaria de rango preferente. La relación y las descripciones oficiales se encuentran en el [registro rector de selección CNAE](../01-marco-juridico/clasificaciones/cnae/SELECCION_EMPRESARIAL_CNAE_PYMECORE.md) y en el [registro de decisión](../00-gestion-del-proyecto/DECISION_ACTIVIDAD_PRINCIPAL_Y_SECUNDARIAS_PYMECORE.md).
 
 Esta definición empresarial sustituye el estado anterior de «actividad principal y complementarias pendientes». La admisibilidad de su incorporación al objeto social debe comprobarse en el procedimiento de constitución. No equivale a autorización para iniciar todas las operaciones ni elimina licencias sectoriales.
+
+
+## 16. Decisión sobre la identidad empresarial: JABEZ
+
+El 3 de diciembre de 2026, el promotor decidió que **JABEZ** será el nombre elegido para la empresa. El lema seleccionado es: **«Bendecidos para crecer y protegidos para avanzar»**. La identidad tendrá inspiración bíblica en la oración de Jabez (1 Crónicas 4:9-10), con proyección comercial moderna, profesional, diversificada y abierta a todos los clientes y colaboradores.
+
+La denominación legal propuesta para el trámite es **JABEZ SURL**, sujeta a comprobación de disponibilidad y aprobación conforme al procedimiento cubano. La elección del nombre no equivale a reserva, inscripción ni autorización registral. La filosofía institucional propuesta se fundamenta en bendición, expansión, protección, integridad y prosperidad.
