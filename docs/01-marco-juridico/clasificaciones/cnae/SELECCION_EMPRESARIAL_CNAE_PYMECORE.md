@@ -1,7 +1,7 @@
 # Selección empresarial CNAE de PymeCore: conciliación documental
 
 - **Fecha:** 3 de diciembre de 2026.
-- **Estado:** selección empresarial ampliada por decisión expresa del promotor a 29 códigos; validación jurídica individual y objeto social pendientes.
+- **Estado:** selección empresarial de 29 códigos y jerarquía de actividades aprobadas por el promotor: 4690 principal y los otros 28 códigos secundarios; admisibilidad del objeto social y validación jurídica de operaciones sujetas a requisitos pendientes.
 - **Fuente CNAE:** `CNAE PRELIMINAR.csv`, nivel `Clase`, hoja «CNAE PRELIMINAR» / «VERSIÓN DE TRABAJO» del libro `CNAE.xlsx`.
 - **Documento rector de selección:** este registro, que debe mantenerse sincronizado con el perfil empresarial y el catálogo.
 
@@ -96,3 +96,17 @@ Los tres códigos anteriores no forman parte de la selección empresarial activa
 La evaluación estratégica y jurídica preliminar se documenta en [EVALUACION_SEIS_CODIGOS_PENDIENTES.md](EVALUACION_SEIS_CODIGOS_PENDIENTES.md). La evaluación recomendó incorporar 4520, 4610 y 7730; mantener 7710 en reserva jurídica; y no incorporar 5310 ni 4620. El promotor aprobó expresamente la incorporación de los tres candidatos el 3 de diciembre de 2026.
 
 **Importante:** la incorporación a la selección empresarial no supone autorización para operar. 7710 permanece bloqueado hasta obtener confirmación sectorial.
+
+
+## 8. Jerarquía aprobada: actividad principal y actividades secundarias
+
+Por decisión expresa del promotor, registrada el 3 de diciembre de 2026, la selección activa de 29 códigos se organiza de la siguiente manera:
+
+- **Actividad principal:** CNAE 4690 — VENTA AL POR MAYOR NO ESPECIALIZADA.
+- **Actividades secundarias:** los otros 28 códigos de la selección activa: 4630, 4641, 4649, 4651, 4652, 4653, 4659, 4661, 4663, 4711, 4719, 4774, 4781, 4782, 4789, 4510, 4520, 4530, 4540, 4610, 4923, 5210, 5224, 5320, 4321, 4322, 4329 y 7730.
+
+No existe una actividad secundaria de rango preferente. La estructura comprende una actividad principal y 28 secundarias, para un total de 29 actividades económicas seleccionadas.
+
+Esta jerarquía empresarial no altera la selección de códigos ni implica aprobación administrativa automática de todas las actividades en el objeto social. La autoridad de constitución determinará la admisibilidad y la redacción exigible. Las licencias y autorizaciones operativas correspondientes se obtendrán antes de iniciar cada actividad.
+
+**Registro de decisión:** [Actividad principal y actividades secundarias de PymeCore](../../../00-gestion-del-proyecto/DECISION_ACTIVIDAD_PRINCIPAL_Y_SECUNDARIAS_PYMECORE.md).
