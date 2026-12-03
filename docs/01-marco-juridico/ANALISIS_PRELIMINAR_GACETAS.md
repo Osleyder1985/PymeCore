@@ -73,8 +73,8 @@ El archivo `CNAE.xlsx` está localizado en `docs/01-marco-juridico/clasificacion
 
 1. Leer íntegramente y cotejar los PDF originales de las Gacetas 78/2024, 62/2026 y 71/2026.
 2. Utilizar el texto anotado y concordado del DL 88 publicado en Gaceta Especial 12/2026 (GOC-2026-496-ES12), preservando como fuentes jurídicas el DL 88/2024 y el DL 133/2026.
-3. Transcribir y verificar el procedimiento de la Resolución 2/2026 del INAEN, con sus requisitos, anexos, canales y plazos.
-4. Verificar la Resolución 98/2026 del BCC y el procedimiento de aportaciones dinerarias.
+3. Cotejar visualmente con el PDF oficial los requisitos, documentos y plazos de la Resolución 2/2026 del INAEN; el procedimiento ya está resumido en `docs/02-constitucion-mipyme/MATRIZ_CONSTITUCION_DL88_DL133_2026.md`.
+4. Cotejar visualmente con el PDF oficial la Resolución 98/2026 del BCC; las etapas bancarias y plazos ya están resumidos en la matriz de constitución.
 5. Examinar los cambios de seguridad social de la Gaceta 97/2026.
 6. Obtener y analizar el contenido del libro CNAE.xlsx; luego construir una matriz actividad propuesta ↔ código CNAE ↔ descripción del Decreto 160 ↔ autorización exigible.
 7. Completar la matriz de constitución con el procedimiento íntegro de la Resolución 2/2026 del INAEN y el procedimiento bancario de la Resolución 98/2026 del BCC.
@@ -89,6 +89,7 @@ Las siguientes fichas y reproducciones de lectura sirvieron para identificar las
 - Resolución 300/2023 publicada en Gaceta 5/2024: https://www.directoriocubano.com/servicios/gaceta-oficial/norma/goc-2024-9-o5/
 - Gaceta 62/2026: https://www.directoriocubano.com/servicios/gaceta-oficial/2026/ordinaria/62/
 - Gaceta 71/2026: https://www.directoriocubano.com/servicios/gaceta-oficial/2026/ordinaria/71/
+- Gaceta Especial 12/2026, texto anotado y concordado del DL 88/2024: https://cuba.vlex.com/vid/diario-oficial-republica-cuba-1133638687
 - Decreto-Ley 133/2026: https://www.directoriocubano.com/servicios/gaceta-oficial/norma/goc-2026-475-o71/
 - Resolución 98/2026: https://www.directoriocubano.com/servicios/gaceta-oficial/norma/goc-2026-476-o71/
 - Resolución 2/2026 del INAEN: https://www.directoriocubano.com/servicios/gaceta-oficial/norma/goc-2026-478-o71/
