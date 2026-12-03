@@ -33,20 +33,26 @@ La segunda columna es la actividad prevista por PymeCore: una formulación inter
 | 4782 | Comercio minorista de textiles, prendas de vestir y calzado en puestos de venta y mercados | VENTA AL POR MENOR DE PRODUCTOS TEXTILES, PRENDAS DE VESTIR Y CALZADO EN PUESTOS DE VENTA Y MERCADOS |
 | 4789 | Comercio minorista de otros productos en puestos de venta y mercados | VENTA AL POR MENOR DE OTROS PRODUCTOS EN PUESTOS DE VENTA Y MERCADOS |
 | 4510 | Venta de vehículos automotores | VENTA DE VEHÍCULOS AUTOMOTORES |
+| 4520 | Mantenimiento y reparación de vehículos automotores | MANTENIMIENTO Y REPARACIÓN DE VEHÍCULOS AUTOMOTORES |
 | 4530 | Venta de partes, piezas y accesorios para vehículos automotores | VENTA DE PARTES, PIEZAS Y ACCESORIOS PARA VEHÍCULOS AUTOMOTORES |
 | 4540 | Venta, mantenimiento y reparación de motocicletas y sus partes, piezas y accesorios | VENTA, MANTENIMIENTO Y REPARACIÓN DE MOTOCICLETAS Y SUS PARTES, PIEZAS Y ACCESORIOS |
+| 4921 | Transporte urbano y suburbano de pasajeros por vía terrestre | TRANSPORTE URBANO Y SUBURBANO DE PASAJEROS POR VÍA TERRESTRE  |
+| 4922 | Otras actividades de transporte de pasajeros por vía terrestre | OTRAS ACTIVIDADES DE TRANSPORTE DE PASAJEROS POR VÍA TERRESTRE |
 | 4923 | Transporte de carga por carretera | TRANSPORTE DE CARGA POR CARRETERA |
 | 5210 | Almacenamiento y depósito | ALMACENAMIENTO Y DEPÓSITO |
+| 5221 | Actividades de servicios vinculadas al transporte terrestre | ACTIVIDADES DE SERVICIOS VINCULADAS AL TRANSPORTE TERRESTRE |
 | 5224 | Manipulación de carga | MANIPULACIÓN DE CARGA |
+| 5310 | Actividades postales | ACTIVIDADES POSTALES |
 | 5320 | Actividades de mensajería | ACTIVIDADES DE MENSAJERÍA |
 | 4321 | Instalaciones eléctricas | INSTALACIONES ELÉCTRICAS |
 | 4322 | Instalaciones de fontanería y aire acondicionado | INSTALACIONES DE FONTANERÍA Y AIRE ACONDICIONADO |
 | 4329 | Otras instalaciones de obras de construcción | OTRAS INSTALACIONES OBRAS DE CONSTRUCCIÓN |
+| 7710 | Alquiler y arrendamiento de vehículos automotores | ALQUILER Y ARRENDAMIENTO DE VEHÍCULOS AUTOMOTORES |
 
 ## Resultado del cotejo
 
-- **26 de 26 códigos** fueron localizados en el CSV como registros de nivel `Clase`.
-- Para cada uno se copió la celda `DESCRIPCIÓN` correspondiente a su `CODIGO`.
+- **32 de 32 códigos** fueron localizados en el CSV como registros de nivel `Clase`.
+- Para cada uno se copió la celda `DESCRIPCIÓN` correspondiente a su `CODIGO`. Los seis códigos incorporados en esta actualización (4520, 4921, 4922, 5221, 5310 y 7710) también fueron localizados como registros de nivel `Clase`.
 - Los códigos 4642, 4643, 4644, 4645, 4646 y 4647 no forman parte del catálogo activo: fueron retirados por no aparecer como registros de nivel Clase en el CSV preliminar consultado.
 - No se utilizó la nomenclatura CNAE 2021 para completar ni modificar las descripciones.
 
