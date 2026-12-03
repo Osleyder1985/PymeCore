@@ -184,11 +184,11 @@ En la actualización de 3 de diciembre de 2026, el promotor decidió retirar del
 La conciliación documental distingue el catálogo de referencia de la selección empresarial:
 
 - **39 códigos** constan en el catálogo de referencia y fueron localizados como registros de nivel `Clase` en el CSV CNAE preliminar consultado.
-- **26 códigos** constituyen la selección empresarial documental activa de PymeCore, según el listado expreso de este apartado, ahora desarrollado y controlado en [Selección empresarial CNAE de PymeCore: conciliación documental](../01-marco-juridico/clasificaciones/cnae/SELECCION_EMPRESARIAL_CNAE_PYMECORE.md).
+- **29 códigos** constituyen la selección empresarial documental activa de PymeCore, según la decisión expresa del promotor del 3 de diciembre de 2026 y el registro [Selección empresarial CNAE de PymeCore: conciliación documental](../01-marco-juridico/clasificaciones/cnae/SELECCION_EMPRESARIAL_CNAE_PYMECORE.md).
 - **7 códigos** permanecen excluidos por decisiones expresas: 4791, 4799, 4921, 4922, 5221, 5229 y 3320.
-- **6 códigos** permanecen pendientes de decisión y no forman parte de la selección activa: 4520, 5310, 7710, 4610, 4620 y 7730.
+- **3 códigos** permanecen fuera de la selección activa: 5310 y 4620 no se incorporan; 7710 queda en reserva jurídica y no podrá incluirse en el objeto social operativo hasta obtener confirmación sectorial.
 
-La selección activa de 26 códigos es: 4630, 4641, 4649, 4651, 4652, 4653, 4659, 4661, 4663, 4690, 4711, 4719, 4774, 4781, 4782, 4789, 4510, 4530, 4540, 4923, 5210, 5224, 5320, 4321, 4322 y 4329.
+La selección activa de 29 códigos es: 4630, 4641, 4649, 4651, 4652, 4653, 4659, 4661, 4663, 4690, 4711, 4719, 4774, 4781, 4782, 4789, 4510, 4520, 4530, 4540, 4610, 4923, 5210, 5224, 5320, 4321, 4322, 4329 y 7730.
 
 Esta conciliación corrige la contradicción entre el conteo del catálogo y la selección empresarial. No cambia las descripciones oficiales ni convierte la selección en autorización para ejercer las actividades. La validación jurídica individual y la redacción definitiva del objeto social continúan pendientes.
 
