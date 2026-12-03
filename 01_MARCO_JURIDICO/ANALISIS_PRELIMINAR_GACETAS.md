@@ -32,16 +32,32 @@
 | `goc-2026-es24_0.pdf` | Resoluciones 1, 2 y 3/2025 del Estado Mayor Nacional de la Defensa Civil sobre procedimientos y centros de gestión de reducción del riesgo de desastre y protección de la población. | No es norma de constitución. Puede servir como contexto para planes de emergencia, seguridad y continuidad, sujeto a determinar obligaciones concretas de la entidad. |
 | `goc-2026-o94.pdf` | Además de las normas de innovación indicadas arriba, incluye normas de organización de la Academia de Ciencias. | La norma institucional de la Academia no se presume aplicable a una MiPyme común. |
 
-## 4. Gacetas expresamente excluidas por instrucción del proyecto
+## 4. Revisión de las Gacetas 69, 73, 78 y 95 de 2026
 
-Los siguientes PDF están en el repositorio, pero **no se incorporan al conjunto de documentación necesaria**:
+Estas cuatro ediciones se habían apartado inicialmente por instrucción del proyecto. La extracción posterior de sus PDF demuestra que **no era correcto descartarlas en bloque**. Se copiaron y procesaron en una fase adicional; los originales permanecen intactos. La ejecución de GitHub Actions terminó con éxito.
 
-- `goc-2026-o69_0.pdf`
-- `goc-2026-o73_0.pdf`
-- `goc-2026-o78.pdf`
-- `goc-2026-o95.pdf`
+| Gaceta | Normas identificadas | Pertinencia para la MiPyme privada | Decisión documental |
+|---|---|---|---|
+| Ordinaria 69/2026, 28 de agosto | DL 129/2026; Decretos 167/2026 y 168/2026; Resoluciones 195/2026, 15/2026, 23/2026, 24/2026 y 25/2026 | **Alta si se comercializan bienes o servicios.** El Decreto 167 regula el comercio interior y alcanza a personas naturales y jurídicas; el Decreto 168 regula el Registro Central Comercial y declara obligatoria la inscripción para ejercer la actividad comercial. La Resolución 24 establece requisitos técnicos, entre ellos medios de pago electrónico, permisos, correspondencia con el objeto social, identificación del establecimiento e instrumentos de medición certificados. La Resolución 23 clasifica establecimientos. La Resolución 15 deroga las Resoluciones 56/2024 y 18/2025 sobre licencias comerciales mayoristas. Las Resoluciones 195 y 25 fijan tarifas registrales en divisas y CUP, respectivamente. | **Conservar como prioritaria** para cualquier MiPyme con actividad comercial, gastronómica o de servicios comprendida en estas normas. Revisar artículos, anexos y requisitos según la actividad concreta. |
+| Ordinaria 73/2026, 3 de septiembre | DL 128/2026; Acuerdo 10443/2026; Resoluciones BCC 100/2026, MINCEX 126/2026, MFP 193/2026, MTSS 56/2026 y Turismo 68, 69 y 70/2026 | **Condicional.** DL 128 y Resolución BCC 100 se refieren a modalidades de inversión extranjera y cuentas bancarias en el exterior; el Acuerdo 10443 regula selección y contratación de antiguos cuadros en modalidades de inversión extranjera, sucursales y oficinas de representación. Resolución 56 establece el régimen laboral de esas modalidades. Resolución 126 regula facultades y nomenclaturas de importación/exportación para personas jurídicas facultadas; no concede automáticamente facultades a toda MiPyme. Resolución 193 concede beneficios fiscales a proyectos de ecoturismo y turismo especializado que cumplan sus condiciones. Resoluciones 68–70 regulan agencias de viajes, transporte turístico y guías de turismo. | **Conservar como complementaria y consultar por actividad.** Es relevante si se busca inversión extranjera, cuentas en el exterior, facultades de comercio exterior o se opera en los segmentos turísticos regulados. No es un paquete general de requisitos de constitución. |
+| Ordinaria 78/2026, 18 de septiembre | Ley 189/2026, nuevo Código de Trabajo; Decreto 179/2026; Resoluciones 28–30/2026, 31/2026, 56/2026, 203/2026, 114–116/2026 y 57–59/2026 | **Muy alta para empleadores.** La Ley 189 regula las relaciones individuales de trabajo entre trabajadores y empleadores con independencia del sector. El Decreto 179 establece contravenciones y sanciones en trabajo y seguridad social y se aplica a empleadores radicados en el país, cualquiera que sea el sector. La Resolución 57 regula la gestión de seguridad y salud en el trabajo y obliga a los empleadores con independencia del sector, con adecuaciones. Otras resoluciones son sectoriales (cultura, educación, salud) o de planificación de fuerza de trabajo. | **Conservar como prioritaria** para contratación, nóminas, jornada, descanso, disciplina, terminación, seguridad y salud, inspecciones y prevención de sanciones. Determinar la entrada en vigor y régimen transitorio leyendo las disposiciones finales oficiales antes de aplicar fechas. |
+| Ordinaria 95/2026, 16 de noviembre | Resolución 208/2026 del MFP | **Condicional y potencialmente beneficiosa.** Prevé bonificaciones/deducciones tributarias para actores económicos estatales y no estatales que financien inversiones en infraestructura social o realicen donaciones a entidades estatales con fines sociales. También permite solicitar beneficios a actores dedicados fundamentalmente a actividades y servicios sociales cuando al menos el 50 % de sus ingresos brutos provenga de esas actividades. La aplicación requiere documentación y, en el supuesto indicado, autorización ministerial. | **Conservar como complementaria.** No es obligación general ni beneficio automático para toda MiPyme; evaluar solo si el proyecto prevé inversión/donación social o presta servicios sociales que cumplan los umbrales y condiciones. |
 
-Se mantienen intactos en sus rutas actuales. La exclusión responde al alcance indicado por el responsable del proyecto; no constituye una valoración de su contenido o vigencia.
+### Resultado de la revisión
+
+- La Gaceta 69/2026 debe tratarse como **prioritaria** para actividades de comercio interior.
+- La Gaceta 78/2026 debe tratarse como **prioritaria** para cualquier MiPyme que tenga trabajadores.
+- La Gaceta 73/2026 es **condicional**, según inversión extranjera, comercio exterior y turismo.
+- La Gaceta 95/2026 es **complementaria**, por los incentivos fiscales de aplicación condicionada.
+- Por tanto, las cuatro Gacetas no deben eliminarse del universo documental. Se conservan sus originales y se incorporan sus copias y transcripciones al expediente de análisis.
+
+**Archivos extraídos y controlados:**
+- PDF idénticos: `13_EXTRACCION_DOCUMENTAL/PDF_IDENTICOS/`
+- Textos: `13_EXTRACCION_DOCUMENTAL/TEXTOS_EXTRAIDOS/`
+- Manifiesto de integridad: `13_EXTRACCION_DOCUMENTAL/CONTROL_DE_INTEGRIDAD.csv`
+- Ejecución satisfactoria: https://github.com/Osleyder1985/PymeCore/actions/runs/47034687377
+
+La extracción obtuvo texto embebido en las páginas de estas cuatro Gacetas; el manifiesto no registra páginas que hayan requerido OCR. Esto verifica la extracción técnica, no sustituye el cotejo jurídico artículo por artículo contra los PDF oficiales ni acredita por sí solo la vigencia actual de cada disposición.
 
 ## 5. Observaciones sobre el CNAE.xlsx
 
