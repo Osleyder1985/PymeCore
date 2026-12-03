@@ -1,6 +1,6 @@
 # Análisis preliminar de las Gacetas Oficiales conservadas en PymeCore
 
-**Fecha de revisión:** 2 de diciembre de 2026  
+**Fecha de revisión:** 3 de diciembre de 2026  
 **Alcance:** análisis de pertinencia para la constitución y funcionamiento de una MiPyme privada en Cuba.  
 **Advertencia:** esta es una clasificación preliminar de las ediciones identificadas en el repositorio, apoyada en fichas y textos de lectura localizados públicamente. Antes de tomar decisiones jurídicas se debe cotejar cada disposición con el PDF original de la Gaceta y comprobar modificaciones, derogaciones, entrada en vigor y normativa complementaria. No equivale a un dictamen jurídico.
 
@@ -8,8 +8,9 @@
 
 | Archivo conservado | Normas o contenido identificado | Tratamiento en PymeCore |
 |---|---|---|
-| `goc-2024-o78_0.pdf` | Decreto-Ley 88/2024 (MiPyme); DL 89/2024 (CNA); DL 90/2024 (TCP); DL 91/2024 (contravenciones); DL 92/2024 (régimen especial de seguridad social); DL 93/2024 (modifica Ley 113, sistema tributario); Decreto 107/2024 (actividades no autorizadas); y otras disposiciones ministeriales. | Fuente jurídica base. Separar las normas de aplicación directa, las tributarias/laborales y las sectoriales. El DL 88 debe leerse junto con DL 133/2026. El Decreto 107 no debe utilizarse como listado actual sin cotejar el Decreto 160/2026. |
+| `goc-2024-o78_0.pdf` | Decreto-Ley 88/2024 (MiPyme); DL 89/2024 (CNA); DL 90/2024 (TCP); DL 91/2024 (contravenciones); DL 92/2024 (régimen especial de seguridad social); DL 93/2024 (modifica Ley 113, sistema tributario); Decreto 107/2024 (actividades no autorizadas); y otras disposiciones ministeriales. | Fuente jurídica base. Separar las normas de aplicación directa, las tributarias/laborales y las sectoriales. El DL 88 debe leerse en su versión anotada y concordada GOC-2026-496-ES12, junto con el DL 133/2026. El Decreto 107 no debe utilizarse como listado actual sin cotejar el Decreto 160/2026. |
 | `goc-2026-o71_0.pdf` | DL 133/2026; Resolución 98/2026 del BCC; Resolución 30/2026 del MINED; Resolución 2/2026 del INAEN. | Prioridad crítica para constitución: modificaciones al marco de MiPyme, aportaciones dinerarias de socios fundadores y procedimiento administrativo de creación. La Resolución 30 solo es central si se ejercen las actividades educativas específicas que regula. |
+| `goc-2026-es12.pdf` | Gaceta Especial No. 12/2026, GOC-2026-496-ES12: texto anotado y concordado del DL 88/2024, actualizado tras el DL 133/2026. | **Prioridad crítica** para leer el régimen vigente de constitución y funcionamiento. Debe citarse junto con el DL 88 original y el DL 133 modificativo; no es una norma modificativa independiente. |
 | `goc-2026-o62.pdf` | Decreto 160/2026 sobre actividades no autorizadas o condicionadas. | Prioridad crítica para validar el objeto social y cada actividad pretendida. Su Anexo Único debe cotejarse contra la descripción exacta de las actividades; el CNAE es referencia estadística e interpretativa, no sustituto del texto descriptivo. |
 | `goc-2026-o97.pdf` | DL 140/2026 y Decreto 186/2026, relativos a modificaciones de seguridad social. | Prioridad alta para el análisis de socios, trabajadores y contribuciones. Extraer artículos modificados y determinar su impacto concreto antes de actualizar la matriz de obligaciones. |
 
@@ -61,7 +62,7 @@ La extracción obtuvo texto embebido en las páginas de estas cuatro Gacetas; el
 
 ## 5. Observaciones sobre el CNAE.xlsx
 
-El archivo `CNAE.xlsx` está localizado en la raíz del repositorio y tiene un tamaño de 367 868 bytes. La conexión disponible permitió confirmar su existencia y huella, pero no leer las hojas del libro binario en esta revisión. Por tanto:
+El archivo `CNAE.xlsx` está localizado en `docs/01-marco-juridico/clasificaciones/cnae/` y tiene un tamaño de 367 868 bytes. La conexión disponible permitió confirmar su existencia y huella, pero no leer las hojas del libro binario en esta revisión. Por tanto:
 
 1. No se ha validado todavía su edición, estructura, hojas, códigos ni correspondencia con el anexo del Decreto 160/2026.
 2. No se debe elegir una actividad empresarial basándose únicamente en el código CNAE.
@@ -71,11 +72,12 @@ El archivo `CNAE.xlsx` está localizado en la raíz del repositorio y tiene un t
 ## 6. Próximas tareas documentales
 
 1. Leer íntegramente y cotejar los PDF originales de las Gacetas 78/2024, 62/2026 y 71/2026.
-2. Extraer del Decreto-Ley 133/2026 las modificaciones puntuales al DL 88/2024 y preparar una ficha de texto consolidado, sin sustituir el original.
+2. Utilizar el texto anotado y concordado del DL 88 publicado en Gaceta Especial 12/2026 (GOC-2026-496-ES12), preservando como fuentes jurídicas el DL 88/2024 y el DL 133/2026.
 3. Transcribir y verificar el procedimiento de la Resolución 2/2026 del INAEN, con sus requisitos, anexos, canales y plazos.
 4. Verificar la Resolución 98/2026 del BCC y el procedimiento de aportaciones dinerarias.
 5. Examinar los cambios de seguridad social de la Gaceta 97/2026.
 6. Obtener y analizar el contenido del libro CNAE.xlsx; luego construir una matriz actividad propuesta ↔ código CNAE ↔ descripción del Decreto 160 ↔ autorización exigible.
+7. Completar la matriz de constitución con el procedimiento íntegro de la Resolución 2/2026 del INAEN y el procedimiento bancario de la Resolución 98/2026 del BCC.
 7. Solo después completar la matriz de cumplimiento y la lista final de documentos para la constitución.
 
 ## 7. Fuentes de localización consultadas
