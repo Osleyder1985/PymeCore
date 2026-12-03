@@ -5,7 +5,8 @@ Definir alcance, objetivos, responsables, tareas, decisiones y control de cambio
 
 ## Documentos de gestión
 
-- [Decisión: modelo empresarial diversificado](DECISION_MODELO_EMPRESARIAL_DIVERSIFICADO.md) — acuerdo estratégico del promotor de diseñar PymeCore con siete líneas de negocio y despliegue gradual.
+- [Decisión: modelo empresarial diversificado](DECISION_MODELO_EMPRESARIAL_DIVERSIFICADO.md) — acuerdo estratégico del promotor de diseñar PymeCore con siete líneas de negocio y despliegue gradual; incluye la decisión de socio único.
+- [Plan de trabajo para la constitución](PLAN_DE_TRABAJO_CONSTITUCION_PYMECORE.md) — registro de decisiones, tareas pendientes, bloqueos y secuencia de preparación del expediente.
 - [Inventario documental inicial](INVENTARIO_DOCUMENTAL_INICIAL.csv) — fotografía histórica del inventario inicial y de las huellas registradas en ese momento.
 
 ## Documentos de gestión previstos
