@@ -26,7 +26,7 @@ La clasificación CNAE sirve como referencia para identificar actividades. No de
 
 ## Selección empresarial CNAE conciliada
 
-La diferencia entre los 39 códigos del catálogo y los 26 códigos del perfil ha sido conciliada documentalmente. Los 39 códigos permanecen como catálogo de referencia cotejado; la selección empresarial documental activa se limita a 26 códigos. De los otros 13, siete tienen exclusión expresa y seis quedan pendientes de decisión, sin considerarse seleccionados.
+La diferencia entre los 39 códigos del catálogo y los 26 códigos del perfil ha sido conciliada documentalmente. Los 39 códigos permanecen como catálogo de referencia cotejado; la selección empresarial documental activa comprende 29 códigos. De los otros 10, siete tienen exclusión expresa y tres quedan fuera de la selección: 5310 y 4620 no se incorporan, y 7710 permanece en reserva jurídica.
 
 Consultar [Selección empresarial CNAE de PymeCore: conciliación documental](SELECCION_EMPRESARIAL_CNAE_PYMECORE.md) para el listado completo y el estado individual. Este documento es la referencia para mantener sincronizados el catálogo, el perfil y la matriz. La selección no equivale a autorización jurídica o administrativa.
 
