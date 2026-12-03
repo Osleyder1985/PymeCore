@@ -13,6 +13,7 @@ Centralizar la legislación aplicable, los documentos de constitución, los trá
 5. No considerar una norma vigente ni aplicable hasta comprobar su publicación oficial, vigencia y modificaciones.
 
 ## Estructura
+- [Índice general de documentación](DOC/README.md)
 - [Gacetas Oficiales originales](DOC/01_MARCO_JURIDICO/GACETAS_OFICIALES/)
 - [Clasificación CNAE (archivo fuente y versión de trabajo)](DOC/01_MARCO_JURIDICO/CLASIFICACIONES/CNAE/README.md)
 - [00. Gestión del proyecto](DOC/00_GESTION_DEL_PROYECTO/README.md)
