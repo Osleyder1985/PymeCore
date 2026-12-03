@@ -114,22 +114,6 @@ En la actualización de 3 de diciembre de 2026, el promotor decidió retirar del
 
 | Código | Actividad retirada del catálogo |
 |---|---|
-| 4791 | Venta al por menor por correo y por Internet |
-| 5221 | Actividades de servicios vinculadas al transporte terrestre |
-| 5229 | Otras actividades de apoyo al transporte |
-| 3312 | Reparación de maquinaria |
-| 3313 | Reparación de equipo electrónico y óptico |
-| 3314 | Reparación de equipo eléctrico |
-| 3315 | Reparación de equipo de transporte, excepto vehículos automotores |
-| 3319 | Reparación de otros tipos de equipo |
-| 3320 | Instalación de maquinaria y equipo industriales |
-| 9511 | Reparación de ordenadores y equipo periférico |
-| 9512 | Reparación de equipo de comunicaciones |
-| 9521 | Reparación de aparatos electrónicos de consumo |
-| 9522 | Reparación de aparatos de uso doméstico y equipo doméstico y de jardinería |
-| 9524 | Reparación de muebles y accesorios domésticos |
-| 9529 | Reparación de otros efectos personales y enseres domésticos |
-| 3510 | Generación, transmisión y distribución de energía eléctrica |
 
 La exclusión de 3510 no elimina del catálogo la comercialización de equipos solares, inversores, baterías ni las actividades de instalación eléctrica que se mantengan en otras clases CNAE. Del mismo modo, retirar las clases de reparación no elimina automáticamente las actividades de instalación que continúan incluidas en el catálogo, como 4321, 4322 y 4329.
 
