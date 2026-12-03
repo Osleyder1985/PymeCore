@@ -26,3 +26,12 @@ La incorporación de los códigos 4642–4647 y las denominaciones asignadas en 
 ## Revisión sectorial complementaria
 
 - [Transporte, logística, mensajería e instalaciones](REVISION_SECTORIAL_LOGISTICA_TRANSPORTE_INSTALACIONES.md) — requisitos y autorizaciones adicionales para 4923, 5210, 5224, 5320, 4321, 4322 y 4329; precisión normativa sobre 4510, 4530 y 4540.
+
+
+## Segundo libro incorporado: nomenclatura CNAE 2021
+
+- `2021_nomenclatura_cnae.xlsx` — 43 503 bytes, incorporado al repositorio el 3 de diciembre de 2026.
+- **Estado:** archivo recibido e inventariado; procedencia, contenido, versión y correspondencia con la publicación de ONEI aún no verificados.
+- No sustituye a `CNAE.xlsx` ni debe considerarse automáticamente la nomenclatura oficial vigente.
+- El flujo de extracción se amplió para generar CSV e inventario de hojas en `docs/13-extraccion-documental/cnae-extraido/2021_nomenclatura_cnae/`.
+- La validación debe comparar hojas, dimensiones, códigos, descripciones y notas con una fuente oficial de ONEI, documentando fecha, URL, tamaño y SHA-256 de la descarga de referencia.

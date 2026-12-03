@@ -6,6 +6,7 @@ on:
       - '.github/workflows/extraccion-gacetas.yml'
       - 'docs/01-marco-juridico/gacetas-oficiales/**/*.pdf'
       - 'docs/01-marco-juridico/clasificaciones/cnae/CNAE.xlsx'
+      - 'docs/01-marco-juridico/clasificaciones/cnae/2021_nomenclatura_cnae.xlsx'
   workflow_dispatch:
 
 permissions:
@@ -129,6 +130,32 @@ jobs:
               print(json.dumps({"cnae_hojas": summary}, ensure_ascii=False))
           else:
               raise SystemExit(f"ERROR: no se encontró el libro CNAE en {workbook_path}.")
+
+          # Extraer también el nuevo libro CNAE 2021, sin asumir que sea oficial.
+          additional_workbook = root / "docs" / "01-marco-juridico" / "clasificaciones" / "cnae" / "2021_nomenclatura_cnae.xlsx"
+          if additional_workbook.exists():
+              wb2 = load_workbook(additional_workbook, read_only=True, data_only=False)
+              out_dir = cnae_dir / "2021_nomenclatura_cnae"
+              out_dir.mkdir(parents=True, exist_ok=True)
+              summary2 = []
+              for ws in wb2.worksheets:
+                  safe_title = ws.title.replace("/", "_").replace("\\\\", "_")
+                  out_csv = out_dir / (safe_title + ".csv")
+                  with out_csv.open("w", newline="", encoding="utf-8-sig") as f:
+                      writer = csv.writer(f)
+                      for row in ws.iter_rows(values_only=True):
+                          writer.writerow(["" if value is None else value for value in row])
+                  summary2.append({
+                      "hoja": ws.title,
+                      "filas": ws.max_row,
+                      "columnas": ws.max_column,
+                      "archivo_csv": str(out_csv.relative_to(root))
+                  })
+              (out_dir / "INVENTARIO_HOJAS.json").write_text(
+                  json.dumps(summary2, ensure_ascii=False, indent=2), encoding="utf-8"
+              )
+              wb2.close()
+              print(json.dumps({"nomenclatura_cnae_2021_hojas": summary2}, ensure_ascii=False))
 
           manifest = root / "docs" / "13-extraccion-documental" / "CONTROL_DE_INTEGRIDAD.csv"
           with manifest.open("w", newline="", encoding="utf-8-sig") as f:
