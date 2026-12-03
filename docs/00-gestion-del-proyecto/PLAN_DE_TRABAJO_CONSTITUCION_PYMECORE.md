@@ -15,13 +15,13 @@
 ## 2. Pendientes prioritarios
 
 ### A. Conciliación de actividades y objeto social
-- [x] Conciliar documentalmente el catálogo de referencia de 39 códigos con la selección empresarial activa de 26 códigos.
-- [x] Separar los 7 códigos expresamente excluidos de los 6 códigos que permanecen pendientes de decisión.
-- [x] Evaluar estratégicamente y revisar preliminarmente el marco sectorial de los seis códigos pendientes.
+- [x] Conciliar documentalmente el catálogo de referencia de 39 códigos con la selección empresarial activa, actualmente de 29 códigos.
+- [x] Separar los 7 códigos expresamente excluidos de los 3 códigos que permanecen fuera de la selección (7710 en reserva jurídica).
+- [x] Evaluar estratégicamente y revisar preliminarmente el marco sectorial de los seis códigos que inicialmente estaban pendientes.
 - [x] Obtener decisión expresa e incorporar 4520, 4610 y 7730 a la selección empresarial (aprobado por el promotor el 3 de diciembre de 2026).
 - [x] Mantener 7710 en reserva jurídica, fuera de la selección activa, hasta confirmar por escrito su viabilidad y autorizaciones sectoriales.
 - [x] Recomendar no incorporar por ahora 5310 ni 4620; reconsiderarlos solo si se define un servicio postal no básico licenciado o una línea agropecuaria concreta.
-- [ ] Cotejar cada código y su descripción literalmente con el archivo CNAE PRELIMINAR.csv, nivel Clase.
+- [ ] Cotejar las 29 actividades seleccionadas y sus descripciones literalmente con el archivo CNAE PRELIMINAR.csv, nivel Clase.
 - [ ] Contrastar individualmente las actividades con el Decreto 160/2026 y las normas sectoriales vigentes.
 - [ ] Seleccionar la actividad principal y las actividades secundarias jurídicamente admisibles.
 - [ ] Redactar y validar la propuesta de objeto social.
