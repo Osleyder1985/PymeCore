@@ -85,3 +85,7 @@ Obtener el ZIP directamente de ONEI (o una copia oficial cuya procedencia pueda 
 ### Resultado de auditoría del grupo 464 en la extracción del repositorio
 
 La revisión de `docs/13-extraccion-documental/cnae-extraido/CNAE PRELIMINAR.csv` identificó registros de tipo `Clase` para 4641 y 4649, pero ninguno para 4642–4647. Las notas de 4641 abarcan textiles, prendas de vestir y calzado; las de 4649 incluyen aparatos domésticos, muebles, iluminación, vajilla, cristalería y productos farmacéuticos y medicinales, entre otros. Este resultado describe el contenido del libro preliminar conservado en el repositorio; no lo convierte en fuente oficial ni excluye una posible adaptación nacional. Se documentó el detalle y la reclasificación provisional en `ALERTA_CODIGOS_4642_4647.md`. La validación definitiva requiere el nomenclador oficial de ONEI.
+
+### Cotejo de presencia de los 32 códigos seleccionados
+
+La comprobación automatizada de los registros de nivel `Clase` en `CNAE PRELIMINAR.csv` encontró 399 códigos de clase distintos. De los 32 códigos seleccionados por el promotor, 26 aparecen en el archivo y seis no aparecen: **4642, 4643, 4644, 4645, 4646 y 4647**. Los 26 presentes son: 4630, 4641, 4649, 4651, 4652, 4653, 4659, 4661, 4663, 4690, 4711, 4719, 4774, 4781, 4782, 4789, 4510, 4530, 4540, 4923, 5210, 5224, 5320, 4321, 4322 y 4329. El resultado acredita presencia en el archivo preliminar, no su vigencia oficial. Véase `ALERTA_CODIGOS_4642_4647.md`.
