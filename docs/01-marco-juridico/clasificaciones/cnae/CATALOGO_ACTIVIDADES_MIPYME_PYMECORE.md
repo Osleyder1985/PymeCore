@@ -49,12 +49,20 @@ La segunda columna es la actividad prevista por PymeCore: una formulación inter
 | 4329 | Otras instalaciones de obras de construcción | OTRAS INSTALACIONES OBRAS DE CONSTRUCCIÓN |
 | 7710 | Alquiler y arrendamiento de vehículos automotores | ALQUILER Y ARRENDAMIENTO DE VEHÍCULOS AUTOMOTORES |
 
+| 4610 | Intermediación comercial mayorista por comisión o contrato | VENTA AL POR MAYOR A CAMBIO DE UNA RETRIBUCIÓN O POR CONTRATA |
+| 4791 | Comercio minorista por correo y por Internet | VENTA AL POR MENOR POR CORREO Y POR INTERNET |
+| 4799 | Comercio minorista por canales no tradicionales | OTRAS ACTIVIDADES DE VENTA AL POR MENOR NO REALIZADAS EN COMERCIOS, PUESTOS DE VENTA O MERCADOS |
+| 5229 | Otros servicios de apoyo al transporte | OTRAS ACTIVIDADES DE APOYO AL TRANSPORTE |
+| 7730 | Alquiler de maquinaria, equipos y otros bienes tangibles | ALQUILER Y ARRENDAMIENTO DE OTROS TIPOS DE MAQUINARIA, EQUIPO Y BIENES TANGIBLES |
+| 3320 | Instalación de maquinaria y equipos industriales | INSTALACIÓN DE MAQUINARIA Y EQUIPO INDUSTRIALES |
+| 4620 | Comercio mayorista de materias primas agropecuarias y animales vivos | VENTA AL POR MAYOR DE MATERIAS PRIMAS AGROPECUARIAS Y ANIMALES VIVOS |
+
 ## Resultado del cotejo
 
-- **32 de 32 códigos** fueron localizados en el CSV como registros de nivel `Clase`.
-- Para cada uno se copió la celda `DESCRIPCIÓN` correspondiente a su `CODIGO`. Los seis códigos incorporados en esta actualización (4520, 4921, 4922, 5221, 5310 y 7710) también fueron localizados como registros de nivel `Clase`.
+- **39 de 39 códigos** fueron localizados en el CSV como registros de nivel `Clase`.
+- Para cada uno se copió la celda `DESCRIPCIÓN` correspondiente a su `CODIGO`. Los seis códigos incorporados en la actualización anterior (4520, 4921, 4922, 5221, 5310 y 7710), así como los siete códigos incorporados en esta actualización (4610, 4791, 4799, 5229, 7730, 3320 y 4620), fueron localizados como registros de nivel `Clase`.
 - Los códigos 4642, 4643, 4644, 4645, 4646 y 4647 no forman parte del catálogo activo: fueron retirados por no aparecer como registros de nivel Clase en el CSV preliminar consultado.
-- No se utilizó la nomenclatura CNAE 2021 para completar ni modificar las descripciones.
+- Los códigos 3312, 4662 y 4669 quedaron fuera de esta ampliación por decisión de selección empresarial. No se utilizó la nomenclatura CNAE 2021 para completar ni modificar las descripciones.
 
 ## Notas y límites
 
