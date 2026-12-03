@@ -39,12 +39,8 @@ jobs:
           copies.mkdir(parents=True, exist_ok=True)
           texts.mkdir(parents=True, exist_ok=True)
 
-          excluded = {
-              "goc-2026-o69_0.pdf",
-              "goc-2026-o73_0.pdf",
-              "goc-2026-o78.pdf",
-              "goc-2026-o95.pdf",
-          }
+          # Para esta revisión se procesan también las cuatro Gacetas antes excluidas.
+          excluded = set()
 
           def sha256(path):
               h = hashlib.sha256()
