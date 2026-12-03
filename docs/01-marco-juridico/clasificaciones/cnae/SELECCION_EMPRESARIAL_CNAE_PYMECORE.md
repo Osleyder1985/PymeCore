@@ -1,13 +1,13 @@
 # Selección empresarial CNAE de PymeCore: conciliación documental
 
 - **Fecha:** 3 de diciembre de 2026.
-- **Estado:** conciliación documental realizada; selección de 26 códigos identificada en el perfil empresarial. Validación jurídica y decisión sobre seis códigos pendientes.
+- **Estado:** selección empresarial ampliada por decisión expresa del promotor a 29 códigos; validación jurídica individual y objeto social pendientes.
 - **Fuente CNAE:** `CNAE PRELIMINAR.csv`, nivel `Clase`, hoja «CNAE PRELIMINAR» / «VERSIÓN DE TRABAJO» del libro `CNAE.xlsx`.
 - **Documento rector de selección:** este registro, que debe mantenerse sincronizado con el perfil empresarial y el catálogo.
 
 ## 1. Resultado
 
-El catálogo de referencia contiene 39 códigos existentes como registros de nivel Clase en la extracción consultada. El apartado 14 del perfil empresarial identifica expresamente una selección de 26 códigos. La conciliación mantiene esa selección de 26 como **selección empresarial documental activa**, sin que ello signifique autorización jurídica ni aprobación administrativa.
+El catálogo de referencia contiene 39 códigos existentes como registros de nivel Clase en la extracción consultada. Por decisión expresa del promotor, la selección empresarial documental activa se amplía de 26 a **29 códigos**. Esta selección no equivale a autorización jurídica, licencia ni aprobación administrativa.
 
 Los otros 13 códigos se separan en dos grupos:
 - 7 códigos con exclusión expresa documentada.
@@ -42,8 +42,11 @@ Los otros 13 códigos se separan en dos grupos:
 | 4321 | Instalaciones eléctricas | INSTALACIONES ELÉCTRICAS |
 | 4322 | Instalaciones de fontanería y aire acondicionado | INSTALACIONES DE FONTANERÍA Y AIRE ACONDICIONADO |
 | 4329 | Otras instalaciones de obras de construcción | OTRAS INSTALACIONES OBRAS DE CONSTRUCCIÓN |
+| 4520 | Mantenimiento y reparación de vehículos automotores | MANTENIMIENTO Y REPARACIÓN DE VEHÍCULOS AUTOMOTORES |
+| 4610 | Intermediación comercial mayorista por comisión o contrato | VENTA AL POR MAYOR A CAMBIO DE UNA RETRIBUCIÓN O POR CONTRATA |
+| 7730 | Alquiler de maquinaria, equipos y otros bienes tangibles | ALQUILER Y ARRENDAMIENTO DE OTROS TIPOS DE MAQUINARIA, EQUIPO Y BIENES TANGIBLES |
 
-**Conteo:** 10 códigos de comercio mayorista, 6 de comercio minorista, 3 de vehículos y motocicletas, 1 de transporte de carga, 3 de almacenamiento/logística y 3 de instalaciones técnicas. Total: 26.
+**Conteo:** 10 códigos de comercio mayorista/intermediación, 6 de comercio minorista, 4 de vehículos y motocicletas, 1 de transporte de carga, 3 de almacenamiento/logística, 3 de instalaciones técnicas y 2 de alquiler de equipos. Total: 29.
 
 ## 3. Códigos excluidos expresamente: 7
 
@@ -58,24 +61,21 @@ Los otros 13 códigos se separan en dos grupos:
 
 Estas exclusiones expresan el alcance empresarial elegido; no constituyen por sí mismas una declaración de que las actividades estén prohibidas por la legislación.
 
-## 4. Códigos catalogados, pero pendientes de decisión: 6
+## 4. Códigos no seleccionados y reserva jurídica: 3
 
 | Código | Denominación según CNAE preliminar | Estado y tratamiento |
-| 4520 | Mantenimiento y reparación de vehículos automotores | Figura en el catálogo de 39, pero no en la selección de 26 ni en la relación de exclusiones. No incorporarlo a la selección activa hasta decisión expresa. |
-| 5310 | Actividades postales | Figura en el catálogo de 39, pero no en la selección de 26 ni en la relación de exclusiones. Debe distinguirse de 5320 y analizarse su régimen postal. |
-| 7710 | Alquiler y arrendamiento de vehículos automotores | Figura en el catálogo de 39, pero no en la selección de 26. La línea estratégica de alquiler no basta para darlo por seleccionado. |
-| 4610 | Venta al por mayor a cambio de una retribución o por contrata | Fue añadido al catálogo, pero no figura en la selección de 26. Mantener como no seleccionado hasta decisión expresa. |
-| 4620 | Venta al por mayor de materias primas agropecuarias y animales vivos | Fue añadido al catálogo, pero no figura en la selección de 26. Mantener como no seleccionado hasta decisión expresa. |
-| 7730 | Alquiler y arrendamiento de otros tipos de maquinaria, equipo y bienes tangibles | Fue añadido al catálogo, pero no figura en la selección de 26. Mantener como no seleccionado hasta decisión expresa. |
+| 5310 | Actividades postales | No incorporado por decisión del promotor. Se mantiene fuera de la selección; diferenciarlo de 5320 y respetar el régimen postal aplicable. |
+| 7710 | Alquiler y arrendamiento de vehículos automotores | En reserva jurídica. No incorporarlo a la selección ni al objeto social operativo hasta obtener confirmación sectorial escrita sobre la posibilidad y condiciones para una MiPyme privada. |
+| 4620 | Venta al por mayor de materias primas agropecuarias y animales vivos | No incorporado por decisión del promotor; reconsiderar solo si se define una línea agropecuaria concreta y se verifican sus controles. |
 
-No incluir estos seis códigos en el objeto social ni en la solicitud como actividades seleccionadas mientras no exista una decisión expresa del promotor y una validación jurídica aplicable.
+Los tres códigos anteriores no forman parte de la selección empresarial activa. 7710 permanece en reserva, no aprobado.
 
 ## 5. Reglas de control
 
 1. El catálogo de 39 códigos es el universo de códigos cotejados en el archivo preliminar; no equivale a la selección empresarial.
-2. La selección documental activa de PymeCore queda fijada en los 26 códigos del apartado 2, hasta que el promotor registre una modificación.
+2. La selección documental activa de PymeCore comprende los 29 códigos del apartado 2, conforme a la decisión expresa del promotor del 3 de diciembre de 2026.
 3. Los siete códigos del apartado 3 permanecen excluidos.
-4. Los seis códigos del apartado 4 permanecen pendientes y no se incorporan automáticamente por corresponder a una línea estratégica.
+4. Los tres códigos del apartado 4 permanecen fuera de la selección; 7710 está en reserva jurídica y no puede tratarse como aprobado.
 5. Las descripciones oficiales se transcriben literalmente de la fuente CNAE preliminar. Las actividades previstas son formulaciones internas de PymeCore.
 6. La existencia de una clase en el CNAE no demuestra que la actividad esté permitida, licenciada o autorizada para una MiPyme privada.
 7. Antes de formular el objeto social, cada uno de los 26 códigos debe contrastarse con el Decreto 160/2026, las normas sectoriales, los requisitos de licencia y las condiciones de operación.
@@ -87,11 +87,11 @@ No incluir estos seis códigos en el objeto social ni en la solicitud como activ
 - [Perfil empresarial preliminar](../../../02-constitucion-mipyme/PERFIL_EMPRESARIAL_PRELIMINAR.md).
 - [Matriz de correspondencia CNAE y Decreto 160/2026](../../matrices/MATRIZ_CNAE_DECRETO_160_2026.md).
 
-**Conclusión:** queda resuelta la contradicción de conteo entre «39 códigos catalogados» y «26 códigos seleccionados». Los 39 se conservan como catálogo de referencia; 26 son la selección documental activa; 7 están excluidos y 6 quedan pendientes de decisión. La aprobación jurídica de actividades y el objeto social continúan pendientes.
+**Conclusión:** el catálogo conserva 39 códigos de referencia; la selección empresarial activa comprende 29 códigos; 7 están expresamente excluidos y 3 quedan fuera de la selección, con 7710 en reserva jurídica. La validación legal de cada actividad y el objeto social continúan pendientes.
 
 
 ## 7. Evaluación de los seis códigos pendientes
 
-La evaluación estratégica y jurídica preliminar se documenta en [EVALUACION_SEIS_CODIGOS_PENDIENTES.md](EVALUACION_SEIS_CODIGOS_PENDIENTES.md). La recomendación es proponer 4520, 4610 y 7730 como candidatos para ampliar la selección; mantener 7710 en reserva jurídica; y no incorporar por ahora 5310 ni 4620.
+La evaluación estratégica y jurídica preliminar se documenta en [EVALUACION_SEIS_CODIGOS_PENDIENTES.md](EVALUACION_SEIS_CODIGOS_PENDIENTES.md). La evaluación recomendó incorporar 4520, 4610 y 7730; mantener 7710 en reserva jurídica; y no incorporar 5310 ni 4620. El promotor aprobó expresamente la incorporación de los tres candidatos el 3 de diciembre de 2026.
 
-**Importante:** esta recomendación no modifica por sí sola la selección empresarial activa de 26 códigos. Los tres candidatos solo pasarán a formar parte de la selección cuando el promotor lo confirme expresamente. 7710 permanece bloqueado hasta obtener confirmación sectorial.
+**Importante:** la incorporación a la selección empresarial no supone autorización para operar. 7710 permanece bloqueado hasta obtener confirmación sectorial.
