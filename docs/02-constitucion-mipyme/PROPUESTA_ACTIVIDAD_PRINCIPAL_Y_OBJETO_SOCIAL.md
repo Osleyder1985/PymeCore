@@ -76,3 +76,8 @@ La revisión jurídica individual de las 29 actividades conserva su función de 
 4. Mantener las descripciones oficiales del CNAE preliminar, sin inventar ni sustituir códigos.
 5. No confundir inclusión en el proyecto con autorización administrativa para operar.
 6. Actualizar el checklist, el plan de trabajo y el perfil empresarial de forma coherente con esta decisión.
+
+
+## 6. Identidad empresarial elegida
+
+El promotor eligió **JABEZ** como nombre de la empresa, con el lema **«Bendecidos para crecer y protegidos para avanzar»**. La denominación legal propuesta es **JABEZ SURL**, sujeta a comprobación y aprobación oficial de disponibilidad. Esta decisión de identidad no modifica la actividad principal, las 28 actividades secundarias ni el objeto social preliminar definido en este documento.
