@@ -6,6 +6,8 @@
 - **Fuente CNAE del proyecto:** `docs/13-extraccion-documental/cnae-extraido/CNAE PRELIMINAR.csv`, extraído del libro `CNAE.xlsx`.
 - **Advertencia:** El libro CNAE del repositorio está identificado como «VERSIÓN DE TRABAJO» y «CNAE PRELIMINAR». Los códigos y nombres se reproducen de esa extracción; no se certifica que sea la versión oficial vigente.
 
+> **Incidencia abierta:** los códigos 4642–4647 y las denominaciones atribuidas a ellos no están verificados contra el nomenclador cubano original de ONEI. La CIIU Rev. 4 usada como referencia por la Resolución 109/2021 solo presenta 4641 y 4649 en el grupo 464. Esto no descarta una adaptación nacional, pero impide certificar los códigos añadidos sin consultar el fichero oficial. Véase [Alerta de verificación de códigos 4642–4647](../clasificaciones/cnae/ALERTA_CODIGOS_4642_4647.md). Mientras no se cierre esta incidencia, las filas y menciones 4642–4647 son solicitudes del promotor pendientes de validación, no códigos confirmados.
+
 ## 1. Criterio jurídico aplicado
 
 El Decreto 160/2026 dispone:
