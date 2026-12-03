@@ -157,6 +157,31 @@ jobs:
               wb2.close()
               print(json.dumps({"nomenclatura_cnae_2021_hojas": summary2}, ensure_ascii=False))
 
+          # Registrar integridad y procedencia declarada de los libros CNAE originales.
+          import subprocess
+          cnae_control = cnae_dir / "CONTROL_INTEGRIDAD_CNAE.csv"
+          cnae_sources = [
+              (root / "docs/01-marco-juridico/clasificaciones/cnae/CNAE.xlsx", "Descarga directa del sitio oficial de ONEI, según confirmación del responsable del proyecto", "https://www.onei.gob.cu/"),
+              (root / "docs/01-marco-juridico/clasificaciones/cnae/2021_nomenclatura_cnae.xlsx", "Descarga directa del sitio oficial de ONEI, según confirmación del responsable del proyecto", "https://www.onei.gob.cu/"),
+          ]
+          with cnae_control.open("w", newline="", encoding="utf-8-sig") as f:
+              fields = ["archivo", "ruta_original", "bytes", "sha256", "git_blob_sha", "procedencia_declarada", "sitio_origen", "fecha_registro"]
+              writer = csv.DictWriter(f, fieldnames=fields)
+              writer.writeheader()
+              for source, provenance, source_url in cnae_sources:
+                  if not source.exists():
+                      continue
+                  writer.writerow({
+                      "archivo": source.name,
+                      "ruta_original": str(source.relative_to(root)),
+                      "bytes": source.stat().st_size,
+                      "sha256": sha256(source),
+                      "git_blob_sha": subprocess.check_output(["git", "hash-object", str(source)], text=True).strip(),
+                      "procedencia_declarada": provenance,
+                      "sitio_origen": source_url,
+                      "fecha_registro": "2026-12-03",
+                  })
+
           manifest = root / "docs" / "13-extraccion-documental" / "CONTROL_DE_INTEGRIDAD.csv"
           with manifest.open("w", newline="", encoding="utf-8-sig") as f:
               writer = csv.DictWriter(f, fieldnames=list(records[0].keys()) if records else [])

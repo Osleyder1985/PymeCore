@@ -3,7 +3,7 @@
 - **Fecha de revisión:** 3 de diciembre de 2026
 - **Repositorio:** `Osleyder1985/PymeCore`, rama `main`
 - **Objeto:** determinar si el libro CNAE incorporado al proyecto puede utilizarse como nomenclatura oficial validada para seleccionar las actividades de la MiPyme.
-- **Resultado:** cotejo normativo de referencia realizado; cotejo íntegro, código por código, **pendiente**. El archivo actualmente conservado no puede certificarse como versión oficial vigente.
+- **Resultado:** el responsable del proyecto confirma que los libros Excel del CNAE fueron descargados directamente del sitio oficial de la ONEI. La procedencia de los archivos queda registrada como declarada por el responsable. El cotejo técnico íntegro, código por código, y la determinación de vigencia frente a posibles actualizaciones posteriores siguen **pendientes**.
 
 ## 1. Referencia normativa identificada
 
@@ -16,7 +16,7 @@ Fuentes públicas consultadas:
 - Referencia del Ministerio de Trabajo y Seguridad Social al fichero CNAE publicado por ONEI: https://t.me/s/MTSS_Cuba/2027
 - URL histórica del fichero citada por el MTSS: http://www.onei.gob.cu/sites/default/files/cnae.zip
 
-**Alcance de la comprobación:** las fuentes permiten identificar la Resolución 109/2021 y el canal oficial de publicación del nomenclador. No se pudo recuperar en esta revisión el ZIP de ONEI para comparar sus bytes, hojas, filas y códigos con el XLSX del repositorio. Tampoco se obtuvo evidencia suficiente para afirmar que no existan actualizaciones posteriores del fichero.
+**Alcance de la comprobación:** se identifica la Resolución 109/2021 y el canal oficial de publicación del nomenclador. El responsable del proyecto confirma que los dos libros Excel conservados en el repositorio fueron descargados directamente del sitio oficial de ONEI. No se recuperó de nuevo el ZIP histórico para una comparación independiente de bytes. Tampoco se obtuvo evidencia suficiente para afirmar que no existan actualizaciones posteriores del fichero.
 
 ## 2. Estado del archivo conservado en PymeCore
 
@@ -29,7 +29,7 @@ Datos documentales registrados:
 - La hoja se denomina `CNAE PRELIMINAR`.
 - El propio libro contiene la indicación `VERSIÓN DE TRABAJO`.
 
-Por tanto, el XLSX es una fuente de trabajo útil para orientar la búsqueda, pero **no es prueba suficiente de que el nomenclador sea una copia íntegra y vigente del publicado por la ONEI**.
+La procedencia del XLSX desde el portal oficial está confirmada por el responsable del proyecto. Sin embargo, el propio libro se identifica como `CNAE PRELIMINAR` y `VERSIÓN DE TRABAJO`; se conserva con esa calificación interna y no se presenta como edición consolidada o necesariamente vigente.
 
 La extracción CSV existente hereda esta limitación. Además, el proceso de extracción presenta problemas de alineación de columnas y posibles errores puntuales de lectura. La columna `CODIGO` de cuatro dígitos debe tratarse como un dato extraído pendiente de verificación, no como una fuente normativa autónoma.
 
@@ -37,7 +37,7 @@ La extracción CSV existente hereda esta limitación. Además, el proceso de ext
 
 Se mantienen como incidencias abiertas:
 
-1. **Procedencia y versión:** incorporar el fichero directamente desde ONEI o una copia oficial verificable, conservando URL, fecha de descarga, tamaño y hash.
+1. **Trazabilidad y versión:** registrar la URL exacta y fecha de descarga de los libros aportados, si esos datos están disponibles; conservar tamaño y SHA-256. La procedencia directa desde ONEI ya fue confirmada por el responsable del proyecto.
 2. **Comparación de integridad:** contrastar estructura, hojas, número de registros y códigos de cuatro dígitos entre el fichero oficial y `CNAE.xlsx`.
 3. **Alineación de extracción:** reconstruir el CSV desde la fuente verificada, sin desplazar los campos de sección, estructura, código y descripción.
 4. **Códigos no localizados o dudosos:** revisar especialmente la ausencia de 4723 en la extracción y las series 9512 y 9522–9529, cuyos registros presentan señales de desalineación o lectura incorrecta.
@@ -62,16 +62,17 @@ No se debe inferir que una actividad es autorizada únicamente porque aparezca e
 
 ## 5. Decisión documental
 
-Hasta completar la comparación con la fuente ONEI:
+Hasta completar el cotejo técnico y la revisión de vigencia:
 
-- Se conserva `CNAE.xlsx` como **material preliminar de trabajo**.
+- Se conserva `CNAE.xlsx` como **fuente descargada de ONEI según declaración del responsable, cuyo propio contenido se identifica como preliminar/de trabajo**.
+- Se conserva `2021_nomenclatura_cnae.xlsx` como **nomenclatura descargada del sitio oficial de ONEI según declaración del responsable**, con 777 filas y 4 columnas en la hoja extraída.
 - Se conserva la matriz CNAE–Decreto 160/2026 como **matriz jurídica preliminar**, no como dictamen definitivo.
 - No se debe cerrar ni presentar a la autoridad una lista definitiva de códigos CNAE basada exclusivamente en el XLSX y el CSV actuales.
 - Las actividades comerciales, de transporte, logística, almacenamiento, instalación y reparación deben validarse individualmente, atendiendo también a la descripción y las exclusiones de cada clase.
 
 ## 6. Próximo paso técnico
 
-Obtener el ZIP directamente de ONEI (o una copia oficial cuya procedencia pueda acreditarse), incorporarlo sin alteraciones al repositorio y generar una comparación reproducible con el libro preliminar. El resultado debe producir:
+Realizar una comparación reproducible entre `2021_nomenclatura_cnae.xlsx` y `CNAE.xlsx`, sin modificar los originales. El resultado debe producir:
 
 - inventario de códigos oficiales;
 - códigos faltantes, sobrantes y duplicados;
@@ -80,7 +81,7 @@ Obtener el ZIP directamente de ONEI (o una copia oficial cuya procedencia pueda 
 - CSV reconstruido desde la fuente verificada;
 - matriz jurídica actualizada con trazabilidad a la clase y al numeral del Decreto 160/2026.
 
-**Estado final de este informe:** referencia normativa identificada; fuente oficial de datos pendiente de recuperación; cotejo código por código no ejecutado; ninguna discrepancia se considera resuelta por inferencia.
+**Estado final de este informe:** procedencia directa desde ONEI confirmada por el responsable del proyecto; dos libros originales preservados; extracción del segundo libro completada; cotejo código por código y verificación de vigencia aún pendientes. Ninguna discrepancia se considera resuelta por inferencia.
 
 ### Resultado de auditoría del grupo 464 en la extracción del repositorio
 
@@ -89,3 +90,10 @@ La revisión de `docs/13-extraccion-documental/cnae-extraido/CNAE PRELIMINAR.csv
 ### Cotejo de presencia de los 32 códigos seleccionados
 
 La comprobación automatizada de los registros de nivel `Clase` en `CNAE PRELIMINAR.csv` encontró 399 códigos de clase distintos. De los 32 códigos seleccionados por el promotor, 26 aparecen en el archivo y seis no aparecen: **4642, 4643, 4644, 4645, 4646 y 4647**. Los 26 presentes son: 4630, 4641, 4649, 4651, 4652, 4653, 4659, 4661, 4663, 4690, 4711, 4719, 4774, 4781, 4782, 4789, 4510, 4530, 4540, 4923, 5210, 5224, 5320, 4321, 4322 y 4329. El resultado acredita presencia en el archivo preliminar, no su vigencia oficial. Véase `ALERTA_CODIGOS_4642_4647.md`.
+
+
+## 7. Segundo libro oficial aportado: `2021_nomenclatura_cnae.xlsx`
+
+El responsable del proyecto confirma que este libro fue descargado directamente del sitio oficial de ONEI. La extracción técnica conservada en `docs/13-extraccion-documental/cnae-extraido/2021_nomenclatura_cnae/` identifica una hoja (`NOMENCLATURA        CNAE `) con 777 filas y 4 columnas. La primera fila contiene el título «CLASIFICADOR NACIONAL DE ACTIVIDADES ECONÓMICAS, CNAE» y la segunda fila presenta los campos `SECCIONES`, `DESCRIPCIÓN ESTRUCTURA`, `CODIGO` y `DESCRIPCIÓN`.
+
+Esta estructura permite iniciar el cotejo entre la nomenclatura y el libro `CNAE.xlsx`. La extracción CSV es derivada y no reemplaza el XLSX original. La comprobación de vigencia respecto a posibles actualizaciones posteriores a la publicación de 2021 y la validación jurídica de cada actividad siguen pendientes.

@@ -4,12 +4,12 @@
 - **Edición:** Ordinaria No. 65.
 - **Extensión indicada por el PDF:** 54 páginas.
 - **Normas identificadas de relevancia para PymeCore:** Decreto 163/2026, Resolución 104/2026 del MINCEX, Resolución 17/2026 del MINCIN y Resolución 52/2026 del MITRANS.
-- **Estado de archivo:** PDF incorporado en `gacetas-oficiales/2026/goc-2026-o65_0.pdf` y procesado por el flujo de extracción. La procedencia de la copia y su correspondencia con el ejemplar descargado directamente del dominio oficial **no están acreditadas todavía**. No etiquetar como original oficial hasta completar ese control.
+- **Estado de archivo:** PDF incorporado en `gacetas-oficiales/2026/goc-2026-o65_0.pdf` y procesado por el flujo de extracción. **Procedencia declarada por el responsable del proyecto:** el PDF fue descargado directamente del sitio oficial de la Gaceta Oficial de la República de Cuba. Esta declaración de procedencia se incorpora al registro documental el 3 de diciembre de 2026. La revisión técnica del repositorio confirma la integridad de la copia conservada y su legibilidad; no se ha efectuado una segunda descarga independiente para cotejar los bytes con el portal.
 - **Tamaño registrado:** 514 032 bytes.
 - **SHA-256 registrado:** `80ca767d40e6a74ae42d98ca9d277a43ea947378588b1dcd2ceb8146a77f59d6`.
 - **Copia de comprobación:** `docs/13-extraccion-documental/pdf-identicos/goc-2026-o65_0.pdf`; el control registra coincidencia byte a byte con el archivo de la carpeta principal.
 - **Texto extraído:** `docs/13-extraccion-documental/textos-extraidos/goc-2026-o65_0.txt`.
-- **Fuente secundaria consultada:** [PDF de la edición 65/2026](https://www.cibercuba.com/s/gacetaoficial/pdf/goc-2026-o65_0.pdf), reproducción de tercero. No constituye por sí misma prueba de autenticidad del archivo incorporado.
+- **Fuente de procedencia declarada:** sitio oficial de la Gaceta Oficial de la República de Cuba: https://www.gacetaoficial.gob.cu/ (el responsable del proyecto confirma que descargó allí el PDF incorporado). La URL exacta del recurso de descarga y la fecha concreta de descarga no se han registrado.
 
 ## Comprobaciones realizadas
 
@@ -17,7 +17,7 @@
 2. El sumario y la paginación extraída identifican las normas relacionadas abajo.
 3. El PDF registra 54 páginas en el control técnico.
 4. La copia de comprobación tiene el mismo SHA-256 que el archivo de la carpeta principal.
-5. Estas comprobaciones acreditan consistencia interna y legibilidad, pero no firma digital, procedencia de descarga ni autenticidad oficial.
+5. El responsable del proyecto confirma que descargó el archivo del sitio oficial. Las comprobaciones técnicas acreditan consistencia interna y legibilidad; no equivalen a una validación criptográfica independiente de la publicación.
 
 ## Normas relevantes
 
@@ -34,11 +34,10 @@
 - Resoluciones 171, 172, 173, 174 y 175/2026 del Ministerio de Finanzas y Precios.
 - Resolución 312/2026 de la Aduana General de la República.
 
-## Acciones pendientes para cerrar autenticidad
+## Estado de procedencia y controles pendientes
 
-1. Obtener el PDF directamente desde el dominio oficial de la Gaceta Oficial o una fuente institucional cuya procedencia pueda demostrarse.
-2. Comparar el ejemplar obtenido con el archivo incorporado, mediante tamaño y SHA-256.
-3. Revisar metadatos, firma o elementos de publicación disponibles; la ausencia de firma digital no debe suplirse con una inferencia.
-4. Si los bytes coinciden con la descarga oficial, registrar URL, fecha de descarga y hash, y actualizar el estado a copia cotejada con fuente oficial.
-5. Si no coinciden, conservar ambos archivos diferenciados, documentar la discrepancia y no reemplazar silenciosamente el archivo existente.
+- **Procedencia:** declarada por el responsable del proyecto como descarga directa del portal oficial. No se cuestiona ni se sustituye esa declaración.
+- **Trazabilidad por completar:** registrar, si está disponible, la URL exacta de descarga y la fecha en que se obtuvo el PDF.
+- **Control independiente opcional:** una segunda descarga desde el portal oficial permitiría comparar tamaño y SHA-256. No es requisito para conservar el documento aportado ni motivo para reclasificarlo como reproducción de terceros.
+- **Integridad:** la copia de comprobación coincide byte a byte con el PDF conservado en la carpeta de Gacetas.
 

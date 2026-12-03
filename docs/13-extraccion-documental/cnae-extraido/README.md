@@ -1,33 +1,38 @@
-# Extracción del libro CNAE.xlsx
+# Extracción de los libros CNAE
 
-## Estado
+Esta carpeta contiene exportaciones técnicas de los libros Excel originales conservados en `docs/01-marco-juridico/clasificaciones/cnae/`. Los originales no se modifican.
 
-**Extracción técnica completada** mediante GitHub Actions, sin modificar el archivo original `docs/01-marco-juridico/clasificaciones/cnae/CNAE.xlsx`.
+## Libros procesados
 
-- Libro original: `docs/01-marco-juridico/clasificaciones/cnae/CNAE.xlsx`
-- Tamaño del original: 367 868 bytes
-- Hojas detectadas: 2
-- Hoja `CNAE PRELIMINAR`: 6 738 filas y 7 columnas
-- Hoja `Hoja1`: 7 filas y 1 columna
-- Formato de salida: CSV UTF-8 con BOM
-- Flujo: https://github.com/Osleyder1985/PymeCore/actions/runs/47129783524
+### 1. `CNAE.xlsx`
+
+- Procedencia: descarga directa del sitio oficial de ONEI, según confirmación del responsable del proyecto.
+- Tamaño registrado: 367 868 bytes.
+- Hojas: 2.
+- `CNAE PRELIMINAR`: 6 738 filas y 7 columnas.
+- `Hoja1`: 7 filas y 1 columna.
+- La hoja principal contiene la indicación `VERSIÓN DE TRABAJO`; se conserva esa calificación y no se presenta como edición consolidada.
+
+### 2. `2021_nomenclatura_cnae.xlsx`
+
+- Procedencia: descarga directa del sitio oficial de ONEI, según confirmación del responsable del proyecto.
+- Hoja detectada: `NOMENCLATURA        CNAE `.
+- Dimensiones registradas: 777 filas y 4 columnas.
+- Campos de la tabla: `SECCIONES`, `DESCRIPCIÓN ESTRUCTURA`, `CODIGO`, `DESCRIPCIÓN`.
+- Su contenido corresponde a una nomenclatura titulada «CLASIFICADOR NACIONAL DE ACTIVIDADES ECONÓMICAS, CNAE».
 
 ## Archivos generados
 
-- `CNAE PRELIMINAR.csv`: contenido tabular extraído de la hoja principal.
-- `Hoja1.csv`: contenido de la segunda hoja.
-- `INVENTARIO_HOJAS.json`: nombre, dimensiones y ruta de cada hoja.
+- Exportaciones CSV de las hojas de ambos libros.
+- Inventarios JSON de hojas, filas, columnas y rutas.
+- El CSV es un derivado técnico para búsquedas y comparación; no sustituye ni modifica los Excel originales.
 
-## Advertencia importante
+## Alcance y advertencias
 
-El propio libro identifica la hoja principal como **“CNAE PRELIMINAR”** y contiene la indicación **“VERSIÓN DE TRABAJO”**. Por ello, la extracción no acredita que sea la versión oficial, definitiva o vigente del clasificador.
+1. La procedencia oficial de ambos libros fue confirmada expresamente por el responsable del proyecto el 3 de diciembre de 2026.
+2. La procedencia oficial no demuestra por sí sola que el archivo sea la última versión vigente ni que no existan modificaciones posteriores.
+3. El libro `CNAE.xlsx` se identifica internamente como preliminar/versión de trabajo; se mantiene esa advertencia.
+4. Los códigos y descripciones deben cotejarse entre los dos libros, y luego con las disposiciones jurídicas aplicables.
+5. La inclusión de una clase CNAE no constituye por sí sola autorización para ejercer una actividad económica.
 
-Tampoco significa que todos los códigos CNAE sean actividades autorizadas para una MiPyme privada. Antes de seleccionar actividades se debe:
-
-1. Identificar el código y la descripción exacta en el clasificador.
-2. Comparar la descripción —no solo el código— con el Anexo Único del Decreto 160/2026.
-3. Determinar si la actividad está autorizada, condicionada o no autorizada.
-4. Verificar licencias, permisos, habilitaciones y requisitos sectoriales aplicables.
-5. Confirmar la versión oficial vigente del CNAE con la autoridad competente.
-
-El CSV es una copia de trabajo para análisis; el libro original se conserva en `docs/01-marco-juridico/clasificaciones/cnae/`.
+Flujo automatizado: [GitHub Actions](https://github.com/Osleyder1985/PymeCore/actions/workflows/extraccion-gacetas.yml).

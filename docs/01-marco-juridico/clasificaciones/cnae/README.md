@@ -1,6 +1,6 @@
 # Clasificación CNAE
 
-Esta carpeta conserva el libro fuente de clasificación de actividades económicas recibido para el proyecto.
+Esta carpeta conserva los libros de clasificación de actividades económicas descargados del sitio oficial de la ONEI, según confirmación expresa del responsable del proyecto el 3 de diciembre de 2026. Se mantienen sin alteración como fuentes documentales.
 
 ## Archivo original
 - `CNAE.xlsx` — 367 868 bytes.
@@ -8,7 +8,7 @@ Esta carpeta conserva el libro fuente de clasificación de actividades económic
 - El archivo se conserva en esta ubicación documental; su traslado anterior desde la raíz no modificó sus bytes.
 
 ## Estado y uso
-El libro contiene una hoja denominada **CNAE PRELIMINAR** y la indicación **VERSIÓN DE TRABAJO**. No debe tratarse como una clasificación oficial, definitiva o vigente sin confirmación de la autoridad competente.
+La procedencia de descarga desde el portal oficial de ONEI está confirmada por el responsable del proyecto. No obstante, el propio libro contiene una hoja denominada **CNAE PRELIMINAR** y la indicación **VERSIÓN DE TRABAJO**. Por ello se conserva como fuente oficial de procedencia, pero su contenido se identifica como preliminar/de trabajo y no como una edición consolidada o necesariamente vigente.
 
 La extracción tabular está en `docs/13-extraccion-documental/cnae-extraido/`. La clasificación CNAE sirve como referencia para identificar actividades, pero no determina por sí sola si una actividad está autorizada para una MiPyme privada. Cada descripción debe cotejarse con el Decreto 160/2026, sus anexos, las licencias y los requisitos sectoriales aplicables.
 
@@ -31,7 +31,9 @@ La incorporación de los códigos 4642–4647 y las denominaciones asignadas en 
 ## Segundo libro incorporado: nomenclatura CNAE 2021
 
 - `2021_nomenclatura_cnae.xlsx` — 43 503 bytes, incorporado al repositorio el 3 de diciembre de 2026.
-- **Estado:** archivo recibido e inventariado; procedencia, contenido, versión y correspondencia con la publicación de ONEI aún no verificados.
+- **Procedencia:** descarga directa del sitio oficial de ONEI, confirmada por el responsable del proyecto el 3 de diciembre de 2026.
+- **Contenido observado:** una hoja denominada `NOMENCLATURA        CNAE `, con 777 filas y 4 columnas según el inventario de extracción.
+- **Estado:** fuente oficial aportada e inventariada. La correspondencia de cada código con la extracción, la vigencia frente a posibles actualizaciones posteriores y su aplicación jurídica están pendientes de análisis.
 - No sustituye a `CNAE.xlsx` ni debe considerarse automáticamente la nomenclatura oficial vigente.
 - El flujo de extracción se amplió para generar CSV e inventario de hojas en `docs/13-extraccion-documental/cnae-extraido/2021_nomenclatura_cnae/`.
-- La validación debe comparar hojas, dimensiones, códigos, descripciones y notas con una fuente oficial de ONEI, documentando fecha, URL, tamaño y SHA-256 de la descarga de referencia.
+- La validación debe comparar hojas, dimensiones, códigos, descripciones y notas entre ambos libros, identificar las diferencias y comprobar si existen actualizaciones posteriores. La procedencia oficial declarada no sustituye la comprobación de vigencia ni la validación jurídica.
