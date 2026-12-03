@@ -14,4 +14,4 @@ Toda decisión relevante debe quedar fechada y vinculada a sus documentos de res
 
 ## Inventario documental
 
-Consultar [`INVENTARIO_DOCUMENTAL_INICIAL.csv`](INVENTARIO_DOCUMENTAL_INICIAL.csv) para el inventario de archivos y sus huellas. El inventario registra clasificación provisional; no implica que el contenido binario de PDF o XLSX haya sido extraído y revisado.
+Consultar [`INVENTARIO_docsUMENTAL_INICIAL.csv`](INVENTARIO_docsUMENTAL_INICIAL.csv) para el inventario de archivos y sus huellas. El inventario registra clasificación provisional; no implica que el contenido binario de PDF o XLSX haya sido extraído y revisado.

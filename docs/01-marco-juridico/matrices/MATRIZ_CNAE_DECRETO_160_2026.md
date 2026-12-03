@@ -3,7 +3,7 @@
 - **Proyecto:** PymeCore
 - **Fecha de elaboración:** 3 de diciembre de 2026
 - **Estado:** Matriz de trabajo; requiere cotejo final con los originales oficiales y validación por las autoridades sectoriales.
-- **Fuente CNAE del proyecto:** `DOC/13_EXTRACCION_DOCUMENTAL/CNAE_EXTRAIDO/CNAE PRELIMINAR.csv`, extraído del libro `CNAE.xlsx`.
+- **Fuente CNAE del proyecto:** `docs/13-extraccion-documental/cnae-extraido/CNAE PRELIMINAR.csv`, extraído del libro `CNAE.xlsx`.
 - **Advertencia:** El libro CNAE del repositorio está identificado como «VERSIÓN DE TRABAJO» y «CNAE PRELIMINAR». Los códigos y nombres se reproducen de esa extracción; no se certifica que sea la versión oficial vigente.
 
 ## 1. Criterio jurídico aplicado

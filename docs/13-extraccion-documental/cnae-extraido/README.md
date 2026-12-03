@@ -2,9 +2,9 @@
 
 ## Estado
 
-**Extracción técnica completada** mediante GitHub Actions, sin modificar el archivo original `DOC/01_MARCO_JURIDICO/CLASIFICACIONES/CNAE/CNAE.xlsx`.
+**Extracción técnica completada** mediante GitHub Actions, sin modificar el archivo original `docs/01-marco-juridico/clasificaciones/CNAE/CNAE.xlsx`.
 
-- Libro original: `DOC/01_MARCO_JURIDICO/CLASIFICACIONES/CNAE/CNAE.xlsx`
+- Libro original: `docs/01-marco-juridico/clasificaciones/CNAE/CNAE.xlsx`
 - Tamaño del original: 367 868 bytes
 - Hojas detectadas: 2
 - Hoja `CNAE PRELIMINAR`: 6 738 filas y 7 columnas
@@ -30,4 +30,4 @@ Tampoco significa que todos los códigos CNAE sean actividades autorizadas para 
 4. Verificar licencias, permisos, habilitaciones y requisitos sectoriales aplicables.
 5. Confirmar la versión oficial vigente del CNAE con la autoridad competente.
 
-El CSV es una copia de trabajo para análisis; el libro original se conserva en `DOC/01_MARCO_JURIDICO/CLASIFICACIONES/CNAE/`.
+El CSV es una copia de trabajo para análisis; el libro original se conserva en `docs/01-marco-juridico/clasificaciones/CNAE/`.

@@ -4,8 +4,8 @@ on:
   push:
     paths:
       - '.github/workflows/extraccion-gacetas.yml'
-      - 'DOC/01_MARCO_JURIDICO/GACETAS_OFICIALES/**/*.pdf'
-      - 'DOC/01_MARCO_JURIDICO/CLASIFICACIONES/CNAE/CNAE.xlsx'
+      - 'docs/01-marco-juridico/gacetas-oficiales/**/*.pdf'
+      - 'docs/01-marco-juridico/clasificaciones/CNAE/CNAE.xlsx'
   workflow_dispatch:
 
 permissions:
@@ -36,7 +36,7 @@ jobs:
           import fitz
 
           root = Path(".")
-          base = root / "DOC" / "13_EXTRACCION_DOCUMENTAL"
+          base = root / "docs" / "13_EXTRACCION_docsUMENTAL"
           copies = base / "PDF_IDENTICOS"
           texts = base / "TEXTOS_EXTRAIDOS"
           cnae_dir = base / "CNAE_EXTRAIDO"
@@ -55,7 +55,7 @@ jobs:
               return h.hexdigest()
 
           records = []
-          gacetas_dir = root / "DOC" / "01_MARCO_JURIDICO" / "GACETAS_OFICIALES"
+          gacetas_dir = root / "docs" / "01_MARCO_JURIDICO" / "GACETAS_OFICIALES"
           for src in sorted(gacetas_dir.glob("*/*.pdf")):
               if src.name in excluded:
                   continue
@@ -106,7 +106,7 @@ jobs:
 
           # Extraer todas las hojas del libro CNAE.xlsx sin modificar el original.
           from openpyxl import load_workbook
-          workbook_path = root / "DOC" / "01_MARCO_JURIDICO" / "CLASIFICACIONES" / "CNAE" / "CNAE.xlsx"
+          workbook_path = root / "docs" / "01_MARCO_JURIDICO" / "CLASIFICACIONES" / "CNAE" / "CNAE.xlsx"
           if workbook_path.exists():
               wb = load_workbook(workbook_path, read_only=True, data_only=False)
               summary = []
@@ -130,7 +130,7 @@ jobs:
           else:
               raise SystemExit(f"ERROR: no se encontró el libro CNAE en {workbook_path}.")
 
-          manifest = root / "DOC" / "13_EXTRACCION_DOCUMENTAL" / "CONTROL_DE_INTEGRIDAD.csv"
+          manifest = root / "docs" / "13_EXTRACCION_docsUMENTAL" / "CONTROL_DE_INTEGRIDAD.csv"
           with manifest.open("w", newline="", encoding="utf-8-sig") as f:
               writer = csv.DictWriter(f, fieldnames=list(records[0].keys()) if records else [])
               if records:
@@ -146,7 +146,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add DOC/13_EXTRACCION_DOCUMENTAL
+          git add docs/13-extraccion-documental
           if git diff --cached --quiet; then
             echo "No hay cambios que guardar."
           else

@@ -10,4 +10,4 @@ Esta carpeta conserva el libro fuente de clasificación de actividades económic
 ## Estado y uso
 El libro contiene una hoja denominada **CNAE PRELIMINAR** y la indicación **VERSIÓN DE TRABAJO**. No debe tratarse como una clasificación oficial, definitiva o vigente sin confirmación de la autoridad competente.
 
-La extracción tabular está en `DOC/13_EXTRACCION_DOCUMENTAL/CNAE_EXTRAIDO/`. La clasificación CNAE sirve como referencia para identificar actividades, pero no determina por sí sola si una actividad está autorizada para una MiPyme privada. Cada descripción debe cotejarse con el Decreto 160/2026, sus anexos, las licencias y los requisitos sectoriales aplicables.
+La extracción tabular está en `docs/13-extraccion-documental/cnae-extraido/`. La clasificación CNAE sirve como referencia para identificar actividades, pero no determina por sí sola si una actividad está autorizada para una MiPyme privada. Cada descripción debe cotejarse con el Decreto 160/2026, sus anexos, las licencias y los requisitos sectoriales aplicables.

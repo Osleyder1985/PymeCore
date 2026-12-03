@@ -52,9 +52,9 @@ Estas cuatro ediciones se habían apartado inicialmente por instrucción del pro
 - Por tanto, las cuatro Gacetas no deben eliminarse del universo documental. Se conservan sus originales y se incorporan sus copias y transcripciones al expediente de análisis.
 
 **Archivos extraídos y controlados:**
-- PDF idénticos: `13_EXTRACCION_DOCUMENTAL/PDF_IDENTICOS/`
-- Textos: `13_EXTRACCION_DOCUMENTAL/TEXTOS_EXTRAIDOS/`
-- Manifiesto de integridad: `13_EXTRACCION_DOCUMENTAL/CONTROL_DE_INTEGRIDAD.csv`
+- PDF idénticos: `13_EXTRACCION_docsUMENTAL/PDF_IDENTICOS/`
+- Textos: `13_EXTRACCION_docsUMENTAL/TEXTOS_EXTRAIDOS/`
+- Manifiesto de integridad: `13_EXTRACCION_docsUMENTAL/CONTROL_DE_INTEGRIDAD.csv`
 - Ejecución satisfactoria: https://github.com/Osleyder1985/PymeCore/actions/runs/47034687377
 
 La extracción obtuvo texto embebido en las páginas de estas cuatro Gacetas; el manifiesto no registra páginas que hayan requerido OCR. Esto verifica la extracción técnica, no sustituye el cotejo jurídico artículo por artículo contra los PDF oficiales ni acredita por sí solo la vigencia actual de cada disposición.

@@ -14,6 +14,7 @@ La metodología utiliza normas ISO como referencias técnicas. **No significa qu
 | ISO 23081-1:2017 | Metadatos: identificación, contexto, clasificación, fechas, autoría, relaciones, estado y trazabilidad de cada documento. |
 | ISO 30301:2019 | Referencia para estructurar objetivos, responsabilidades, controles, evaluación y mejora del sistema de gestión documental. Vigilar la publicación de la nueva edición anunciada por ISO en 2026 antes de actualizar esta referencia. |
 | ISO/IEC 27001:2022 | Referencia complementaria para confidencialidad, integridad, disponibilidad, control de acceso, riesgos y protección de información. |
+| ISO 9001:2015 | Referencia complementaria para identificación, actualización, revisión, aprobación, disponibilidad y control de la información documentada (apartado 7.5). |
 
 La ISO 15489-1:2016 fue confirmada por ISO en 2021 como versión vigente, aunque ISO ya tiene en desarrollo un proyecto de revisión. Se comprobará su estado antes de cada revisión importante de esta metodología.
 
@@ -78,3 +79,33 @@ GitHub es adecuado para controlar versiones de documentos no sensibles y materia
 ## 8. Límites
 
 Esta metodología es una adaptación práctica para PymeCore. No sustituye la consulta de los textos oficiales completos de las normas ISO, la legislación cubana aplicable, ni una evaluación formal de conformidad o certificación.
+
+
+## 9. Convenciones de organización y nomenclatura
+
+### 9.1 Carpetas
+
+- Utilizar exclusivamente letras minúsculas sin tildes ni caracteres especiales.
+- Separar palabras mediante guion medio (`-`).
+- Utilizar prefijos numéricos de dos dígitos para las áreas funcionales ordenadas del repositorio (`00-`, `01-`, etc.).
+- Nombrar las carpetas por función o materia y evitar abreviaturas poco claras.
+- Mantener una profundidad razonable y evitar duplicar categorías.
+
+### 9.2 Archivos
+
+- Mantener nombres descriptivos y estables; utilizar minúsculas y guiones medios para los archivos nuevos cuando sea posible.
+- Conservar sin cambios los nombres de archivos oficiales originales cuando su identificación forme parte de la trazabilidad o de la fuente.
+- Evitar espacios, tildes y caracteres especiales en los nuevos nombres.
+- No renombrar un documento oficial de forma que se pierdan su número, fecha, emisor o identidad original.
+
+### 9.3 Versiones y estados
+
+- Distinguir borrador, en revisión, aprobado, vigente y obsoleto según el tipo documental.
+- Registrar cambios sustantivos mediante commits descriptivos y conservar la trazabilidad de las versiones.
+- No usar el nombre del archivo como único mecanismo de control de versiones; registrar estado, fecha y responsable en sus metadatos.
+
+### 9.4 Enlaces y referencias
+
+- Actualizar los enlaces internos y las rutas de automatización cada vez que se reorganice una carpeta.
+- Verificar los enlaces relativos, los índices, inventarios y flujos automatizados después de cada cambio estructural.
+- No considerar una reorganización terminada hasta comprobar que todas las rutas referenciadas existen.

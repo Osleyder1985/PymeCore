@@ -1,8 +1,8 @@
 # 01. Marco jurídico
 
 ## Organización
-- GACETAS_OFICIALES/: ejemplares originales descargados.
-- CLASIFICACIONES/CNAE/: libro fuente de la clasificación económica y su documentación.
+- gacetas-oficiales/: ejemplares originales descargados.
+- clasificaciones/CNAE/: libro fuente de la clasificación económica y su documentación.
 - LEYES/, DECRETOS_LEYES/, DECRETOS/, RESOLUCIONES/: clasificación por tipo normativo.
 - NORMATIVAS_COMPLEMENTARIAS/: instrucciones, reglamentos y disposiciones relacionadas.
 - `INDICE_NORMATIVO.csv`: inventario maestro de normas.
@@ -14,7 +14,7 @@ Número | Año | Tipo | Fecha de publicación | Título | Órgano emisor | Mater
 Comprobar texto íntegro, fecha, alcance, modificaciones, derogaciones y vigencia. Una norma mencionada en otra disposición no debe darse por vigente automáticamente.
 
 ## Gacetas Oficiales originales
-Los ejemplares originales se conservan en `GACETAS_OFICIALES/`, organizados por año. No se excluye ninguna edición del inventario por decisión general; su pertinencia se determina mediante análisis jurídico y según la actividad concreta de la MiPyme.
+Los ejemplares originales se conservan en `gacetas-oficiales/`, organizados por año. No se excluye ninguna edición del inventario por decisión general; su pertinencia se determina mediante análisis jurídico y según la actividad concreta de la MiPyme.
 
 ## Precaución
 No completar el índice con números o títulos inferidos. Registrar como pendiente todo dato que aún no se haya confirmado en una fuente oficial.
