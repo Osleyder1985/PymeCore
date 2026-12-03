@@ -3,7 +3,8 @@
 ## Propósito
 Definir alcance, objetivos, responsables, tareas, decisiones y control de cambios del proyecto de creación de la MiPyme.
 
-## Documentos de gestión
+## Documentos de gestión previstos
+Los siguientes documentos están contemplados para completar esta área; sus nombres indican la estructura deseada y no significan que los archivos ya estén creados:
 - `alcance-y-objetivos.md`: objetivos, actividad económica prevista y límites.
 - `plan-de-trabajo.md`: etapas, tareas, responsables y fechas.
 - `registro-de-decisiones.md`: acuerdos y justificación.
