@@ -178,7 +178,10 @@ jobs:
             echo "No hay cambios que guardar."
           else
             git commit -m "Añade copias PDF idénticas y extracción de Gacetas"
-            git push
+            # Reconciliar cambios concurrentes en main antes de publicar los artefactos.
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
           fi
 
 # Verificacion de activacion automatica del flujo.
