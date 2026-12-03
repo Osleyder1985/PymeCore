@@ -211,3 +211,9 @@ A fecha de 3 de diciembre de 2026, la selección de PymeCore comprende **32 cód
 - El código 4923 corresponde a carga por carretera; los códigos 4921 y 4922 de transporte de pasajeros están excluidos.
 - La venta de equipos solares, inversores y baterías y su instalación no equivalen a generar, transmitir o distribuir electricidad; el código 3510 permanece excluido.
 - Este catálogo es la selección empresarial de trabajo, no una licencia ni un dictamen de admisibilidad definitiva. Los códigos y denominaciones requieren cotejo con la fuente CNAE oficial vigente.
+
+## 16. Reserva documental sobre los códigos 4642–4647
+
+Los códigos 4642, 4643, 4644, 4645, 4646 y 4647 fueron solicitados para ampliar el catálogo comercial. No obstante, su existencia y denominaciones quedan **pendientes de cotejo con el nomenclador cubano original de ONEI**. La CIIU Rev. 4, referencia declarada por la Resolución 109/2021, estructura el grupo 464 en las clases 4641 y 4649; no muestra las clases 4642–4647. Esto no permite descartar posibles desgloses nacionales, pero impide presentar como confirmadas las denominaciones actuales del borrador.
+
+Hasta cerrar la incidencia documental, estos seis códigos se conservan como solicitudes del promotor pendientes de validación y no deben trasladarse como códigos confirmados a los estatutos ni a la solicitud de constitución. Consultar `docs/01-marco-juridico/clasificaciones/cnae/ALERTA_CODIGOS_4642_4647.md` y el informe de control documental.
