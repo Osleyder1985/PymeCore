@@ -1,23 +1,20 @@
 # 02. Constitución de la MiPyme
 
-Organizar aquí el expediente y la secuencia de constitución.
+Organizar aquí el expediente y la secuencia de constitución de PymeCore.
 
-## Contenido previsto
-- Requisitos y condiciones para la constitución.
-- Actividad o actividades económicas propuestas.
-- Denominación y domicilio.
-- Personas socias, aportes y participación.
-- Estatutos y demás documentos exigibles.
-- Presentación, subsanaciones y aprobación.
-- Inscripción y pasos posteriores.
+## Documentos para preparar la constitución
 
-Cada requisito debe enlazarse con su fundamento normativo y con la evidencia de cumplimiento. No asumir que una lista genérica sustituye los requisitos vigentes de la autoridad competente.
+- [Checklist del expediente de constitución de PymeCore](CHECKLIST_EXPEDIENTE_CONSTITUCION_PYMECORE.md) — lista práctica de datos, documentos, estatutos y pasos para la solicitud; debe contrastarse con la plataforma y los requisitos oficiales vigentes.
+- [Matriz normativa de constitución DL 88 / DL 133 de 2026](MATRIZ_CONSTITUCION_DL88_DL133_2026.md) — análisis preliminar del Decreto-Ley 88/2024 actualizado por el Decreto-Ley 133/2026 y del procedimiento complementario.
+- [Perfil empresarial preliminar](PERFIL_EMPRESARIAL_PRELIMINAR.md) — decisiones y alcance empresarial registrados; debe utilizarse para definir la actividad principal y redactar el objeto social.
+- [Modelo Empresarial Integral de PymeCore](MODELO_EMPRESARIAL_INTEGRAL_PYMECORE.md) — propuesta de estructura diversificada, siete líneas de negocio, relaciones operativas, organización funcional y desarrollo por etapas.
 
-## Modelo empresarial
+## Criterio de separación de etapas
 
-- [Modelo Empresarial Integral de PymeCore](MODELO_EMPRESARIAL_INTEGRAL_PYMECORE.md) — propuesta de estructura diversificada, siete líneas de negocio, relaciones operativas, organización funcional y desarrollo por etapas. Es un documento de planificación pendiente de validación jurídica, económica y operativa.
-- [Perfil empresarial preliminar](PERFIL_EMPRESARIAL_PRELIMINAR.md) — decisiones y alcance empresarial registrados hasta la fecha. Debe reconciliarse con el catálogo CNAE antes de cerrar el objeto social.
+La preparación del expediente de constitución se distingue de la obtención de licencias, registros y autorizaciones necesarios para iniciar operaciones concretas. No se deben tratar todas las autorizaciones sectoriales de las 29 actividades seleccionadas como requisitos previos generales de constitución, salvo que la norma o la autoridad competente exija expresamente alguna para aprobar el objeto social o la solicitud.
 
-## Matriz normativa de constitución
+La selección empresarial de 29 códigos CNAE no significa que deban incorporarse todos automáticamente al objeto social inicial ni que todos puedan comenzar a ejercerse desde la inscripción.
 
-Consultar [MATRIZ_CONSTITUCION_DL88_DL133_2026.md](MATRIZ_CONSTITUCION_DL88_DL133_2026.md) para el resumen de los cambios del Decreto-Ley 133/2026 y su integración con el texto anotado y concordado del Decreto-Ley 88/2024. Es una matriz de trabajo, no un checklist definitivo; completar con la Resolución 2/2026 del INAEN y la Resolución 98/2026 del BCC.
+## Regla documental
+
+Cada requisito debe enlazarse con su fundamento normativo y con la evidencia de cumplimiento. La lista de trabajo no sustituye los campos y documentos que solicite la Plataforma de Actores Económicos, ni las instrucciones del banco, la notaría o el Registro Mercantil.
