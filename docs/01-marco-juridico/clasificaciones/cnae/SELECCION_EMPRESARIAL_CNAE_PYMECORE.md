@@ -46,7 +46,7 @@ Los otros 10 códigos se distribuyen en dos grupos:
 | 4610 | Intermediación comercial mayorista por comisión o contrato | VENTA AL POR MAYOR A CAMBIO DE UNA RETRIBUCIÓN O POR CONTRATA |
 | 7730 | Alquiler de maquinaria, equipos y otros bienes tangibles | ALQUILER Y ARRENDAMIENTO DE OTROS TIPOS DE MAQUINARIA, EQUIPO Y BIENES TANGIBLES |
 
-**Conteo:** 10 códigos de comercio mayorista/intermediación, 6 de comercio minorista, 4 de vehículos y motocicletas, 1 de transporte de carga, 3 de almacenamiento/logística, 3 de instalaciones técnicas y 2 de alquiler de equipos. Total: 29.
+**Conteo:** 11 códigos de comercio mayorista e intermediación, 6 de comercio minorista, 4 de vehículos y motocicletas, 1 de transporte de carga, 3 de almacenamiento/logística, 3 de instalaciones técnicas y 1 de alquiler de maquinaria y equipos. Total: 29.
 
 ## 3. Códigos excluidos expresamente: 7
 
