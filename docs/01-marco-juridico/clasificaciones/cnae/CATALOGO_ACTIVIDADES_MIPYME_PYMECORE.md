@@ -83,6 +83,6 @@ La segunda columna es la actividad prevista por PymeCore: una formulación inter
 
 ## Selección empresarial vigente y códigos no seleccionados
 
-El catálogo de 39 códigos es el universo de clases cotejadas en la fuente preliminar; **no significa que los 39 estén seleccionados por PymeCore**. La selección documental activa es de 26 códigos. Siete códigos están expresamente excluidos y seis permanecen pendientes de decisión. La relación detallada, con los códigos y su estado individual, se encuentra en [Selección empresarial CNAE de PymeCore: conciliación documental](SELECCION_EMPRESARIAL_CNAE_PYMECORE.md).
+El catálogo de 39 códigos es el universo de clases cotejadas en la fuente preliminar; **no significa que los 39 estén seleccionados por PymeCore**. La selección documental activa comprende 29 códigos. Siete códigos están expresamente excluidos y tres quedan fuera de la selección: 5310 y 4620 no se incorporan, y 7710 permanece en reserva jurídica. La relación detallada, con los códigos y su estado individual, se encuentra en [Selección empresarial CNAE de PymeCore: conciliación documental](SELECCION_EMPRESARIAL_CNAE_PYMECORE.md).
 
-No formular el objeto social ni la solicitud utilizando los 39 códigos como si fueran una selección aprobada. La selección de 26 tampoco equivale a autorización jurídica o administrativa.
+No formular el objeto social ni la solicitud utilizando los 39 códigos como si fueran una selección aprobada. La selección de 29 tampoco equivale a autorización jurídica o administrativa.
