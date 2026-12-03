@@ -44,6 +44,7 @@ Se mantienen como incidencias abiertas:
 5. **Descripciones completas:** validar las denominaciones de cada clase y sus notas de inclusión/exclusión; no basta con que el código exista.
 6. **Matriz jurídica:** volver a cruzar los códigos confirmados con el Anexo Único del Decreto 160/2026. La descripción literal del Anexo prevalece sobre el código CNAE, conforme al artículo 5.2.
 7. **Vigencia sectorial:** verificar las licencias y disposiciones de los organismos rectores para cada actividad; la inclusión en el CNAE no constituye autorización para ejercerla.
+8. **Grupo 464 y códigos añadidos:** la CIIU Rev. 4, referencia declarada por la Resolución 109/2021, presenta las clases 4641 y 4649, no 4642–4647. El libro preliminar y los documentos de PymeCore atribuyen denominaciones a 4642–4647; estas quedan en estado no verificado hasta comprobar si el nomenclador cubano de ONEI incorpora desgloses nacionales. Se abrió la incidencia `ALERTA_CODIGOS_4642_4647.md` y se vinculó desde el README de esta carpeta y la matriz jurídica.
 
 ## 4. Criterio jurídico de interpretación
 
