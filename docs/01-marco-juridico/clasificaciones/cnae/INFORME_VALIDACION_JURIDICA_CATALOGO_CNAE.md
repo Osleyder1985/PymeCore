@@ -3,11 +3,13 @@
 - **Proyecto:** PymeCore
 - **Fecha de revisión:** 3 de diciembre de 2026
 - **Estado:** revisión jurídica preliminar; no constituye dictamen ni autorización administrativa.
-- **Universo examinado:** 26 códigos de clase presentes en el CSV CNAE preliminar del repositorio.
+- **Universo examinado originalmente:** 26 códigos de clase presentes en el CSV CNAE preliminar del repositorio. **Este informe es antecedente**; la selección empresarial fue ampliada a 29 códigos el 3 de diciembre de 2026.
 - **Códigos retirados del catálogo activo:** 4642, 4643, 4644, 4645, 4646 y 4647, por no aparecer como registros de nivel Clase en el CNAE preliminar consultado.
 - **Norma marco:** Decreto 160/2026, GOC-2026-412-O62, y marco comercial actualizado por Decreto 167/2026 y Decreto 168/2026, ambos publicados en GOC-2026-467-O69 y GOC-2026-468-O69, respectivamente.
 
 > **Regla fundamental:** que un código aparezca en el CNAE preliminar o que una actividad no esté expresamente mencionada en el Anexo del Decreto 160/2026 no significa que exista licencia para ejercerla. El artículo 3 del Decreto 160 mantiene la exigencia de permisos, licencias, certificaciones y límites sectoriales; su artículo 5 ordena interpretar literalmente el Anexo y da prevalencia a la descripción de la actividad sobre el código CNAE.
+
+**Actualización de alcance:** para el estado jurídico individual de los 29 códigos actualmente seleccionados, prevalece el documento [Revisión jurídica individual de las 29 actividades seleccionadas](REVISION_JURIDICA_29_ACTIVIDADES_PYMECORE.md), que amplía y precisa este análisis. Este informe se conserva como antecedente documental de la primera revisión.
 
 ## 1. Marco jurídico transversal para el catálogo comercial
 
