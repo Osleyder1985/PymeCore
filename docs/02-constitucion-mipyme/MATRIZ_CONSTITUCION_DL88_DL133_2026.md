@@ -35,7 +35,7 @@ Fuentes de consulta:
 | Administración | DL 88 actualizado, arts. 83 y 88 | Se detallan funciones de administración: patrimonio, contratos, cuentas, contabilidad, estados financieros, propuestas de utilidades, libro de socios, plan anual, beneficiario final y control interno. Se establecen incompatibilidades para administradores. | Diseñar órgano de administración, poderes, firmas bancarias, controles y declaraciones de beneficiario final. |
 | Conflictos | DL 88 actualizado, art. 100 | Los conflictos entre socios y empresa, laborales y con terceros se someten a los cauces previstos en la legislación vigente. | Incorporar mecanismos internos de prevención y solución sin contradecir la competencia de los tribunales y la legislación laboral. |
 
-## 3. Procedimiento administrativo y bancario complementario verificado
+## 3. Procedimiento administrativo y bancario complementario revisado
 
 La Resolución 2/2026 del INAEN y la Resolución 98/2026 del BCC concretan el procedimiento. Los pasos que se desprenden de sus textos son:
 
