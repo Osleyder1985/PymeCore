@@ -131,3 +131,15 @@ El 3 de diciembre de 2026, el promotor confirmó que PymeCore tendrá una sola a
 No existe una actividad secundaria de rango preferente. La decisión queda documentada en [Registro de decisión: actividad principal y actividades secundarias](DECISION_ACTIVIDAD_PRINCIPAL_Y_SECUNDARIAS_PYMECORE.md).
 
 La decisión empresarial no equivale a aprobación administrativa del objeto social ni a autorización para iniciar operaciones sujetas a licencia. La tarea pendiente es comprobar la admisibilidad de la relación en el trámite de constitución y ajustar la redacción requerida.
+
+
+## 9. Decisión sobre la identidad y denominación empresarial
+
+El 3 de diciembre de 2026, el promotor eligió **JABEZ** como nombre de la empresa y **«Bendecidos para crecer y protegidos para avanzar»** como lema. La denominación legal propuesta para la SURL es **JABEZ SURL**.
+
+- [x] Elegir el nombre empresarial: JABEZ.
+- [x] Definir el lema institucional: «Bendecidos para crecer y protegidos para avanzar».
+- [ ] Comprobar disponibilidad y admisibilidad de JABEZ SURL.
+- [ ] Completar la aprobación/reserva oficial de la denominación.
+
+La identidad tendrá inspiración bíblica en 1 Crónicas 4:9-10 y se proyectará comercialmente como una empresa moderna, profesional y diversificada. La decisión no constituye reserva ni inscripción registral.
