@@ -192,6 +192,8 @@ La selección empresarial vigente de PymeCore comprende **29 códigos CNAE** que
 | Alquiler de maquinaria y equipos | 7730 | 1 |
 | **Total** | **29 códigos únicos** | **29** |
 
+**Alquiler y arrendamiento:** el código **7730 — ALQUILER Y ARRENDAMIENTO DE OTROS TIPOS DE MAQUINARIA, EQUIPO Y BIENES TANGIBLES** se incorpora a la selección. Su ejecución exige definir las familias de equipos, verificar condiciones de seguridad, certificaciones, mantenimiento, seguros y requisitos específicos según el bien. El código **7710 — ALQUILER Y ARRENDAMIENTO DE VEHÍCULOS AUTOMOTORES** permanece fuera de la selección y en reserva jurídica hasta obtener confirmación sectorial escrita.
+
 ### Reglas de lectura y reservas
 
 - 4774 es una excepción expresa a la exclusión general de comercios minoristas especializados.
