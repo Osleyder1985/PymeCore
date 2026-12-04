@@ -61,15 +61,15 @@ Por tanto, no corresponde reproducir mecánicamente en JABEZ las cláusulas de J
 - Completar capital en participaciones: el promotor indicó que no deben limitarse a 100 participaciones; se mantiene como propuesta técnica 1 000 participaciones de 100 CUP, sin aprobación definitiva.
 
 ### Prioridad 2 — derechos sobre participaciones y continuidad
-- Reescribir transmisión inter vivos y sucesión mortis causa, incluyendo restricciones y derecho preferente cuando proceda.
-- Regular el supuesto de varios herederos y representación común sin prejuzgar la adjudicación ni la aceptación registral.
-- Resolver, si es aplicable, la valoración y el reintegro de la participación.
+- Completar el procedimiento inter vivos: plazo definitivo, forma de notificación, ejercicio, valoración y pago.
+- Armonizar el derecho preferente mortis causa del artículo 33.1 p) con el artículo 63.2 y las normas sucesorias y matrimoniales.
+- Definir el supuesto de varios herederos, representación común, valoración y forma de pago sin prejuzgar la adjudicación sucesoria.
 
 ### Prioridad 3 — documentación y funcionamiento
-- Completar los libros societarios y el registro de socios según el artículo 34 actualizado del Decreto-Ley 88.
-- Detallar contenido y constancia de las decisiones escritas del socio único y decisiones electrónicas.
-- Revisar las cláusulas de utilidades, reservas, pérdidas y liquidación.
-- Completar comunicaciones y datos de contacto societarios.
+- Cotejar los libros societarios y el Registro de socios ya desarrollados en los artículos 13 y 31 con las formalidades de habilitación, inscripción y soporte electrónico.
+- Revisar las decisiones escritas del socio único y las decisiones electrónicas frente a la práctica notarial.
+- Cotejar las cláusulas de utilidades, reservas, pérdidas, disolución y liquidación con los textos oficiales concordados.
+- Completar las comunicaciones y datos de contacto societarios.
 
 ## 5. Conclusión
 
@@ -92,4 +92,4 @@ Por tanto, no existe base normativa suficientemente clara para afirmar que una p
 
 La decisión empresarial de que el socio único sea administrador entra en tensión con el régimen de Control y Fiscalización de la S.U.R.L. Debe consultarse a la notaría o autoridad competente si puede mantenerse al socio único como administrador bajo una solución de control distinta, o si resulta necesario designar a otra persona como administrador para que el socio único ejerza las funciones de Control y Fiscalización previstas en el artículo 48.1. Ninguna de esas alternativas se adopta en este documento.
 
-La periodicidad trimestral y la remuneración previstas en borradores anteriores quedan en suspenso hasta resolver la integración legal del órgano. El borrador de estatutos versión 0.9 refleja esta corrección y mantiene la cuestión como pendiente crítico.
+La periodicidad trimestral y la remuneración previstas en borradores anteriores quedan en suspenso hasta resolver la integración legal del órgano. El borrador de estatutos versión 1.1 refleja esta corrección y mantiene la cuestión como pendiente crítico.
