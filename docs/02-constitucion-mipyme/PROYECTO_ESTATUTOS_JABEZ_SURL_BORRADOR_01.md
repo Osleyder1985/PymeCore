@@ -485,7 +485,7 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 10. Procedimiento general de solución de bloqueos entre socios, aplicable si en el futuro la sociedad deja de ser unipersonal.
 11. Verificación jurídica del porcentaje propuesto de mayoría reforzada del 75 %, definición de activos esenciales y umbrales económicos para endeudamiento o garantías.
 12. Revisión de los artículos relativos a libros societarios, decisiones electrónicas, administración y transmisión de participaciones frente a los textos oficiales y criterios notariales vigentes.
-13. Angela María Acosta Prieto ha manifestado conformidad para integrar el órgano unipersonal de Control y Fiscalización; documentar su aceptación expresa, comprobar que no concurre incompatibilidad legal y formalizar el nombramiento, definiendo duración, sustitución y eventual remuneración.
+13. Angela María Acosta Prieto ha manifestado conformidad para integrar el órgano unipersonal de Control y Fiscalización. Se prepararon un modelo de aceptación y un proyecto de decisión del socio único; siguen pendientes la firma personal de la aceptación, completar sus datos identificativos, comprobar incompatibilidades, definir duración y eventual remuneración y formalizar el nombramiento. Documentos: `docs/02-constitucion-mipyme/anexos/MODELO_ACEPTACION_CONTROL_FISCALIZACION_ANGELA_ACOSTA.md` y `docs/02-constitucion-mipyme/anexos/PROYECTO_DECISION_SOCIO_UNICO_NOMBRAMIENTO_CONTROL_FISCALIZACION.md`.
 
 ## C. Control de versión
 
