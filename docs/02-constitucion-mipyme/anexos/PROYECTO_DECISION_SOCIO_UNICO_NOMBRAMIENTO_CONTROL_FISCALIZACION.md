@@ -21,7 +21,7 @@ TERCERO: Que se ha propuesto a **Angela María Acosta Prieto** para integrar el 
 
 **SEGUNDO. Funciones.** La persona nombrada ejercerá las funciones atribuidas al órgano de Control y Fiscalización por la legislación vigente y por los Estatutos sociales, con independencia respecto de la administración. Su actuación no sustituirá las funciones del administrador ni las competencias que correspondan al socio único.
 
-**TERCERO. Duración.** El nombramiento tendrá una duración de **[PENDIENTE: definir plazo o condición de duración]**, sin perjuicio de las causas legales y estatutarias de terminación, sustitución o separación. La duración deberá ser validada conforme a la legislación y a los criterios notariales y registrales aplicables.
+**TERCERO. Duración.** El nombramiento se propone por **tiempo indefinido**, sin perjuicio de las causas legales y estatutarias de terminación, sustitución o separación, y de las exigencias imperativas que resulten aplicables. Esta duración deberá cotejarse con la legislación vigente y con los criterios notariales y registrales antes de formalizar la decisión.
 
 **CUARTO. Remuneración.** **[SELECCIONAR Y COMPLETAR: El cargo se ejercerá sin remuneración / El cargo será remunerado por la cuantía de ______ CUP, con periodicidad ______ y condiciones ______].** La decisión deberá respetar las normas laborales, tributarias, contables y societarias que resulten aplicables.
 
@@ -49,7 +49,7 @@ Documento de identidad: [PENDIENTE]
 - [ ] Identidad completa de Angela María Acosta Prieto comprobada.
 - [ ] Aceptación escrita firmada.
 - [ ] Ausencia de incompatibilidades comprobada conforme a la ley.
-- [ ] Duración definida y validada.
+- [x] Duración propuesta por tiempo indefinido por decisión del promotor; pendiente de validación jurídica y notarial.
 - [ ] Régimen de remuneración definido.
 - [ ] Texto cotejado con los Estatutos definitivos y con la notaría/Registro Mercantil.
 - [ ] Libro societario y formalidades de inscripción o comunicación identificados.
