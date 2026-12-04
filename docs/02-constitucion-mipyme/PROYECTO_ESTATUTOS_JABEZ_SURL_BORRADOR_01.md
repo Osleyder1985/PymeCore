@@ -3,7 +3,7 @@
 - **Proyecto:** PymeCore
 - **Denominación empresarial propuesta:** JABEZ
 - **Forma jurídica propuesta:** Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.)
-- **Versión:** Borrador de trabajo 1.5
+- **Versión:** Borrador de trabajo 1.6
 - **Fecha de elaboración:** 4 de diciembre de 2026
 - **Estado:** borrador en construcción; contiene decisiones aprobadas por el promotor y cláusulas pendientes de completar y verificar.
 - **Carácter del documento:** proyecto para revisión y adecuación jurídica, administrativa y notarial. No es todavía escritura pública, estatuto aprobado ni documento constitutivo con eficacia registral.
@@ -94,7 +94,7 @@ El desembolso y la acreditación de la aportación dineraria se efectuarán medi
 
 El capital social estará representado por **[PENDIENTE: número definitivo de participaciones, superior a cien] participaciones sociales**, de valor nominal **[PENDIENTE: valor nominal en CUP]** cada una, numeradas correlativamente desde el uno (1) hasta el número total que se establezca. La estructura propuesta de 1 000 participaciones de 100,00 CUP cada una se mantiene como referencia técnica pendiente de confirmación.
 
-El socio único fundador adquirirá la totalidad de las participaciones, que representan el cien por ciento (100 %) del capital social y confieren los derechos económicos y políticos reconocidos por la legislación y estos Estatutos. Las participaciones son indivisibles y acumulables; atribuyen los mismos derechos, cuyo ejercicio se corresponde con la aportación de cada titular, y no estarán representadas mediante títulos valores.
+El socio único fundador adquirirá la totalidad de las participaciones, que representan el cien por ciento (100 %) del capital social y confieren los derechos económicos y políticos reconocidos por la legislación y estos Estatutos. Las participaciones son indivisibles y acumulables; atribuyen los mismos derechos, cuyo ejercicio se corresponde con la aportación de cada titular, y cada una concede a su titular un voto, conforme a la legislación. No estarán representadas mediante títulos valores.
 
 La escritura constitutiva identificará al socio único con los datos generales exigidos por la legislación notarial y registral. Esos datos se completarán en el instrumento constitutivo y no se reproducirán en copias de trabajo que no los necesiten.
 
@@ -281,7 +281,7 @@ El administrador será responsable de organizar y garantizar la llevanza de la c
 
 Al cierre de cada ejercicio, las utilidades se determinarán sobre la base de los estados financieros elaborados conforme a las Normas Cubanas de Información Financiera y demás disposiciones aplicables.
 
-De las utilidades se destinará el porcentaje legalmente establecido a la **Reserva obligatoria para Pérdidas y Contingencias**, hasta alcanzar el límite previsto en la legislación financiera vigente. Mientras no se alcance ese límite, dicha reserva solo se utilizará para compensar pérdidas cuando no existan otras reservas disponibles suficientes para ese fin.
+Por decisión del socio único, de las utilidades obtenidas al cierre del ejercicio fiscal se destinará el porcentaje legalmente establecido a la **Reserva obligatoria para Pérdidas y Contingencias**, hasta alcanzar el límite previsto en la legislación financiera vigente. Mientras no se alcance ese límite, dicha reserva solo se utilizará para compensar pérdidas cuando no existan otras reservas disponibles suficientes para ese fin.
 
 El socio único podrá acordar la creación de reservas voluntarias, determinar su destino y porcentaje, y decidir la reinversión o distribución del resultado restante. La distribución de utilidades corresponderá al socio único en su condición de titular del cien por ciento (100 %) de las participaciones, sin perjuicio de las obligaciones tributarias y demás límites legales.
 
@@ -538,7 +538,7 @@ Este borrador recoge decisiones del promotor y formula una primera estructura es
 - requisito legal pendiente de verificación;
 - cláusula validada para presentación.
 
-**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 1.5 incorpora al artículo 9 la naturaleza indivisible y acumulable de las participaciones y la prohibición de representarlas mediante títulos valores; además, completa las vías legales de aumento de capital y el consentimiento requerido para elevar el valor nominal. Se mantienen pendientes la armonización del derecho preferente mortis causa con el artículo 63.2, la composición legal del órgano de Control y Fiscalización, la confirmación del número definitivo de participaciones y la formalización del comodato del domicilio.
+**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 1.6 precisa que cada participación concede un voto y que la dotación de la Reserva obligatoria para Pérdidas y Contingencias se acuerda por el socio único, conforme al régimen legal. Se mantienen pendientes la armonización del derecho preferente mortis causa con el artículo 63.2, la composición legal del órgano de Control y Fiscalización, la confirmación del número definitivo de participaciones y la formalización del comodato del domicilio.
 
 ---
 
