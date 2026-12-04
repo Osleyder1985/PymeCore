@@ -249,11 +249,15 @@ Si la transmisión diera lugar a la incorporación de nuevos socios, deberán ad
 
 ### Artículo 27. Fallecimiento, incapacidad y continuidad
 
-En caso de fallecimiento, incapacidad o cualquier otra situación que afecte al socio único o al administrador, la continuidad de la sociedad, la transmisión de las participaciones y la designación de quien ejerza las funciones correspondientes se regirán por la legislación sucesoria, societaria, civil y registral aplicable.
+En caso de fallecimiento del socio único, la transmisión de las participaciones sociales a sus herederos o causahabientes podrá producirse únicamente en los términos y mediante los procedimientos que reconozca la legislación sucesoria y societaria cubana vigente. La voluntad del socio único es favorecer la continuidad de la sociedad y que sus herederos puedan sucederle en la titularidad de las participaciones, siempre que tengan capacidad y cumplan los requisitos legales para adquirir y mantener la condición de socios.
 
-**[PENDIENTE: decidir si se incorporarán previsiones estatutarias adicionales de continuidad, sucesión o representación, una vez verificado su alcance legal.]**
+La sucesión no se entenderá automática por la sola existencia de esta cláusula. Deberán acreditarse la condición de heredero o causahabiente, la adjudicación o transmisión válida de las participaciones y el cumplimiento de las formalidades notariales, societarias, administrativas y registrales que correspondan. Si existieran varios herederos, la forma de adjudicación, representación y ejercicio de los derechos sobre las participaciones deberá resolverse conforme a la legislación aplicable y documentarse debidamente.
 
-Ninguna disposición de este artículo se interpretará como autorización para transmitir participaciones a personas que no reúnan los requisitos legales para ser socios.
+En caso de incapacidad del socio único, se actuará mediante la representación o los apoyos que legalmente correspondan, respetando las normas de capacidad jurídica y protección aplicables. La administración temporal de la sociedad y la designación o sustitución del administrador se ajustarán a la ley y a las decisiones válidamente adoptadas por quien esté facultado para ello.
+
+La sociedad procurará mantener la continuidad de sus operaciones durante estos supuestos, en la medida en que la ley lo permita y sin perjuicio de las medidas que deban adoptar los herederos, representantes, autoridades o tribunales competentes.
+
+Ninguna disposición de este artículo se interpretará como autorización para transmitir participaciones a personas que no reúnan los requisitos legales para ser socios ni como modificación de las reglas imperativas del derecho sucesorio.
 
 ### Artículo 28. Prevención y solución de bloqueos societarios
 
@@ -385,6 +389,7 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 | Actividades | CNAE 4690 principal y 28 secundarias seleccionadas |
 | Decisiones del socio único | Por escrito y asentadas en el libro societario correspondiente |
 | Medios electrónicos | Participación, comunicación y documentación de decisiones permitidas cuando la ley lo admita y se garantice autenticidad y constancia |
+| Sucesión del socio único | Voluntad de permitir la sucesión de herederos en las participaciones, siempre que cumplan los requisitos legales; su eficacia y procedimiento quedan sujetos a la normativa sucesoria y societaria |
 
 ## B. Información que falta para completar el proyecto
 
@@ -396,7 +401,7 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 6. Confirmación de si el domicilio requiere alguna autorización territorial especial.
 7. Redacción final del objeto social aceptada por la autoridad, tras el análisis de admisibilidad de los 29 códigos y de las restricciones sectoriales.
 8. Número de trabajadores y establecimientos previstos para la solicitud.
-9. Regla estatutaria adicional sobre sucesión y continuidad, una vez verificada jurídicamente.
+9. Verificación jurídica de la cláusula de sucesión y continuidad, incluidos los supuestos de pluralidad de herederos, adjudicación de participaciones y representación por incapacidad.
 10. Procedimiento de solución de bloqueos, aplicable si en el futuro la sociedad deja de ser unipersonal.
 11. Revisión de los artículos relativos a libros societarios, decisiones electrónicas, administración y transmisión de participaciones frente a los textos oficiales y criterios notariales vigentes.
 
