@@ -1,7 +1,7 @@
 # PROYECTO DE DECISIÓN DEL SOCIO ÚNICO
 ## Nombramiento de integrante del órgano de Control y Fiscalización de JABEZ S.U.R.L.
 
-**Estado:** Borrador para completar, revisar y firmar cuando se hayan comprobado los requisitos aplicables. No constituye un nombramiento efectivo mientras no sea aprobado y suscrito con las formalidades exigibles.
+**Estado:** SUSPENDIDO. No firmar ni ejecutar. La revisión de los artículos 48.1, 89.2 y 90 del Decreto-Ley 88/2024 no ofrece base suficiente para nombrar a una persona externa no socia en sustitución del socio único. Este documento queda como antecedente de trabajo, sin eficacia de nombramiento ni obligación de pago, hasta que la notaría o autoridad competente confirme por escrito su admisibilidad jurídica.
 
 En **[municipio]**, a **[día]** de **[mes]** de **[año]**.
 
@@ -56,3 +56,8 @@ Documento de identidad: [PENDIENTE]
 - [ ] Libro societario y formalidades de inscripción o comunicación identificados.
 
 **Advertencia:** No firmar este proyecto con datos incompletos ni antedatarlo. Si el nombramiento debe incluirse desde la constitución, la notaría debe indicar el instrumento y la secuencia documental adecuados.
+
+
+## Suspensión por revisión jurídica
+
+No firmar, presentar ni ejecutar este documento mientras permanezca suspendido el diseño del órgano de Control y Fiscalización de JABEZ S.U.R.L. La conformidad verbal o la propuesta de remuneración previamente comunicadas no constituyen nombramiento, contrato ni deuda de la sociedad. Solo podrá reactivarse después de obtener criterio jurídico/notarial expreso sobre la admisibilidad de la integración por una persona que no sea socia, y de aprobar una nueva decisión societaria si corresponde.
