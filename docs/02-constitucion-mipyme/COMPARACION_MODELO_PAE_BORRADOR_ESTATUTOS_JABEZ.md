@@ -53,12 +53,12 @@ Por tanto, no corresponde reproducir mecánicamente en JABEZ las cláusulas de J
 ## 4. Correcciones prioritarias antes de considerar listo el borrador
 
 ### Prioridad 1 — estructura legal de la S.U.R.L.
-- **Avance realizado:** el borrador fue actualizado para prever un órgano unipersonal de Control y Fiscalización integrado por una persona natural distinta del socio único-administrador. La designación concreta, aceptación y eventual remuneración siguen pendientes.
-- El artículo 90 del Decreto-Ley 88/2024 establece que el socio único que ostenta la condición de administrador no puede formar parte del órgano de Control y Fiscalización. El artículo 48.1, en el texto original concordado, atribuye al socio único las funciones de control solo cuando no ejerce las de administración. La cláusula nueva evita atribuir ambas funciones a la misma persona.
-- El modelo PAE contempla, para sociedades unipersonales, que el socio único pueda designar a un tercero para las atribuciones del órgano. Esta es la vía de organización adoptada como propuesta estatutaria, no una afirmación de que el PAE sea norma vinculante.
-- La nueva redacción propone una revisión trimestral, informes escritos al socio único y comunicación inmediata ante hechos relevantes. La periodicidad es una propuesta de organización interna que debe validarse, no un plazo impuesto por la ley.
-- Definir con precisión los órganos/funciones sin introducir una Junta General asamblearia inexistente mientras la sociedad sea unipersonal.
-- Completar capital en participaciones: cantidad, valor nominal y numeración correlativa.
+- **Corrección de la revisión 0.7:** se retiró la propuesta de integrar el órgano con una persona externa no socia, porque el artículo 89.2 del DL 88 indica que lo integran uno o varios socios y no se encontró base normativa suficiente para apartarse de esa regla.
+- El artículo 48.1 establece que, en la S.U.R.L., el socio único ejerce las competencias de Control y Fiscalización siempre que no ejerza las de Administración; el artículo 90 impide que el socio único-administrador forme parte del órgano. La combinación de ambas reglas deja sin solución clara el caso en que el único socio también administra.
+- La guía PAE es orientativa y no puede crear una excepción a la composición del órgano prevista por la ley. No se considera jurídicamente validado el nombramiento de Angela María Acosta Prieto ni de otra persona externa. Sus documentos de aceptación y decisión quedan suspendidos y no generan nombramiento ni obligación de pago.
+- La periodicidad trimestral y la remuneración propuestas en versiones anteriores quedan en suspenso hasta resolver la integración legal del órgano.
+- Debe consultarse a la notaría o autoridad competente si puede mantenerse al socio único como administrador bajo una solución de control distinta, o si resulta necesario designar a otra persona como administrador para que el socio único ejerza las funciones de Control y Fiscalización previstas en el artículo 48.1. Ninguna alternativa queda adoptada.
+- Completar capital en participaciones: el promotor indicó que no deben limitarse a 100 participaciones; se mantiene como propuesta técnica 1 000 participaciones de 100 CUP, sin aprobación definitiva.
 
 ### Prioridad 2 — derechos sobre participaciones y continuidad
 - Reescribir transmisión inter vivos y sucesión mortis causa, incluyendo restricciones y derecho preferente cuando proceda.
@@ -81,15 +81,15 @@ La comparación confirma que el borrador **no está todavía listo para presenta
 
 Esta comparación se realizó leyendo la transcripción del DOCX recuperado directamente del repositorio y el borrador Markdown indicado arriba. La extracción automática conserva el contenido textual de párrafos y tablas; no sustituye la inspección visual del formato, firmas, sellos, imágenes o elementos no textuales del DOCX original.
 
-Este informe es una comparación documental y de consistencia. No constituye dictamen jurídico ni aprobación administrativa/notarial. No se modificó el texto de los estatutos en esta fase.
+Este informe es una comparación documental y de consistencia. No constituye dictamen jurídico ni aprobación administrativa/notarial. El borrador estatutario se actualizó posteriormente a las versiones 0.7 y 0.8 para retirar la integración externa no validada del órgano de Control y Fiscalización, suspender los documentos de nombramiento y dejar la estructura de participaciones pendiente.
 
 
 ## 7. Actualización posterior: estructura de control y fiscalización
 
 La revisión de los artículos 48.1, 89.2 y 90 del Decreto-Ley 88/2024, en su texto concordado, obliga a corregir la interpretación anterior. El artículo 48.1 dispone que, en la S.U.R.L., el socio único ejerce las competencias del órgano de Control y Fiscalización siempre que no ejerza las de Administración. El artículo 90 impide que el socio único-administrador forme parte de ese órgano; y el artículo 89.2 indica que lo integran uno o varios socios.
 
-Por tanto, no existe base normativa suficientemente clara para afirmar que una persona externa no socia pueda sustituir al socio único en el órgano. La guía del PAE es orientativa y no puede crear una excepción a la composición legal. Se retiró esa propuesta de los estatutos. No se considera nombrada Angela María Acosta Prieto ni se genera obligación de remuneración por la propuesta de 5 000,00 CUP mensuales.
+Por tanto, no existe base normativa suficientemente clara para afirmar que una persona externa no socia pueda sustituir al socio único en el órgano. La guía del PAE es orientativa y no puede crear una excepción a la composición legal. Se retiró esa propuesta de los estatutos. No se considera nombrada Angela María Acosta Prieto ni se genera obligación de remuneración por la propuesta de 5 000,00 CUP mensuales; los borradores de aceptación y decisión quedan suspendidos.
 
 La decisión empresarial de que el socio único sea administrador entra en tensión con el régimen de Control y Fiscalización de la S.U.R.L. Debe consultarse a la notaría o autoridad competente si puede mantenerse al socio único como administrador bajo una solución de control distinta, o si resulta necesario designar a otra persona como administrador para que el socio único ejerza las funciones de Control y Fiscalización previstas en el artículo 48.1. Ninguna de esas alternativas se adopta en este documento.
 
-La periodicidad trimestral y la remuneración previstas en borradores anteriores quedan en suspenso hasta resolver la integración legal del órgano. El borrador de estatutos versión 0.7 refleja esta corrección y mantiene la cuestión como pendiente crítico.
+La periodicidad trimestral y la remuneración previstas en borradores anteriores quedan en suspenso hasta resolver la integración legal del órgano. El borrador de estatutos versión 0.8 refleja esta corrección y mantiene la cuestión como pendiente crítico.
