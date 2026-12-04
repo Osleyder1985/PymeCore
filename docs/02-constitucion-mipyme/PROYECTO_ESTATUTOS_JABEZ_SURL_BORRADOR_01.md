@@ -171,6 +171,8 @@ h) Proponer al socio único la aplicación de utilidades y las medidas necesaria
 i) Cumplir y hacer cumplir las obligaciones tributarias, laborales, estadísticas, registrales, bancarias y de control interno.
 j) Realizar los demás actos de administración y representación necesarios para el funcionamiento de la sociedad, siempre que no estén reservados al socio único o sujetos a autorización previa.
 
+En el marco de la gestión ordinaria, el administrador podrá contratar financiamiento y asumir obligaciones de deuda vinculadas a las operaciones habituales de la sociedad, sin requerir una autorización individual previa del socio único para cada operación, siempre que dichas operaciones estén contempladas en el presupuesto aprobado, respeten los límites económicos y demás condiciones que establezcan estos Estatutos o los acuerdos del socio único, y cumplan los requisitos legales, bancarios y de control aplicables. El endeudamiento extraordinario, las garantías o compromisos que excedan esos límites, así como las operaciones reservadas legalmente al socio único, requerirán la aprobación que corresponda.
+
 Las facultades anteriores no permiten realizar actos prohibidos ni prescindir de licencias, autorizaciones, aprobaciones o controles exigidos por la legislación.
 
 ### Artículo 18. Delegación y otorgamiento de poderes
@@ -390,6 +392,7 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 | Duración del cargo | Indefinida |
 | Nombramiento, sustitución y separación | Competencia del socio único |
 | Facultades | Gestión y representación individual dentro de la ley y los Estatutos |
+| Endeudamiento ordinario | El administrador podrá contratar financiamiento para operaciones habituales sin autorización individual previa, dentro del presupuesto aprobado y de los límites estatutarios o acordados; el endeudamiento extraordinario y las garantías que excedan esos límites requerirán aprobación |
 | Delegación | Permitida mediante poderes o autorizaciones delimitados |
 | Remuneración | Sí; cuantía, periodicidad y condiciones determinadas y modificables por acuerdo del socio único |
 | Duración de la sociedad | Indefinida |
