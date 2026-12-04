@@ -1,0 +1,80 @@
+name: Extraer modelo de estatutos del PAE
+
+on:
+  push:
+    paths:
+      - '.github/workflows/extraer-modelo-estatutos-pae.yml'
+      - 'MODELO_ESTATUTOS_SOCIALES_MIPYMES.docx'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extraer:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+      - name: Extraer texto y tablas del DOCX
+        run: |
+          python -m pip install --disable-pip-version-check python-docx
+          python - <<'PY'
+          from pathlib import Path
+          from docx import Document
+          import hashlib
+
+          source = Path("MODELO_ESTATUTOS_SOCIALES_MIPYMES.docx")
+          if not source.is_file():
+              raise SystemExit(f"No se encontró el modelo del PAE: {source}")
+
+          doc = Document(source)
+          output = [
+              "# Modelo de estatutos sociales para MIPYMES — extracción del DOCX",
+              "",
+              f"Archivo fuente: `{source}`",
+              f"SHA-256 del DOCX: `{hashlib.sha256(source.read_bytes()).hexdigest()}`",
+              "",
+              "> Transcripción automática para facilitar la revisión. El DOCX original se conserva sin modificaciones.",
+              ""
+          ]
+
+          for block in doc.element.body:
+              tag = block.tag.split("}")[-1]
+              if tag == "p":
+                  from docx.text.paragraph import Paragraph
+                  paragraph = Paragraph(block, doc)
+                  value = paragraph.text.strip()
+                  if value:
+                      style = (paragraph.style.name or "").lower()
+                      if "heading 1" in style or "título 1" in style:
+                          output.extend([f"## {value}", ""])
+                      elif "heading 2" in style or "título 2" in style:
+                          output.extend([f"### {value}", ""])
+                      else:
+                          output.extend([value, ""])
+              elif tag == "tbl":
+                  from docx.table import Table
+                  table = Table(block, doc)
+                  output.append("| " + " | ".join(cell.text.replace("|", "\\|").replace("\\n", " / ").strip() for cell in table.rows[0].cells) + " |")
+                  output.append("| " + " | ".join("---" for _ in table.rows[0].cells) + " |")
+                  for row in table.rows[1:]:
+                      output.append("| " + " | ".join(cell.text.replace("|", "\\|").replace("\\n", " / ").strip() for cell in row.cells) + " |")
+                  output.append("")
+
+          target = Path("docs/13-extraccion-documental/textos-extraidos/MODELO_ESTATUTOS_SOCIALES_MIPYMES_PAE.md")
+          target.parent.mkdir(parents=True, exist_ok=True)
+          target.write_text("\\n".join(output).rstrip() + "\\n", encoding="utf-8")
+          print(f"Texto extraído: {target}; párrafos: {len(doc.paragraphs)}; tablas: {len(doc.tables)}")
+          PY
+      - name: Guardar extracción en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/13-extraccion-documental/textos-extraidos/MODELO_ESTATUTOS_SOCIALES_MIPYMES_PAE.md
+          if git diff --cached --quiet; then
+            echo "La extracción no produjo cambios."
+          else
+            git commit -m "Extrae texto del modelo de estatutos del PAE"
+            git push origin HEAD:main
+          fi
