@@ -53,8 +53,11 @@ Por tanto, no corresponde reproducir mecánicamente en JABEZ las cláusulas de J
 ## 4. Correcciones prioritarias antes de considerar listo el borrador
 
 ### Prioridad 1 — estructura legal de la S.U.R.L.
-- Resolver la cláusula de control y fiscalización: alcance de la responsabilidad del socio único, posibilidad de designar tercero y funciones, frecuencia e informes si procede.
-- Definir con precisión los órganos/funciones sin introducir una Junta General inexistente para la sociedad unipersonal.
+- **Avance realizado:** el borrador fue actualizado para prever un órgano unipersonal de Control y Fiscalización integrado por una persona natural distinta del socio único-administrador. La designación concreta, aceptación y eventual remuneración siguen pendientes.
+- El artículo 90 del Decreto-Ley 88/2024 establece que el socio único que ostenta la condición de administrador no puede formar parte del órgano de Control y Fiscalización. El artículo 48.1, en el texto original concordado, atribuye al socio único las funciones de control solo cuando no ejerce las de administración. La cláusula nueva evita atribuir ambas funciones a la misma persona.
+- El modelo PAE contempla, para sociedades unipersonales, que el socio único pueda designar a un tercero para las atribuciones del órgano. Esta es la vía de organización adoptada como propuesta estatutaria, no una afirmación de que el PAE sea norma vinculante.
+- La nueva redacción propone una revisión trimestral, informes escritos al socio único y comunicación inmediata ante hechos relevantes. La periodicidad es una propuesta de organización interna que debe validarse, no un plazo impuesto por la ley.
+- Definir con precisión los órganos/funciones sin introducir una Junta General asamblearia inexistente mientras la sociedad sea unipersonal.
 - Completar capital en participaciones: cantidad, valor nominal y numeración correlativa.
 
 ### Prioridad 2 — derechos sobre participaciones y continuidad
@@ -72,10 +75,17 @@ Por tanto, no corresponde reproducir mecánicamente en JABEZ las cláusulas de J
 
 El borrador de JABEZ ya sigue correctamente varias decisiones esenciales del modelo PAE y adapta la estructura a una sociedad unipersonal. No debe convertirse en una copia del modelo: el propio PAE advierte que es orientativo y que sus cláusulas de Junta General y distribución de socios requieren adaptación para S.U.R.L.
 
-La comparación confirma que el borrador **no está todavía listo para presentación**. Los vacíos más importantes son: (1) control y fiscalización; (2) número, valor nominal y numeración de participaciones; (3) transmisión y sucesión; y (4) contenido y formalidades de los libros societarios. Estos puntos deben corregirse contra el texto vigente del Decreto-Ley 88, modificado por el Decreto-Ley 133, y validarse con la notaría/Registro Mercantil.
+La comparación confirma que el borrador **no está todavía listo para presentación**. El punto de control y fiscalización ya cuenta con una propuesta de redacción incorporada, pero su nombramiento y validación notarial siguen pendientes. Los vacíos más importantes son: (1) formalizar la designación y aceptación de la persona que ejercerá el control; (2) número, valor nominal y numeración de participaciones; (3) transmisión y sucesión; y (4) contenido y formalidades de los libros societarios. Estos puntos deben corregirse contra el texto vigente del Decreto-Ley 88, modificado por el Decreto-Ley 133, y validarse con la notaría/Registro Mercantil.
 
 ## 6. Trazabilidad y límites de esta revisión
 
 Esta comparación se realizó leyendo la transcripción del DOCX recuperado directamente del repositorio y el borrador Markdown indicado arriba. La extracción automática conserva el contenido textual de párrafos y tablas; no sustituye la inspección visual del formato, firmas, sellos, imágenes o elementos no textuales del DOCX original.
 
 Este informe es una comparación documental y de consistencia. No constituye dictamen jurídico ni aprobación administrativa/notarial. No se modificó el texto de los estatutos en esta fase.
+
+
+## 7. Actualización posterior: estructura de control y fiscalización
+
+En una revisión adicional del régimen de los artículos 48.1 y 89 a 92 del Decreto-Ley 88/2024 se confirmó que, si el socio único es también administrador, no puede formar parte del órgano de Control y Fiscalización. El modelo PAE indica que en las S.U.R.L. puede designarse a un tercero para asumir esas atribuciones. En consecuencia, el borrador JABEZ se actualizó para proponer un órgano unipersonal integrado por una persona natural distinta del socio único-administrador, con funciones de control patrimonial y de cumplimiento, informes escritos trimestrales y alertas inmediatas ante hechos relevantes.
+
+La persona no ha sido designada. Quedan pendientes su identidad, aceptación, duración, sustitución y eventual remuneración, así como la validación de la redacción con la notaría y el Registro Mercantil. La periodicidad trimestral es una propuesta estatutaria, no una frecuencia fijada expresamente por la norma.
