@@ -217,3 +217,8 @@ La denominación legal propuesta para el trámite es **JABEZ SURL**, sujeta a co
 ## 17. Decisión sobre la plantilla laboral inicial
 
 Con fecha 4 de diciembre de 2026, el promotor confirmó que JABEZ iniciará sin trabajadores contratados. El socio único ejercerá inicialmente las funciones de administración. La contratación de personal podrá evaluarse posteriormente según las necesidades operativas, la capacidad económica y los requisitos legales aplicables. Esta previsión no debe confundirse con la declaración administrativa del número de trabajadores, que se completará según las categorías y campos que establezca la Plataforma de Actores Económicos.
+
+
+## 18. Decisión sobre establecimientos iniciales
+
+Con fecha 4 de diciembre de 2026, el promotor confirmó que JABEZ comenzará operando únicamente desde el domicilio social propuesto en Calle Dolores Betancourt 205a, entre Calle Pancha Agramonte y Calle Domingo Puentes, Reparto La Caridad, municipio y provincia de Camagüey, CP 70100, República de Cuba. No se prevén inicialmente otros locales, almacenes ni puntos de venta. Esta decisión no impide que la sociedad establezca otros locales en el futuro, siempre que se cumplan los requisitos legales y administrativos. El inmueble pertenece a la abuela del promotor; la conformidad para su uso como domicilio social deberá quedar acreditada mediante la autorización y los documentos que correspondan.
