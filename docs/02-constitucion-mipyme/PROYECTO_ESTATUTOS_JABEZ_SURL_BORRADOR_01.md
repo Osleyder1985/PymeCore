@@ -3,7 +3,7 @@
 - **Proyecto:** PymeCore
 - **Denominación empresarial propuesta:** JABEZ
 - **Forma jurídica propuesta:** Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.)
-- **Versión:** Borrador de trabajo 0.2
+- **Versión:** Borrador de trabajo 0.3
 - **Fecha de elaboración:** 4 de diciembre de 2026
 - **Estado:** borrador en construcción; contiene decisiones aprobadas por el promotor y cláusulas pendientes de completar y verificar.
 - **Carácter del documento:** proyecto para revisión y adecuación jurídica, administrativa y notarial. No es todavía escritura pública, estatuto aprobado ni documento constitutivo con eficacia registral.
@@ -279,7 +279,7 @@ El socio único podrá acordar la creación de reservas voluntarias, determinar 
 
 No se acordará ni ejecutará distribución alguna si, como consecuencia de ella, la sociedad no pudiera pagar sus deudas a medida que vencieran en el curso ordinario de sus negocios o si el total de sus activos fuera inferior a la suma de su pasivo. Toda distribución contraria a estos límites quedará sujeta a las consecuencias de restitución previstas en la ley.
 
-La decisión de distribución expresará el importe, el momento y la forma de pago. La remuneración del administrador y del órgano de Control y Fiscalización, cuando proceda, no constituye distribución de utilidades.
+La decisión de distribución expresará el importe, el momento y la forma de pago. El pago íntegro de los dividendos se realizará dentro del plazo máximo de doce (12) meses contado desde la fecha del acuerdo de distribución, sin perjuicio de que el socio único establezca un plazo menor y una forma de pago determinada. La remuneración del administrador y del órgano de Control y Fiscalización, cuando proceda, no constituye distribución de utilidades.
 
 ### Artículo 25. Pérdidas y medidas de saneamiento
 
@@ -307,7 +307,7 @@ En caso de fallecimiento del socio único, se aplicarán las normas sucesorias c
 
 La voluntad del socio único es favorecer la continuidad de la sociedad y que sus sucesores puedan mantener la titularidad de las participaciones, individual o conjuntamente, siempre que la legislación admita esa forma de adjudicación y cada sucesor reúna los requisitos legales para adquirir la condición de socio. Si varias personas resultan cotitulares de una misma participación o de participaciones en comunidad, ejercerán los derechos frente a la sociedad por medio de un representante común cuando así lo exija la ley o resulte necesario para el funcionamiento societario. La designación y acreditación de ese representante se comunicarán al órgano de Administración y se anotarán en el Libro Registro de socios.
 
-Si la sociedad llegara a tener varios socios y falleciera uno de ellos, los derechos de sus herederos o legatarios se regirán por la legislación sucesoria y societaria. En los supuestos en que la ley y estos Estatutos permitan el ejercicio de un derecho de adquisición preferente por los socios supervivientes respecto de las participaciones del fallecido, dicho derecho se ejercerá respetando los derechos sucesorios, el régimen económico matrimonial y las condiciones legales de valoración, adjudicación y pago. Esta previsión no priva automáticamente a los herederos o legatarios de los derechos que les reconozca la ley.
+Si la sociedad llegara a tener varios socios y falleciera uno de ellos, los derechos de sus herederos o legatarios se regirán por la legislación sucesoria y societaria. Los socios supervivientes tendrán el derecho de adquisición preferente respecto de las participaciones del socio fallecido frente a sus herederos testamentarios o legales, en la medida y con el alcance exigidos por el artículo 33.1, inciso p), del Decreto-Ley 88/2024, modificado por el Decreto-Ley 133/2026, y siempre con respeto a las normas sucesorias y al régimen económico del matrimonio. La forma de ejercicio, valoración y pago deberá quedar determinada en los Estatutos vigentes al producirse el fallecimiento y no podrá desconocer derechos inderogables de herederos o legatarios. Para JABEZ, mientras exista un único socio, no habrá socios supervivientes que ejerzan este derecho; por tanto, se aplicará el régimen sucesorio del primer párrafo y se favorecerá la continuidad por adjudicación válida a uno o varios sucesores. Si JABEZ adquiere pluralidad de socios, deberá precisarse mediante modificación estatutaria el procedimiento, plazo de ejercicio, método de valoración y condiciones de pago de este derecho antes de que resulte operativo.
 
 Si el socio único fallece sin que existan sucesores testamentarios o legales, ni la aportación tenga carácter común conforme al régimen económico matrimonial, se estará a lo dispuesto en el artículo 63 del Decreto-Ley 88/2024; en particular, la sociedad quedará sujeta a la consecuencia extintiva prevista legalmente. La sociedad no podrá continuar atribuyendo ficticiamente la titularidad de las participaciones a personas no legitimadas.
 
@@ -333,17 +333,29 @@ La definición de activos esenciales y de umbrales económicos para deuda y gara
 
 ### Artículo 29. Disolución
 
-La sociedad se disolverá por las causas previstas en la legislación vigente y por los acuerdos que legalmente pueda adoptar el socio único.
+La sociedad se disolverá por las causas previstas en el Decreto-Ley 88/2024, en su texto vigente, y demás legislación aplicable, entre ellas:
 
-La decisión de disolución se documentará y formalizará con las exigencias legales, notariales y registrales aplicables. La disolución no extingue por sí sola la personalidad jurídica cuando la ley prevea la subsistencia de esta para las operaciones de liquidación.
+a) Acuerdo del socio único, en ejercicio de las competencias que corresponden a la Junta General de Socios.
+b) Vencimiento del plazo de duración, si se hubiera establecido uno determinado y no se hubiera inscrito su prórroga.
+c) Imposibilidad manifiesta de cumplir el objeto social o falta de ejercicio de las actividades que lo integran.
+d) Pérdidas que reduzcan el patrimonio social por debajo del límite legal de las dos terceras partes del capital social.
+e) Agotamiento de las actividades que integran el objeto social antes del vencimiento del plazo de duración, cuando corresponda.
+f) Fusión o escisión total, en los términos legalmente previstos.
+g) Fallecimiento del socio único cuando no existan herederos ni legatarios con derecho a suceder, de acuerdo con el artículo 63 del Decreto-Ley 88/2024.
+h) Resolución judicial firme.
+i) Cualquier otra causa prevista en estos Estatutos o en la legislación vigente.
+
+La concurrencia de una causa legal será comprobada y documentada por el administrador, quien informará sin demora al socio único o a quien legalmente represente sus intereses y promoverá los acuerdos y trámites exigibles. La decisión de disolución se documentará y formalizará mediante escritura e inscripción registral cuando corresponda. La disolución abre el período de liquidación, salvo los supuestos legales de reorganización o extinción que dispongan otra cosa.
 
 ### Artículo 30. Liquidación
 
 Acordada o declarada la disolución, se abrirá el período de liquidación, salvo los supuestos legales de reorganización o extinción que dispongan otra cosa.
 
-La liquidación será realizada por la persona o personas designadas conforme a la legislación y al acuerdo válido del socio único. Se procederá a realizar los activos, atender las obligaciones sociales y distribuir, si existiera, el remanente conforme a la ley y a la titularidad de las participaciones.
+La liquidación será realizada por el liquidador o los liquidadores designados conforme a la legislación y al acuerdo válido del socio único, quienes asumirán las funciones que la ley atribuya a ese cargo y actuarán dentro de sus límites. El liquidador elaborará el inventario y balance que correspondan, identificará y realizará los activos, cobrará los créditos, atenderá o asegurará las obligaciones sociales conforme al orden legal de prelación, conservará la documentación y rendirá cuenta de su gestión.
 
-La extinción de la sociedad se solicitará una vez concluidas las operaciones de liquidación y cumplidas las formalidades registrales correspondientes.
+Concluidas las operaciones y satisfechos o debidamente garantizados los acreedores, el liquidador someterá al socio único el balance final y la propuesta de distribución del haber social remanente. El remanente, si existiera, corresponderá al titular de las participaciones en proporción a sus derechos, después de cumplir las obligaciones fiscales, laborales y demás cargas legales. No se distribuirán bienes ni fondos en perjuicio de los acreedores.
+
+La extinción de la sociedad se solicitará una vez concluidas las operaciones de liquidación y cumplidas las formalidades notariales, administrativas y registrales correspondientes.
 
 ## CAPÍTULO IX. LIBROS, DOCUMENTACIÓN Y DISPOSICIONES FINALES
 
@@ -437,6 +449,7 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 | Socios | Un socio único |
 | Capital social | 100 000,00 CUP |
 | Tipo de aportación | Dineraria, íntegramente suscrita; depósito bancario pendiente del procedimiento |
+| Estructura propuesta de participaciones | **Propuesta técnica pendiente de aprobación:** 1 000 participaciones de 100,00 CUP cada una, numeradas correlativamente del 1 al 1 000; total 100 000,00 CUP |
 | Participación | 100 % para el socio único |
 | Administrador | Administrador único; será el socio único |
 | Duración del cargo | Indefinida |
@@ -509,7 +522,7 @@ Este borrador recoge decisiones del promotor y formula una primera estructura es
 - requisito legal pendiente de verificación;
 - cláusula validada para presentación.
 
-**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 0.2 incorpora una primera adecuación material a los incisos del artículo 33.1 del Decreto-Ley 88/2024, modificado por el Decreto-Ley 133/2026, especialmente en materia de inicio de operaciones, participación a distancia, sucesión y restricciones de transmisión. Quedan pendientes la definición numérica de las participaciones y la validación notarial y registral de las cláusulas indicadas.
+**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 0.3 incorpora una revisión adicional de la distribución de dividendos, causas de disolución y operaciones de liquidación. También propone una estructura aritmética de participaciones de 1 000 unidades de 100,00 CUP cada una, que permanece expresamente pendiente de aprobación del promotor. Quedan pendientes la definición numérica de las participaciones y la validación notarial y registral de las cláusulas indicadas.
 
 ---
 
