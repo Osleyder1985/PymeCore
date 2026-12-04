@@ -23,7 +23,7 @@ TERCERO: Que se ha propuesto a **Angela María Acosta Prieto** para integrar el 
 
 **TERCERO. Duración.** El nombramiento se propone por **tiempo indefinido**, sin perjuicio de las causas legales y estatutarias de terminación, sustitución o separación, y de las exigencias imperativas que resulten aplicables. Esta duración deberá cotejarse con la legislación vigente y con los criterios notariales y registrales antes de formalizar la decisión.
 
-**CUARTO. Remuneración.** **[SELECCIONAR Y COMPLETAR: El cargo se ejercerá sin remuneración / El cargo será remunerado por la cuantía de ______ CUP, con periodicidad ______ y condiciones ______].** La decisión deberá respetar las normas laborales, tributarias, contables y societarias que resulten aplicables.
+**CUARTO. Remuneración.** El cargo será **remunerado**. La cuantía de **[PENDIENTE] CUP**, la periodicidad de pago **[PENDIENTE]** y las demás condiciones **[PENDIENTE]** se determinarán antes de firmar la decisión definitiva. La remuneración deberá documentarse y tratarse conforme a las normas laborales, tributarias, contables y societarias que resulten aplicables.
 
 **QUINTO. Aceptación y efectividad.** La efectividad del nombramiento queda condicionada a la aceptación expresa y firmada por Angela María Acosta Prieto, a la comprobación de los requisitos e incompatibilidades aplicables y al cumplimiento de las formalidades legales, notariales y registrales que correspondan. No se entenderá efectivo antes de cumplirse esas condiciones.
 
@@ -50,7 +50,8 @@ Documento de identidad: [PENDIENTE]
 - [ ] Aceptación escrita firmada.
 - [ ] Ausencia de incompatibilidades comprobada conforme a la ley.
 - [x] Duración propuesta por tiempo indefinido por decisión del promotor; pendiente de validación jurídica y notarial.
-- [ ] Régimen de remuneración definido.
+- [x] Decisión empresarial: el cargo será remunerado.
+- [ ] Cuantía, periodicidad, forma de pago y demás condiciones por definir.
 - [ ] Texto cotejado con los Estatutos definitivos y con la notaría/Registro Mercantil.
 - [ ] Libro societario y formalidades de inscripción o comunicación identificados.
 
