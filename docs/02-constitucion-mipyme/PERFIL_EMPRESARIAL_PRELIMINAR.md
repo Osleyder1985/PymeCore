@@ -212,3 +212,8 @@ Esta definición empresarial sustituye el estado anterior de «actividad princip
 El 3 de diciembre de 2026, el promotor decidió que **JABEZ** será el nombre elegido para la empresa. El lema seleccionado es: **«Bendecidos para crecer y protegidos para avanzar»**. La identidad tendrá inspiración bíblica en la oración de Jabez (1 Crónicas 4:9-10), con proyección comercial moderna, profesional, diversificada y abierta a todos los clientes y colaboradores.
 
 La denominación legal propuesta para el trámite es **JABEZ SURL**, sujeta a comprobación de disponibilidad y aprobación conforme al procedimiento cubano. La elección del nombre no equivale a reserva, inscripción ni autorización registral. La filosofía institucional propuesta se fundamenta en bendición, expansión, protección, integridad y prosperidad.
+
+
+## 17. Decisión sobre la plantilla laboral inicial
+
+Con fecha 4 de diciembre de 2026, el promotor confirmó que JABEZ iniciará sin trabajadores contratados. El socio único ejercerá inicialmente las funciones de administración. La contratación de personal podrá evaluarse posteriormente según las necesidades operativas, la capacidad económica y los requisitos legales aplicables. Esta previsión no debe confundirse con la declaración administrativa del número de trabajadores, que se completará según las categorías y campos que establezca la Plataforma de Actores Económicos.
