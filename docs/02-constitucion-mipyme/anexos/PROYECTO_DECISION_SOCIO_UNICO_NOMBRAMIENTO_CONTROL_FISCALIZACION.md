@@ -23,7 +23,7 @@ TERCERO: Que se ha propuesto a **Angela María Acosta Prieto** para integrar el 
 
 **TERCERO. Duración.** El nombramiento se propone por **tiempo indefinido**, sin perjuicio de las causas legales y estatutarias de terminación, sustitución o separación, y de las exigencias imperativas que resulten aplicables. Esta duración deberá cotejarse con la legislación vigente y con los criterios notariales y registrales antes de formalizar la decisión.
 
-**CUARTO. Remuneración.** El cargo será **remunerado**. La remuneración propuesta es de **5 000,00 CUP mensuales**. La forma de pago y las demás condiciones **[PENDIENTE]** se precisarán antes de firmar la decisión definitiva. La remuneración deberá documentarse y tratarse conforme a las normas laborales, tributarias, contables y societarias que resulten aplicables.
+**CUARTO. Remuneración.** El cargo será **remunerado**. La remuneración acordada por el socio único como propuesta es de **5 000,00 CUP mensuales**. La forma de pago y las demás condiciones **[PENDIENTE]** se precisarán antes de firmar la decisión definitiva. La remuneración deberá documentarse y tratarse conforme a las normas laborales, tributarias, contables y societarias que resulten aplicables.
 
 **QUINTO. Aceptación y efectividad.** La efectividad del nombramiento queda condicionada a la aceptación expresa y firmada por Angela María Acosta Prieto, a la comprobación de los requisitos e incompatibilidades aplicables y al cumplimiento de las formalidades legales, notariales y registrales que correspondan. No se entenderá efectivo antes de cumplirse esas condiciones.
 
