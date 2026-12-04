@@ -18,7 +18,7 @@
 | Actividad principal | Definida en el proyecto | CNAE 4690 — Venta al por mayor no especializada. Confirmar que su inclusión y redacción sean admitidas en el procedimiento de constitución. |
 | Actividades secundarias | Definidas en el proyecto | Los otros 28 códigos de la selección empresarial activa. Verificar su admisibilidad en el objeto social; la decisión empresarial no sustituye la aprobación de la autoridad. |
 | Proyecto empresarial | Pendiente | Describir actividad principal, actividades complementarias, productos/servicios, clientes y funcionamiento previsto, con el alcance que exija la plataforma. |
-| Establecimientos y trabajadores | Pendiente | Declarar número y datos requeridos. Si no habrá establecimientos adicionales al domicilio social, consignarlo de forma coherente con la plataforma. |
+| Establecimientos y trabajadores | Decisión inicial definida; datos de establecimientos por completar | La empresa comenzará sin trabajadores contratados. El socio único ejercerá inicialmente las funciones de administración. Confirmar en la plataforma cómo declarar al socio-administrador y si corresponde consignar cero trabajadores contratados. Definir si habrá establecimientos adicionales al domicilio social. |
 | Proyecto de estatutos | Pendiente | Preparar estatutos adecuados a la S.U.R.L. y a los datos definitivos de la empresa. |
 | Capital social y aportaciones | Pendiente de definir | Determinar cuantía, aportaciones dinerarias o no dinerarias, titularidad y valoración. Preparar evidencia del origen lícito y la documentación bancaria aplicable. |
 | Administrador y facultades | Pendiente | Definir administrador, facultades, representación y régimen de firma conforme a la ley y estatutos. |
@@ -112,3 +112,8 @@ El 3 de diciembre de 2026, el promotor eligió **JABEZ** como nombre de la empre
 - [ ] Obtener la aprobación o reserva oficial de la denominación por la autoridad competente.
 
 La elección empresarial está adoptada; su uso como denominación legal queda condicionado al trámite oficial. No se considera registrada ni reservada por esta decisión interna.
+
+
+## 10. Decisión sobre la plantilla inicial
+
+Con fecha 4 de diciembre de 2026, el promotor confirmó que JABEZ comenzará sus operaciones sin contratar trabajadores inicialmente. El socio único asumirá la administración de la sociedad. Esta decisión describe la plantilla laboral inicial prevista y no excluye la contratación posterior, que deberá realizarse conforme a la legislación laboral y al presupuesto de la empresa.
