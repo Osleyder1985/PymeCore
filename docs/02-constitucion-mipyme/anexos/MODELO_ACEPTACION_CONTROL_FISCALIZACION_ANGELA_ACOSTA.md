@@ -1,7 +1,7 @@
 # MODELO DE ACEPTACIÓN DEL CARGO DE INTEGRANTE DEL ÓRGANO DE CONTROL Y FISCALIZACIÓN
 
 **Proyecto:** JABEZ S.U.R.L.  
-**Estado:** Modelo para completar y revisar; no acredita por sí solo un nombramiento ni sustituye las formalidades legales.
+**Estado:** SUSPENDIDO. No firmar ni utilizar como aceptación efectiva. La revisión de los artículos 48.1, 89.2 y 90 del Decreto-Ley 88/2024 no ofrece base suficiente para integrar a una persona externa no socia en sustitución del socio único. Este modelo solo podrá reactivarse si la notaría o autoridad competente confirma por escrito que tal designación es jurídicamente admisible.
 
 ## I. Datos de la persona propuesta
 
@@ -43,3 +43,8 @@ En **[municipio]**, a **[día]** de **[mes]** de **[año]**.
 - [ ] Formalizar por separado la decisión del socio único y cumplir las inscripciones o comunicaciones exigibles.
 
 **Nota:** Este modelo recoge la conformidad comunicada por el promotor, pero debe ser leído y firmado personalmente por Angela María Acosta Prieto. No se ha insertado una firma ni se presume que este documento esté firmado.
+
+
+## Suspensión por revisión jurídica
+
+No firmar, presentar ni ejecutar este documento mientras permanezca suspendido el diseño del órgano de Control y Fiscalización de JABEZ S.U.R.L. La conformidad verbal o la propuesta de remuneración previamente comunicadas no constituyen nombramiento, contrato ni deuda de la sociedad. Solo podrá reactivarse después de obtener criterio jurídico/notarial expreso sobre la admisibilidad de la integración por una persona que no sea socia, y de aprobar una nueva decisión societaria si corresponde.
