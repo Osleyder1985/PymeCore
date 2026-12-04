@@ -3,7 +3,7 @@
 - **Proyecto:** PymeCore
 - **Denominación empresarial propuesta:** JABEZ
 - **Forma jurídica propuesta:** Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.)
-- **Versión:** Borrador de trabajo 0.5
+- **Versión:** Borrador de trabajo 0.6
 - **Fecha de elaboración:** 4 de diciembre de 2026
 - **Estado:** borrador en construcción; contiene decisiones aprobadas por el promotor y cláusulas pendientes de completar y verificar.
 - **Carácter del documento:** proyecto para revisión y adecuación jurídica, administrativa y notarial. No es todavía escritura pública, estatuto aprobado ni documento constitutivo con eficacia registral.
@@ -84,13 +84,13 @@ La selección de códigos CNAE constituye una decisión empresarial preparatoria
 
 El capital social se fija en **cien mil pesos cubanos (100 000,00 CUP)**. La totalidad del capital será suscrita por el socio único mediante aportación dineraria, equivalente al cien por ciento (100 %) del capital social.
 
-El capital se expresará en pesos cubanos y se dividirá en participaciones sociales de igual valor nominal, numeradas correlativamente. El número de participaciones y su valor nominal deberán consignarse en la escritura constitutiva y en este artículo antes de su otorgamiento, de manera que el producto del número de participaciones por su valor nominal sea exactamente **100 000,00 CUP**. No se presume ni se fija en este borrador una cantidad de participaciones que el promotor no haya aprobado.
+El capital se expresará en pesos cubanos y se dividirá en **cien (100) participaciones sociales**, de igual valor nominal de **mil pesos cubanos (1 000,00 CUP)** cada una, numeradas correlativamente del uno (1) al cien (100), ambas inclusive. El producto del número de participaciones por su valor nominal asciende exactamente a **100 000,00 CUP**.
 
 El desembolso y la acreditación de la aportación dineraria se efectuarán mediante depósito a la vista en la institución bancaria autorizada y conforme a la Resolución 98/2026 del Banco Central de Cuba, sus disposiciones complementarias y el procedimiento vigente para la constitución. La suscripción estatutaria no sustituye la acreditación bancaria del desembolso.
 
 ### Artículo 9. Participaciones y titularidad del socio único
 
-El capital social estará representado por **[PENDIENTE: número] participaciones sociales**, de valor nominal **[PENDIENTE: valor nominal en CUP]** cada una, numeradas correlativamente del uno ([PENDIENTE]) al [PENDIENTE], ambas inclusive.
+El capital social estará representado por **cien (100) participaciones sociales**, de valor nominal **mil pesos cubanos (1 000,00 CUP)** cada una, numeradas correlativamente del uno (1) al cien (100), ambas inclusive.
 
 El socio único fundador adquirirá la totalidad de las participaciones, que representan el cien por ciento (100 %) del capital social y confieren los derechos económicos y políticos reconocidos por la legislación y estos Estatutos.
 
@@ -452,7 +452,7 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 | Socios | Un socio único |
 | Capital social | 100 000,00 CUP |
 | Tipo de aportación | Dineraria, íntegramente suscrita; depósito bancario pendiente del procedimiento |
-| Estructura propuesta de participaciones | **Propuesta técnica pendiente de aprobación:** 1 000 participaciones de 100,00 CUP cada una, numeradas correlativamente del 1 al 1 000; total 100 000,00 CUP |
+| Estructura propuesta de participaciones | **Decisión aprobada:** 100 participaciones de 1 000,00 CUP cada una, numeradas correlativamente del 1 al 100; total 100 000,00 CUP |
 | Transmisión mortis causa en futura sociedad pluripersonal | Se reconoce el derecho de adquisición preferente de los socios supervivientes previsto en el artículo 33.1 p); **pendiente de completar** el plazo, valoración y forma de pago antes de incorporar nuevos socios |
 | Transmisión inter vivos en futura sociedad pluripersonal | Plazo propuesto de 15 días hábiles para ejercer el derecho de adquisición preferente; **pendiente de aprobación del promotor** y de cotejo con la práctica notarial |
 | Control y Fiscalización | Propuesta de integración por una tercera persona distinta del socio único-administrador, basada en la guía PAE y sujeta a confirmación de compatibilidad con los artículos 89 y 90 del DL 88/2024 |
@@ -508,7 +508,7 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 1. Datos generales y de identificación del socio único.
 2. Datos completos del administrador único y confirmación documental de su elegibilidad e inexistencia de incompatibilidades.
 3. Confirmación de la denominación por la autoridad competente.
-4. Número y valor nominal de las participaciones, según la estructura legal y notarial aplicable.
+4. Confirmación notarial y registral de la estructura de 100 participaciones de 1 000,00 CUP cada una y su reflejo en la escritura constitutiva.
 5. Documento de autorización de Ana María Prieto Ayra y evidencia del derecho de uso del domicilio.
 6. Confirmación de si el domicilio requiere alguna autorización territorial especial.
 7. Redacción final del objeto social aceptada por la autoridad, tras el análisis de admisibilidad de los 29 códigos y de las restricciones sectoriales.
@@ -528,7 +528,7 @@ Este borrador recoge decisiones del promotor y formula una primera estructura es
 - requisito legal pendiente de verificación;
 - cláusula validada para presentación.
 
-**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 0.5 precisa el tratamiento de ausencias reiteradas y empates en una eventual sociedad pluripersonal, y registra en el Anexo II los dos asuntos que requieren validación antes de incorporar nuevos socios: el régimen de adquisición preferente mortis causa y la integración del órgano de Control y Fiscalización por un tercero. Quedan pendientes la definición numérica de las participaciones y la validación notarial y registral de las cláusulas indicadas.
+**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 0.5 precisa el tratamiento de ausencias reiteradas y empates en una eventual sociedad pluripersonal, y registra en el Anexo II los dos asuntos que requieren validación antes de incorporar nuevos socios: el régimen de adquisición preferente mortis causa y la integración del órgano de Control y Fiscalización por un tercero. La estructura numérica de las participaciones quedó definida en la versión 0.6: 100 participaciones de 1 000,00 CUP cada una. Continúan pendientes la validación notarial y registral de las cláusulas indicadas.
 
 ---
 
