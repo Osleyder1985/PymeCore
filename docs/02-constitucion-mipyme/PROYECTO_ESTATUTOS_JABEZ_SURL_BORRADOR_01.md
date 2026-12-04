@@ -463,6 +463,7 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 9. Verificación jurídica de la cláusula de sucesión y continuidad, incluidos la posible titularidad conjunta de varios herederos, el representante común, la adjudicación de participaciones, la representación por incapacidad y la procedencia de mediación o conciliación.
 10. Procedimiento general de solución de bloqueos entre socios, aplicable si en el futuro la sociedad deja de ser unipersonal.
 12. Verificación jurídica del porcentaje propuesto de mayoría reforzada del 75 %, definición de activos esenciales y umbrales económicos para endeudamiento o garantías.
+13. Evaluar la incorporación de servicios de limpieza, higienización y mantenimiento general para viviendas, locales, oficinas, almacenes e instalaciones de terceros. Esta línea fue manifestada como interés empresarial, pero no se incorpora todavía al objeto social porque el catálogo CNAE aprobado no contiene una actividad específica identificada para esos servicios; antes habrá que verificar el código y la descripción exactos en el CNAE preliminar actualizado y decidir formalmente si se amplía la selección.
 11. Revisión de los artículos relativos a libros societarios, decisiones electrónicas, administración y transmisión de participaciones frente a los textos oficiales y criterios notariales vigentes.
 
 ## C. Control de versión
