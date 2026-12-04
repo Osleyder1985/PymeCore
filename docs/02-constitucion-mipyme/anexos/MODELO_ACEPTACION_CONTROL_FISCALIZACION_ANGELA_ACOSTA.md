@@ -39,7 +39,7 @@ En **[municipio]**, a **[día]** de **[mes]** de **[año]**.
 - [ ] Comprobar los requisitos e incompatibilidades legales aplicables.
 - [x] Duración propuesta: por tiempo indefinido.
 - [x] Remuneración propuesta: 5 000,00 CUP mensuales; pendiente aceptación expresa de Angela.
-- [ ] Firmar la aceptación y conservarla en el expediente societario.
+- [ ] Ratificar mediante firma la aceptación del cargo, de la remuneración de 5 000,00 CUP mensuales y del pago mediante transferencia bancaria; conservar el documento en el expediente societario.
 - [ ] Formalizar por separado la decisión del socio único y cumplir las inscripciones o comunicaciones exigibles.
 
 **Nota:** Este modelo recoge la conformidad comunicada por el promotor, pero debe ser leído y firmado personalmente por Angela María Acosta Prieto. No se ha insertado una firma ni se presume que este documento esté firmado.
