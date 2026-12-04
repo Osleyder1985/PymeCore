@@ -224,6 +224,16 @@ Con fecha 4 de diciembre de 2026, el promotor confirmó que JABEZ iniciará sin 
 Con fecha 4 de diciembre de 2026, el promotor confirmó que JABEZ comenzará operando únicamente desde el domicilio social propuesto en Calle Dolores Betancourt 205a, entre Calle Pancha Agramonte y Calle Domingo Puentes, Reparto La Caridad, municipio y provincia de Camagüey, CP 70100, República de Cuba. No se prevén inicialmente otros locales, almacenes ni puntos de venta. Esta decisión no impide que la sociedad establezca otros locales en el futuro, siempre que se cumplan los requisitos legales y administrativos. El inmueble pertenece a la abuela del promotor; la conformidad para su uso como domicilio social deberá quedar acreditada mediante la autorización y los documentos que correspondan.
 
 
-## 19. Conformidad de la propietaria para el uso del domicilio social
+## 19. Titularidad y formalización del uso gratuito del domicilio social
 
-El 4 de diciembre de 2026, el promotor informó que su abuela, Ana María Prieto Ayra, propietaria del inmueble propuesto como domicilio social de JABEZ, está dispuesta a firmar una autorización escrita para ese uso. La autorización aún no está firmada ni incorporada al expediente. Su preparación, firma y acompañamiento de los documentos acreditativos correspondientes quedan pendientes antes de presentar el domicilio como debidamente autorizado.
+El 4 de diciembre de 2026, el promotor confirmó que su abuela, **Ana María Prieto Ayra**, es la única propietaria que aparece en el título de propiedad del inmueble propuesto como domicilio social de JABEZ. El promotor confirmó también que ella está dispuesta a permitir el uso del inmueble y que la cesión será **gratuita, sin alquiler**.
+
+La titularidad exclusiva significa que, según la información comunicada, no hay otros copropietarios que deban incorporarse por esa condición. La conformidad de la propietaria aún debe formalizarse; no debe describirse como autorización firmada ni como derecho de uso ya perfeccionado.
+
+La Ley 187/2026, Ley de la Vivienda, en su artículo 72.4, establece que cuando la vivienda destinada a domicilio social o establecimiento de una MIPYME pertenece a un pariente por consanguinidad o afinidad hasta el segundo grado de uno de los socios, no existe obligación de arrendarla para esa actividad. La relación abuela-nieto está comprendida en ese grado de consanguinidad.
+
+Dado que la decisión es permitir el uso gratuitamente, debe examinarse la formalización mediante **comodato**. El artículo 73 de la Ley 187/2026 dispone que el comodato de vivienda se formaliza por escritura pública ante notario y se inscribe en el Registro Central de la Propiedad de Bienes Inmuebles. Una autorización privada firmada no sustituye esas formalidades.
+
+**Pendiente de consulta notarial:** determinar quién debe comparecer como comodatario y cómo instrumentar el acto si JABEZ todavía no existe como persona jurídica. No debe figurar JABEZ SURL como sociedad constituida antes de su constitución e inscripción. También queda pendiente aportar a la notaría el título de propiedad y los documentos que esta solicite. No se almacenarán en este repositorio números de identidad ni otros datos personales innecesarios.
+
+**Estado:** propietaria única identificada según confirmación del promotor; conformidad comunicada; uso gratuito acordado; escritura pública e inscripción registral pendientes.
