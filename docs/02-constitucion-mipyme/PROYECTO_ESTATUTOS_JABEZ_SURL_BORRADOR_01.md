@@ -3,7 +3,7 @@
 - **Proyecto:** PymeCore
 - **Denominación empresarial propuesta:** JABEZ
 - **Forma jurídica propuesta:** Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.)
-- **Versión:** Borrador de trabajo 0.4
+- **Versión:** Borrador de trabajo 0.5
 - **Fecha de elaboración:** 4 de diciembre de 2026
 - **Estado:** borrador en construcción; contiene decisiones aprobadas por el promotor y cláusulas pendientes de completar y verificar.
 - **Carácter del documento:** proyecto para revisión y adecuación jurídica, administrativa y notarial. No es todavía escritura pública, estatuto aprobado ni documento constitutivo con eficacia registral.
@@ -322,10 +322,11 @@ Mientras la sociedad sea unipersonal, las decisiones corresponden al socio únic
 Si la sociedad adquiere pluralidad de socios, se aplicarán las reglas siguientes, que deberán interpretarse junto con las mayorías imperativas de la ley:
 
 a) Las convocatorias se cursarán por medio que permita acreditar su envío, recepción y contenido, con la antelación legal o estatutaria aplicable, e incluirán orden del día, fecha, hora, lugar o medio telemático y documentación necesaria.
-b) La ausencia injustificada de un socio debidamente convocado no impedirá por sí sola celebrar la reunión cuando se alcance el quórum legal y estatutario. La ausencia reiterada se documentará en las actas y se comunicará al socio ausente para que exponga las razones.
+b) La ausencia injustificada de un socio debidamente convocado no impedirá por sí sola celebrar la reunión cuando se alcance el quórum legal y estatutario. Se considerará reiterada, a los efectos de activar este procedimiento interno, la ausencia injustificada a dos sesiones consecutivas o a tres sesiones dentro de un mismo ejercicio económico. La ausencia se documentará en las actas y se comunicará al socio ausente para que exponga las razones y pueda justificarla. Esta calificación no produce por sí sola la pérdida de la condición de socio ni sustituye el procedimiento y las garantías que exija la ley.
 c) No se considerará aprobada una decisión por el mero hecho de la ausencia de un socio. Se respetarán los quórums y mayorías exigidos por la ley y estos Estatutos.
-d) Ante un desacuerdo que impida adoptar una decisión necesaria, el administrador remitirá a los socios una propuesta motivada y convocará una nueva reunión dentro de un plazo razonable no inferior al exigido legalmente. Los socios procurarán negociar de buena fe y podrán acudir a mediación o conciliación voluntaria si todos lo aceptan.
-e) Si el bloqueo persiste y compromete la continuidad, el cumplimiento de obligaciones o la conservación del patrimonio social, cualquier socio podrá acudir a los mecanismos administrativos o judiciales que correspondan. No se utilizará esta cláusula para privar a un socio de sus derechos ni para imponer una transmisión forzosa de participaciones fuera de los casos legalmente admitidos.
+d) Cuando una votación entre socios resulte empatada, la propuesta se tendrá por no aprobada; ningún administrador ni presidente tendrá voto dirimente, salvo que una norma imperativa o una modificación estatutaria válida disponga otra cosa. El empate se hará constar en el acta y no podrá ejecutarse el acuerdo propuesto.
+e) Ante un desacuerdo que impida adoptar una decisión necesaria, el administrador remitirá a los socios una propuesta motivada y convocará una nueva reunión dentro de un plazo razonable no inferior al exigido legalmente. Los socios procurarán negociar de buena fe y podrán acudir a mediación o conciliación voluntaria si todos lo aceptan.
+f) Si el bloqueo persiste y compromete la continuidad, el cumplimiento de obligaciones o la conservación del patrimonio social, cualquier socio podrá acudir a los mecanismos administrativos o judiciales que correspondan. No se utilizará esta cláusula para privar a un socio de sus derechos ni para imponer una transmisión forzosa de participaciones fuera de los casos legalmente admitidos.
 
 Para determinadas decisiones estratégicas, el socio único expresa su voluntad de que, si la sociedad pasa a ser pluripersonal, se establezca una mayoría reforzada del **setenta y cinco por ciento (75 %) del capital con derecho a voto**, siempre que sea admisible para la materia concreta y no contradiga una mayoría imperativa. Podrán quedar comprendidas la modificación sustancial del objeto social, disposición o gravamen de activos esenciales, endeudamiento extraordinario y garantías fuera de límites, aumentos o reducciones de capital, modificaciones estructurales y disolución voluntaria. Esta mayoría no se aplica durante la unipersonalidad y deberá armonizarse con las reglas legales y con la futura composición del capital.
 
@@ -452,6 +453,8 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 | Capital social | 100 000,00 CUP |
 | Tipo de aportación | Dineraria, íntegramente suscrita; depósito bancario pendiente del procedimiento |
 | Estructura propuesta de participaciones | **Propuesta técnica pendiente de aprobación:** 1 000 participaciones de 100,00 CUP cada una, numeradas correlativamente del 1 al 1 000; total 100 000,00 CUP |
+| Transmisión mortis causa en futura sociedad pluripersonal | Se reconoce el derecho de adquisición preferente de los socios supervivientes previsto en el artículo 33.1 p); **pendiente de completar** el plazo, valoración y forma de pago antes de incorporar nuevos socios |
+| Control y Fiscalización | Propuesta de integración por una tercera persona distinta del socio único-administrador, basada en la guía PAE y sujeta a confirmación de compatibilidad con los artículos 89 y 90 del DL 88/2024 |
 | Participación | 100 % para el socio único |
 | Administrador | Administrador único; será el socio único |
 | Duración del cargo | Indefinida |
@@ -524,7 +527,7 @@ Este borrador recoge decisiones del promotor y formula una primera estructura es
 - requisito legal pendiente de verificación;
 - cláusula validada para presentación.
 
-**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 0.4 armoniza el régimen de libros societarios con los artículos 34 y 48.2 del Decreto-Ley 88/2024 y añade la obligación de hacer constar la unipersonalidad en toda la documentación social. Se mantiene pendiente la validación de la integración del órgano de Control y Fiscalización por un tercero y la concreción del derecho preferente mortis causa para una eventual sociedad pluripersonal. Quedan pendientes la definición numérica de las participaciones y la validación notarial y registral de las cláusulas indicadas.
+**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 0.5 precisa el tratamiento de ausencias reiteradas y empates en una eventual sociedad pluripersonal, y registra en el Anexo II los dos asuntos que requieren validación antes de incorporar nuevos socios: el régimen de adquisición preferente mortis causa y la integración del órgano de Control y Fiscalización por un tercero. Quedan pendientes la definición numérica de las participaciones y la validación notarial y registral de las cláusulas indicadas.
 
 ---
 
