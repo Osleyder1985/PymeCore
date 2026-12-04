@@ -3,7 +3,7 @@
 - **Proyecto:** PymeCore
 - **Denominación empresarial propuesta:** JABEZ
 - **Forma jurídica propuesta:** Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.)
-- **Versión:** Borrador de trabajo 1.4
+- **Versión:** Borrador de trabajo 1.5
 - **Fecha de elaboración:** 4 de diciembre de 2026
 - **Estado:** borrador en construcción; contiene decisiones aprobadas por el promotor y cláusulas pendientes de completar y verificar.
 - **Carácter del documento:** proyecto para revisión y adecuación jurídica, administrativa y notarial. No es todavía escritura pública, estatuto aprobado ni documento constitutivo con eficacia registral.
@@ -94,7 +94,7 @@ El desembolso y la acreditación de la aportación dineraria se efectuarán medi
 
 El capital social estará representado por **[PENDIENTE: número definitivo de participaciones, superior a cien] participaciones sociales**, de valor nominal **[PENDIENTE: valor nominal en CUP]** cada una, numeradas correlativamente desde el uno (1) hasta el número total que se establezca. La estructura propuesta de 1 000 participaciones de 100,00 CUP cada una se mantiene como referencia técnica pendiente de confirmación.
 
-El socio único fundador adquirirá la totalidad de las participaciones, que representan el cien por ciento (100 %) del capital social y confieren los derechos económicos y políticos reconocidos por la legislación y estos Estatutos.
+El socio único fundador adquirirá la totalidad de las participaciones, que representan el cien por ciento (100 %) del capital social y confieren los derechos económicos y políticos reconocidos por la legislación y estos Estatutos. Las participaciones son indivisibles y acumulables; atribuyen los mismos derechos, cuyo ejercicio se corresponde con la aportación de cada titular, y no estarán representadas mediante títulos valores.
 
 La escritura constitutiva identificará al socio único con los datos generales exigidos por la legislación notarial y registral. Esos datos se completarán en el instrumento constitutivo y no se reproducirán en copias de trabajo que no los necesiten.
 
@@ -104,7 +104,7 @@ La aportación inicial será exclusivamente dineraria por el importe indicado en
 
 El socio único declarará ante la institución bancaria la licitud de los fondos y aportará la información y documentación que exijan las disposiciones bancarias y de prevención aplicables.
 
-Los aumentos de capital podrán instrumentarse mediante creación de nuevas participaciones o elevación del valor nominal de las existentes, en los términos que permita la legislación. Las reducciones podrán realizarse por disminución del valor nominal, amortización o agrupación de participaciones, y expresarán la cifra, finalidad, procedimiento, plazo de ejecución y, en su caso, suma a reintegrar, con cumplimiento de las garantías legales para acreedores y socios.
+Los aumentos de capital podrán instrumentarse mediante nuevas aportaciones dinerarias o no dinerarias, creación de nuevas participaciones, elevación del valor nominal de las existentes o retención de utilidades, en los términos que permita la legislación. Cuando el aumento se realice elevando el valor nominal de las participaciones, se requerirá el consentimiento de todos los socios, conforme a la ley. Las reducciones podrán realizarse por disminución del valor nominal, amortización o agrupación de participaciones, y expresarán la cifra, finalidad, procedimiento, plazo de ejecución y, en su caso, suma a reintegrar, con cumplimiento de las garantías legales para acreedores y socios.
 
 Todo aumento o reducción requerirá decisión del socio único, modificación estatutaria, escritura pública e inscripción registral cuando así lo exijan las normas vigentes. La incorporación de aportaciones adicionales no se entenderá realizada hasta cumplir esas formalidades.
 
@@ -538,7 +538,7 @@ Este borrador recoge decisiones del promotor y formula una primera estructura es
 - requisito legal pendiente de verificación;
 - cláusula validada para presentación.
 
-**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 1.4 depura la cláusula sucesoria para evitar duplicar el derecho preferente mortis causa, reconoce la excepción legal para adquisiciones por causa de muerte y distingue la extinción de la S.U.R.L. sin sucesores del tratamiento de derechos matrimoniales. Se mantienen pendientes la armonización del derecho preferente mortis causa con el artículo 63.2, la composición legal del órgano de Control y Fiscalización, la confirmación del número definitivo de participaciones y la formalización del comodato del domicilio.
+**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 1.5 incorpora al artículo 9 la naturaleza indivisible y acumulable de las participaciones y la prohibición de representarlas mediante títulos valores; además, completa las vías legales de aumento de capital y el consentimiento requerido para elevar el valor nominal. Se mantienen pendientes la armonización del derecho preferente mortis causa con el artículo 63.2, la composición legal del órgano de Control y Fiscalización, la confirmación del número definitivo de participaciones y la formalización del comodato del domicilio.
 
 ---
 
