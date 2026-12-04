@@ -1,0 +1,81 @@
+# Comparación del modelo de estatutos del PAE con el borrador de JABEZ S.U.R.L.
+
+- **Fecha:** 4 de diciembre de 2026.
+- **Documento modelo:** `MODELO_ESTATUTOS_SOCIALES_MIPYMES.docx`, ubicado en la raíz del repositorio.
+- **SHA-256 del DOCX:** `b7c0f2000d16f613c47a9dfacaecfdbe73967a1ecc9818ac49181ea675a31320`.
+- **Transcripción de trabajo:** `docs/13-extraccion-documental/textos-extraidos/MODELO_ESTATUTOS_SOCIALES_MIPYMES_PAE.md`.
+- **Borrador comparado:** `docs/02-constitucion-mipyme/PROYECTO_ESTATUTOS_JABEZ_SURL_BORRADOR_01.md`.
+- **SHA del borrador comparado:** `14156284463a6a19b44334c82dbbbd0884b3b8b1`.
+
+## 1. Naturaleza y alcance del modelo PAE
+
+El propio documento del PAE declara que es una **guía auxiliar no vinculante**, no una plantilla obligatoria que deba copiarse literalmente. Explica expresamente que fue concebida para sociedades con dos o más socios y que las sociedades unipersonales deben adaptar sus disposiciones: en particular, no existe Junta General asamblearia, sino decisiones del socio único.
+
+Por tanto, no corresponde reproducir mecánicamente en JABEZ las cláusulas de Junta General, quórum, convocatorias, votaciones entre socios o distribución de capital entre varios socios. Sí corresponde aprovechar sus recomendaciones compatibles con una S.U.R.L. y verificar siempre la legislación vigente por encima del modelo.
+
+## 2. Comparación por materias
+
+| Materia del modelo PAE | Situación en el borrador JABEZ | Resultado y trabajo necesario |
+|---|---|---|
+| Denominación y forma social | Art. 1 identifica JABEZ S.U.R.L. y condiciona el nombre a aprobación. | **Cubierto.** Mantener pendiente la aprobación oficial de la denominación. |
+| Objeto social | Arts. 6-7 y Anexo I recogen CNAE 4690 principal y 28 secundarias. | **Cubierto como propuesta.** No copiar la recomendación antigua del modelo de formular un objeto genérico sin límites; prevalecen el catálogo y las reglas vigentes. Confirmar admisibilidad oficial de cada actividad. |
+| Domicilio y cambio | Art. 3 identifica dirección, propietaria y necesidad de autorización; contempla cambio conforme a ley. | **Cubierto con documento pendiente.** Obtener autorización y acreditar el derecho de uso. |
+| Duración | Art. 4 establece duración indefinida. | **Cubierto.** Coincide con las alternativas que explica el modelo. |
+| Comunicaciones telemáticas y correo | Art. 14 contiene reglas generales de medios electrónicos. | **Parcial.** Completar dirección electrónica de contacto, actualización y constancia de recepción cuando corresponda; incorporar la dirección del socio al registro societario conforme al régimen legal. |
+| Capital, participaciones y numeración | Arts. 8-10 fijan 100 000 CUP y titularidad del 100 %, pero dejan pendiente número y valor nominal de participaciones. | **Incompleto.** Definir número, valor nominal y numeración correlativa, además de expresar la titularidad íntegra del socio único, una vez confirmada la estructura admitida para S.U.R.L. No inventar esos datos. |
+| Aportaciones no dinerarias y su valoración | El proyecto prevé aportación inicial dineraria y no decide aportaciones no dinerarias. | **No aplicable a la aportación inicial aprobada.** Puede añadirse una regla para aportaciones futuras solo si se decide permitirlas y se define su valoración y formalización. No es necesario inventar una aportación no dineraria. |
+| Transmisión inter vivos | Art. 26 contiene una regulación general de transmisión. | **Parcial.** Desarrollar restricciones, procedimiento, documentación, precio/condiciones y derecho de adquisición preferente, en la medida compatible con la S.U.R.L. y la ley. Distinguir la etapa unipersonal de una eventual pluralidad futura. |
+| Sucesión por fallecimiento | Art. 27 contempla continuidad y herederos de forma condicionada. | **Parcial.** Expresar de manera ordenada el tratamiento de herederos, adjudicación, varios herederos, representación común si procede y derecho preferente de adquisición. No afirmar sucesión automática ni cotitularidad sin verificar el régimen legal. |
+| Aumento y reducción de capital | Art. 10 los somete a legislación y formalidades. | **Parcial.** Añadir el procedimiento societario y la autoridad competente para acordarlos, sin trasladar literalmente la Junta General del modelo. |
+| Órganos sociales | Arts. 11-20 prevén socio único y administrador único; no desarrollan de forma expresa y suficiente la solución de control/fiscalización. | **Punto crítico.** El modelo PAE incluye órgano de control y fiscalización, y para unipersonales indica que el socio único responde del control y fiscalización o puede designar a un tercero para esas atribuciones. Debe cotejarse el alcance obligatorio del régimen vigente y definir en estatutos una solución compatible. No crear un órgano colegiado artificial ni afirmar que un tercero es obligatorio sin base legal. |
+| Junta General | Arts. 12-13 sustituyen la Junta por decisiones del socio único. | **Adaptación correcta en principio.** Mantener decisiones escritas y asentadas en el libro. Las reglas de convocatoria, quórum y junta universal del modelo pluripersonal no deben copiarse a la S.U.R.L. mientras sea unipersonal. |
+| Administración y facultades | Arts. 15-20 y especialmente Art. 17 desarrollan nombramiento, administrador único, atribuciones, poderes, remuneración y deberes. | **Ampliamente cubierto.** Contrastar atribuciones con las competencias legales y evitar duplicidades con las del socio único o del órgano de control. |
+| Duración, sustitución y remuneración del administrador | Arts. 15-16 y 19 recogen nombramiento por el socio único, cargo indefinido, sustitución/separación y remuneración. | **Cubierto como decisión empresarial.** Confirmar que el plazo indefinido y régimen de remuneración son admisibles en la normativa y práctica registral aplicables. |
+| Actas y acuerdos | Arts. 13 y 31 contemplan decisiones y libros, pero requieren desarrollo. | **Parcial.** Precisar contenido mínimo de las decisiones del socio único, numeración, fecha, firma, conservación, certificaciones y transcripción al libro correspondiente. No aplicar el plazo de diez días del modelo a la S.U.R.L. sin justificación normativa. |
+| Control y fiscalización | Art. 21 contiene ética, transparencia y control interno, pero no equivale necesariamente al órgano/función de fiscalización del modelo. | **Incompleto y prioritario.** Diferenciar control interno de la sociedad, fiscalización societaria y auditoría externa. Determinar quién ejerce cada función y cómo informa. |
+| Ejercicio económico | Art. 22 fija 1 de enero a 31 de diciembre y contempla primer ejercicio ajustado al inicio. | **Cubierto.** El modelo coincide sustancialmente. |
+| Reservas, utilidades y pérdidas | Arts. 23-25 regulan contabilidad, utilidades y pérdidas. | **Cubierto con verificación.** Contrastar reservas obligatorias, límites de distribución, aprobación y momento de pago con las normas vigentes. No importar sin análisis la reserva voluntaria sugerida por el modelo. |
+| Reintegro al socio que deja de serlo | El proyecto no establece con suficiente precisión valoración, forma y plazo de reembolso. | **Pendiente de decisión y revisión.** Solo incorporar una fórmula si resulta aplicable a la S.U.R.L. y no contradice la sucesión/transmisión ni las reglas de protección del capital. |
+| Disolución y liquidación | Arts. 29-30 regulan ambas materias. | **Cubierto en términos generales.** Verificar causas legales, nombramiento y facultades del liquidador, inventario, balance inicial/final y destino del remanente. |
+| Solución de conflictos | Art. 28 aborda bloqueo futuro; el borrador remite a vías legales y mecanismos alternos en lo permitido. | **Parcial.** Distinguir conflicto entre socios (solo posible si deja de ser unipersonal), socio y sociedad, y sociedad y terceros. La mediación debe ser voluntaria o legalmente procedente y no impedir acudir al tribunal competente. |
+| Libros societarios y registro de socios | Art. 31 enumera libros, pero no desarrolla todos los datos y derechos del registro. | **Incompleto.** Alinear expresamente con el artículo 34 actualizado del Decreto-Ley 88: libro de actas del órgano de socios, administración y registro de socios; datos de titulares, participaciones y transmisiones, domicilio, actualización, consulta y certificación; forma y formalidades de habilitación/inscripción. |
+
+## 3. Diferencias del modelo que NO deben copiarse automáticamente
+
+1. **Junta General de Socios:** el modelo explica que su texto está pensado para sociedades pluripersonales. Para JABEZ unipersonal, la regla central son las decisiones del socio único.
+2. **Quórum, segunda/tercera convocatoria, junta universal y mayorías:** no son reglas operativas para un único socio. Solo se puede prever un régimen para una eventual transformación a sociedad pluripersonal, sujeto a la ley.
+3. **Distribución de participaciones entre socios A, B y C:** sustituir por la titularidad del 100 % del socio único y completar la estructura técnica de participaciones que legalmente corresponda.
+4. **Consejo de Administración:** no es la estructura aprobada para JABEZ; la decisión empresarial vigente es administrador único.
+5. **Secretario letrado:** la nota del propio modelo lo identifica como aplicable solo a MIPYME estatal; no trasladarlo a JABEZ.
+6. **Plazo de quince días hábiles para convocatorias y diez días para aprobar actas:** son propuestas del modelo para juntas pluripersonales; no incorporarlas sin verificar su necesidad y compatibilidad.
+7. **Referencia al Decreto 49/2021 y a la autorización del MEP en la redacción del modelo:** el modelo contiene referencias normativas anteriores. No deben copiarse como si describieran por sí solas el procedimiento vigente. Usar la matriz normativa actualizada y comprobar las normas oficiales vigentes.
+
+## 4. Correcciones prioritarias antes de considerar listo el borrador
+
+### Prioridad 1 — estructura legal de la S.U.R.L.
+- Resolver la cláusula de control y fiscalización: alcance de la responsabilidad del socio único, posibilidad de designar tercero y funciones, frecuencia e informes si procede.
+- Definir con precisión los órganos/funciones sin introducir una Junta General inexistente para la sociedad unipersonal.
+- Completar capital en participaciones: cantidad, valor nominal y numeración correlativa.
+
+### Prioridad 2 — derechos sobre participaciones y continuidad
+- Reescribir transmisión inter vivos y sucesión mortis causa, incluyendo restricciones y derecho preferente cuando proceda.
+- Regular el supuesto de varios herederos y representación común sin prejuzgar la adjudicación ni la aceptación registral.
+- Resolver, si es aplicable, la valoración y el reintegro de la participación.
+
+### Prioridad 3 — documentación y funcionamiento
+- Completar los libros societarios y el registro de socios según el artículo 34 actualizado del Decreto-Ley 88.
+- Detallar contenido y constancia de las decisiones escritas del socio único y decisiones electrónicas.
+- Revisar las cláusulas de utilidades, reservas, pérdidas y liquidación.
+- Completar comunicaciones y datos de contacto societarios.
+
+## 5. Conclusión
+
+El borrador de JABEZ ya sigue correctamente varias decisiones esenciales del modelo PAE y adapta la estructura a una sociedad unipersonal. No debe convertirse en una copia del modelo: el propio PAE advierte que es orientativo y que sus cláusulas de Junta General y distribución de socios requieren adaptación para S.U.R.L.
+
+La comparación confirma que el borrador **no está todavía listo para presentación**. Los vacíos más importantes son: (1) control y fiscalización; (2) número, valor nominal y numeración de participaciones; (3) transmisión y sucesión; y (4) contenido y formalidades de los libros societarios. Estos puntos deben corregirse contra el texto vigente del Decreto-Ley 88, modificado por el Decreto-Ley 133, y validarse con la notaría/Registro Mercantil.
+
+## 6. Trazabilidad y límites de esta revisión
+
+Esta comparación se realizó leyendo la transcripción del DOCX recuperado directamente del repositorio y el borrador Markdown indicado arriba. La extracción automática conserva el contenido textual de párrafos y tablas; no sustituye la inspección visual del formato, firmas, sellos, imágenes o elementos no textuales del DOCX original.
+
+Este informe es una comparación documental y de consistencia. No constituye dictamen jurídico ni aprobación administrativa/notarial. No se modificó el texto de los estatutos en esta fase.
