@@ -164,7 +164,7 @@ a) Representar a la sociedad ante personas naturales y jurídicas, organismos, a
 b) Suscribir y ejecutar contratos y actos jurídicos relacionados con el objeto social.
 c) Organizar las operaciones, recursos humanos, materiales, financieros y tecnológicos de la sociedad.
 d) Administrar el patrimonio social y velar por su conservación.
-e) Gestionar las cuentas bancarias y operaciones financieras, de acuerdo con las reglas bancarias, las facultades registradas y los controles internos.
+e) Abrir, operar y cerrar cuentas bancarias a nombre de la sociedad, así como gestionar depósitos, transferencias, pagos, cobros y demás operaciones financieras ordinarias, actuando individualmente y sin autorización previa del socio único para cada operación, siempre dentro de las facultades registradas, los acuerdos y límites aprobados por el socio único, las condiciones contractuales y las reglas de las instituciones financieras y la legislación aplicable.
 f) Dirigir la contabilidad, preparar estados financieros e informes y garantizar la conservación de la documentación.
 g) Elaborar y ejecutar planes, presupuestos y programas de trabajo.
 h) Proponer al socio único la aplicación de utilidades y las medidas necesarias ante pérdidas.
@@ -392,6 +392,7 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 | Duración del cargo | Indefinida |
 | Nombramiento, sustitución y separación | Competencia del socio único |
 | Facultades | Gestión y representación individual dentro de la ley y los Estatutos |
+| Operaciones bancarias | El administrador podrá abrir, operar y cerrar cuentas de la sociedad y realizar operaciones bancarias ordinarias individualmente, dentro de sus facultades, acuerdos y límites aprobados, y conforme a las reglas bancarias |
 | Endeudamiento ordinario | El administrador podrá contratar financiamiento para operaciones habituales sin autorización individual previa, dentro del presupuesto aprobado y de los límites estatutarios o acordados; el endeudamiento extraordinario y las garantías que excedan esos límites requerirán aprobación |
 | Delegación | Permitida mediante poderes o autorizaciones delimitados |
 | Remuneración | Sí; cuantía, periodicidad y condiciones determinadas y modificables por acuerdo del socio único |
