@@ -3,7 +3,7 @@
 - **Proyecto:** PymeCore
 - **Denominación empresarial propuesta:** JABEZ
 - **Forma jurídica propuesta:** Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.)
-- **Versión:** Borrador de trabajo 0.9
+- **Versión:** Borrador de trabajo 1.0
 - **Fecha de elaboración:** 4 de diciembre de 2026
 - **Estado:** borrador en construcción; contiene decisiones aprobadas por el promotor y cláusulas pendientes de completar y verificar.
 - **Carácter del documento:** proyecto para revisión y adecuación jurídica, administrativa y notarial. No es todavía escritura pública, estatuto aprobado ni documento constitutivo con eficacia registral.
@@ -345,12 +345,14 @@ La sociedad se disolverá por las causas previstas en el Decreto-Ley 88/2024, en
 a) Acuerdo del socio único, en ejercicio de las competencias que corresponden a la Junta General de Socios.
 b) Vencimiento del plazo de duración, si se hubiera establecido uno determinado y no se hubiera inscrito su prórroga.
 c) Imposibilidad manifiesta de cumplir el objeto social o falta de ejercicio de las actividades que lo integran.
-d) Pérdidas que reduzcan el patrimonio social por debajo del límite legal de las dos terceras partes del capital social.
-e) Agotamiento de las actividades que integran el objeto social antes del vencimiento del plazo de duración, cuando corresponda.
-f) Fusión o escisión total, en los términos legalmente previstos.
-g) Fallecimiento del socio único cuando no existan herederos ni legatarios con derecho a suceder, de acuerdo con el artículo 63 del Decreto-Ley 88/2024.
-h) Resolución judicial firme.
-i) Cualquier otra causa prevista en estos Estatutos o en la legislación vigente.
+d) Existencia de una discrepancia insuperable entre los socios que, si la sociedad adquiere pluralidad, conduzca a una situación de inactividad de la Junta General que afecte las operaciones del negocio.
+e) Pérdidas que reduzcan el patrimonio social por debajo del límite legal de las dos terceras partes del capital social.
+f) Agotamiento de las actividades que integran el objeto social antes del vencimiento del plazo de duración, cuando corresponda.
+g) Fusión o escisión total, en los términos legalmente previstos.
+h) Incumplimiento durante tres (3) meses del indicador y rango previsto para las empresas medianas, sin que se produzca la escisión o se materialice la asociación con el Estado, cuando esta causa resulte aplicable a la sociedad.
+i) Fallecimiento del socio único cuando no existan herederos ni legatarios con derecho a suceder, de acuerdo con el artículo 63 del Decreto-Ley 88/2024.
+j) Resolución judicial firme.
+k) Cualquier otra causa prevista en estos Estatutos o en la legislación vigente.
 
 La concurrencia de una causa legal será comprobada y documentada por el administrador, quien informará sin demora al socio único o a quien legalmente represente sus intereses y promoverá los acuerdos y trámites exigibles. La decisión de disolución se documentará y formalizará mediante escritura e inscripción registral cuando corresponda. La disolución abre el período de liquidación, salvo los supuestos legales de reorganización o extinción que dispongan otra cosa.
 
@@ -532,7 +534,7 @@ Este borrador recoge decisiones del promotor y formula una primera estructura es
 - requisito legal pendiente de verificación;
 - cláusula validada para presentación.
 
-**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 0.9 incorpora expresamente el derecho de adquisición preferente mortis causa exigido por el artículo 33.1 p) del Decreto-Ley 88/2024, dejando pendiente la armonización de su procedimiento con el artículo 63.2 y las normas sucesorias. También completa los datos y derechos de examen/certificación del Libro Registro de socios conforme al artículo 34. Se mantienen pendientes la composición legal del órgano de Control y Fiscalización y la confirmación del número definitivo de participaciones.
+**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 1.0 incorpora las causas de disolución relativas al bloqueo insuperable en una futura sociedad pluripersonal y al incumplimiento durante tres meses de los indicadores aplicables a empresas medianas, junto con las causas ya previstas. Se mantienen pendientes la composición legal del órgano de Control y Fiscalización, la armonización del derecho preferente mortis causa con el artículo 63.2 y la confirmación del número definitivo de participaciones.
 
 ---
 
