@@ -1,0 +1,424 @@
+# Proyecto de Estatutos Sociales de JABEZ S.U.R.L.
+
+- **Proyecto:** PymeCore
+- **Denominación empresarial propuesta:** JABEZ
+- **Forma jurídica propuesta:** Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.)
+- **Versión:** Borrador de trabajo 0.1
+- **Fecha de elaboración:** 4 de diciembre de 2026
+- **Estado:** borrador en construcción; contiene decisiones aprobadas por el promotor y cláusulas pendientes de completar y verificar.
+- **Carácter del documento:** proyecto para revisión y adecuación jurídica, administrativa y notarial. No es todavía escritura pública, estatuto aprobado ni documento constitutivo con eficacia registral.
+
+## Advertencia de uso y fundamento normativo
+
+Este proyecto se prepara tomando como base la matriz documental del repositorio relativa al Decreto-Ley 88/2024, en su texto actualizado por el Decreto-Ley 133/2026, y las referencias a la Resolución 2/2026 del INAEN y la Resolución 98/2026 del BCC. La matriz consultada advierte que todavía debe completarse el cotejo íntegro de las disposiciones y de los textos oficiales aplicables.
+
+Antes de presentar el proyecto en la Plataforma de Actores Económicos, otorgar escritura pública o solicitar inscripción, deberá cotejarse cada cláusula con los textos oficiales vigentes, los requisitos de la plataforma y los criterios de la notaría y del Registro Mercantil. Si una disposición de este proyecto contradice una norma imperativa, prevalecerá la norma y deberá ajustarse el texto.
+
+Los campos señalados **[PENDIENTE]** no se consideran decisiones adoptadas ni pueden completarse mediante suposiciones.
+
+---
+
+# ESTATUTOS SOCIALES
+
+## CAPÍTULO I. DENOMINACIÓN, NATURALEZA, DOMICILIO, DURACIÓN Y COMIENZO DE OPERACIONES
+
+### Artículo 1. Denominación y forma jurídica
+
+Bajo la denominación **JABEZ, Sociedad Unipersonal de Responsabilidad Limitada**, que podrá utilizar la abreviatura **JABEZ S.U.R.L.**, se proyecta la constitución de una sociedad de responsabilidad limitada con un único socio, sujeta al Decreto-Ley 88/2024, en su texto actualizado por el Decreto-Ley 133/2026, a las demás disposiciones legales vigentes y a estos Estatutos.
+
+La denominación queda condicionada a su disponibilidad, aprobación y reserva por la autoridad competente. La sociedad no podrá presentarse como constituida ni utilizar la denominación con efectos jurídicos propios de una persona jurídica antes de completar el procedimiento legal de constitución e inscripción.
+
+### Artículo 2. Personalidad jurídica y responsabilidad
+
+La sociedad adquirirá personalidad jurídica en el momento que determine la legislación aplicable, una vez cumplidas las formalidades de constitución e inscripción correspondientes.
+
+La responsabilidad del socio se limitará en los términos previstos por la legislación para esta forma societaria, sin perjuicio de los supuestos de responsabilidad personal que establezca el ordenamiento jurídico.
+
+### Artículo 3. Domicilio social
+
+El domicilio social propuesto se fija en:
+
+**Calle Dolores Betancourt 205a, entre Calle Pancha Agramonte y Calle Domingo Puentes, Reparto La Caridad, municipio Camagüey, provincia Camagüey, código postal 70100, República de Cuba.**
+
+El inmueble pertenece a **Ana María Prieto Ayra**, quien ha manifestado su conformidad con el uso de la vivienda como domicilio social y su disposición a formalizar la autorización correspondiente.
+
+La eficacia de esta cláusula queda condicionada a la presentación y aceptación del documento que acredite el derecho de uso del inmueble y a la comprobación de los requisitos administrativos, urbanísticos y registrales que correspondan. La autorización de uso no supone transmisión de la propiedad del inmueble a la sociedad ni al socio.
+
+El cambio de domicilio social se acordará y tramitará conforme a la legislación vigente y deberá inscribirse cuando corresponda.
+
+### Artículo 4. Duración
+
+La sociedad se constituye por tiempo indefinido.
+
+### Artículo 5. Inicio de operaciones
+
+La sociedad comenzará sus operaciones a partir de su constitución e inscripción en el Registro Mercantil, de acuerdo con el momento de eficacia que establezca la legislación aplicable.
+
+El ejercicio de cada actividad que requiera licencia, permiso, autorización, registro, certificación o habilitación sectorial quedará condicionado a la obtención previa de dicho requisito. La inclusión de una actividad en estos Estatutos no sustituye ni presume la concesión de tales autorizaciones.
+
+## CAPÍTULO II. OBJETO SOCIAL Y ACTIVIDADES ECONÓMICAS
+
+### Artículo 6. Objeto social
+
+La sociedad tendrá como actividad principal la **venta al por mayor no especializada**, correspondiente al código CNAE **4690**.
+
+Como actividades secundarias, y siempre que su inclusión sea admitida por la autoridad competente y se cumplan las condiciones legales y sectoriales aplicables, podrá desarrollar las actividades económicas relacionadas en el Anexo I de estos Estatutos.
+
+La sociedad podrá organizar dichas actividades mediante áreas, departamentos, unidades funcionales, establecimientos y otros medios internos de organización que resulten legalmente admisibles. Estas unidades internas no tendrán personalidad jurídica independiente por el solo hecho de su creación.
+
+La sociedad desarrollará sus operaciones dentro del objeto social aprobado. No podrá ejercer actividades prohibidas ni aquellas para las que carezca de las licencias, permisos, registros o autorizaciones exigibles.
+
+### Artículo 7. Desarrollo gradual y cumplimiento sectorial
+
+La sociedad podrá iniciar y desarrollar las actividades aprobadas de forma gradual, atendiendo a su capacidad económica, organizativa y financiera. No estará obligada a comenzar simultáneamente todas las actividades secundarias.
+
+La comercialización de productos sujetos a controles especiales, así como la prestación de servicios de transporte, almacenamiento, manipulación de carga, mensajería, instalaciones técnicas, mantenimiento, reparación o alquiler, se realizará únicamente cuando se hayan cumplido los requisitos específicos que correspondan a cada operación.
+
+La selección de códigos CNAE constituye una decisión empresarial preparatoria y no equivale por sí misma a autorización administrativa para operar.
+
+## CAPÍTULO III. CAPITAL SOCIAL Y PARTICIPACIONES
+
+### Artículo 8. Capital social
+
+El capital social se fija en **cien mil pesos cubanos (100 000,00 CUP)**, íntegramente suscrito por el socio único mediante aportación dineraria.
+
+El desembolso y la acreditación del capital se efectuarán mediante el procedimiento bancario establecido en la Resolución 98/2026 del Banco Central de Cuba y demás disposiciones aplicables, una vez que se produzca la aprobación correspondiente.
+
+La constancia del depósito bancario y su certificación se incorporarán al expediente de constitución en la forma prevista legalmente.
+
+### Artículo 9. Titularidad y participación
+
+El socio único será titular del **cien por ciento (100 %) del capital social** y de la totalidad de los derechos económicos y políticos inherentes a las participaciones sociales, conforme a la legislación.
+
+**Identificación del socio único:** [PENDIENTE: nombres y apellidos, ciudadanía, documento de identidad, domicilio y demás datos generales exigidos].
+
+**Estructura técnica del capital:** [PENDIENTE: número de participaciones, valor nominal y forma de expresión que exijan la legislación, la plataforma y la notaría].
+
+### Artículo 10. Aportaciones y acreditación
+
+La aportación inicial será dineraria y corresponderá al importe establecido en el artículo 8. El socio declarará y acreditará el origen lícito de los fondos conforme a los requerimientos bancarios y legales.
+
+No se considerará efectuado el desembolso por la sola aprobación de estos Estatutos ni por la declaración de suscripción. Se estará a la certificación bancaria exigible.
+
+Cualquier aumento o reducción del capital, así como la incorporación de aportaciones adicionales, se acordará y formalizará con observancia de la legislación vigente y de las formalidades registrales que correspondan.
+
+## CAPÍTULO IV. ÓRGANOS SOCIALES Y ADMINISTRACIÓN
+
+### Artículo 11. Órganos de la sociedad
+
+Mientras la sociedad tenga un único socio, sus competencias societarias serán ejercidas por el socio único en los términos previstos por la legislación.
+
+La administración y representación de la sociedad corresponderán a un **administrador único**.
+
+La configuración y denominación exactas de los órganos, así como la correspondencia de estas disposiciones con las reglas legales aplicables a la S.U.R.L., deberán verificarse antes de la formalización notarial.
+
+### Artículo 12. Socio único: competencias
+
+Corresponderá al socio único ejercer las competencias que la legislación y estos Estatutos atribuyan al órgano de socios, incluyendo, entre otras:
+
+a) Aprobar las modificaciones de los Estatutos.
+b) Nombrar, sustituir y separar al administrador único.
+c) Determinar, revisar y modificar la remuneración del administrador.
+d) Examinar y aprobar, cuando proceda, los estados financieros y los resultados del ejercicio.
+e) Decidir sobre la aplicación de utilidades y el tratamiento de pérdidas.
+f) Acordar aumentos o reducciones de capital, dentro de los requisitos legales.
+g) Decidir sobre la transformación, fusión, escisión, disolución y liquidación, cuando legalmente proceda.
+h) Adoptar las decisiones sobre transmisión de participaciones que correspondan al socio.
+i) Ejercer las demás competencias que le atribuyan la ley y estos Estatutos.
+
+### Artículo 13. Documentación de las decisiones del socio único
+
+Las decisiones del socio único se adoptarán por escrito y se documentarán con expresión de su contenido y fecha. Se incorporarán al libro societario que corresponda, de conformidad con la legislación y las formalidades de legalización, habilitación o inscripción aplicables.
+
+La sociedad mantendrá los libros societarios obligatorios, incluidos los libros de actas de Junta General, del órgano de administración y de registro de socios, en la forma que corresponda a su estructura unipersonal y a las exigencias legales. La denominación, adaptación y forma de llevanza del registro de decisiones del socio único deberán cotejarse con la normativa y las indicaciones notariales vigentes.
+
+### Artículo 14. Participación y adopción de decisiones por medios electrónicos
+
+El socio único podrá participar, comunicarse y documentar decisiones mediante medios electrónicos cuando estos sean admitidos por la legislación vigente y permitan verificar la identidad, autenticidad, integridad, fecha y conservación de la decisión.
+
+Cuando la sociedad deje de ser unipersonal, la participación y el ejercicio del derecho de voto a distancia podrán utilizarse en los supuestos y con las garantías que autoricen las normas aplicables y los Estatutos entonces vigentes. Deberán garantizarse la identificación de los participantes, la posibilidad efectiva de intervención, la constancia del sentido del voto y la conservación de la documentación.
+
+Esta disposición no sustituye las formalidades presenciales, notariales, registrales o de firma que sean obligatorias.
+
+### Artículo 15. Nombramiento y duración del administrador único
+
+La sociedad tendrá un administrador único.
+
+El cargo será ejercido inicialmente por el socio único, cuyos datos de identidad se incorporarán al instrumento constitutivo: **[PENDIENTE: identificación completa del administrador]**.
+
+El administrador único ejercerá sus funciones por tiempo indefinido, sin perjuicio de su sustitución o separación conforme a la ley y a estos Estatutos.
+
+### Artículo 16. Nombramiento, sustitución y separación del administrador
+
+El nombramiento, la sustitución y la separación del administrador único serán competencia del socio único, quien adoptará la decisión correspondiente y la documentará en el libro societario que resulte aplicable.
+
+Los acuerdos se formalizarán, comunicarán e inscribirán cuando así lo exijan las disposiciones vigentes. El cese o sustitución del administrador no afectará por sí solo la validez de los actos realizados legítimamente durante el ejercicio de su cargo.
+
+### Artículo 17. Facultades de gestión y representación
+
+El administrador único ejercerá individualmente la dirección, gestión y representación legal de la sociedad, dentro del objeto social, de las competencias que le atribuya la legislación y de las limitaciones establecidas en estos Estatutos.
+
+En particular, y sin perjuicio de las competencias reservadas al socio único, podrá:
+
+a) Representar a la sociedad ante personas naturales y jurídicas, organismos, autoridades, instituciones financieras y administrativas.
+b) Suscribir y ejecutar contratos y actos jurídicos relacionados con el objeto social.
+c) Organizar las operaciones, recursos humanos, materiales, financieros y tecnológicos de la sociedad.
+d) Administrar el patrimonio social y velar por su conservación.
+e) Gestionar las cuentas bancarias y operaciones financieras, de acuerdo con las reglas bancarias, las facultades registradas y los controles internos.
+f) Dirigir la contabilidad, preparar estados financieros e informes y garantizar la conservación de la documentación.
+g) Elaborar y ejecutar planes, presupuestos y programas de trabajo.
+h) Proponer al socio único la aplicación de utilidades y las medidas necesarias ante pérdidas.
+i) Cumplir y hacer cumplir las obligaciones tributarias, laborales, estadísticas, registrales, bancarias y de control interno.
+j) Realizar los demás actos de administración y representación necesarios para el funcionamiento de la sociedad, siempre que no estén reservados al socio único o sujetos a autorización previa.
+
+Las facultades anteriores no permiten realizar actos prohibidos ni prescindir de licencias, autorizaciones, aprobaciones o controles exigidos por la legislación.
+
+### Artículo 18. Delegación y otorgamiento de poderes
+
+El administrador único podrá otorgar poderes y autorizaciones a otras personas para la realización de actos concretos o para el ejercicio de facultades determinadas, delimitando su alcance, condiciones, duración y, cuando corresponda, límites económicos.
+
+Los poderes se otorgarán con las formalidades legales que correspondan. La delegación no transfiere la condición de administrador ni libera al administrador de las responsabilidades que legalmente le correspondan.
+
+Las facultades legalmente indelegables, las competencias reservadas al socio único y aquellas sujetas a autorización especial no podrán delegarse al margen de la ley.
+
+### Artículo 19. Remuneración del administrador
+
+El administrador único tendrá derecho a percibir una remuneración por el desempeño de sus funciones.
+
+Su cuantía, periodicidad y condiciones de pago serán determinadas por el socio único mediante acuerdo. El socio único podrá modificarlas, incrementarlas, reducirlas, suspenderlas o restablecerlas, atendiendo a la situación económica y financiera de la sociedad y respetando las disposiciones legales, laborales, tributarias y de seguridad social aplicables.
+
+Los acuerdos sobre remuneración quedarán documentados en el libro societario correspondiente. La remuneración por el cargo de administrador se distinguirá de cualquier distribución de utilidades que pudiera corresponder al socio por su participación en el capital.
+
+### Artículo 20. Deberes, responsabilidad y conflictos de interés del administrador
+
+El administrador ejercerá sus funciones con diligencia, lealtad, buena fe y respeto al interés social, cumpliendo los deberes y responsabilidades establecidos en la legislación vigente.
+
+Deberá proteger el patrimonio de la sociedad, mantener registros contables y societarios adecuados, informar al socio único sobre la marcha de la empresa, prevenir conflictos de interés y abstenerse de utilizar los recursos, información u oportunidades de la sociedad en beneficio propio o de terceros en perjuicio de aquella.
+
+Cualquier operación en la que exista un interés personal del administrador deberá ser informada y documentada, y recibirá el tratamiento que establezca la legislación. El administrador cumplirá las obligaciones relativas al beneficiario final, control interno, contabilidad y rendición de información que resulten aplicables.
+
+## CAPÍTULO V. ÉTICA, TRANSPARENCIA Y CONTROL INTERNO
+
+### Artículo 21. Principios de conducta y ética empresarial
+
+La sociedad desarrollará sus actividades conforme a la legalidad, la transparencia, la honestidad, la responsabilidad, el respeto a los derechos de trabajadores y terceros, la protección de los bienes sociales y la prevención de actos de corrupción, fraude, abuso o conflicto de interés.
+
+El administrador promoverá prácticas de control interno, conservación documental, cumplimiento tributario, protección de la información y uso responsable de los recursos.
+
+La sociedad podrá aprobar políticas internas y códigos de conducta compatibles con estos Estatutos y con la legislación vigente.
+
+## CAPÍTULO VI. EJERCICIO ECONÓMICO, CONTABILIDAD, UTILIDADES Y PÉRDIDAS
+
+### Artículo 22. Ejercicio económico
+
+El ejercicio económico y contable comenzará el 1 de enero y finalizará el 31 de diciembre de cada año.
+
+El primer ejercicio económico se computará desde la fecha de inicio de operaciones o desde la fecha que legalmente corresponda, hasta el 31 de diciembre del mismo año, de acuerdo con las normas contables y tributarias aplicables.
+
+### Artículo 23. Contabilidad y estados financieros
+
+La sociedad llevará su contabilidad, registros, libros y estados financieros de conformidad con las normas cubanas vigentes y conservará los documentos justificativos de sus operaciones.
+
+El administrador será responsable de organizar y garantizar la llevanza de la contabilidad y la preparación de la información económica y financiera, sin perjuicio de las competencias del socio único y de las responsabilidades de los profesionales que intervengan.
+
+### Artículo 24. Aplicación de utilidades
+
+La aplicación de las utilidades se decidirá por el socio único a partir de los resultados económicos y financieros aprobados y de la información contable correspondiente.
+
+El socio único podrá acordar la distribución total o parcial de utilidades, su retención, la constitución de reservas o su reinversión en la sociedad, siempre que se respeten las obligaciones fiscales, las reservas y restricciones legales, la situación patrimonial y las reglas de protección del capital.
+
+No se acordará ni ejecutará una distribución que esté prohibida por la legislación o que comprometa el cumplimiento de las obligaciones exigibles de la sociedad.
+
+### Artículo 25. Pérdidas
+
+Las pérdidas se reconocerán y tratarán conforme a las normas contables y legales aplicables. El administrador informará al socio único de la situación patrimonial y propondrá las medidas correctivas que correspondan.
+
+El socio único decidirá, dentro de sus competencias y de los límites legales, las medidas para atender las pérdidas, preservar la continuidad de la sociedad y, si procede, adoptar acuerdos sobre reservas, aportaciones, reducción o aumento de capital, reorganización o disolución.
+
+La responsabilidad del socio por las pérdidas se regirá por el régimen legal de la sociedad de responsabilidad limitada y no podrá ampliarse por una disposición estatutaria contraria a normas imperativas.
+
+## CAPÍTULO VII. TRANSMISIÓN DE PARTICIPACIONES, CONTINUIDAD Y BLOQUEO SOCIETARIO
+
+### Artículo 26. Transmisión de participaciones
+
+Mientras la sociedad tenga un único socio, la transmisión total o parcial de sus participaciones se realizará únicamente en los supuestos, condiciones y formas admitidos por la legislación vigente, mediante el instrumento jurídico correspondiente y con las modificaciones estatutarias, comunicaciones e inscripciones que resulten exigibles.
+
+La transmisión no producirá efectos frente a la sociedad ni frente a terceros hasta que se cumplan las formalidades legales y registrales aplicables.
+
+Si la transmisión diera lugar a la incorporación de nuevos socios, deberán adecuarse los Estatutos al régimen de pluralidad de socios, incluyendo las reglas de convocatoria, deliberación, quórum, votación, representación y solución de desacuerdos que sean necesarias.
+
+### Artículo 27. Fallecimiento, incapacidad y continuidad
+
+En caso de fallecimiento, incapacidad o cualquier otra situación que afecte al socio único o al administrador, la continuidad de la sociedad, la transmisión de las participaciones y la designación de quien ejerza las funciones correspondientes se regirán por la legislación sucesoria, societaria, civil y registral aplicable.
+
+**[PENDIENTE: decidir si se incorporarán previsiones estatutarias adicionales de continuidad, sucesión o representación, una vez verificado su alcance legal.]**
+
+Ninguna disposición de este artículo se interpretará como autorización para transmitir participaciones a personas que no reúnan los requisitos legales para ser socios.
+
+### Artículo 28. Prevención y solución de bloqueos societarios
+
+Mientras exista un único socio, no habrá votaciones entre socios ni bloqueo derivado de discrepancias entre titulares de participaciones.
+
+Si la sociedad pasara legalmente a tener más de un socio, los Estatutos deberán adaptarse para prever mecanismos de deliberación, negociación de buena fe y solución de desacuerdos, sin impedir el acceso a los órganos administrativos o judiciales competentes ni contrariar las normas imperativas.
+
+**[PENDIENTE: establecer, solo si se admite la pluralidad de socios, un procedimiento concreto de prevención y solución de bloqueos y sus plazos.]**
+
+## CAPÍTULO VIII. DISOLUCIÓN Y LIQUIDACIÓN
+
+### Artículo 29. Disolución
+
+La sociedad se disolverá por las causas previstas en la legislación vigente y por los acuerdos que legalmente pueda adoptar el socio único.
+
+La decisión de disolución se documentará y formalizará con las exigencias legales, notariales y registrales aplicables. La disolución no extingue por sí sola la personalidad jurídica cuando la ley prevea la subsistencia de esta para las operaciones de liquidación.
+
+### Artículo 30. Liquidación
+
+Acordada o declarada la disolución, se abrirá el período de liquidación, salvo los supuestos legales de reorganización o extinción que dispongan otra cosa.
+
+La liquidación será realizada por la persona o personas designadas conforme a la legislación y al acuerdo válido del socio único. Se procederá a realizar los activos, atender las obligaciones sociales y distribuir, si existiera, el remanente conforme a la ley y a la titularidad de las participaciones.
+
+La extinción de la sociedad se solicitará una vez concluidas las operaciones de liquidación y cumplidas las formalidades registrales correspondientes.
+
+## CAPÍTULO IX. LIBROS, DOCUMENTACIÓN Y DISPOSICIONES FINALES
+
+### Artículo 31. Libros societarios y custodia documental
+
+La sociedad llevará los libros societarios obligatorios y los registros contables, laborales, tributarios y administrativos exigidos por la legislación.
+
+El administrador garantizará su actualización, custodia, integridad y disponibilidad para las autoridades competentes y para el ejercicio de los derechos del socio único.
+
+Los libros podrán llevarse en soporte físico o electrónico cuando la normativa lo permita y se cumplan los requisitos de habilitación, inscripción, autenticidad, integridad y conservación.
+
+### Artículo 32. Comunicaciones y notificaciones
+
+Las comunicaciones entre el socio único y el administrador podrán realizarse por medios físicos o electrónicos que permitan acreditar su envío, recepción, integridad y fecha, siempre que el medio utilizado sea legalmente admisible.
+
+Las notificaciones oficiales se practicarán por los canales y en las formas que establezca la legislación y la autoridad competente.
+
+### Artículo 33. Modificación de los Estatutos
+
+Estos Estatutos podrán modificarse por decisión del socio único, con observancia de las causas, procedimientos, formalidades notariales, administrativas y registrales que establezca la legislación.
+
+Las modificaciones que afecten a la denominación, domicilio, objeto social, capital, participaciones, administración u otros extremos sujetos a aprobación o inscripción no producirán los efectos correspondientes hasta que se cumplan los trámites legales exigibles.
+
+### Artículo 34. Legislación aplicable y prevalencia normativa
+
+En todo lo no previsto expresamente en estos Estatutos se aplicará la legislación cubana vigente en materia de sociedades de responsabilidad limitada, actividad económica privada, contratación, trabajo, seguridad social, tributación, contabilidad, banca, registro y demás materias relacionadas.
+
+Si alguna cláusula resultara incompatible con una norma imperativa, se aplicará la norma de superior jerarquía y se adecuará la cláusula afectada, manteniéndose vigentes las restantes en cuanto sea jurídicamente posible.
+
+---
+
+# ANEXO I. ACTIVIDADES ECONÓMICAS SELECCIONADAS
+
+La siguiente relación reproduce la selección empresarial registrada en el repositorio a partir del CNAE preliminar adoptado por el proyecto. La autoridad competente deberá confirmar cuáles pueden incorporarse al objeto social y en qué redacción. La relación no concede licencias ni autorizaciones.
+
+## A. Actividad principal
+
+| Código CNAE | Descripción exacta según CNAE preliminar |
+|---|---|
+| **4690** | **VENTA AL POR MAYOR NO ESPECIALIZADA** |
+
+## B. Actividades secundarias
+
+| Código CNAE | Descripción exacta según CNAE preliminar |
+|---|---|
+| 4630 | VENTA AL POR MAYOR DE ALIMENTOS, BEBIDAS Y TABACO |
+| 4641 | VENTA AL POR MAYOR DE PRODUCTOS TEXTILES, PRENDAS DE VESTIR Y CALZADO |
+| 4649 | VENTA AL POR MAYOR DE OTROS ENSERES DOMÉSTICOS |
+| 4651 | VENTA AL POR MAYOR DE ORDENADORES, EQUIPO PERIFÉRICO Y PROGRAMAS INFORMÁTICOS |
+| 4652 | VENTA AL POR MAYOR DE EQUIPO, PARTES Y PIEZAS ELECTRÓNICOS Y DE TELECOMUNICACIONES |
+| 4653 | VENTA AL POR MAYOR DE MAQUINARIA, EQUIPO Y MATERIALES AGROPECUARIOS |
+| 4659 | VENTA AL POR MAYOR DE OTROS TIPOS DE MAQUINARIA Y EQUIPO |
+| 4661 | VENTA AL POR MAYOR DE COMBUSTIBLES SÓLIDOS, LÍQUIDOS Y GASEOSOS Y PRODUCTOS CONEXOS |
+| 4663 | VENTA AL POR MAYOR DE MATERIALES DE CONSTRUCCIÓN, ARTÍCULOS DE FERRETERÍA Y EQUIPO Y MATERIALES DE FONTANERÍA Y CALEFACCIÓN |
+| 4711 | VENTA AL POR MENOR EN COMERCIOS NO ESPECIALIZADOS CON PREDOMINIO DE LA VENTA DE ALIMENTOS, BEBIDAS O TABACO |
+| 4719 | OTRAS ACTIVIDADES DE VENTA AL POR MENOR EN COMERCIOS NO ESPECIALIZADOS |
+| 4774 | VENTA AL POR MENOR DE ARTÍCULOS DE SEGUNDA MANO |
+| 4781 | VENTA AL POR MENOR DE ALIMENTOS, BEBIDAS Y TABACO EN PUESTOS DE VENTA Y MERCADOS |
+| 4782 | VENTA AL POR MENOR DE PRODUCTOS TEXTILES, PRENDAS DE VESTIR Y CALZADO EN PUESTOS DE VENTA Y MERCADOS |
+| 4789 | VENTA AL POR MENOR DE OTROS PRODUCTOS EN PUESTOS DE VENTA Y MERCADOS |
+| 4510 | VENTA DE VEHÍCULOS AUTOMOTORES |
+| 4520 | MANTENIMIENTO Y REPARACIÓN DE VEHÍCULOS AUTOMOTORES |
+| 4530 | VENTA DE PARTES, PIEZAS Y ACCESORIOS PARA VEHÍCULOS AUTOMOTORES |
+| 4540 | VENTA, MANTENIMIENTO Y REPARACIÓN DE MOTOCICLETAS Y SUS PARTES, PIEZAS Y ACCESORIOS |
+| 4610 | VENTA AL POR MAYOR A CAMBIO DE UNA RETRIBUCIÓN O POR CONTRATA |
+| 4923 | TRANSPORTE DE CARGA POR CARRETERA |
+| 5210 | ALMACENAMIENTO Y DEPÓSITO |
+| 5224 | MANIPULACIÓN DE CARGA |
+| 5320 | ACTIVIDADES DE MENSAJERÍA |
+| 4321 | INSTALACIONES ELÉCTRICAS |
+| 4322 | INSTALACIONES DE FONTANERÍA Y AIRE ACONDICIONADO |
+| 4329 | OTRAS INSTALACIONES OBRAS DE CONSTRUCCIÓN |
+| 7730 | ALQUILER Y ARRENDAMIENTO DE OTROS TIPOS DE MAQUINARIA, EQUIPO Y BIENES TANGIBLES |
+
+**Total de la selección:** 1 actividad principal y 28 actividades secundarias.
+
+**Exclusión expresa:** el código 7710 (alquiler y arrendamiento de vehículos automotores) permanece en reserva jurídica y no forma parte de este Anexo. Tampoco se incorporan los códigos 5310 ni 4620, de acuerdo con el registro de selección empresarial.
+
+---
+
+# ANEXO II. DECISIONES APROBADAS Y DATOS PENDIENTES
+
+## A. Decisiones aprobadas por el promotor
+
+| Materia | Decisión |
+|---|---|
+| Nombre de trabajo | JABEZ |
+| Forma jurídica proyectada | S.U.R.L. |
+| Socios | Un socio único |
+| Capital social | 100 000,00 CUP |
+| Tipo de aportación | Dineraria, íntegramente suscrita; depósito bancario pendiente del procedimiento |
+| Participación | 100 % para el socio único |
+| Administrador | Administrador único; será el socio único |
+| Duración del cargo | Indefinida |
+| Nombramiento, sustitución y separación | Competencia del socio único |
+| Facultades | Gestión y representación individual dentro de la ley y los Estatutos |
+| Delegación | Permitida mediante poderes o autorizaciones delimitados |
+| Remuneración | Sí; cuantía, periodicidad y condiciones determinadas y modificables por acuerdo del socio único |
+| Duración de la sociedad | Indefinida |
+| Inicio de operaciones | Desde la constitución e inscripción que corresponda, una vez cumplidos los requisitos y autorizaciones exigibles |
+| Ejercicio económico | Del 1 de enero al 31 de diciembre |
+| Domicilio social propuesto | Calle Dolores Betancourt 205a, entre Pancha Agramonte y Domingo Puentes, Reparto La Caridad, Camagüey, Camagüey, CP 70100, Cuba |
+| Propietaria del inmueble | Ana María Prieto Ayra |
+| Uso del domicilio | Consentimiento manifestado; documento formal acreditativo pendiente |
+| Actividades | CNAE 4690 principal y 28 secundarias seleccionadas |
+| Decisiones del socio único | Por escrito y asentadas en el libro societario correspondiente |
+| Medios electrónicos | Participación, comunicación y documentación de decisiones permitidas cuando la ley lo admita y se garantice autenticidad y constancia |
+
+## B. Información que falta para completar el proyecto
+
+1. Datos generales y de identificación del socio único.
+2. Datos completos del administrador único y confirmación documental de su elegibilidad e inexistencia de incompatibilidades.
+3. Confirmación de la denominación por la autoridad competente.
+4. Número y valor nominal de las participaciones, según la estructura legal y notarial aplicable.
+5. Documento de autorización de Ana María Prieto Ayra y evidencia del derecho de uso del domicilio.
+6. Confirmación de si el domicilio requiere alguna autorización territorial especial.
+7. Redacción final del objeto social aceptada por la autoridad, tras el análisis de admisibilidad de los 29 códigos y de las restricciones sectoriales.
+8. Número de trabajadores y establecimientos previstos para la solicitud.
+9. Regla estatutaria adicional sobre sucesión y continuidad, una vez verificada jurídicamente.
+10. Procedimiento de solución de bloqueos, aplicable si en el futuro la sociedad deja de ser unipersonal.
+11. Revisión de los artículos relativos a libros societarios, decisiones electrónicas, administración y transmisión de participaciones frente a los textos oficiales y criterios notariales vigentes.
+
+## C. Control de versión
+
+Este borrador recoge decisiones del promotor y formula una primera estructura estatutaria. Cada modificación posterior deberá conservar el historial de decisiones y distinguir entre:
+- decisión empresarial aprobada;
+- propuesta de redacción;
+- dato pendiente;
+- requisito legal pendiente de verificación;
+- cláusula validada para presentación.
+
+**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.**
+
+---
+
+# FUENTES INTERNAS DEL REPOSITORIO
+
+- `docs/02-constitucion-mipyme/MATRIZ_CONSTITUCION_DL88_DL133_2026.md`
+- `docs/01-marco-juridico/clasificaciones/cnae/SELECCION_EMPRESARIAL_CNAE_PYMECORE.md`
+- `docs/00-gestion-del-proyecto/DECISION_ACTIVIDAD_PRINCIPAL_Y_SECUNDARIAS_PYMECORE.md`
+- `docs/02-constitucion-mipyme/PROPUESTA_ACTIVIDAD_PRINCIPAL_Y_OBJETO_SOCIAL.md`
+- `docs/02-constitucion-mipyme/CHECKLIST_EXPEDIENTE_CONSTITUCION_PYMECORE.md`
+
+**Normas identificadas en la matriz:** Decreto-Ley 88/2024 en su texto anotado y concordado publicado en la Gaceta Oficial Especial No. 12/2026 (GOC-2026-496-ES12); Decreto-Ley 133/2026 (GOC-2026-475-O71); Resolución 2/2026 del INAEN (GOC-2026-478-O71); Resolución 98/2026 del BCC (GOC-2026-476-O71). La referencia a estas normas no sustituye su cotejo íntegro antes de la presentación.
