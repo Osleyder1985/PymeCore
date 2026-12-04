@@ -1,0 +1,57 @@
+# PROYECTO DE DECISIÓN DEL SOCIO ÚNICO
+## Nombramiento de integrante del órgano de Control y Fiscalización de JABEZ S.U.R.L.
+
+**Estado:** Borrador para completar, revisar y firmar cuando se hayan comprobado los requisitos aplicables. No constituye un nombramiento efectivo mientras no sea aprobado y suscrito con las formalidades exigibles.
+
+En **[municipio]**, a **[día]** de **[mes]** de **[año]**.
+
+Yo, **[NOMBRE Y APELLIDOS DEL SOCIO ÚNICO]**, titular del documento de identidad No. **[PENDIENTE]**, en mi condición de socio único de la sociedad en constitución **JABEZ S.U.R.L.**, una vez constituida y con personalidad jurídica conforme a la legislación aplicable, adopto la siguiente decisión para su incorporación al libro societario correspondiente:
+
+### Antecedentes
+
+PRIMERO: Que los Estatutos del proyecto JABEZ S.U.R.L. prevén un órgano unipersonal de Control y Fiscalización, diferenciado del órgano de Administración.
+
+SEGUNDO: Que el socio único ejercerá inicialmente también el cargo de administrador único y, por tanto, debe mantenerse la separación e independencia entre las funciones de administración y control, de acuerdo con las incompatibilidades establecidas en la legislación vigente.
+
+TERCERO: Que se ha propuesto a **Angela María Acosta Prieto** para integrar el órgano de Control y Fiscalización y ella ha comunicado su conformidad, quedando su aceptación escrita incorporada al expediente antes de hacer efectivo el nombramiento.
+
+### Acuerdos
+
+**PRIMERO. Nombramiento.** Nombrar a **Angela María Acosta Prieto**, identificada con documento de identidad No. **[PENDIENTE]**, como integrante unipersonal del órgano de Control y Fiscalización de JABEZ S.U.R.L., una vez comprobado que reúne los requisitos legales, que no concurre incompatibilidad y que ha suscrito su aceptación expresa.
+
+**SEGUNDO. Funciones.** La persona nombrada ejercerá las funciones atribuidas al órgano de Control y Fiscalización por la legislación vigente y por los Estatutos sociales, con independencia respecto de la administración. Su actuación no sustituirá las funciones del administrador ni las competencias que correspondan al socio único.
+
+**TERCERO. Duración.** El nombramiento tendrá una duración de **[PENDIENTE: definir plazo o condición de duración]**, sin perjuicio de las causas legales y estatutarias de terminación, sustitución o separación. La duración deberá ser validada conforme a la legislación y a los criterios notariales y registrales aplicables.
+
+**CUARTO. Remuneración.** **[SELECCIONAR Y COMPLETAR: El cargo se ejercerá sin remuneración / El cargo será remunerado por la cuantía de ______ CUP, con periodicidad ______ y condiciones ______].** La decisión deberá respetar las normas laborales, tributarias, contables y societarias que resulten aplicables.
+
+**QUINTO. Aceptación y efectividad.** La efectividad del nombramiento queda condicionada a la aceptación expresa y firmada por Angela María Acosta Prieto, a la comprobación de los requisitos e incompatibilidades aplicables y al cumplimiento de las formalidades legales, notariales y registrales que correspondan. No se entenderá efectivo antes de cumplirse esas condiciones.
+
+**SEXTO. Documentación.** Incorporar esta decisión, la aceptación firmada y los documentos acreditativos pertinentes al expediente y al libro societario que corresponda, y realizar las comunicaciones, legalizaciones o inscripciones que sean exigibles.
+
+**SÉPTIMO. Facultades para formalización.** Autorizar al administrador único para realizar, dentro de sus atribuciones y sin alterar el contenido esencial de esta decisión, las gestiones documentales y registrales necesarias para su formalización.
+
+Y para que conste, firmo la presente decisión.
+
+**EL SOCIO ÚNICO**
+
+Firma: ______________________________
+
+Nombre y apellidos: [PENDIENTE]
+
+Documento de identidad: [PENDIENTE]
+
+---
+
+## Comprobaciones previas a la firma
+
+- [ ] La sociedad ya está constituida y el socio único tiene facultad para adoptar esta decisión, o la notaría ha confirmado cómo documentarla en el acto constitutivo.
+- [ ] Identidad completa de Angela María Acosta Prieto comprobada.
+- [ ] Aceptación escrita firmada.
+- [ ] Ausencia de incompatibilidades comprobada conforme a la ley.
+- [ ] Duración definida y validada.
+- [ ] Régimen de remuneración definido.
+- [ ] Texto cotejado con los Estatutos definitivos y con la notaría/Registro Mercantil.
+- [ ] Libro societario y formalidades de inscripción o comunicación identificados.
+
+**Advertencia:** No firmar este proyecto con datos incompletos ni antedatarlo. Si el nombramiento debe incluirse desde la constitución, la notaría debe indicar el instrumento y la secuencia documental adecuados.
