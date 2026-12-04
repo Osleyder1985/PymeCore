@@ -275,9 +275,9 @@ c) La contratación de endeudamiento extraordinario o la constitución de garant
 d) Los aumentos o reducciones de capital y las modificaciones estructurales de la sociedad.
 e) La disolución voluntaria, cuando no venga impuesta por una causa legal.
 
-La definición de qué activos se considerarán esenciales, los umbrales económicos del endeudamiento y el porcentaje concreto de la mayoría reforzada quedarán pendientes de determinación y de verificación jurídica. Ninguna mayoría reforzada podrá utilizarse para impedir el ejercicio de derechos inderogables de los socios ni para contrariar las competencias, quórums o mayorías establecidos imperativamente por la ley.
+Se propone que la mayoría reforzada sea del **setenta y cinco por ciento (75 %) del capital social con derecho a voto**, siempre que este umbral sea jurídicamente admisible para cada decisión y compatible con las mayorías imperativas previstas por la legislación. La definición de qué activos se considerarán esenciales y los umbrales económicos del endeudamiento o de las garantías quedarán pendientes de determinación. Ninguna mayoría reforzada podrá utilizarse para impedir el ejercicio de derechos inderogables de los socios ni para contrariar las competencias, quórums o mayorías establecidos imperativamente por la ley.
 
-**[PENDIENTE: establecer, si se admite la pluralidad de socios, el porcentaje de mayoría reforzada, los umbrales económicos, el procedimiento de prevención y solución de bloqueos y sus plazos.]**
+**[PENDIENTE: verificar jurídicamente el umbral propuesto del 75 %; definir los activos esenciales, los umbrales económicos y el procedimiento de prevención y solución de bloqueos y sus plazos.]**
 
 ## CAPÍTULO VIII. DISOLUCIÓN Y LIQUIDACIÓN
 
@@ -402,7 +402,7 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 | Decisiones del socio único | Por escrito y asentadas en el libro societario correspondiente |
 | Medios electrónicos | Participación, comunicación y documentación de decisiones permitidas cuando la ley lo admita y se garantice autenticidad y constancia |
 | Sucesión del socio único | Voluntad de permitir la sucesión de herederos en las participaciones y, si la ley lo admite, que varios herederos puedan mantenerlas conjuntamente; sujeto a adjudicación, representación y formalidades legales |
-| Decisiones estratégicas en futura pluralidad de socios | Voluntad de exigir mayoría reforzada para decisiones de especial trascendencia, si la ley lo permite; porcentaje y umbrales pendientes |
+| Decisiones estratégicas en futura pluralidad de socios | Propuesta aprobada por el promotor: mayoría reforzada del 75 % del capital con derecho a voto; su admisibilidad legal y los umbrales económicos quedan pendientes de verificación |
 
 ## B. Información que falta para completar el proyecto
 
@@ -416,7 +416,7 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 8. Número de trabajadores y establecimientos previstos para la solicitud.
 9. Verificación jurídica de la cláusula de sucesión y continuidad, incluidos la posible titularidad conjunta de varios herederos, el representante común, la adjudicación de participaciones, la representación por incapacidad y la procedencia de mediación o conciliación.
 10. Procedimiento general de solución de bloqueos entre socios, aplicable si en el futuro la sociedad deja de ser unipersonal.
-12. Porcentaje de mayoría reforzada, definición de activos esenciales y umbrales económicos para endeudamiento o garantías.
+12. Verificación jurídica del porcentaje propuesto de mayoría reforzada del 75 %, definición de activos esenciales y umbrales económicos para endeudamiento o garantías.
 11. Revisión de los artículos relativos a libros societarios, decisiones electrónicas, administración y transmisión de participaciones frente a los textos oficiales y criterios notariales vigentes.
 
 ## C. Control de versión
