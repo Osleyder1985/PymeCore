@@ -3,7 +3,7 @@
 - **Proyecto:** PymeCore
 - **Denominación empresarial propuesta:** JABEZ
 - **Forma jurídica propuesta:** Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.)
-- **Versión:** Borrador de trabajo 0.3
+- **Versión:** Borrador de trabajo 0.4
 - **Fecha de elaboración:** 4 de diciembre de 2026
 - **Estado:** borrador en construcción; contiene decisiones aprobadas por el promotor y cláusulas pendientes de completar y verificar.
 - **Carácter del documento:** proyecto para revisión y adecuación jurídica, administrativa y notarial. No es todavía escritura pública, estatuto aprobado ni documento constitutivo con eficacia registral.
@@ -31,6 +31,8 @@ La denominación queda condicionada a su disponibilidad, aprobación y reserva p
 ### Artículo 2. Personalidad jurídica y responsabilidad
 
 La sociedad adquirirá personalidad jurídica en el momento que determine la legislación aplicable, una vez cumplidas las formalidades de constitución e inscripción correspondientes.
+
+Mientras subsista la unipersonalidad, la sociedad hará constar expresamente esa condición en toda su documentación, conforme al artículo 47 del Decreto-Ley 88/2024.
 
 La responsabilidad del socio se limitará en los términos previstos por la legislación para esta forma societaria, sin perjuicio de los supuestos de responsabilidad personal que establezca el ordenamiento jurídico.
 
@@ -138,12 +140,12 @@ i) Ejercer las demás competencias que le atribuyan la ley y estos Estatutos.
 
 En atención a la unipersonalidad, el socio único ejercerá las competencias que la ley atribuye a la Junta General de Socios. Cada decisión se consignará en documento fechado y firmado por el socio único o por su representante debidamente facultado, con identificación del asunto, los antecedentes relevantes, el contenido íntegro de lo decidido y, cuando corresponda, las instrucciones impartidas al administrador. Las decisiones se formalizarán en escritura pública y se inscribirán en el Registro Mercantil cuando así lo exija el artículo 32.2 del Decreto-Ley 88/2024 y las demás disposiciones aplicables.
 
-La sociedad llevará, como mínimo y en la forma legalmente exigible, los siguientes libros societarios:
-a) Libro de decisiones del socio único, como soporte documental de las decisiones que sustituyen funcionalmente los acuerdos de la Junta General;
+La sociedad llevará, como mínimo y en la forma legalmente exigible, los libros societarios siguientes:
+a) Libro de actas de la Junta General de Socios, en el que, mientras subsista la unipersonalidad, se incorporarán los documentos fechados y firmados que recojan las decisiones del socio único, conforme al artículo 48.2 del Decreto-Ley 88/2024;
 b) Libro de actas del órgano de Administración; y
 c) Libro Registro de socios.
 
-La adaptación de la denominación del libro de decisiones al régimen unipersonal no suprime la obligación de conservar la documentación que legalmente corresponda a las competencias de la Junta General. Los libros se habilitarán, legalizarán, inscribirán o conservarán conforme a las formalidades notariales, mercantiles y tecnológicas vigentes.
+No se crea un órgano asambleario ficticio ni se exige al socio único celebrar reuniones consigo mismo: el libro de actas de la Junta General sirve como soporte registral de las decisiones que legalmente corresponden al socio único durante la unipersonalidad. Los libros se habilitarán, legalizarán, inscribirán o conservarán conforme a las formalidades notariales, mercantiles y tecnológicas vigentes.
 
 ### Artículo 14. Participación y adopción de decisiones por medios electrónicos
 
@@ -361,7 +363,7 @@ La extinción de la sociedad se solicitará una vez concluidas las operaciones d
 
 ### Artículo 31. Libros societarios, Registro de socios y custodia documental
 
-La sociedad llevará y conservará los libros societarios exigidos por el artículo 34 del Decreto-Ley 88/2024, además de los registros contables, laborales, tributarios y administrativos que correspondan. Como mínimo, mantendrá el Libro de actas de la Junta General —adaptado a la documentación de decisiones del socio único mientras subsista la unipersonalidad—, el Libro de actas del órgano de Administración y el Libro Registro de socios.
+La sociedad llevará y conservará los libros societarios exigidos por el artículo 34 del Decreto-Ley 88/2024, además de los registros contables, laborales, tributarios y administrativos que correspondan. Como mínimo, mantendrá el Libro de actas de la Junta General —en el que se incorporan los documentos firmados de decisiones del socio único mientras subsista la unipersonalidad—, el Libro de actas del órgano de Administración y el Libro Registro de socios, sin duplicar en un libro autónomo las decisiones que deben conservarse en el primero.
 
 El Libro Registro de socios identificará a cada titular y contendrá los datos legalmente requeridos, incluyendo, según corresponda, identidad y domicilio, condición de titular originario, número y clase de participaciones, valor nominal, porcentaje de capital, fecha y título de adquisición, así como las transmisiones sucesivas, gravámenes, modificaciones y demás circunstancias que deban anotarse. Se conservarán los documentos que justifiquen cada asiento.
 
@@ -522,7 +524,7 @@ Este borrador recoge decisiones del promotor y formula una primera estructura es
 - requisito legal pendiente de verificación;
 - cláusula validada para presentación.
 
-**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 0.3 incorpora una revisión adicional de la distribución de dividendos, causas de disolución y operaciones de liquidación. También propone una estructura aritmética de participaciones de 1 000 unidades de 100,00 CUP cada una, que permanece expresamente pendiente de aprobación del promotor. Quedan pendientes la definición numérica de las participaciones y la validación notarial y registral de las cláusulas indicadas.
+**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 0.4 armoniza el régimen de libros societarios con los artículos 34 y 48.2 del Decreto-Ley 88/2024 y añade la obligación de hacer constar la unipersonalidad en toda la documentación social. Se mantiene pendiente la validación de la integración del órgano de Control y Fiscalización por un tercero y la concreción del derecho preferente mortis causa para una eventual sociedad pluripersonal. Quedan pendientes la definición numérica de las participaciones y la validación notarial y registral de las cláusulas indicadas.
 
 ---
 
