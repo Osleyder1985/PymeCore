@@ -222,3 +222,8 @@ Con fecha 4 de diciembre de 2026, el promotor confirmó que JABEZ iniciará sin 
 ## 18. Decisión sobre establecimientos iniciales
 
 Con fecha 4 de diciembre de 2026, el promotor confirmó que JABEZ comenzará operando únicamente desde el domicilio social propuesto en Calle Dolores Betancourt 205a, entre Calle Pancha Agramonte y Calle Domingo Puentes, Reparto La Caridad, municipio y provincia de Camagüey, CP 70100, República de Cuba. No se prevén inicialmente otros locales, almacenes ni puntos de venta. Esta decisión no impide que la sociedad establezca otros locales en el futuro, siempre que se cumplan los requisitos legales y administrativos. El inmueble pertenece a la abuela del promotor; la conformidad para su uso como domicilio social deberá quedar acreditada mediante la autorización y los documentos que correspondan.
+
+
+## 19. Conformidad de la propietaria para el uso del domicilio social
+
+El 4 de diciembre de 2026, el promotor informó que su abuela, Ana María Prieto Ayra, propietaria del inmueble propuesto como domicilio social de JABEZ, está dispuesta a firmar una autorización escrita para ese uso. La autorización aún no está firmada ni incorporada al expediente. Su preparación, firma y acompañamiento de los documentos acreditativos correspondientes quedan pendientes antes de presentar el domicilio como debidamente autorizado.
