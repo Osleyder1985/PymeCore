@@ -251,7 +251,7 @@ Si la transmisión diera lugar a la incorporación de nuevos socios, deberán ad
 
 En caso de fallecimiento del socio único, la transmisión de las participaciones sociales a sus herederos o causahabientes podrá producirse únicamente en los términos y mediante los procedimientos que reconozca la legislación sucesoria y societaria cubana vigente. La voluntad del socio único es favorecer la continuidad de la sociedad y que sus herederos puedan sucederle en la titularidad de las participaciones, siempre que tengan capacidad y cumplan los requisitos legales para adquirir y mantener la condición de socios.
 
-La sucesión no se entenderá automática por la sola existencia de esta cláusula. Deberán acreditarse la condición de heredero o causahabiente, la adjudicación o transmisión válida de las participaciones y el cumplimiento de las formalidades notariales, societarias, administrativas y registrales que correspondan. Si existieran varios herederos, la forma de adjudicación, representación y ejercicio de los derechos sobre las participaciones deberá resolverse conforme a la legislación aplicable y documentarse debidamente.
+La sucesión no se entenderá automática por la sola existencia de esta cláusula. Deberán acreditarse la condición de heredero o causahabiente, la adjudicación o transmisión válida de las participaciones y el cumplimiento de las formalidades notariales, societarias, administrativas y registrales que correspondan. Si existieran varios herederos con derecho a suceder en las participaciones, la voluntad del socio único es que puedan adquirir y mantener conjuntamente la titularidad de estas, siempre que la legislación lo permita y se cumplan los requisitos de adjudicación y registro. Cuando la titularidad conjunta o indivisa sea jurídicamente admisible, los cotitulares deberán designar un representante común para el ejercicio de los derechos frente a la sociedad, si así lo exige la normativa. La designación, alcance de la representación, ejercicio de los derechos económicos y políticos y solución de desacuerdos se regirán por la legislación aplicable y por los acuerdos válidamente adoptados. Si la titularidad conjunta no fuera admisible, la adjudicación deberá realizarse mediante otra solución sucesoria legalmente válida.
 
 En caso de incapacidad del socio único, se actuará mediante la representación o los apoyos que legalmente correspondan, respetando las normas de capacidad jurídica y protección aplicables. La administración temporal de la sociedad y la designación o sustitución del administrador se ajustarán a la ley y a las decisiones válidamente adoptadas por quien esté facultado para ello.
 
@@ -389,7 +389,7 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 | Actividades | CNAE 4690 principal y 28 secundarias seleccionadas |
 | Decisiones del socio único | Por escrito y asentadas en el libro societario correspondiente |
 | Medios electrónicos | Participación, comunicación y documentación de decisiones permitidas cuando la ley lo admita y se garantice autenticidad y constancia |
-| Sucesión del socio único | Voluntad de permitir la sucesión de herederos en las participaciones, siempre que cumplan los requisitos legales; su eficacia y procedimiento quedan sujetos a la normativa sucesoria y societaria |
+| Sucesión del socio único | Voluntad de permitir la sucesión de herederos en las participaciones y, si la ley lo admite, que varios herederos puedan mantenerlas conjuntamente; sujeto a adjudicación, representación y formalidades legales |
 
 ## B. Información que falta para completar el proyecto
 
@@ -401,7 +401,7 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 6. Confirmación de si el domicilio requiere alguna autorización territorial especial.
 7. Redacción final del objeto social aceptada por la autoridad, tras el análisis de admisibilidad de los 29 códigos y de las restricciones sectoriales.
 8. Número de trabajadores y establecimientos previstos para la solicitud.
-9. Verificación jurídica de la cláusula de sucesión y continuidad, incluidos los supuestos de pluralidad de herederos, adjudicación de participaciones y representación por incapacidad.
+9. Verificación jurídica de la cláusula de sucesión y continuidad, incluidos la posible titularidad conjunta de varios herederos, el representante común, la adjudicación de participaciones y la representación por incapacidad.
 10. Procedimiento de solución de bloqueos, aplicable si en el futuro la sociedad deja de ser unipersonal.
 11. Revisión de los artículos relativos a libros societarios, decisiones electrónicas, administración y transmisión de participaciones frente a los textos oficiales y criterios notariales vigentes.
 
