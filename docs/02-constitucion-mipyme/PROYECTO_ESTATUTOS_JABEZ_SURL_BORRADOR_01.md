@@ -3,7 +3,7 @@
 - **Proyecto:** PymeCore
 - **Denominación empresarial propuesta:** JABEZ
 - **Forma jurídica propuesta:** Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.)
-- **Versión:** Borrador de trabajo 0.6
+- **Versión:** Borrador de trabajo 0.7
 - **Fecha de elaboración:** 4 de diciembre de 2026
 - **Estado:** borrador en construcción; contiene decisiones aprobadas por el promotor y cláusulas pendientes de completar y verificar.
 - **Carácter del documento:** proyecto para revisión y adecuación jurídica, administrativa y notarial. No es todavía escritura pública, estatuto aprobado ni documento constitutivo con eficacia registral.
@@ -84,13 +84,13 @@ La selección de códigos CNAE constituye una decisión empresarial preparatoria
 
 El capital social se fija en **cien mil pesos cubanos (100 000,00 CUP)**. La totalidad del capital será suscrita por el socio único mediante aportación dineraria, equivalente al cien por ciento (100 %) del capital social.
 
-El capital se expresará en pesos cubanos y se dividirá en **cien (100) participaciones sociales**, de igual valor nominal de **mil pesos cubanos (1 000,00 CUP)** cada una, numeradas correlativamente del uno (1) al cien (100), ambas inclusive. El producto del número de participaciones por su valor nominal asciende exactamente a **100 000,00 CUP**.
+El capital se expresará en pesos cubanos y se dividirá en participaciones sociales de igual valor nominal, numeradas correlativamente. El número definitivo y el valor nominal de cada participación deberán fijarse en la escritura constitutiva antes de su otorgamiento, de modo que su producto sea exactamente **100 000,00 CUP**. Se mantiene como propuesta técnica de trabajo una estructura de **1 000 participaciones de 100,00 CUP cada una**, pero no se consigna como decisión aprobada hasta que el promotor confirme que esa cantidad —superior a cien participaciones— es la que desea.
 
 El desembolso y la acreditación de la aportación dineraria se efectuarán mediante depósito a la vista en la institución bancaria autorizada y conforme a la Resolución 98/2026 del Banco Central de Cuba, sus disposiciones complementarias y el procedimiento vigente para la constitución. La suscripción estatutaria no sustituye la acreditación bancaria del desembolso.
 
 ### Artículo 9. Participaciones y titularidad del socio único
 
-El capital social estará representado por **cien (100) participaciones sociales**, de valor nominal **mil pesos cubanos (1 000,00 CUP)** cada una, numeradas correlativamente del uno (1) al cien (100), ambas inclusive.
+El capital social estará representado por **[PENDIENTE: número definitivo de participaciones, superior a cien] participaciones sociales**, de valor nominal **[PENDIENTE: valor nominal en CUP]** cada una, numeradas correlativamente desde el uno (1) hasta el número total que se establezca. La estructura propuesta de 1 000 participaciones de 100,00 CUP cada una se mantiene como referencia técnica pendiente de confirmación.
 
 El socio único fundador adquirirá la totalidad de las participaciones, que representan el cien por ciento (100 %) del capital social y confieren los derechos económicos y políticos reconocidos por la legislación y estos Estatutos.
 
@@ -114,11 +114,9 @@ La sociedad contará con los órganos sociales previstos en la legislación: el 
 
 La administración y representación de la sociedad corresponderán a un **administrador único**, cargo que inicialmente ejercerá el socio único, conforme a los artículos 15 y siguientes de estos Estatutos.
 
-Mientras el socio único ostente también la condición de administrador, no podrá formar parte del órgano de Control y Fiscalización, de conformidad con el artículo 90 del Decreto-Ley 88/2024. Se propone que este órgano tenga carácter unipersonal y sea desempeñado por una persona natural distinta del socio único y del administrador, con independencia funcional para realizar las comprobaciones que le corresponden.
+Conforme al artículo 48.1 del Decreto-Ley 88/2024, en la sociedad unipersonal el socio único ejerce las competencias del órgano de Control y Fiscalización siempre que no ejerza las correspondientes al órgano de Administración. Por su parte, el artículo 90 impide que el socio único que ostenta la condición de administrador forme parte del órgano de Control y Fiscalización, mientras que el artículo 89.2 dispone que dicho órgano se integra por uno o varios socios.
 
-La designación de una persona que no tenga la condición de socio se apoya en la solución contemplada para las sociedades unipersonales en la guía orientativa de estatutos del PAE. No obstante, dado que el artículo 89 del Decreto-Ley 88/2024 regula la integración del órgano y el artículo 90 establece la incompatibilidad del socio único administrador, la admisibilidad jurídica de esta integración por un tercero deberá ser confirmada al formalizar la constitución. Esta guía no tiene carácter normativo y no puede prevalecer sobre la ley. La designación, sustitución y separación se documentarán mediante decisión del socio único y aceptación expresa de la persona designada, con cumplimiento de las formalidades exigibles.
-
-La identidad de la persona designada, su aceptación, la comprobación de incompatibilidades y la remuneración concreta no forman parte de la regulación permanente de estos Estatutos; se harán constar en la decisión de nombramiento y en los documentos societarios correspondientes.
+En consecuencia, al haberse decidido que el socio único sea también administrador, existe una cuestión de encaje jurídico que debe resolverse antes de presentar la escritura: el texto legal consultado no ofrece base suficiente para afirmar que una persona externa que no sea socia pueda integrar ese órgano en sustitución del socio único. Por ello, estos Estatutos no nombran ni dan por válida la designación de un tercero para esa función. La estructura definitiva del órgano y la compatibilidad de mantener al socio único como administrador deberán confirmarse con criterio jurídico/notarial autorizado. Una alternativa que deberá evaluarse, sin adoptarla todavía, es que el socio único no ejerza la administración y asuma las funciones de Control y Fiscalización previstas para la S.U.R.L.
 
 La estructura y el funcionamiento de estos órganos se interpretarán de forma compatible con el régimen legal de la sociedad unipersonal. Las referencias legales a la Junta General se entenderán adaptadas al ejercicio de sus competencias por el socio único, en cuanto corresponda.
 
@@ -127,14 +125,16 @@ La estructura y el funcionamiento de estos órganos se interpretarán de forma c
 Corresponderá al socio único ejercer las competencias que la legislación y estos Estatutos atribuyan al órgano de socios, incluyendo, entre otras:
 
 a) Aprobar las modificaciones de los Estatutos.
-b) Nombrar, sustituir y separar al administrador único.
-c) Determinar, revisar y modificar la remuneración del administrador.
-d) Examinar y aprobar, cuando proceda, los estados financieros y los resultados del ejercicio.
-e) Decidir sobre la aplicación de utilidades y el tratamiento de pérdidas.
-f) Acordar aumentos o reducciones de capital, dentro de los requisitos legales.
-g) Decidir sobre la transformación, fusión, escisión, disolución y liquidación, cuando legalmente proceda.
-h) Adoptar las decisiones sobre transmisión de participaciones que correspondan al socio.
-i) Ejercer las demás competencias que le atribuyan la ley y estos Estatutos.
+b) Aprobar el plan de negocios y los objetivos anuales, cuando corresponda.
+c) Evaluar la gestión social con la periodicidad estatutaria, que no será inferior a una vez al año.
+d) Nombrar, sustituir y separar al administrador único.
+e) Determinar, revisar y modificar la remuneración del administrador.
+f) Examinar y aprobar, cuando proceda, los estados financieros y los resultados del ejercicio.
+g) Decidir sobre la aplicación de utilidades y el tratamiento de pérdidas.
+h) Acordar aumentos o reducciones de capital, dentro de los requisitos legales.
+i) Decidir sobre la transformación, fusión, escisión, disolución y liquidación, cuando legalmente proceda.
+j) Adoptar las decisiones sobre transmisión de participaciones que correspondan al socio.
+k) Ejercer las demás competencias que le atribuyan la ley y estos Estatutos.
 
 ### Artículo 13. Decisiones del socio único y libros societarios
 
@@ -238,7 +238,9 @@ La sociedad desarrollará sus actividades conforme a la legalidad, la transparen
 
 El administrador promoverá prácticas de control interno, conservación documental, cumplimiento tributario, protección de la información y uso responsable de los recursos. El control interno de la gestión no sustituye ni absorbe las funciones del órgano de Control y Fiscalización.
 
-El órgano de Control y Fiscalización se proyecta con carácter unipersonal y será desempeñado por una persona natural distinta del socio único y del administrador, siempre que esta forma de integración sea admitida por la autoridad competente conforme a la interpretación conjunta de los artículos 89 y 90 del Decreto-Ley 88/2024. La referencia de la guía del PAE a la designación de un tercero constituye orientación y no sustituye la validación jurídica. Tendrá las funciones siguientes:
+La configuración del órgano de Control y Fiscalización queda condicionada a la solución jurídica descrita en el artículo 11. Conforme al artículo 48.1, el socio único ejerce sus competencias en esta materia cuando no ejerce las de Administración; y el artículo 90 le impide integrarlo cuando es administrador. El artículo 89.2 se refiere a su integración por uno o varios socios. Por ello, mientras el socio único continúe como administrador, no se designa en estos Estatutos a una persona externa como sustituta ni se presume que esa solución sea válida. Una vez confirmado el encaje jurídico y definida la estructura compatible, se incorporarán las funciones, la persona o personas integrantes, la duración, la periodicidad de los informes y la remuneración, si procede. Las prácticas de control interno del administrador no sustituyen al órgano societario de Control y Fiscalización ni resuelven por sí solas esta cuestión.
+
+Cuando la estructura legalmente admisible quede determinada, las funciones del órgano comprenderán, como mínimo, las que establezca la ley y, en lo que resulte compatible, las siguientes:
 
 a) Realizar acciones de comprobación y control sobre los bienes, recursos y documentación que integran el patrimonio de la sociedad.
 b) Verificar el cumplimiento de las disposiciones legales vigentes, de estos Estatutos y de las decisiones del socio único, así como el cumplimiento por el administrador de sus deberes societarios.
@@ -253,7 +255,7 @@ El órgano podrá solicitar al administrador la información y documentación ne
 
 Por tratarse de una sociedad unipersonal, las comunicaciones e informes dirigidos legalmente a la Junta General de Socios se dirigirán al socio único, quien ejercerá las competencias correspondientes. Las facultades de convocatoria de una Junta General y las actuaciones que la ley atribuya específicamente a un órgano de control en sociedades pluripersonales se ejercerán o adaptarán únicamente en la medida en que resulten compatibles con la unipersonalidad y con las normas imperativas.
 
-La designación de quien desempeñe el órgano y su aceptación deberán documentarse mediante decisión del socio único y aceptación expresa. Se propone que el cargo tenga duración indefinida, sin perjuicio de las causas legales o estatutarias de terminación, sustitución o separación y de las exigencias imperativas aplicables. El cargo será remunerado; la cuantía, periodicidad y forma de pago se fijarán en la decisión de nombramiento o en acuerdo posterior del socio único, con observancia de las normas bancarias, tributarias, laborales y contables aplicables. La persona designada no podrá asumir simultáneamente la administración de la sociedad.
+No se tendrá por nombrada a Angela María Acosta Prieto ni a ninguna otra persona externa para integrar este órgano mientras no se confirme que tal integración es jurídicamente admisible. La manifestación de conformidad de Angela y la propuesta de remuneración de 5 000,00 CUP mensuales, pagaderos por transferencia bancaria, quedan sin efecto de nombramiento y no se incorporan como obligación de la sociedad. Si una interpretación autorizada permite esa designación, deberá adoptarse una nueva decisión del socio único y obtenerse la aceptación formal correspondiente.
 
 La sociedad podrá aprobar políticas internas y códigos de conducta compatibles con estos Estatutos y con la legislación vigente.
 
@@ -452,10 +454,10 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 | Socios | Un socio único |
 | Capital social | 100 000,00 CUP |
 | Tipo de aportación | Dineraria, íntegramente suscrita; depósito bancario pendiente del procedimiento |
-| Estructura propuesta de participaciones | **Decisión aprobada:** 100 participaciones de 1 000,00 CUP cada una, numeradas correlativamente del 1 al 100; total 100 000,00 CUP |
+| Estructura propuesta de participaciones | **Pendiente de confirmación:** propuesta técnica de 1 000 participaciones de 100,00 CUP cada una, numeradas del 1 al 1 000; total 100 000,00 CUP. El promotor indicó que no deben limitarse a 100 participaciones, pero aún no ha confirmado el número definitivo. |
 | Transmisión mortis causa en futura sociedad pluripersonal | Se reconoce el derecho de adquisición preferente de los socios supervivientes previsto en el artículo 33.1 p); **pendiente de completar** el plazo, valoración y forma de pago antes de incorporar nuevos socios |
 | Transmisión inter vivos en futura sociedad pluripersonal | Plazo propuesto de 15 días hábiles para ejercer el derecho de adquisición preferente; **pendiente de aprobación del promotor** y de cotejo con la práctica notarial |
-| Control y Fiscalización | Propuesta de integración por una tercera persona distinta del socio único-administrador, basada en la guía PAE y sujeta a confirmación de compatibilidad con los artículos 89 y 90 del DL 88/2024 |
+| Control y Fiscalización | **Pendiente crítico de validación jurídica:** el socio único ejercerá las funciones de control cuando no sea administrador; si también administra, el artículo 90 le impide integrar el órgano. El artículo 89.2 lo integra por socios, por lo que no se presume válida la designación de una persona externa. |
 | Participación | 100 % para el socio único |
 | Administrador | Administrador único; será el socio único |
 | Duración del cargo | Indefinida |
@@ -508,7 +510,7 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 1. Datos generales y de identificación del socio único.
 2. Datos completos del administrador único y confirmación documental de su elegibilidad e inexistencia de incompatibilidades.
 3. Confirmación de la denominación por la autoridad competente.
-4. Confirmación notarial y registral de la estructura de 100 participaciones de 1 000,00 CUP cada una y su reflejo en la escritura constitutiva.
+4. Confirmación por el promotor del número definitivo de participaciones (superior a 100) y de su valor nominal, y validación notarial/registral de su reflejo en la escritura constitutiva.
 5. Documento de autorización de Ana María Prieto Ayra y evidencia del derecho de uso del domicilio.
 6. Confirmación de si el domicilio requiere alguna autorización territorial especial.
 7. Redacción final del objeto social aceptada por la autoridad, tras el análisis de admisibilidad de los 29 códigos y de las restricciones sectoriales.
@@ -528,7 +530,7 @@ Este borrador recoge decisiones del promotor y formula una primera estructura es
 - requisito legal pendiente de verificación;
 - cláusula validada para presentación.
 
-**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 0.5 precisa el tratamiento de ausencias reiteradas y empates en una eventual sociedad pluripersonal, y registra en el Anexo II los dos asuntos que requieren validación antes de incorporar nuevos socios: el régimen de adquisición preferente mortis causa y la integración del órgano de Control y Fiscalización por un tercero. La estructura numérica de las participaciones quedó definida en la versión 0.6: 100 participaciones de 1 000,00 CUP cada una. Continúan pendientes la validación notarial y registral de las cláusulas indicadas.
+**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 0.7 corrige la regulación del órgano de Control y Fiscalización: no da por válida la integración por un tercero no socio y deja pendiente la compatibilidad entre la condición de socio único-administrador y el régimen legal de control. También deja sin fijar el número definitivo de participaciones, mantiene como propuesta técnica 1 000 participaciones de 100,00 CUP y recoge que el promotor ha indicado que no deben limitarse a 100 participaciones. Continúan pendientes la confirmación de la estructura de capital y la validación notarial y registral de las cláusulas indicadas.
 
 ---
 
