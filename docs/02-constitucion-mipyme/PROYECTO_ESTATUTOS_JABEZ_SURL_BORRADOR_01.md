@@ -162,7 +162,7 @@ En particular, y sin perjuicio de las competencias reservadas al socio único, p
 
 a) Representar a la sociedad ante personas naturales y jurídicas, organismos, autoridades, instituciones financieras y administrativas.
 b) Suscribir y ejecutar contratos y actos jurídicos relacionados con el objeto social.
-c) Organizar las operaciones, recursos humanos, materiales, financieros y tecnológicos de la sociedad.
+c) Organizar las operaciones, recursos humanos, materiales, financieros y tecnológicos de la sociedad, incluyendo la selección y contratación de trabajadores, la suscripción, modificación y terminación de contratos laborales, y la gestión de las relaciones de trabajo, sin autorización individual previa del socio único para cada contratación, siempre dentro de la plantilla y el presupuesto aprobados, de las necesidades de la actividad y de la legislación laboral y de seguridad social aplicable.
 d) Administrar el patrimonio social y velar por su conservación.
 e) Abrir, operar y cerrar cuentas bancarias a nombre de la sociedad, así como gestionar depósitos, transferencias, pagos, cobros y demás operaciones financieras ordinarias, actuando individualmente y sin autorización previa del socio único para cada operación, siempre dentro de las facultades registradas, los acuerdos y límites aprobados por el socio único, las condiciones contractuales y las reglas de las instituciones financieras y la legislación aplicable.
 f) Dirigir la contabilidad, preparar estados financieros e informes y garantizar la conservación de la documentación.
@@ -393,6 +393,7 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 | Nombramiento, sustitución y separación | Competencia del socio único |
 | Facultades | Gestión y representación individual dentro de la ley y los Estatutos |
 | Operaciones bancarias | El administrador podrá abrir, operar y cerrar cuentas de la sociedad y realizar operaciones bancarias ordinarias individualmente, dentro de sus facultades, acuerdos y límites aprobados, y conforme a las reglas bancarias |
+| Contratación de trabajadores | El administrador podrá seleccionar y contratar trabajadores, suscribir, modificar y terminar contratos laborales sin autorización individual previa para cada caso, dentro de la plantilla y el presupuesto aprobados y conforme a la legislación laboral y de seguridad social |
 | Endeudamiento ordinario | El administrador podrá contratar financiamiento para operaciones habituales sin autorización individual previa, dentro del presupuesto aprobado y de los límites estatutarios o acordados; el endeudamiento extraordinario y las garantías que excedan esos límites requerirán aprobación |
 | Delegación | Permitida mediante poderes o autorizaciones delimitados |
 | Remuneración | Sí; cuantía, periodicidad y condiciones determinadas y modificables por acuerdo del socio único |
