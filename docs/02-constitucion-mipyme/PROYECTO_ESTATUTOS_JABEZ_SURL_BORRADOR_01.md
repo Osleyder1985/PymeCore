@@ -3,7 +3,7 @@
 - **Proyecto:** PymeCore
 - **Denominación empresarial propuesta:** JABEZ
 - **Forma jurídica propuesta:** Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.)
-- **Versión:** Borrador de trabajo 1.2
+- **Versión:** Borrador de trabajo 1.3
 - **Fecha de elaboración:** 4 de diciembre de 2026
 - **Estado:** borrador en construcción; contiene decisiones aprobadas por el promotor y cláusulas pendientes de completar y verificar.
 - **Carácter del documento:** proyecto para revisión y adecuación jurídica, administrativa y notarial. No es todavía escritura pública, estatuto aprobado ni documento constitutivo con eficacia registral.
@@ -129,14 +129,16 @@ Corresponderá al socio único ejercer las competencias que la legislación y es
 a) Aprobar las modificaciones de los Estatutos.
 b) Aprobar el plan de negocios y los objetivos anuales, cuando corresponda.
 c) Evaluar la gestión social con la periodicidad estatutaria, que no será inferior a una vez al año.
-d) Nombrar, sustituir y separar al administrador único.
+d) Nombrar, sustituir y separar al administrador único y a los liquidadores, así como ejercer, cuando proceda, la acción social de responsabilidad contra ellos.
 e) Determinar, revisar y modificar la remuneración del administrador.
 f) Examinar y aprobar, cuando proceda, los estados financieros y los resultados del ejercicio.
 g) Decidir sobre la aplicación de utilidades y el tratamiento de pérdidas.
 h) Acordar aumentos o reducciones de capital, dentro de los requisitos legales.
 i) Decidir sobre la transformación, fusión, escisión, disolución y liquidación, cuando legalmente proceda.
-j) Adoptar las decisiones sobre transmisión de participaciones que correspondan al socio.
-k) Ejercer las demás competencias que le atribuyan la ley y estos Estatutos.
+j) Aprobar el balance inicial y el balance final de la liquidación, cuando corresponda.
+k) Impartir instrucciones al administrador y someter a autorización previa la adopción de decisiones o acuerdos de gestión sobre materias que determine el socio único, dentro de los límites legales.
+l) Adoptar las decisiones sobre transmisión de participaciones que correspondan al socio.
+m) Ejercer las demás competencias que le atribuyan la ley y estos Estatutos.
 
 ### Artículo 13. Decisiones del socio único y libros societarios
 
@@ -538,7 +540,7 @@ Este borrador recoge decisiones del promotor y formula una primera estructura es
 - requisito legal pendiente de verificación;
 - cláusula validada para presentación.
 
-**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 1.2 precisa el título de uso del domicilio social: al pertenecer la vivienda a la abuela del socio único, se aplica la excepción de arrendamiento del artículo 72.4 de la Ley 187/2026 y se exige formalizar el comodato mediante escritura pública e inscripción registral conforme al artículo 73. Se mantienen pendientes la composición legal del órgano de Control y Fiscalización, la armonización del derecho preferente mortis causa con el artículo 63.2 y la confirmación del número definitivo de participaciones.
+**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 1.3 completa las competencias del socio único para incluir el nombramiento y responsabilidad de liquidadores, la aprobación de balances de liquidación y la facultad de impartir instrucciones o reservar decisiones de gestión, en línea con el artículo 70 del Decreto-Ley 88/2024. Se mantienen pendientes la composición legal del órgano de Control y Fiscalización, la armonización del derecho preferente mortis causa con el artículo 63.2 y la confirmación del número definitivo de participaciones; también está pendiente la formalización del comodato del domicilio.
 
 ---
 
