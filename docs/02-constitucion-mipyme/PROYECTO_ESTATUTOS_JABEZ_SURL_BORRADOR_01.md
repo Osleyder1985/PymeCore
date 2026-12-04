@@ -104,13 +104,17 @@ Cualquier aumento o reducción del capital, así como la incorporación de aport
 
 ## CAPÍTULO IV. ÓRGANOS SOCIALES Y ADMINISTRACIÓN
 
-### Artículo 11. Órganos de la sociedad
+### Artículo 11. Órganos y estructura de gobierno de la sociedad
 
-Mientras la sociedad tenga un único socio, sus competencias societarias serán ejercidas por el socio único en los términos previstos por la legislación.
+La sociedad contará con los órganos sociales previstos en la legislación: el socio único, que ejercerá las competencias atribuidas a la Junta General de Socios; el órgano de Administración, organizado bajo la forma de administrador único; y el órgano de Control y Fiscalización.
 
-La administración y representación de la sociedad corresponderán a un **administrador único**.
+La administración y representación de la sociedad corresponderán a un **administrador único**, cargo que inicialmente ejercerá el socio único, conforme a los artículos 15 y siguientes de estos Estatutos.
 
-La configuración y denominación exactas de los órganos, así como la correspondencia de estas disposiciones con las reglas legales aplicables a la S.U.R.L., deberán verificarse antes de la formalización notarial.
+Mientras el socio único ostente también la condición de administrador, no podrá formar parte del órgano de Control y Fiscalización, de conformidad con el artículo 90 del Decreto-Ley 88/2024, en su texto vigente. Para mantener diferenciadas las funciones de administración y control, se propone que el órgano de Control y Fiscalización tenga carácter unipersonal y sea desempeñado por una persona natural distinta del socio único y del administrador. Su designación, sustitución y separación corresponderán al socio único mediante decisión escrita, con constancia en el libro societario y cumplimiento de las formalidades que resulten exigibles.
+
+La identidad de la persona que desempeñará esa función, su aceptación y, en su caso, las condiciones de su remuneración quedan pendientes de designación y documentación. La presente cláusula no supone que el órgano haya sido ya integrado ni que exista una persona nombrada.
+
+La estructura y el funcionamiento de estos órganos se interpretarán de forma compatible con el régimen legal de la sociedad unipersonal. Las referencias legales a la Junta General se entenderán adaptadas al ejercicio de sus competencias por el socio único, en cuanto corresponda.
 
 ### Artículo 12. Socio único: competencias
 
@@ -217,11 +221,28 @@ Cualquier operación en la que exista un interés personal del administrador deb
 
 ## CAPÍTULO V. ÉTICA, TRANSPARENCIA Y CONTROL INTERNO
 
-### Artículo 21. Principios de conducta y ética empresarial
+### Artículo 21. Principios de conducta, ética empresarial y control y fiscalización
 
 La sociedad desarrollará sus actividades conforme a la legalidad, la transparencia, la honestidad, la responsabilidad, el respeto a los derechos de trabajadores y terceros, la protección de los bienes sociales y la prevención de actos de corrupción, fraude, abuso o conflicto de interés.
 
-El administrador promoverá prácticas de control interno, conservación documental, cumplimiento tributario, protección de la información y uso responsable de los recursos.
+El administrador promoverá prácticas de control interno, conservación documental, cumplimiento tributario, protección de la información y uso responsable de los recursos. El control interno de la gestión no sustituye ni absorbe las funciones del órgano de Control y Fiscalización.
+
+El órgano de Control y Fiscalización, de carácter unipersonal, estará integrado por la persona natural designada conforme al artículo 11, distinta del socio único cuando este ejerza la administración. Tendrá las funciones siguientes:
+
+a) Realizar acciones de comprobación y control sobre los bienes, recursos y documentación que integran el patrimonio de la sociedad.
+b) Verificar el cumplimiento de las disposiciones legales vigentes, de estos Estatutos y de las decisiones del socio único, así como el cumplimiento por el administrador de sus deberes societarios.
+c) Examinar, dentro del alcance de sus funciones, la documentación contable, financiera, contractual, laboral, tributaria y patrimonial necesaria para realizar sus acciones de control, respetando la confidencialidad y las normas de protección de la información.
+d) Informar al socio único por escrito y de manera fundamentada sobre los resultados y recomendaciones de sus acciones de control.
+e) Alertar al socio único, sin demora, cuando advierta hechos que puedan constituir incumplimientos graves, riesgos relevantes para el patrimonio social o una posible causa legal de disolución.
+f) Ejercer las demás facultades que se deriven de la naturaleza legal de su función y que sean compatibles con la estructura unipersonal de la sociedad.
+
+El órgano realizará, como mínimo, una revisión ordinaria cada trimestre natural y emitirá el correspondiente informe escrito al socio único. Cuando la importancia o urgencia de los hechos lo requiera, comunicará sus conclusiones de inmediato, sin esperar al informe periódico.
+
+El órgano podrá solicitar al administrador la información y documentación necesaria para el cumplimiento de sus funciones. El administrador deberá facilitar el acceso razonable y oportuno a los registros y documentos sociales, sin perjuicio de los límites legales de confidencialidad y protección de datos.
+
+Por tratarse de una sociedad unipersonal, las comunicaciones e informes dirigidos legalmente a la Junta General de Socios se dirigirán al socio único, quien ejercerá las competencias correspondientes. Las facultades de convocatoria de una Junta General y las actuaciones que la ley atribuya específicamente a un órgano de control en sociedades pluripersonales se ejercerán o adaptarán únicamente en la medida en que resulten compatibles con la unipersonalidad y con las normas imperativas.
+
+La designación de la persona que desempeñe el órgano, su aceptación, la duración de sus funciones, las causas y el procedimiento de sustitución o separación, así como la existencia y cuantía de remuneración, si la hubiere, deberán documentarse en la decisión de nombramiento del socio único y cumplir las exigencias legales aplicables. La persona designada no podrá asumir simultáneamente la administración de la sociedad.
 
 La sociedad podrá aprobar políticas internas y códigos de conducta compatibles con estos Estatutos y con la legislación vigente.
 
@@ -464,6 +485,7 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 10. Procedimiento general de solución de bloqueos entre socios, aplicable si en el futuro la sociedad deja de ser unipersonal.
 11. Verificación jurídica del porcentaje propuesto de mayoría reforzada del 75 %, definición de activos esenciales y umbrales económicos para endeudamiento o garantías.
 12. Revisión de los artículos relativos a libros societarios, decisiones electrónicas, administración y transmisión de participaciones frente a los textos oficiales y criterios notariales vigentes.
+13. Designación de una persona natural distinta del socio único-administrador para integrar el órgano unipersonal de Control y Fiscalización; obtener su aceptación y definir, en decisión separada, duración, sustitución y eventual remuneración.
 
 ## C. Control de versión
 
