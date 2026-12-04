@@ -267,7 +267,17 @@ Mientras exista un único socio, no habrá votaciones entre socios ni bloqueo de
 
 Si la sociedad pasara legalmente a tener más de un socio, los Estatutos deberán adaptarse para prever mecanismos de deliberación, negociación de buena fe y solución de desacuerdos, sin impedir el acceso a los órganos administrativos o judiciales competentes ni contrariar las normas imperativas.
 
-**[PENDIENTE: establecer, solo si se admite la pluralidad de socios, un procedimiento concreto de prevención y solución de bloqueos y sus plazos.]**
+Como principio de gobierno societario, se establece la voluntad de reservar determinadas decisiones estratégicas a una mayoría reforzada de socios, siempre que la legislación permita exigirla y sin sustituir las mayorías imperativas que correspondan. Entre esas decisiones podrán incluirse:
+
+a) La modificación sustancial del objeto social.
+b) La venta, transmisión o gravamen de activos esenciales para la continuidad o capacidad operativa de la sociedad.
+c) La contratación de endeudamiento extraordinario o la constitución de garantías por encima de los límites económicos que se establezcan en los Estatutos o en acuerdos válidos.
+d) Los aumentos o reducciones de capital y las modificaciones estructurales de la sociedad.
+e) La disolución voluntaria, cuando no venga impuesta por una causa legal.
+
+La definición de qué activos se considerarán esenciales, los umbrales económicos del endeudamiento y el porcentaje concreto de la mayoría reforzada quedarán pendientes de determinación y de verificación jurídica. Ninguna mayoría reforzada podrá utilizarse para impedir el ejercicio de derechos inderogables de los socios ni para contrariar las competencias, quórums o mayorías establecidos imperativamente por la ley.
+
+**[PENDIENTE: establecer, si se admite la pluralidad de socios, el porcentaje de mayoría reforzada, los umbrales económicos, el procedimiento de prevención y solución de bloqueos y sus plazos.]**
 
 ## CAPÍTULO VIII. DISOLUCIÓN Y LIQUIDACIÓN
 
@@ -392,6 +402,7 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 | Decisiones del socio único | Por escrito y asentadas en el libro societario correspondiente |
 | Medios electrónicos | Participación, comunicación y documentación de decisiones permitidas cuando la ley lo admita y se garantice autenticidad y constancia |
 | Sucesión del socio único | Voluntad de permitir la sucesión de herederos en las participaciones y, si la ley lo admite, que varios herederos puedan mantenerlas conjuntamente; sujeto a adjudicación, representación y formalidades legales |
+| Decisiones estratégicas en futura pluralidad de socios | Voluntad de exigir mayoría reforzada para decisiones de especial trascendencia, si la ley lo permite; porcentaje y umbrales pendientes |
 
 ## B. Información que falta para completar el proyecto
 
@@ -405,6 +416,7 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 8. Número de trabajadores y establecimientos previstos para la solicitud.
 9. Verificación jurídica de la cláusula de sucesión y continuidad, incluidos la posible titularidad conjunta de varios herederos, el representante común, la adjudicación de participaciones, la representación por incapacidad y la procedencia de mediación o conciliación.
 10. Procedimiento general de solución de bloqueos entre socios, aplicable si en el futuro la sociedad deja de ser unipersonal.
+12. Porcentaje de mayoría reforzada, definición de activos esenciales y umbrales económicos para endeudamiento o garantías.
 11. Revisión de los artículos relativos a libros societarios, decisiones electrónicas, administración y transmisión de participaciones frente a los textos oficiales y criterios notariales vigentes.
 
 ## C. Control de versión
