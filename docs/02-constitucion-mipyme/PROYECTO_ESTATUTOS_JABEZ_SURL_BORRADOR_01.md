@@ -3,7 +3,7 @@
 - **Proyecto:** PymeCore
 - **Denominación empresarial propuesta:** JABEZ
 - **Forma jurídica propuesta:** Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.)
-- **Versión:** Borrador de trabajo 0.7
+- **Versión:** Borrador de trabajo 0.8
 - **Fecha de elaboración:** 4 de diciembre de 2026
 - **Estado:** borrador en construcción; contiene decisiones aprobadas por el promotor y cláusulas pendientes de completar y verificar.
 - **Carácter del documento:** proyecto para revisión y adecuación jurídica, administrativa y notarial. No es todavía escritura pública, estatuto aprobado ni documento constitutivo con eficacia registral.
@@ -249,7 +249,7 @@ d) Informar al socio único por escrito y de manera fundamentada sobre los resul
 e) Alertar al socio único, sin demora, cuando advierta hechos que puedan constituir incumplimientos graves, riesgos relevantes para el patrimonio social o una posible causa legal de disolución.
 f) Ejercer las demás facultades que se deriven de la naturaleza legal de su función y que sean compatibles con la estructura unipersonal de la sociedad.
 
-El órgano realizará, como mínimo, una revisión ordinaria cada trimestre natural y emitirá el correspondiente informe escrito al socio único. Cuando la importancia o urgencia de los hechos lo requiera, comunicará sus conclusiones de inmediato, sin esperar al informe periódico.
+La periodicidad de las revisiones ordinarias y de los informes escritos se fijará cuando se determine la composición legalmente admisible del órgano y se complete la regulación estatutaria correspondiente. Los hechos de importancia o urgencia deberán comunicarse sin demora, conforme a la legislación aplicable.
 
 El órgano podrá solicitar al administrador la información y documentación necesaria para el cumplimiento de sus funciones. El administrador deberá facilitar el acceso razonable y oportuno a los registros y documentos sociales, sin perjuicio de los límites legales de confidencialidad y protección de datos.
 
@@ -519,7 +519,7 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 10. Procedimiento general de solución de bloqueos entre socios, aplicable si en el futuro la sociedad deja de ser unipersonal.
 11. Verificación jurídica del porcentaje propuesto de mayoría reforzada del 75 %, definición de activos esenciales y umbrales económicos para endeudamiento o garantías.
 12. Revisión de los artículos relativos a libros societarios, decisiones electrónicas, administración y transmisión de participaciones frente a los textos oficiales y criterios notariales vigentes.
-13. Angela María Acosta Prieto ha manifestado conformidad para integrar el órgano unipersonal de Control y Fiscalización. El promotor ha decidido proponer que el cargo se ejerza por tiempo indefinido, sujeto a las causas legales o estatutarias de terminación, sustitución o separación. Se prepararon un modelo de aceptación y un proyecto de decisión del socio único; siguen pendientes la firma personal de la aceptación, completar sus datos identificativos, comprobar incompatibilidades, confirmar la cuantía y periodicidad de 5 000,00 CUP mensuales, el pago mediante transferencia bancaria y sus condiciones, y formalizar el nombramiento. Documentos: `docs/02-constitucion-mipyme/anexos/MODELO_ACEPTACION_CONTROL_FISCALIZACION_ANGELA_ACOSTA.md` y `docs/02-constitucion-mipyme/anexos/PROYECTO_DECISION_SOCIO_UNICO_NOMBRAMIENTO_CONTROL_FISCALIZACION.md`.
+13. Se prepararon borradores documentales para una eventual designación de Angela María Acosta Prieto en funciones de Control y Fiscalización. A raíz de la revisión de los artículos 48.1, 89.2 y 90 del Decreto-Ley 88/2024, esos documentos quedan suspendidos y no acreditan nombramiento ni generan obligación de remuneración. No debe solicitarse la firma de aceptación ni ejecutarse pago alguno por ese concepto hasta que la notaría o autoridad competente confirme por escrito la admisibilidad jurídica de la integración por una persona externa no socia. Documentos de trabajo sujetos a esa condición: `docs/02-constitucion-mipyme/anexos/MODELO_ACEPTACION_CONTROL_FISCALIZACION_ANGELA_ACOSTA.md` y `docs/02-constitucion-mipyme/anexos/PROYECTO_DECISION_SOCIO_UNICO_NOMBRAMIENTO_CONTROL_FISCALIZACION.md`.
 
 ## C. Control de versión
 
@@ -530,7 +530,7 @@ Este borrador recoge decisiones del promotor y formula una primera estructura es
 - requisito legal pendiente de verificación;
 - cláusula validada para presentación.
 
-**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 0.7 corrige la regulación del órgano de Control y Fiscalización: no da por válida la integración por un tercero no socio y deja pendiente la compatibilidad entre la condición de socio único-administrador y el régimen legal de control. También deja sin fijar el número definitivo de participaciones, mantiene como propuesta técnica 1 000 participaciones de 100,00 CUP y recoge que el promotor ha indicado que no deben limitarse a 100 participaciones. Continúan pendientes la confirmación de la estructura de capital y la validación notarial y registral de las cláusulas indicadas.
+**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 0.8 precisa que la periodicidad de los informes de Control y Fiscalización no queda fijada mientras no se resuelva la composición legal del órgano. También suspende expresamente los borradores de nombramiento de Angela María Acosta Prieto: no existe nombramiento ni obligación de remuneración. Se mantiene pendiente la estructura definitiva del capital, con 1 000 participaciones de 100,00 CUP como propuesta técnica, y la validación notarial y registral de las cláusulas indicadas.
 
 ---
 
