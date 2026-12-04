@@ -3,7 +3,7 @@
 - **Proyecto:** PymeCore
 - **Denominación empresarial propuesta:** JABEZ
 - **Forma jurídica propuesta:** Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.)
-- **Versión:** Borrador de trabajo 1.0
+- **Versión:** Borrador de trabajo 1.1
 - **Fecha de elaboración:** 4 de diciembre de 2026
 - **Estado:** borrador en construcción; contiene decisiones aprobadas por el promotor y cláusulas pendientes de completar y verificar.
 - **Carácter del documento:** proyecto para revisión y adecuación jurídica, administrativa y notarial. No es todavía escritura pública, estatuto aprobado ni documento constitutivo con eficacia registral.
@@ -358,13 +358,15 @@ La concurrencia de una causa legal será comprobada y documentada por el adminis
 
 ### Artículo 30. Liquidación
 
-Acordada o declarada la disolución, se abrirá el período de liquidación, salvo los supuestos legales de reorganización o extinción que dispongan otra cosa.
+Acordada o declarada la disolución, se abrirá el período de liquidación, salvo los supuestos legales de reorganización o extinción que dispongan otra cosa. Durante la liquidación la sociedad conservará su personalidad jurídica y añadirá a su denominación la expresión **«en liquidación»**. Su actividad se limitará a cerrar los compromisos contraídos y realizar los actos necesarios para concluir ordenadamente las operaciones pendientes.
 
 La liquidación será realizada por el liquidador o los liquidadores designados conforme a la legislación y al acuerdo válido del socio único, quienes asumirán las funciones que la ley atribuya a ese cargo y actuarán dentro de sus límites. El liquidador elaborará el inventario y balance que correspondan, identificará y realizará los activos, cobrará los créditos, atenderá o asegurará las obligaciones sociales conforme al orden legal de prelación, conservará la documentación y rendirá cuenta de su gestión.
 
-Concluidas las operaciones y satisfechos o debidamente garantizados los acreedores, el liquidador someterá al socio único el balance final y la propuesta de distribución del haber social remanente. El remanente, si existiera, corresponderá al titular de las participaciones en proporción a sus derechos, después de cumplir las obligaciones fiscales, laborales y demás cargas legales. No se distribuirán bienes ni fondos en perjuicio de los acreedores.
+Antes de solicitar la extinción deberán verificarse y acreditarse los requisitos legales de no adeudo con la Oficina Nacional de Administración Tributaria, la institución bancaria y los demás acreedores, así como cumplirse el período de publicidad previsto en la disposición normativa aplicable para que los acreedores puedan reclamar sus derechos. El liquidador documentará las reclamaciones recibidas y su atención o garantía.
 
-La extinción de la sociedad se solicitará una vez concluidas las operaciones de liquidación y cumplidas las formalidades notariales, administrativas y registrales correspondientes.
+Concluidas las operaciones y satisfechos o debidamente garantizados los acreedores, el liquidador someterá al socio único el balance final, el informe completo de las operaciones y la propuesta de distribución del haber social remanente. El remanente, si existiera, corresponderá al titular de las participaciones en proporción a sus derechos, después de cumplir las obligaciones fiscales, laborales y demás cargas legales. No se distribuirán bienes ni fondos en perjuicio de los acreedores.
+
+La extinción de la sociedad se solicitará una vez concluidas las operaciones de liquidación, cumplidos los requisitos de publicidad y no adeudo y satisfechas las formalidades notariales, administrativas y registrales correspondientes.
 
 ## CAPÍTULO IX. LIBROS, DOCUMENTACIÓN Y DISPOSICIONES FINALES
 
@@ -534,7 +536,7 @@ Este borrador recoge decisiones del promotor y formula una primera estructura es
 - requisito legal pendiente de verificación;
 - cláusula validada para presentación.
 
-**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 1.0 incorpora las causas de disolución relativas al bloqueo insuperable en una futura sociedad pluripersonal y al incumplimiento durante tres meses de los indicadores aplicables a empresas medianas, junto con las causas ya previstas. Se mantienen pendientes la composición legal del órgano de Control y Fiscalización, la armonización del derecho preferente mortis causa con el artículo 63.2 y la confirmación del número definitivo de participaciones.
+**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 1.1 completa el procedimiento de liquidación con la conservación de personalidad jurídica y la expresión «en liquidación», el cierre de compromisos, la comprobación de no adeudo y el período de publicidad para acreedores, conforme al artículo 106 del Decreto-Ley 88/2024. Se mantienen pendientes la composición legal del órgano de Control y Fiscalización, la armonización del derecho preferente mortis causa con el artículo 63.2 y la confirmación del número definitivo de participaciones.
 
 ---
 
