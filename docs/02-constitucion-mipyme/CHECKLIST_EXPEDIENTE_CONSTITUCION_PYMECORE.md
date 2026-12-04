@@ -18,7 +18,7 @@
 | Actividad principal | Definida en el proyecto | CNAE 4690 — Venta al por mayor no especializada. Confirmar que su inclusión y redacción sean admitidas en el procedimiento de constitución. |
 | Actividades secundarias | Definidas en el proyecto | Los otros 28 códigos de la selección empresarial activa. Verificar su admisibilidad en el objeto social; la decisión empresarial no sustituye la aprobación de la autoridad. |
 | Proyecto empresarial | Pendiente | Describir actividad principal, actividades complementarias, productos/servicios, clientes y funcionamiento previsto, con el alcance que exija la plataforma. |
-| Establecimientos y trabajadores | Decisión inicial definida; datos de establecimientos por completar | La empresa comenzará sin trabajadores contratados. El socio único ejercerá inicialmente las funciones de administración. Confirmar en la plataforma cómo declarar al socio-administrador y si corresponde consignar cero trabajadores contratados. Definir si habrá establecimientos adicionales al domicilio social. |
+| Establecimientos y trabajadores | Decisiones iniciales definidas | JABEZ comenzará sin trabajadores contratados y operará inicialmente solo desde el domicilio social propuesto en Calle Dolores Betancourt 205a, Camagüey. No se prevén al inicio otros locales, almacenes ni puntos de venta. Confirmar en la plataforma la forma de declarar al socio-administrador y el establecimiento inicial. |
 | Proyecto de estatutos | Pendiente | Preparar estatutos adecuados a la S.U.R.L. y a los datos definitivos de la empresa. |
 | Capital social y aportaciones | Pendiente de definir | Determinar cuantía, aportaciones dinerarias o no dinerarias, titularidad y valoración. Preparar evidencia del origen lícito y la documentación bancaria aplicable. |
 | Administrador y facultades | Pendiente | Definir administrador, facultades, representación y régimen de firma conforme a la ley y estatutos. |
@@ -117,3 +117,8 @@ La elección empresarial está adoptada; su uso como denominación legal queda c
 ## 10. Decisión sobre la plantilla inicial
 
 Con fecha 4 de diciembre de 2026, el promotor confirmó que JABEZ comenzará sus operaciones sin contratar trabajadores inicialmente. El socio único asumirá la administración de la sociedad. Esta decisión describe la plantilla laboral inicial prevista y no excluye la contratación posterior, que deberá realizarse conforme a la legislación laboral y al presupuesto de la empresa.
+
+
+## 11. Decisión sobre establecimientos iniciales
+
+Con fecha 4 de diciembre de 2026, el promotor confirmó que JABEZ comenzará operando únicamente desde el domicilio social propuesto en Calle Dolores Betancourt 205a, entre Calle Pancha Agramonte y Calle Domingo Puentes, Reparto La Caridad, municipio y provincia de Camagüey, CP 70100, República de Cuba. No se prevén inicialmente otros locales, almacenes ni puntos de venta. La apertura posterior de establecimientos adicionales quedará sujeta a las decisiones empresariales y autorizaciones que correspondan. La conformidad de la propietaria del inmueble y la documentación que acredite el derecho de uso deben formalizarse y conservarse en el expediente.
