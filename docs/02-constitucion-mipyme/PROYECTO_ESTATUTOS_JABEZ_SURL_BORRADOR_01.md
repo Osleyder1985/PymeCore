@@ -112,7 +112,7 @@ La administración y representación de la sociedad corresponderán a un **admin
 
 Mientras el socio único ostente también la condición de administrador, no podrá formar parte del órgano de Control y Fiscalización, de conformidad con el artículo 90 del Decreto-Ley 88/2024, en su texto vigente. Para mantener diferenciadas las funciones de administración y control, se propone que el órgano de Control y Fiscalización tenga carácter unipersonal y sea desempeñado por una persona natural distinta del socio único y del administrador. Su designación, sustitución y separación corresponderán al socio único mediante decisión escrita, con constancia en el libro societario y cumplimiento de las formalidades que resulten exigibles.
 
-La identidad de la persona que desempeñará esa función, su aceptación y, en su caso, las condiciones de su remuneración quedan pendientes de designación y documentación. La presente cláusula no supone que el órgano haya sido ya integrado ni que exista una persona nombrada.
+El promotor propone a **Angela María Acosta Prieto** para desempeñar esta función. Su aceptación expresa, la comprobación de que no concurre incompatibilidad legal, la decisión formal de nombramiento del socio único y, en su caso, las condiciones de su remuneración quedan pendientes. La mención de su nombre en este proyecto identifica una candidata propuesta y no constituye por sí misma nombramiento ni acredita su aceptación.
 
 La estructura y el funcionamiento de estos órganos se interpretarán de forma compatible con el régimen legal de la sociedad unipersonal. Las referencias legales a la Junta General se entenderán adaptadas al ejercicio de sus competencias por el socio único, en cuanto corresponda.
 
@@ -485,7 +485,7 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 10. Procedimiento general de solución de bloqueos entre socios, aplicable si en el futuro la sociedad deja de ser unipersonal.
 11. Verificación jurídica del porcentaje propuesto de mayoría reforzada del 75 %, definición de activos esenciales y umbrales económicos para endeudamiento o garantías.
 12. Revisión de los artículos relativos a libros societarios, decisiones electrónicas, administración y transmisión de participaciones frente a los textos oficiales y criterios notariales vigentes.
-13. Designación de una persona natural distinta del socio único-administrador para integrar el órgano unipersonal de Control y Fiscalización; obtener su aceptación y definir, en decisión separada, duración, sustitución y eventual remuneración.
+13. Propuesta de Angela María Acosta Prieto como candidata a integrar el órgano unipersonal de Control y Fiscalización; obtener su aceptación expresa, comprobar que no concurre incompatibilidad legal y formalizar el nombramiento, definiendo duración, sustitución y eventual remuneración.
 
 ## C. Control de versión
 
