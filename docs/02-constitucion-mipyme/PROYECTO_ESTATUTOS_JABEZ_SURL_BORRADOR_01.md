@@ -3,7 +3,7 @@
 - **Proyecto:** PymeCore
 - **Denominación empresarial propuesta:** JABEZ
 - **Forma jurídica propuesta:** Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.)
-- **Versión:** Borrador de trabajo 1.1
+- **Versión:** Borrador de trabajo 1.2
 - **Fecha de elaboración:** 4 de diciembre de 2026
 - **Estado:** borrador en construcción; contiene decisiones aprobadas por el promotor y cláusulas pendientes de completar y verificar.
 - **Carácter del documento:** proyecto para revisión y adecuación jurídica, administrativa y notarial. No es todavía escritura pública, estatuto aprobado ni documento constitutivo con eficacia registral.
@@ -42,9 +42,11 @@ El domicilio social propuesto se fija en:
 
 **Calle Dolores Betancourt 205a, entre Calle Pancha Agramonte y Calle Domingo Puentes, Reparto La Caridad, municipio Camagüey, provincia Camagüey, código postal 70100, República de Cuba.**
 
-El inmueble pertenece a **Ana María Prieto Ayra**, quien ha manifestado su conformidad con el uso de la vivienda como domicilio social y su disposición a formalizar la autorización correspondiente.
+El inmueble pertenece a **Ana María Prieto Ayra**, abuela del socio único, quien ha manifestado su conformidad con el uso de la vivienda como domicilio social y su disposición a formalizarlo.
 
-La eficacia de esta cláusula queda condicionada a la presentación y aceptación del documento que acredite el derecho de uso del inmueble y a la comprobación de los requisitos administrativos, urbanísticos y registrales que correspondan. La autorización de uso no supone transmisión de la propiedad del inmueble a la sociedad ni al socio.
+Por tratarse de una pariente consanguínea en segundo grado del socio, la propietaria se encuentra comprendida en el supuesto del artículo 72.4 de la Ley 187/2026, por lo que no está obligada a arrendar la vivienda en función de esta actividad. El uso se formalizará mediante contrato de comodato otorgado en escritura pública ante notario e inscrito en el Registro Central de la Propiedad de Bienes Inmuebles, conforme al artículo 73 de la misma Ley.
+
+La eficacia de esta cláusula queda condicionada al otorgamiento e inscripción del comodato y a la comprobación de los demás requisitos administrativos, urbanísticos y registrales que correspondan. El comodato no supone transmisión de la propiedad del inmueble a la sociedad ni al socio.
 
 El cambio de domicilio social se acordará y tramitará conforme a la legislación vigente y deberá inscribirse cuando corresponda.
 
@@ -504,7 +506,7 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 | Ejercicio económico | Del 1 de enero al 31 de diciembre |
 | Domicilio social propuesto | Calle Dolores Betancourt 205a, entre Pancha Agramonte y Domingo Puentes, Reparto La Caridad, Camagüey, Camagüey, CP 70100, Cuba |
 | Propietaria del inmueble | Ana María Prieto Ayra |
-| Uso del domicilio | Consentimiento manifestado; documento formal acreditativo pendiente |
+| Uso del domicilio | Comodato gratuito con la abuela propietaria; pendiente escritura pública e inscripción en el Registro Central de la Propiedad de Bienes Inmuebles conforme a los artículos 72.4 y 73 de la Ley 187/2026 |
 | Actividades | CNAE 4690 principal y 28 secundarias seleccionadas |
 | Decisiones del socio único | Por escrito y asentadas en el libro societario correspondiente |
 | Medios electrónicos | Participación, comunicación y documentación de decisiones permitidas cuando la ley lo admita y se garantice autenticidad y constancia |
@@ -517,7 +519,7 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 2. Datos completos del administrador único y confirmación documental de su elegibilidad e inexistencia de incompatibilidades.
 3. Confirmación de la denominación por la autoridad competente.
 4. Confirmación por el promotor del número definitivo de participaciones (superior a 100) y de su valor nominal, y validación notarial/registral de su reflejo en la escritura constitutiva.
-5. Documento de autorización de Ana María Prieto Ayra y evidencia del derecho de uso del domicilio.
+5. Otorgamiento de escritura pública de comodato con Ana María Prieto Ayra e inscripción en el Registro Central de la Propiedad de Bienes Inmuebles, conforme a la Ley 187/2026.
 6. Confirmación de si el domicilio requiere alguna autorización territorial especial.
 7. Redacción final del objeto social aceptada por la autoridad, tras el análisis de admisibilidad de los 29 códigos y de las restricciones sectoriales.
 8. Número de trabajadores y establecimientos previstos para la solicitud.
@@ -536,7 +538,7 @@ Este borrador recoge decisiones del promotor y formula una primera estructura es
 - requisito legal pendiente de verificación;
 - cláusula validada para presentación.
 
-**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 1.1 completa el procedimiento de liquidación con la conservación de personalidad jurídica y la expresión «en liquidación», el cierre de compromisos, la comprobación de no adeudo y el período de publicidad para acreedores, conforme al artículo 106 del Decreto-Ley 88/2024. Se mantienen pendientes la composición legal del órgano de Control y Fiscalización, la armonización del derecho preferente mortis causa con el artículo 63.2 y la confirmación del número definitivo de participaciones.
+**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 1.2 precisa el título de uso del domicilio social: al pertenecer la vivienda a la abuela del socio único, se aplica la excepción de arrendamiento del artículo 72.4 de la Ley 187/2026 y se exige formalizar el comodato mediante escritura pública e inscripción registral conforme al artículo 73. Se mantienen pendientes la composición legal del órgano de Control y Fiscalización, la armonización del derecho preferente mortis causa con el artículo 63.2 y la confirmación del número definitivo de participaciones.
 
 ---
 
