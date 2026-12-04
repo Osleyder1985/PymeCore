@@ -160,7 +160,7 @@ El administrador único ejercerá individualmente la dirección, gestión y repr
 
 En particular, y sin perjuicio de las competencias reservadas al socio único, podrá:
 
-a) Representar a la sociedad ante personas naturales y jurídicas, organismos, autoridades, instituciones financieras y administrativas.
+a) Representar a la sociedad ante personas naturales y jurídicas, organismos, autoridades, instituciones financieras y administrativas, incluida la Oficina Nacional de Administración Tributaria (ONAT) y los demás órganos y entidades de la Administración Pública; realizar gestiones y trámites, presentar solicitudes, declaraciones, informes y documentación, recibir notificaciones y suscribir los documentos correspondientes, dentro de sus facultades y con observancia de los procedimientos y requisitos legales aplicables.
 b) Suscribir y ejecutar contratos y actos jurídicos relacionados con el objeto social.
 c) Organizar las operaciones, recursos humanos, materiales, financieros y tecnológicos de la sociedad, incluyendo la selección y contratación de trabajadores, la suscripción, modificación y terminación de contratos laborales, y la gestión de las relaciones de trabajo, sin autorización individual previa del socio único para cada contratación, siempre dentro de la plantilla y el presupuesto aprobados, de las necesidades de la actividad y de la legislación laboral y de seguridad social aplicable.
 d) Administrar el patrimonio social y velar por su conservación.
@@ -394,6 +394,7 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 | Facultades | Gestión y representación individual dentro de la ley y los Estatutos |
 | Operaciones bancarias | El administrador podrá abrir, operar y cerrar cuentas de la sociedad y realizar operaciones bancarias ordinarias individualmente, dentro de sus facultades, acuerdos y límites aprobados, y conforme a las reglas bancarias |
 | Contratación de trabajadores | El administrador podrá seleccionar y contratar trabajadores, suscribir, modificar y terminar contratos laborales sin autorización individual previa para cada caso, dentro de la plantilla y el presupuesto aprobados y conforme a la legislación laboral y de seguridad social |
+| Representación institucional y tributaria | El administrador podrá representar a la sociedad ante la ONAT, bancos, organismos y demás entidades públicas, realizar trámites, presentar declaraciones y documentación, recibir notificaciones y firmar documentos dentro de sus facultades y conforme a los procedimientos legales |
 | Endeudamiento ordinario | El administrador podrá contratar financiamiento para operaciones habituales sin autorización individual previa, dentro del presupuesto aprobado y de los límites estatutarios o acordados; el endeudamiento extraordinario y las garantías que excedan esos límites requerirán aprobación |
 | Delegación | Permitida mediante poderes o autorizaciones delimitados |
 | Remuneración | Sí; cuantía, periodicidad y condiciones determinadas y modificables por acuerdo del socio único |
