@@ -37,7 +37,8 @@ En **[municipio]**, a **[día]** de **[mes]** de **[año]**.
 - [ ] Completar documento de identidad y domicilio.
 - [ ] Revisar la versión vigente de los Estatutos y las funciones concretas del órgano.
 - [ ] Comprobar los requisitos e incompatibilidades legales aplicables.
-- [ ] Definir duración y remuneración, si corresponde.
+- [x] Duración propuesta: por tiempo indefinido.
+- [x] Remuneración propuesta: 5 000,00 CUP mensuales; pendiente aceptación expresa de Angela.
 - [ ] Firmar la aceptación y conservarla en el expediente societario.
 - [ ] Formalizar por separado la decisión del socio único y cumplir las inscripciones o comunicaciones exigibles.
 
