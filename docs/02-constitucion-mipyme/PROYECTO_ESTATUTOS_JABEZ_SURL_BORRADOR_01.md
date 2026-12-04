@@ -3,14 +3,14 @@
 - **Proyecto:** PymeCore
 - **Denominación empresarial propuesta:** JABEZ
 - **Forma jurídica propuesta:** Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.)
-- **Versión:** Borrador de trabajo 0.1
+- **Versión:** Borrador de trabajo 0.2
 - **Fecha de elaboración:** 4 de diciembre de 2026
 - **Estado:** borrador en construcción; contiene decisiones aprobadas por el promotor y cláusulas pendientes de completar y verificar.
 - **Carácter del documento:** proyecto para revisión y adecuación jurídica, administrativa y notarial. No es todavía escritura pública, estatuto aprobado ni documento constitutivo con eficacia registral.
 
 ## Advertencia de uso y fundamento normativo
 
-Este proyecto se prepara tomando como base la matriz documental del repositorio relativa al Decreto-Ley 88/2024, en su texto actualizado por el Decreto-Ley 133/2026, y las referencias a la Resolución 2/2026 del INAEN y la Resolución 98/2026 del BCC. La matriz consultada advierte que todavía debe completarse el cotejo íntegro de las disposiciones y de los textos oficiales aplicables.
+Este proyecto se prepara tomando como base la matriz documental del repositorio relativa al Decreto-Ley 88/2024, en su texto actualizado por el Decreto-Ley 133/2026, y las referencias a la Resolución 2/2026 del INAEN y la Resolución 98/2026 del BCC. La redacción se contrasta con el texto concordado del Decreto-Ley 88/2024 publicado como GOC-2026-496-ES12, el Decreto-Ley 133/2026 (GOC-2026-475-O71), la Resolución 2/2026 del INAEN (GOC-2026-478-O71), la Resolución 98/2026 del BCC (GOC-2026-476-O71) y la guía orientativa de estatutos descargada del PAE. La guía del PAE se utiliza como apoyo de técnica estatutaria, no como norma jurídica vinculante.
 
 Antes de presentar el proyecto en la Plataforma de Actores Económicos, otorgar escritura pública o solicitar inscripción, deberá cotejarse cada cláusula con los textos oficiales vigentes, los requisitos de la plataforma y los criterios de la notaría y del Registro Mercantil. Si una disposición de este proyecto contradice una norma imperativa, prevalecerá la norma y deberá ajustarse el texto.
 
@@ -78,29 +78,31 @@ La selección de códigos CNAE constituye una decisión empresarial preparatoria
 
 ## CAPÍTULO III. CAPITAL SOCIAL Y PARTICIPACIONES
 
-### Artículo 8. Capital social
+### Artículo 8. Capital social y aportación inicial
 
-El capital social se fija en **cien mil pesos cubanos (100 000,00 CUP)**, íntegramente suscrito por el socio único mediante aportación dineraria.
+El capital social se fija en **cien mil pesos cubanos (100 000,00 CUP)**. La totalidad del capital será suscrita por el socio único mediante aportación dineraria, equivalente al cien por ciento (100 %) del capital social.
 
-El desembolso y la acreditación del capital se efectuarán mediante el procedimiento bancario establecido en la Resolución 98/2026 del Banco Central de Cuba y demás disposiciones aplicables, una vez que se produzca la aprobación correspondiente.
+El capital se expresará en pesos cubanos y se dividirá en participaciones sociales de igual valor nominal, numeradas correlativamente. El número de participaciones y su valor nominal deberán consignarse en la escritura constitutiva y en este artículo antes de su otorgamiento, de manera que el producto del número de participaciones por su valor nominal sea exactamente **100 000,00 CUP**. No se presume ni se fija en este borrador una cantidad de participaciones que el promotor no haya aprobado.
 
-La constancia del depósito bancario y su certificación se incorporarán al expediente de constitución en la forma prevista legalmente.
+El desembolso y la acreditación de la aportación dineraria se efectuarán mediante depósito a la vista en la institución bancaria autorizada y conforme a la Resolución 98/2026 del Banco Central de Cuba, sus disposiciones complementarias y el procedimiento vigente para la constitución. La suscripción estatutaria no sustituye la acreditación bancaria del desembolso.
 
-### Artículo 9. Titularidad y participación
+### Artículo 9. Participaciones y titularidad del socio único
 
-El socio único será titular del **cien por ciento (100 %) del capital social** y de la totalidad de los derechos económicos y políticos inherentes a las participaciones sociales, conforme a la legislación.
+El capital social estará representado por **[PENDIENTE: número] participaciones sociales**, de valor nominal **[PENDIENTE: valor nominal en CUP]** cada una, numeradas correlativamente del uno ([PENDIENTE]) al [PENDIENTE], ambas inclusive.
 
-**Identificación del socio único:** [PENDIENTE: nombres y apellidos, ciudadanía, documento de identidad, domicilio y demás datos generales exigidos].
+El socio único fundador adquirirá la totalidad de las participaciones, que representan el cien por ciento (100 %) del capital social y confieren los derechos económicos y políticos reconocidos por la legislación y estos Estatutos.
 
-**Estructura técnica del capital:** [PENDIENTE: número de participaciones, valor nominal y forma de expresión que exijan la legislación, la plataforma y la notaría].
+La escritura constitutiva identificará al socio único con los datos generales exigidos por la legislación notarial y registral. Esos datos se completarán en el instrumento constitutivo y no se reproducirán en copias de trabajo que no los necesiten.
 
-### Artículo 10. Aportaciones y acreditación
+### Artículo 10. Naturaleza de las aportaciones y modificaciones del capital
 
-La aportación inicial será dineraria y corresponderá al importe establecido en el artículo 8. El socio declarará y acreditará el origen lícito de los fondos conforme a los requerimientos bancarios y legales.
+La aportación inicial será exclusivamente dineraria por el importe indicado en el artículo 8. No se incorporan aportaciones no dinerarias al capital fundacional.
 
-No se considerará efectuado el desembolso por la sola aprobación de estos Estatutos ni por la declaración de suscripción. Se estará a la certificación bancaria exigible.
+El socio único declarará ante la institución bancaria la licitud de los fondos y aportará la información y documentación que exijan las disposiciones bancarias y de prevención aplicables.
 
-Cualquier aumento o reducción del capital, así como la incorporación de aportaciones adicionales, se acordará y formalizará con observancia de la legislación vigente y de las formalidades registrales que correspondan.
+Los aumentos de capital podrán instrumentarse mediante creación de nuevas participaciones o elevación del valor nominal de las existentes, en los términos que permita la legislación. Las reducciones podrán realizarse por disminución del valor nominal, amortización o agrupación de participaciones, y expresarán la cifra, finalidad, procedimiento, plazo de ejecución y, en su caso, suma a reintegrar, con cumplimiento de las garantías legales para acreedores y socios.
+
+Todo aumento o reducción requerirá decisión del socio único, modificación estatutaria, escritura pública e inscripción registral cuando así lo exijan las normas vigentes. La incorporación de aportaciones adicionales no se entenderá realizada hasta cumplir esas formalidades.
 
 ## CAPÍTULO IV. ÓRGANOS SOCIALES Y ADMINISTRACIÓN
 
@@ -130,11 +132,16 @@ g) Decidir sobre la transformación, fusión, escisión, disolución y liquidaci
 h) Adoptar las decisiones sobre transmisión de participaciones que correspondan al socio.
 i) Ejercer las demás competencias que le atribuyan la ley y estos Estatutos.
 
-### Artículo 13. Documentación de las decisiones del socio único
+### Artículo 13. Decisiones del socio único y libros societarios
 
-Las decisiones del socio único se adoptarán por escrito y se documentarán con expresión de su contenido y fecha. Se incorporarán al libro societario que corresponda, de conformidad con la legislación y las formalidades de legalización, habilitación o inscripción aplicables.
+En atención a la unipersonalidad, el socio único ejercerá las competencias que la ley atribuye a la Junta General de Socios. Cada decisión se consignará en documento fechado y firmado por el socio único o por su representante debidamente facultado, con identificación del asunto, los antecedentes relevantes, el contenido íntegro de lo decidido y, cuando corresponda, las instrucciones impartidas al administrador. Las decisiones se formalizarán en escritura pública y se inscribirán en el Registro Mercantil cuando así lo exija el artículo 32.2 del Decreto-Ley 88/2024 y las demás disposiciones aplicables.
 
-La sociedad mantendrá los libros societarios obligatorios, incluidos los libros de actas de Junta General, del órgano de administración y de registro de socios, en la forma que corresponda a su estructura unipersonal y a las exigencias legales. La denominación, adaptación y forma de llevanza del registro de decisiones del socio único deberán cotejarse con la normativa y las indicaciones notariales vigentes.
+La sociedad llevará, como mínimo y en la forma legalmente exigible, los siguientes libros societarios:
+a) Libro de decisiones del socio único, como soporte documental de las decisiones que sustituyen funcionalmente los acuerdos de la Junta General;
+b) Libro de actas del órgano de Administración; y
+c) Libro Registro de socios.
+
+La adaptación de la denominación del libro de decisiones al régimen unipersonal no suprime la obligación de conservar la documentación que legalmente corresponda a las competencias de la Junta General. Los libros se habilitarán, legalizarán, inscribirán o conservarán conforme a las formalidades notariales, mercantiles y tecnológicas vigentes.
 
 ### Artículo 14. Participación y adopción de decisiones por medios electrónicos
 
@@ -260,63 +267,65 @@ La sociedad llevará su contabilidad, registros, libros y estados financieros de
 
 El administrador será responsable de organizar y garantizar la llevanza de la contabilidad y la preparación de la información económica y financiera, sin perjuicio de las competencias del socio único y de las responsabilidades de los profesionales que intervengan.
 
-### Artículo 24. Aplicación de utilidades
+### Artículo 24. Reservas y aplicación de utilidades
 
-La aplicación de las utilidades se decidirá por el socio único a partir de los resultados económicos y financieros aprobados y de la información contable correspondiente.
+Al cierre de cada ejercicio, las utilidades se determinarán sobre la base de los estados financieros elaborados conforme a las Normas Cubanas de Información Financiera y demás disposiciones aplicables.
 
-El socio único podrá acordar la distribución total o parcial de utilidades, su retención, la constitución de reservas o su reinversión en la sociedad, siempre que se respeten las obligaciones fiscales, las reservas y restricciones legales, la situación patrimonial y las reglas de protección del capital.
+De las utilidades se destinará el porcentaje legalmente establecido a la **Reserva obligatoria para Pérdidas y Contingencias**, hasta alcanzar el límite previsto en la legislación financiera vigente. Mientras no se alcance ese límite, dicha reserva solo se utilizará para compensar pérdidas cuando no existan otras reservas disponibles suficientes para ese fin.
 
-No se acordará ni ejecutará una distribución que esté prohibida por la legislación o que comprometa el cumplimiento de las obligaciones exigibles de la sociedad.
+El socio único podrá acordar la creación de reservas voluntarias, determinar su destino y porcentaje, y decidir la reinversión o distribución del resultado restante. La distribución de utilidades corresponderá al socio único en su condición de titular del cien por ciento (100 %) de las participaciones, sin perjuicio de las obligaciones tributarias y demás límites legales.
 
-### Artículo 25. Pérdidas
+No se acordará ni ejecutará distribución alguna si, como consecuencia de ella, la sociedad no pudiera pagar sus deudas a medida que vencieran en el curso ordinario de sus negocios o si el total de sus activos fuera inferior a la suma de su pasivo. Toda distribución contraria a estos límites quedará sujeta a las consecuencias de restitución previstas en la ley.
 
-Las pérdidas se reconocerán y tratarán conforme a las normas contables y legales aplicables. El administrador informará al socio único de la situación patrimonial y propondrá las medidas correctivas que correspondan.
+La decisión de distribución expresará el importe, el momento y la forma de pago. La remuneración del administrador y del órgano de Control y Fiscalización, cuando proceda, no constituye distribución de utilidades.
 
-El socio único decidirá, dentro de sus competencias y de los límites legales, las medidas para atender las pérdidas, preservar la continuidad de la sociedad y, si procede, adoptar acuerdos sobre reservas, aportaciones, reducción o aumento de capital, reorganización o disolución.
+### Artículo 25. Pérdidas y medidas de saneamiento
 
-La responsabilidad del socio por las pérdidas se regirá por el régimen legal de la sociedad de responsabilidad limitada y no podrá ampliarse por una disposición estatutaria contraria a normas imperativas.
+Las pérdidas se reconocerán y tratarán conforme a las normas contables y legales aplicables. El administrador informará inmediatamente al socio único cuando las pérdidas puedan afectar la continuidad, solvencia o integridad del capital social, y propondrá medidas correctivas fundamentadas.
+
+El socio único decidirá, dentro de sus competencias y de los límites legales, la aplicación de reservas disponibles, la reinversión de resultados futuros, las aportaciones adicionales voluntarias, el aumento o reducción del capital, la reorganización o, cuando proceda, la disolución.
+
+La Reserva obligatoria para Pérdidas y Contingencias se utilizará exclusivamente conforme a su finalidad y a las condiciones previstas en la legislación. Las pérdidas no darán lugar a exigir al socio aportaciones adicionales distintas de las legalmente asumidas o válidamente acordadas.
 
 ## CAPÍTULO VII. TRANSMISIÓN DE PARTICIPACIONES, CONTINUIDAD Y BLOQUEO SOCIETARIO
 
-### Artículo 26. Transmisión de participaciones
+### Artículo 26. Transmisión voluntaria de participaciones entre vivos
 
-Mientras la sociedad tenga un único socio, la transmisión total o parcial de sus participaciones se realizará únicamente en los supuestos, condiciones y formas admitidos por la legislación vigente, mediante el instrumento jurídico correspondiente y con las modificaciones estatutarias, comunicaciones e inscripciones que resulten exigibles.
+Mientras la sociedad conserve su condición unipersonal, el socio único podrá transmitir total o parcialmente sus participaciones, a título oneroso o gratuito, únicamente a personas que reúnan los requisitos legales para ser socios y mediante el instrumento jurídico admitido por la legislación.
 
-La transmisión no producirá efectos frente a la sociedad ni frente a terceros hasta que se cumplan las formalidades legales y registrales aplicables.
+La transmisión total a una sola persona podrá determinar el cambio de socio único; la transmisión parcial que incorpore a otra persona producirá la pérdida de la unipersonalidad y exigirá adaptar los Estatutos al régimen pluripersonal. En ambos supuestos deberán formalizarse los acuerdos y la transmisión ante notario público e inscribirse en el Registro Mercantil, además de cumplirse las autorizaciones administrativas que correspondan.
 
-Si la transmisión diera lugar a la incorporación de nuevos socios, deberán adecuarse los Estatutos al régimen de pluralidad de socios, incluyendo las reglas de convocatoria, deliberación, quórum, votación, representación y solución de desacuerdos que sean necesarias.
+Si la sociedad adquiere pluralidad de socios, toda transmisión inter vivos quedará sujeta al derecho de adquisición preferente de los demás socios frente a terceros, en los términos del Decreto-Ley 88/2024 y de estos Estatutos. El socio transmitente comunicará por escrito al órgano de Administración el número de participaciones, precio, forma de pago y demás condiciones esenciales de la oferta. El administrador dará traslado fehaciente a los restantes socios, quienes dispondrán de quince (15) días hábiles para manifestar por escrito su voluntad de adquirir, salvo que una norma imperativa establezca otro plazo. Si concurren varios interesados, las participaciones se distribuirán a prorrata de su participación en el capital, salvo acuerdo lícito distinto. La transmisión a terceros solo podrá realizarse una vez respetado el derecho preferente y en condiciones no más favorables que las notificadas.
 
-### Artículo 27. Fallecimiento, incapacidad y continuidad
+Toda transmisión se formalizará ante notario y se inscribirá en el Registro Mercantil. La transmisión que incumpla la ley o estos Estatutos no producirá efectos frente a la sociedad.
 
-En caso de fallecimiento del socio único, la transmisión de las participaciones sociales a sus herederos o causahabientes podrá producirse únicamente en los términos y mediante los procedimientos que reconozca la legislación sucesoria y societaria cubana vigente. La voluntad del socio único es favorecer la continuidad de la sociedad y que sus herederos puedan sucederle en la titularidad de las participaciones, siempre que tengan capacidad y cumplan los requisitos legales para adquirir y mantener la condición de socios.
+### Artículo 27. Fallecimiento del socio único, sucesión y continuidad
 
-La sucesión no se entenderá automática por la sola existencia de esta cláusula. Deberán acreditarse la condición de heredero o causahabiente, la adjudicación o transmisión válida de las participaciones y el cumplimiento de las formalidades notariales, societarias, administrativas y registrales que correspondan. Si existieran varios herederos con derecho a suceder en las participaciones, la voluntad del socio único es que puedan adquirir y mantener conjuntamente la titularidad de estas, siempre que la legislación lo permita y se cumplan los requisitos de adjudicación y registro. Cuando la titularidad conjunta o indivisa sea jurídicamente admisible, los cotitulares deberán designar un representante común para el ejercicio de los derechos frente a la sociedad, si así lo exige la normativa. La designación, alcance de la representación, ejercicio de los derechos económicos y políticos y solución de desacuerdos se regirán por la legislación aplicable y por los acuerdos válidamente adoptados. Si la titularidad conjunta no fuera admisible, la adjudicación deberá realizarse mediante otra solución sucesoria legalmente válida.
+En caso de fallecimiento del socio único, se aplicarán las normas sucesorias cubanas y las relativas al régimen económico del matrimonio, conforme al artículo 63 del Decreto-Ley 88/2024. Las participaciones se transmitirán y adjudicarán a los herederos o legatarios que resulten determinados por los instrumentos sucesorios válidos, sin que esta cláusula sustituya la declaración de herederos, el testamento, la adjudicación ni las formalidades notariales y registrales exigibles.
 
-Cuando varios herederos o cotitulares discrepen sobre la administración, el ejercicio de los derechos o las decisiones relativas a las participaciones, se procurará primero una solución mediante comunicación directa y negociación de buena fe. Si no alcanzaran un acuerdo, podrán acudir de común acuerdo a un procedimiento de mediación o conciliación ante una persona o institución habilitada, siempre que resulte legalmente procedente. La mediación será voluntaria y no impedirá solicitar medidas urgentes ni acudir a los órganos administrativos o judiciales competentes cuando corresponda. Los plazos, la designación del mediador y los efectos de cualquier acuerdo deberán ajustarse a la legislación aplicable y, en su caso, al acuerdo entre los interesados.
+La voluntad del socio único es favorecer la continuidad de la sociedad y que sus sucesores puedan mantener la titularidad de las participaciones, individual o conjuntamente, siempre que la legislación admita esa forma de adjudicación y cada sucesor reúna los requisitos legales para adquirir la condición de socio. Si varias personas resultan cotitulares de una misma participación o de participaciones en comunidad, ejercerán los derechos frente a la sociedad por medio de un representante común cuando así lo exija la ley o resulte necesario para el funcionamiento societario. La designación y acreditación de ese representante se comunicarán al órgano de Administración y se anotarán en el Libro Registro de socios.
 
-En caso de incapacidad del socio único, se actuará mediante la representación o los apoyos que legalmente correspondan, respetando las normas de capacidad jurídica y protección aplicables. La administración temporal de la sociedad y la designación o sustitución del administrador se ajustarán a la ley y a las decisiones válidamente adoptadas por quien esté facultado para ello.
+Si la sociedad llegara a tener varios socios y falleciera uno de ellos, los derechos de sus herederos o legatarios se regirán por la legislación sucesoria y societaria. En los supuestos en que la ley y estos Estatutos permitan el ejercicio de un derecho de adquisición preferente por los socios supervivientes respecto de las participaciones del fallecido, dicho derecho se ejercerá respetando los derechos sucesorios, el régimen económico matrimonial y las condiciones legales de valoración, adjudicación y pago. Esta previsión no priva automáticamente a los herederos o legatarios de los derechos que les reconozca la ley.
 
-La sociedad procurará mantener la continuidad de sus operaciones durante estos supuestos, en la medida en que la ley lo permita y sin perjuicio de las medidas que deban adoptar los herederos, representantes, autoridades o tribunales competentes.
+Si el socio único fallece sin que existan sucesores testamentarios o legales, ni la aportación tenga carácter común conforme al régimen económico matrimonial, se estará a lo dispuesto en el artículo 63 del Decreto-Ley 88/2024; en particular, la sociedad quedará sujeta a la consecuencia extintiva prevista legalmente. La sociedad no podrá continuar atribuyendo ficticiamente la titularidad de las participaciones a personas no legitimadas.
 
-Ninguna disposición de este artículo se interpretará como autorización para transmitir participaciones a personas que no reúnan los requisitos legales para ser socios ni como modificación de las reglas imperativas del derecho sucesorio.
+Durante la tramitación sucesoria, la administración y conservación de la empresa se realizarán por las personas legalmente facultadas, con respeto a las medidas notariales, judiciales o de otra autoridad competente. Los desacuerdos entre sucesores se procurarán resolver mediante negociación de buena fe y, si todos lo aceptan y resulta legalmente procedente, mediación o conciliación voluntaria, sin impedir el acceso a los tribunales y autoridades competentes.
 
-### Artículo 28. Prevención y solución de bloqueos societarios
+### Artículo 28. Ausencia, bloqueo y prevención de la paralización societaria
 
-Mientras exista un único socio, no habrá votaciones entre socios ni bloqueo derivado de discrepancias entre titulares de participaciones.
+Mientras la sociedad sea unipersonal, las decisiones corresponden al socio único y se documentan conforme al artículo 13; por ello no existe ausencia de otros socios ni bloqueo por votación. La imposibilidad temporal del socio único de actuar se atenderá mediante representante o apoyos legalmente reconocidos, sin atribuir a terceros facultades societarias que no les hayan sido conferidas.
 
-Si la sociedad pasara legalmente a tener más de un socio, los Estatutos deberán adaptarse para prever mecanismos de deliberación, negociación de buena fe y solución de desacuerdos, sin impedir el acceso a los órganos administrativos o judiciales competentes ni contrariar las normas imperativas.
+Si la sociedad adquiere pluralidad de socios, se aplicarán las reglas siguientes, que deberán interpretarse junto con las mayorías imperativas de la ley:
 
-Como principio de gobierno societario, se establece la voluntad de reservar determinadas decisiones estratégicas a una mayoría reforzada de socios, siempre que la legislación permita exigirla y sin sustituir las mayorías imperativas que correspondan. Entre esas decisiones podrán incluirse:
+a) Las convocatorias se cursarán por medio que permita acreditar su envío, recepción y contenido, con la antelación legal o estatutaria aplicable, e incluirán orden del día, fecha, hora, lugar o medio telemático y documentación necesaria.
+b) La ausencia injustificada de un socio debidamente convocado no impedirá por sí sola celebrar la reunión cuando se alcance el quórum legal y estatutario. La ausencia reiterada se documentará en las actas y se comunicará al socio ausente para que exponga las razones.
+c) No se considerará aprobada una decisión por el mero hecho de la ausencia de un socio. Se respetarán los quórums y mayorías exigidos por la ley y estos Estatutos.
+d) Ante un desacuerdo que impida adoptar una decisión necesaria, el administrador remitirá a los socios una propuesta motivada y convocará una nueva reunión dentro de un plazo razonable no inferior al exigido legalmente. Los socios procurarán negociar de buena fe y podrán acudir a mediación o conciliación voluntaria si todos lo aceptan.
+e) Si el bloqueo persiste y compromete la continuidad, el cumplimiento de obligaciones o la conservación del patrimonio social, cualquier socio podrá acudir a los mecanismos administrativos o judiciales que correspondan. No se utilizará esta cláusula para privar a un socio de sus derechos ni para imponer una transmisión forzosa de participaciones fuera de los casos legalmente admitidos.
 
-a) La modificación sustancial del objeto social.
-b) La venta, transmisión o gravamen de activos esenciales para la continuidad o capacidad operativa de la sociedad.
-c) La contratación de endeudamiento extraordinario o la constitución de garantías por encima de los límites económicos que se establezcan en los Estatutos o en acuerdos válidos.
-d) Los aumentos o reducciones de capital y las modificaciones estructurales de la sociedad.
-e) La disolución voluntaria, cuando no venga impuesta por una causa legal.
+Para determinadas decisiones estratégicas, el socio único expresa su voluntad de que, si la sociedad pasa a ser pluripersonal, se establezca una mayoría reforzada del **setenta y cinco por ciento (75 %) del capital con derecho a voto**, siempre que sea admisible para la materia concreta y no contradiga una mayoría imperativa. Podrán quedar comprendidas la modificación sustancial del objeto social, disposición o gravamen de activos esenciales, endeudamiento extraordinario y garantías fuera de límites, aumentos o reducciones de capital, modificaciones estructurales y disolución voluntaria. Esta mayoría no se aplica durante la unipersonalidad y deberá armonizarse con las reglas legales y con la futura composición del capital.
 
-Se propone que la mayoría reforzada sea del **setenta y cinco por ciento (75 %) del capital social con derecho a voto**, siempre que este umbral sea jurídicamente admisible para cada decisión y compatible con las mayorías imperativas previstas por la legislación. La definición de qué activos se considerarán esenciales y los umbrales económicos del endeudamiento o de las garantías quedarán pendientes de determinación. Ninguna mayoría reforzada podrá utilizarse para impedir el ejercicio de derechos inderogables de los socios ni para contrariar las competencias, quórums o mayorías establecidos imperativamente por la ley.
-
-**[PENDIENTE: verificar jurídicamente el umbral propuesto del 75 %; definir los activos esenciales, los umbrales económicos y el procedimiento de prevención y solución de bloqueos y sus plazos.]**
+La definición de activos esenciales y de umbrales económicos para deuda y garantías deberá incorporarse mediante decisión expresa del socio único o modificación estatutaria antes de que la sociedad adquiera pluralidad de socios o asuma operaciones extraordinarias.
 
 ## CAPÍTULO VIII. DISOLUCIÓN Y LIQUIDACIÓN
 
@@ -336,13 +345,15 @@ La extinción de la sociedad se solicitará una vez concluidas las operaciones d
 
 ## CAPÍTULO IX. LIBROS, DOCUMENTACIÓN Y DISPOSICIONES FINALES
 
-### Artículo 31. Libros societarios y custodia documental
+### Artículo 31. Libros societarios, Registro de socios y custodia documental
 
-La sociedad llevará los libros societarios obligatorios y los registros contables, laborales, tributarios y administrativos exigidos por la legislación.
+La sociedad llevará y conservará los libros societarios exigidos por el artículo 34 del Decreto-Ley 88/2024, además de los registros contables, laborales, tributarios y administrativos que correspondan. Como mínimo, mantendrá el Libro de actas de la Junta General —adaptado a la documentación de decisiones del socio único mientras subsista la unipersonalidad—, el Libro de actas del órgano de Administración y el Libro Registro de socios.
 
-El administrador garantizará su actualización, custodia, integridad y disponibilidad para las autoridades competentes y para el ejercicio de los derechos del socio único.
+El Libro Registro de socios identificará a cada titular y contendrá los datos legalmente requeridos, incluyendo, según corresponda, identidad y domicilio, condición de titular originario, número y clase de participaciones, valor nominal, porcentaje de capital, fecha y título de adquisición, así como las transmisiones sucesivas, gravámenes, modificaciones y demás circunstancias que deban anotarse. Se conservarán los documentos que justifiquen cada asiento.
 
-Los libros podrán llevarse en soporte físico o electrónico cuando la normativa lo permita y se cumplan los requisitos de habilitación, inscripción, autenticidad, integridad y conservación.
+El socio único tendrá acceso a los libros y documentos sociales y podrá solicitar las certificaciones que procedan. Cuando la sociedad pase a ser pluripersonal, se garantizarán los derechos de información y examen de los socios conforme a la ley y a estos Estatutos.
+
+El administrador será responsable de organizar, actualizar y custodiar los libros y de garantizar su integridad y disponibilidad para el socio único, los órganos sociales y las autoridades competentes. Los libros podrán llevarse en soporte físico o electrónico únicamente cuando la normativa lo permita y se cumplan las formalidades de habilitación, legalización, inscripción, autenticidad, integridad, trazabilidad y conservación exigibles.
 
 ### Artículo 32. Comunicaciones y notificaciones
 
@@ -496,7 +507,7 @@ Este borrador recoge decisiones del promotor y formula una primera estructura es
 - requisito legal pendiente de verificación;
 - cláusula validada para presentación.
 
-**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.**
+**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 0.2 incorpora una primera adecuación material a los incisos del artículo 33.1 del Decreto-Ley 88/2024, modificado por el Decreto-Ley 133/2026, especialmente en materia de inicio de operaciones, participación a distancia, sucesión y restricciones de transmisión. Quedan pendientes la definición numérica de las participaciones y la validación notarial y registral de las cláusulas indicadas.
 
 ---
 
