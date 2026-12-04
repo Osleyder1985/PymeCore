@@ -177,7 +177,7 @@ Las facultades anteriores no permiten realizar actos prohibidos ni prescindir de
 
 ### Artículo 18. Delegación y otorgamiento de poderes
 
-El administrador único podrá otorgar poderes y autorizaciones a otras personas para la realización de actos concretos o para el ejercicio de facultades determinadas, delimitando su alcance, condiciones, duración y, cuando corresponda, límites económicos.
+El administrador único podrá otorgar poderes y autorizaciones a abogados, contadores, gestores, asesores y otros representantes para realizar trámites y gestiones específicas en nombre de la sociedad, así como para la ejecución de actos concretos o el ejercicio de facultades determinadas, delimitando en cada caso su alcance, condiciones, duración y, cuando corresponda, límites económicos.
 
 Los poderes se otorgarán con las formalidades legales que correspondan. La delegación no transfiere la condición de administrador ni libera al administrador de las responsabilidades que legalmente le correspondan.
 
@@ -396,6 +396,7 @@ La siguiente relación reproduce la selección empresarial registrada en el repo
 | Contratación de trabajadores | El administrador podrá seleccionar y contratar trabajadores, suscribir, modificar y terminar contratos laborales sin autorización individual previa para cada caso, dentro de la plantilla y el presupuesto aprobados y conforme a la legislación laboral y de seguridad social |
 | Representación institucional y tributaria | El administrador podrá representar a la sociedad ante la ONAT, bancos, organismos y demás entidades públicas, realizar trámites, presentar declaraciones y documentación, recibir notificaciones y firmar documentos dentro de sus facultades y conforme a los procedimientos legales |
 | Compras, ventas y contratación ordinaria | El administrador podrá comprar y vender bienes y contratar servicios, suministros y arrendamientos necesarios para la actividad ordinaria sin autorización individual previa, dentro del presupuesto y límites aprobados; los activos esenciales y operaciones extraordinarias quedan sujetos a aprobación |
+| Otorgamiento de poderes | El administrador podrá otorgar poderes a abogados, contadores, gestores, asesores y otros representantes para trámites y gestiones específicas, delimitando alcance, duración, condiciones y límites económicos |
 | Endeudamiento ordinario | El administrador podrá contratar financiamiento para operaciones habituales sin autorización individual previa, dentro del presupuesto aprobado y de los límites estatutarios o acordados; el endeudamiento extraordinario y las garantías que excedan esos límites requerirán aprobación |
 | Delegación | Permitida mediante poderes o autorizaciones delimitados |
 | Remuneración | Sí; cuantía, periodicidad y condiciones determinadas y modificables por acuerdo del socio único |
