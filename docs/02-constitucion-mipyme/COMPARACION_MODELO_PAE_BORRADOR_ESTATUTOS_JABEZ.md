@@ -219,4 +219,15 @@ La versión 2.7 del proyecto principal corrige una contradicción interna detect
 
 Esta corrección no resuelve por sí sola la calificación jurídica de la persona designada ni amplía facultades reservadas por ley. La sección 15 de este informe constituye la actualización más reciente sobre la fórmula SETA EXPRESO; las referencias anteriores que describían la propuesta como retirada o jurídicamente imposible deben leerse como antecedentes históricos superados por ese análisis posterior, no como conclusión vigente.
 
-**Estado del proyecto:** borrador 2.7; todavía no listo para presentación. Permanecen abiertos los datos constitutivos y las validaciones indicadas en este informe.
+**Estado del proyecto:** borrador 2.8; todavía no listo para presentación. Permanecen abiertos los datos constitutivos y las validaciones indicadas en este informe.
+
+
+## 17. Cotejo directo con la cláusula del modelo PAE sobre terceros encargados
+
+La transcripción íntegra del modelo PAE conservada en `docs/13-extraccion-documental/textos-extraidos/MODELO_ESTATUTOS_SOCIALES_MIPYMES_PAE.md` fue reabierta y cotejada. En el apartado «Órgano de Fiscalización y Control», el modelo dice literalmente: «En el caso de MIPYMES unipersonales el socio único podrá designar a un tercero que tenga a su cargo las atribuciones del órgano. Responderá el socio único del control y fiscalización de la MIPYME».
+
+Esta cláusula del PAE coincide sustancialmente con la fórmula del artículo 42 de SETA EXPRESO y respalda directamente la decisión de no descartar la designación de un tercero. La versión 2.8 del proyecto principal incorpora ahora ambos elementos: encargo de las atribuciones a la persona designada y conservación expresa de la responsabilidad del socio único. Se mantiene la distinción entre encargo funcional y condición formal de socio integrante, porque el artículo 89.2 del DL 88 concordado describe quiénes integran formalmente el órgano. El alcance de facultades que requieran legitimación orgánica o procesal deberá quedar confirmado en la instrumentación notarial/registral.
+
+La guía PAE también deja en blanco la frecuencia de las acciones de control y exige que los Estatutos la determinen. JABEZ adopta en el borrador una periodicidad mínima anual, coherente con el artículo 43 de SETA EXPRESO y con el artículo 92.1 del DL 88, que remite a los Estatutos para fijar la periodicidad. La versión 2.8 mantiene informes escritos fundamentados y comunicación inmediata de incidencias relevantes.
+
+La guía es expresamente orientativa, no vinculante, y advierte que fue concebida para sociedades con dos o más socios; exige adaptar Junta General, participaciones y demás reglas a la unipersonalidad. Por ello, se utiliza como apoyo de redacción y no como sustituto de la legislación vigente.
