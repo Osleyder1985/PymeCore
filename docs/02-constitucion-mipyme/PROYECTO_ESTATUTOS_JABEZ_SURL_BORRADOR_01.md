@@ -3,7 +3,7 @@
 - **Proyecto:** PymeCore
 - **Denominación empresarial propuesta:** JABEZ
 - **Forma jurídica propuesta:** Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.)
-- **Versión:** Borrador de trabajo 2.11
+- **Versión:** Borrador de trabajo 2.12
 - **Fecha de elaboración:** 4 de diciembre de 2026
 - **Estado:** borrador en construcción; contiene decisiones aprobadas por el promotor y cláusulas pendientes de completar y verificar.
 - **Carácter del documento:** proyecto para revisión y adecuación jurídica, administrativa y notarial. No es todavía escritura pública, estatuto aprobado ni documento constitutivo con eficacia registral.
@@ -585,3 +585,11 @@ Este borrador recoge decisiones del promotor y formula una primera estructura es
 - `docs/02-constitucion-mipyme/CHECKLIST_EXPEDIENTE_CONSTITUCION_PYMECORE.md`
 
 **Normas identificadas en la matriz:** Decreto-Ley 88/2024 en su texto anotado y concordado publicado en la Gaceta Oficial Especial No. 12/2026 (GOC-2026-496-ES12); Decreto-Ley 133/2026 (GOC-2026-475-O71); Resolución 2/2026 del INAEN (GOC-2026-478-O71); Resolución 98/2026 del BCC (GOC-2026-476-O71). La referencia a estas normas no sustituye su cotejo íntegro antes de la presentación.
+
+## Actualización 4 de diciembre de 2026 — revisión de transmisiones y sucesión, borrador 2.12
+- Se revisaron íntegramente los artículos 26 y 27 sin introducir una solución jurídica no confirmada ni alterar decisiones empresariales del promotor.
+- El artículo 26 conserva el régimen de transmisión inter vivos, comunicación acreditable, adquisición preferente, prorrata y nueva comunicación cuando cambien sustancialmente las condiciones. Se mantiene expresamente pendiente la solución aplicable a transmisiones gratuitas o sin precio comparable, incluida valoración y forma de pago. El plazo de quince días hábiles continúa siendo una propuesta no aprobada, subordinada a cualquier plazo imperativo.
+- El artículo 27 conserva la previsión de continuidad mediante adjudicación sucesoria válida y representante común cuando corresponda. También mantiene identificada la necesidad de armonizar el artículo 33.1, inciso p), introducido/modificado por el DL 133/2026, con el artículo 63.2 del DL 88/2024 y las normas sucesorias y matrimoniales. No se afirma que el derecho preferente desplace automáticamente a todos los herederos ni que carezca de alcance frente a ellos.
+- Se establece como condición de prudencia que JABEZ no incorpore nuevos socios hasta que se definan y validen los supuestos de ejercicio, procedimiento, plazo, valoración y pago del derecho preferente mortis causa.
+- No se modifica la titularidad, la administración ni la designación de persona alguna para Control y Fiscalización. No se aprueba el plazo de quince días hábiles ni una fórmula de valoración o pago.
+- Próximo trabajo: formular consulta jurídica/notarial concreta sobre los artículos 33.1(p), 62 y 63 del DL 88/2024, en su texto vigente, y sobre las normas sucesorias y el régimen económico matrimonial; después completar los artículos 26 y 27 según el criterio competente.
