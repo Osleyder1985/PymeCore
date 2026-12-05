@@ -279,3 +279,17 @@ El proyecto cubre o desarrolla la mayoría de los incisos, pero los incisos **f,
 ## 21. Corrección del inciso k) del artículo 33.1 — borrador 2.11
 
 El artículo 21 del proyecto principal fue ampliado para identificar expresamente los valores éticos y profesionales aplicables a socios, administrador y trabajadores: legalidad, honestidad, integridad, transparencia, responsabilidad, profesionalidad, diligencia, respeto a la dignidad y derechos de las personas, igualdad y no discriminación, confidencialidad, lealtad al interés social, protección de los recursos, cumplimiento laboral y de seguridad y salud en el trabajo, y prevención de corrupción, fraude, abuso, acoso y conflictos de interés. Por tanto, la matriz actualiza el inciso k) de parcial a cubierto en el texto 2.11.
+
+
+## 22. Revisión de los artículos 26 y 27 — borrador 2.12 (4 de diciembre de 2026)
+
+Se releyeron los artículos 26 y 27 del borrador principal y se confirmó que el texto actual ya contiene las siguientes salvaguardas:
+
+- **Transmisión inter vivos (art. 26):** comunicación acreditable de identidad del adquirente, participaciones y condiciones; cómputo desde la recepción acreditada; adquisición preferente y prorrata; repetición de la comunicación ante cambios sustanciales o condiciones más favorables al tercero. El plazo de quince días hábiles está expresamente identificado como propuesta pendiente de aprobación, no como plazo legal general.
+- **Gratuidad y valoración:** no existe todavía una regla aprobada para transmisiones gratuitas o sin precio comparable, ni para su valoración y forma de pago. No debe inventarse una fórmula ni considerarse cerrado el inciso p) por esta parte.
+- **Sucesión mortis causa (art. 27):** el texto contempla adjudicación a herederos/legatarios válidamente determinados, continuidad, cotitularidad y representante común cuando proceda. Identifica expresamente la tensión que requiere criterio jurídico entre el artículo 33.1(p), según DL 133/2026, y el artículo 63.2 del DL 88/2024, en relación con las normas sucesorias y el régimen económico matrimonial.
+- **Límite de actuación:** mientras no se determinen los supuestos, procedimiento, plazo, valoración y forma de pago del derecho preferente mortis causa, JABEZ no debe incorporar nuevos socios sin resolver previamente esta cuestión y formalizar la modificación estatutaria que corresponda.
+
+**Conclusión actualizada:** los artículos 26 y 27 están redactados como propuesta de protección y continuidad, pero el inciso p) del artículo 33.1 no puede marcarse como plenamente cumplido. Permanecen pendientes la valoración y pago en transmisiones gratuitas/sin precio comparable, la aprobación del plazo inter vivos y la armonización jurídica del derecho preferente mortis causa. Se recomienda elevar consulta concreta a notaría/asesoría jurídica sobre los artículos 33.1(p), 62 y 63 del DL 88/2024, modificado por el DL 133/2026, junto con las normas sucesorias y matrimoniales. Esta consulta no sustituye la comprobación de la legislación oficial vigente.
+
+Esta revisión no cambia decisiones del promotor ni nombra personas, no aprueba el plazo de quince días y no introduce método de valoración o pago.
