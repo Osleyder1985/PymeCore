@@ -344,3 +344,14 @@ Se realizó una lectura estructural de los artículos 1 al 34 y de los dos anexo
 - [ ] Completar los datos personales y declaraciones exigidos por el procedimiento de constitución, fuera de esta copia de trabajo cuando corresponda.
 
 **Conclusión:** el borrador 2.14 contiene los 34 artículos y dos anexos, pero no es todavía una versión cerrada para presentar. La prioridad de redacción no es añadir facultades genéricas, sino eliminar los campos abiertos cuando el promotor decida, obtener criterio jurídico en los puntos que dependen de interpretación y comprobar la aceptación administrativa del objeto social. Ningún dato personal, plazo, nombramiento, precio o método de valoración se presume aprobado.
+
+
+## 25. Depuración de órganos y facultades — Estatutos 2.15
+
+La versión 2.15 del proyecto principal introduce tres ajustes de coherencia:
+
+1. **Artículo 11:** separa la competencia del socio único como Junta General, el ejercicio inicial de la Administración por el propio socio y el encargo funcional a un tercero de las atribuciones de Control y Fiscalización. Se aclara que el tercero no adquiere condición de socio ni integración formal automática en el órgano; las facultades reservadas legalmente se ejercen solo por quien tenga legitimación. La guía PAE y la escritura SETA EXPRESO se citan como antecedentes de técnica, no como normas vinculantes.
+2. **Artículo 17:** elimina la duplicación de la autorización bancaria en el listado final de funciones del administrador. Se mantiene la facultad general de autorizar apertura/cancelación y designar firmantes, y la condición de que el administrador opere cuentas solo si está registrado como firmante autorizado.
+3. **Artículo 21:** conserva el encargo funcional, la revisión anual, el informe escrito fundamentado y la comunicación inmediata de incidencias graves; se mantiene la reserva de facultades que exijan legitimación legal específica.
+
+Estos ajustes no resuelven el criterio notarial/registral sobre el encargo a tercero, no nombran persona alguna y no alteran la decisión del promotor de ejercer como administrador único. Tampoco cierran el plazo del administrador, la estructura definitiva de participaciones ni las reglas sucesorias.
