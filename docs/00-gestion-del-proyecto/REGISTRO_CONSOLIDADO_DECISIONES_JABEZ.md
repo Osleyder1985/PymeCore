@@ -129,10 +129,11 @@ Las operaciones extraordinarias, garantías, endeudamiento fuera de límites y d
 Archivo principal:
 `docs/02-constitucion-mipyme/PROYECTO_ESTATUTOS_JABEZ_SURL_BORRADOR_01.md`
 
-- Última versión registrada: **Borrador de trabajo 2.5**.
+- Última versión registrada: **Borrador de trabajo 2.6**.
 - 34 artículos y 2 anexos.
 - No está listo para firma o presentación.
-- La estructura de capital y la solución de Control y Fiscalización siguen pendientes.
+- La estructura de capital y varios datos constitutivos siguen pendientes.
+- La versión 2.6 incorpora una cláusula inspirada en el artículo 42 de SETA EXPRESO para que el socio único pueda designar a un tercero encargado de atribuciones de Control y Fiscalización, diferenciándolo de la integración formal del órgano; el alcance de las facultades reservadas por ley queda sujeto a confirmación notarial/registral.
 - Artículos 26 y 28 fueron revisados para transmisiones inter vivos, adquisición preferente, plazo propuesto y reglas de bloqueo.
 - La mayoría del 75 % está subordinada a normas imperativas y requiere validación.
 - No cambiar administración, Control y Fiscalización ni anexos sin registrar primero la decisión correspondiente.
@@ -173,3 +174,13 @@ La vigencia, modificaciones y aplicabilidad de cada norma deben verificarse en s
 - No convertir propuestas en decisiones.
 - No atribuir a una persona un cargo que no haya aceptado.
 - No declarar el proyecto terminado hasta cerrar los pendientes y cotejar la versión final con la legislación y la notaría.
+
+
+## Actualización 4 de diciembre de 2026 — borrador estatutario 2.6
+- Se corrigió la redacción del artículo 11, que antes descartaba categóricamente la designación de un tercero. Ahora recoge expresamente el antecedente del artículo 42 de SETA EXPRESO S.U.R.L.
+- Se distingue entre designar a un tercero para tener a su cargo atribuciones de control y atribuirle formalmente la condición de socio integrante del órgano. La segunda no se presume, por el texto del artículo 89.2 del DL 88 concordado.
+- El artículo 21 desarrolla revisiones, acceso a documentación, informes escritos, comunicación inmediata de incidencias graves y control anual mínimo, siguiendo también el artículo 43 de SETA EXPRESO.
+- Las facultades de convocatoria de Junta y legitimación para instar judicialmente la disolución quedan reservadas a quien tenga legitimación legal, hasta obtener criterio notarial/registral.
+- Esta redacción no designa automáticamente a Angela María Acosta Prieto ni confirma aceptación, remuneración o nombramiento. Esos extremos requieren decisión expresa y formalización.
+- Commit de actualización estatutaria: `198d9ed6fdcc53c1a427fc02f9ce8517e5fedf78`.
+- Commit de actualización de la comparación: `67e93e7d48796954c0fe116e1e8acc52c7a0c535`.
