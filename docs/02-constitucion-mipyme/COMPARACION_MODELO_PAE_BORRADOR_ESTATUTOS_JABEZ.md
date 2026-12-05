@@ -245,3 +245,32 @@ Estas incorporaciones son reglas internas de funcionamiento tomadas de la guía 
 ## 19. Depuración editorial del artículo 21 (borrador 2.10)
 
 Se eliminó una repetición de la regla de periodicidad anual que ya estaba establecida en el párrafo anterior del mismo artículo. No cambia la obligación: se mantiene una revisión ordinaria y un informe escrito fundamentado como mínimo una vez al año, además de comunicaciones inmediatas ante incidencias graves y controles extraordinarios cuando procedan.
+
+
+## 20. Matriz de cumplimiento del artículo 33.1 del Decreto-Ley 88/2024, modificado por el Decreto-Ley 133/2026
+
+Cotejo realizado contra el texto del artículo 33.1 reproducido en el Decreto-Ley 133/2026 (GOC-2026-475-O71), que modifica expresamente el contenido mínimo de los Estatutos. El resultado es de cobertura textual, no una certificación notarial ni una opinión jurídica vinculante.
+
+| Inciso | Elemento obligatorio | Ubicación en JABEZ 2.10 | Resultado |
+|---|---|---|---|
+| a | Denominación | Art. 1 | Redactado; aprobación y disponibilidad pendientes |
+| b | Objeto social y actividades | Arts. 6-7 y Anexo I | Redactado; aceptación de CNAE y objeto por autoridad pendiente |
+| c | Duración | Art. 4 | Cubierto: indefinida |
+| d | Inicio de operaciones | Art. 5 | Cubierto |
+| e | Fecha de cierre del ejercicio | Art. 22 | Cubierto: 31 de diciembre |
+| f | Domicilio | Art. 3 | Redactado; comodato e inscripción pendientes |
+| g | Capital, participaciones, valor nominal, numeración y monto de cada socio | Arts. 8-9 | Incompleto: número y valor nominal no decididos; falta completar la cifra y numeración en el texto operativo |
+| h | Organización y funciones de Junta, Administración y Control/Fiscalización; número de administradores, plazo y retribución | Arts. 11-21 | Parcial: administrador único, funciones, plazo y remuneración previstos; plazo aún pendiente. Tercero encargado de atribuciones de control conforme a la guía PAE, pero falta cerrar formalmente la configuración e instrumentación de ese encargo |
+| i | Asistencia telemática a la Junta | Art. 14 | Cubierto para futura pluralidad, con garantías |
+| j | Voto por medios de comunicación a distancia | Art. 14 | Cubierto para futura pluralidad, con garantías |
+| k | Valores éticos y profesionales de socios y trabajadores | Art. 21 | Parcial: principios generales expresos; conviene hacer explícitos deberes concretos aplicables a trabajadores (integridad, confidencialidad, respeto, prevención de fraude y conflictos) o aprobar un código interno complementario |
+| l | Forma de adopción de acuerdos, especialmente órgano par | Arts. 12-14 y 28 | Cubierto para unipersonalidad; reglas futuras de mayoría y empate contempladas, sujetas a validar los umbrales |
+| m | Distribución de utilidades y manejo de pérdidas | Arts. 24-25 | Cubierto, sujeto a comprobar porcentajes y límites legales vigentes |
+| n | Procedimientos de disolución y liquidación | Arts. 29-30 | Cubierto en el texto; cotejo notarial/registral final pendiente |
+| o | Ausencia reiterada y prevención de bloqueo | Art. 28 | Cubierto para futura pluralidad; no produce exclusión automática |
+| p | Restricciones inter vivos y mortis causa y derecho preferente sobre participaciones del fallecido frente a herederos testamentarios o legales | Arts. 26-27 | Incompleto: transmisión inter vivos requiere cerrar gratuidad/valoración y plazo; mortis causa requiere resolver expresamente el alcance del derecho preferente y su relación con el art. 63.2 |
+| q | Otras cuestiones lícitas no imperativas | Arts. 1-34 | Incluidas; sujetas a revisión de legalidad y coherencia |
+
+### Conclusión de la matriz
+
+El proyecto cubre o desarrolla la mayoría de los incisos, pero los incisos **f, g, h, k y p** requieren completar datos, precisar reglas o formalizar validaciones antes de considerarlo cerrado. El inciso b también depende de la aceptación administrativa del objeto social y las actividades. No es correcto calificar el borrador 2.10 como listo para PAE. La prioridad inmediata es completar capital/participaciones y plazo de administración; luego cerrar la regulación de transmisiones y depurar el artículo 21 sobre valores éticos.
