@@ -219,7 +219,7 @@ La versión 2.7 del proyecto principal corrige una contradicción interna detect
 
 Esta corrección no resuelve por sí sola la calificación jurídica de la persona designada ni amplía facultades reservadas por ley. La sección 15 de este informe constituye la actualización más reciente sobre la fórmula SETA EXPRESO; las referencias anteriores que describían la propuesta como retirada o jurídicamente imposible deben leerse como antecedentes históricos superados por ese análisis posterior, no como conclusión vigente.
 
-**Estado del proyecto:** borrador 2.10; todavía no listo para presentación. Permanecen abiertos los datos constitutivos y las validaciones indicadas en este informe.
+**Estado del proyecto:** borrador 2.11; todavía no listo para presentación. Permanecen abiertos los datos constitutivos y las validaciones indicadas en este informe.
 
 
 ## 17. Cotejo directo con la cláusula del modelo PAE sobre terceros encargados
@@ -263,7 +263,7 @@ Cotejo realizado contra el texto del artículo 33.1 reproducido en el Decreto-Le
 | h | Organización y funciones de Junta, Administración y Control/Fiscalización; número de administradores, plazo y retribución | Arts. 11-21 | Parcial: administrador único, funciones, plazo y remuneración previstos; plazo aún pendiente. Tercero encargado de atribuciones de control conforme a la guía PAE, pero falta cerrar formalmente la configuración e instrumentación de ese encargo |
 | i | Asistencia telemática a la Junta | Art. 14 | Cubierto para futura pluralidad, con garantías |
 | j | Voto por medios de comunicación a distancia | Art. 14 | Cubierto para futura pluralidad, con garantías |
-| k | Valores éticos y profesionales de socios y trabajadores | Art. 21 | Parcial: principios generales expresos; conviene hacer explícitos deberes concretos aplicables a trabajadores (integridad, confidencialidad, respeto, prevención de fraude y conflictos) o aprobar un código interno complementario |
+| k | Valores éticos y profesionales de socios y trabajadores | Art. 21 | Cubierto en el borrador 2.11: valores expresos aplicables a socios, administrador y trabajadores; podrá complementarse con código interno |
 | l | Forma de adopción de acuerdos, especialmente órgano par | Arts. 12-14 y 28 | Cubierto para unipersonalidad; reglas futuras de mayoría y empate contempladas, sujetas a validar los umbrales |
 | m | Distribución de utilidades y manejo de pérdidas | Arts. 24-25 | Cubierto, sujeto a comprobar porcentajes y límites legales vigentes |
 | n | Procedimientos de disolución y liquidación | Arts. 29-30 | Cubierto en el texto; cotejo notarial/registral final pendiente |
@@ -273,4 +273,9 @@ Cotejo realizado contra el texto del artículo 33.1 reproducido en el Decreto-Le
 
 ### Conclusión de la matriz
 
-El proyecto cubre o desarrolla la mayoría de los incisos, pero los incisos **f, g, h, k y p** requieren completar datos, precisar reglas o formalizar validaciones antes de considerarlo cerrado. El inciso b también depende de la aceptación administrativa del objeto social y las actividades. No es correcto calificar el borrador 2.10 como listo para PAE. La prioridad inmediata es completar capital/participaciones y plazo de administración; luego cerrar la regulación de transmisiones y depurar el artículo 21 sobre valores éticos.
+El proyecto cubre o desarrolla la mayoría de los incisos, pero los incisos **f, g, h y p** requieren completar datos, precisar reglas o formalizar validaciones antes de considerarlo cerrado. El inciso b también depende de la aceptación administrativa del objeto social y las actividades. No es correcto calificar el borrador 2.10 como listo para PAE. La prioridad inmediata es completar capital/participaciones y plazo de administración; luego cerrar la regulación de transmisiones y depurar el artículo 21 sobre valores éticos.
+
+
+## 21. Corrección del inciso k) del artículo 33.1 — borrador 2.11
+
+El artículo 21 del proyecto principal fue ampliado para identificar expresamente los valores éticos y profesionales aplicables a socios, administrador y trabajadores: legalidad, honestidad, integridad, transparencia, responsabilidad, profesionalidad, diligencia, respeto a la dignidad y derechos de las personas, igualdad y no discriminación, confidencialidad, lealtad al interés social, protección de los recursos, cumplimiento laboral y de seguridad y salud en el trabajo, y prevención de corrupción, fraude, abuso, acoso y conflictos de interés. Por tanto, la matriz actualiza el inciso k) de parcial a cubierto en el texto 2.11.
