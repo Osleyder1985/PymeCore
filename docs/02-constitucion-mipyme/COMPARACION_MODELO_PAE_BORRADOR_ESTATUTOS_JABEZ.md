@@ -299,3 +299,48 @@ Se releyeron los artículos 26 y 27 del borrador principal y se confirmó que el
 **Conclusión actualizada:** los artículos 26 y 27 están redactados como propuesta de protección y continuidad, pero el inciso p) del artículo 33.1 no puede marcarse como plenamente cumplido. Permanecen pendientes la valoración y pago en transmisiones gratuitas/sin precio comparable, la aprobación del plazo inter vivos y la armonización jurídica del derecho preferente mortis causa. Se recomienda elevar consulta concreta a notaría/asesoría jurídica sobre los artículos 33.1(p), 62 y 63 del DL 88/2024, modificado por el DL 133/2026, junto con las normas sucesorias y matrimoniales. Esta consulta no sustituye la comprobación de la legislación oficial vigente.
 
 Esta revisión no cambia decisiones del promotor ni nombra personas, no aprueba el plazo de quince días y no introduce método de valoración o pago.
+
+
+## 24. Auditoría de coherencia del texto completo 2.14 — 4 de diciembre de 2026
+
+Se realizó una lectura estructural de los artículos 1 al 34 y de los dos anexos del proyecto principal 2.14, contrastándolos con la matriz de contenido mínimo del artículo 33.1 del DL 88/2024, modificado por el DL 133/2026, con la comparación del modelo orientativo del PAE y con la matriz del Decreto 160/2026. Esta revisión identifica cobertura y riesgos de coherencia; no sustituye la calificación notarial ni convierte las propuestas pendientes en decisiones aprobadas.
+
+### 24.1. Resultado por capítulos
+
+| Bloque | Artículos | Estado de redacción | Cierre necesario |
+|---|---:|---|---|
+| Identidad, domicilio y duración | 1–5 | Redactado | Aprobación de denominación; escritura e inscripción del comodato; confirmar momento de eficacia conforme al procedimiento de constitución |
+| Objeto y actividades | 6–7 y Anexo I | Redactado como propuesta | Validación PAE de actividad principal y secundarias; depurar descripciones que puedan incluir productos prohibidos o actividades sujetas a habilitación |
+| Capital y participaciones | 8–10 | Incompleto | Confirmar número, valor nominal y numeración correlativa; mantener coherencia aritmética con 100 000 CUP; completar procedimiento de aportación y acreditación bancaria |
+| Órganos y administración | 11–20 | Parcialmente cerrado | Definir la instrumentación del encargo de Control y Fiscalización conforme a PAE y DL 88; fijar plazo determinado del administrador; completar datos y nombramiento en instrumento constitutivo; revisar poderes y límites económicos |
+| Ética y fiscalización | 21 | Redactado con reserva jurídica expresa | Confirmar con notaría/Registro qué facultades del tercero encargado son admisibles y cuáles quedan reservadas a integrantes formales del órgano; no realizar nombramiento personal por el borrador |
+| Ejercicio, contabilidad y resultados | 22–25 | Redactado | Verificar porcentaje y límite de la reserva obligatoria en el texto oficial aplicable; confirmar que la cláusula de solvencia y pago de dividendos reproduce los límites legales vigentes |
+| Transmisión, sucesión y bloqueo | 26–28 | Parcial | Aprobar o sustituir plazo inter vivos de 15 días; regular gratuidad, valoración y pago; resolver la relación entre DL 88 art. 33.1(p), art. 63.2 y régimen sucesorio; validar mayorías reforzadas por materia antes de admitir pluralidad |
+| Disolución y liquidación | 29–30 | Desarrollado | Cotejar literalmente causas y trámites con DL 88 y Reglamento Notarial; comprobar vigencia y aplicabilidad de plazos, certificaciones y publicidad citados |
+| Libros y disposiciones finales | 31–34 | Redactado | Confirmar formalidades de habilitación/inscripción de libros y datos de contacto que exige el Registro |
+
+### 24.2. Observaciones concretas de coherencia
+
+1. **Unipersonalidad y órganos (arts. 11 y 21).** La redacción distingue al socio único, al administrador y a la persona tercera encargada de atribuciones de control. Debe conservarse esa distinción: la guía PAE respalda el encargo a tercero y mantiene la responsabilidad del socio único, mientras que los artículos 89.2 y 90 del DL 88 regulan la composición e incompatibilidad del órgano. No se debe describir al tercero como socio ni como integrante formal del órgano sin base legal y criterio de la autoridad competente.
+2. **Administrador y control (arts. 11, 15 y 21).** El promotor ha decidido ser administrador único. La cláusula de control debe instrumentarse de modo que no atribuya al socio administrador facultades incompatibles con la separación legal entre Administración y Control/Fiscalización. La designación de una persona tercera para tener a su cargo atribuciones se mantiene como fórmula de la guía PAE, sin dar por resuelta la legitimación para las facultades que la ley atribuya al órgano.
+3. **Plazo del administrador (art. 15).** El texto correctamente descarta un cargo indefinido, pero deja el plazo en blanco. No puede completarse sin decisión expresa del promotor. Debe indicarse un plazo determinado y el mecanismo de renovación.
+4. **Capital (arts. 8–9 y Anexo II).** La propuesta de 1 000 participaciones de 100 CUP es aritméticamente coherente con 100 000 CUP y supera cien participaciones, pero no ha sido aprobada. El texto operativo debe expresar una sola estructura definitiva, sin alternativas ni corchetes, antes de la escritura.
+5. **Transmisiones (arts. 26–27).** Las reglas de comunicación y preferencia inter vivos están desarrolladas, pero no resuelven gratuidad ni precio no comparable. La regulación mortis causa reconoce la sucesión y la continuidad, pero deja expresamente pendiente el alcance del derecho preferente exigido por el nuevo inciso p) del artículo 33.1. No es correcto marcar este requisito como cumplido.
+6. **Mayoría reforzada (art. 28).** El 75 % se mantiene como propuesta para una eventual sociedad pluripersonal, no como decisión aplicable a la S.U.R.L. Debe verificarse por cada materia y no puede desplazar mayorías imperativas, unanimidad legal o derechos inderogables.
+7. **Objeto (arts. 6–7 y Anexo I).** La selección de CNAE no concede autorización. Deben conservarse las exclusiones y reservas de la matriz del Decreto 160/2026, en particular respecto del tabaco mayorista, combustibles, medios de transporte y actividades cuya descripción no coincida literalmente con el Anexo.
+8. **Disolución y liquidación (arts. 29–30).** La redacción es amplia y operativa, pero los plazos y documentos notariales citados deben cotejarse contra el texto oficial íntegro y la práctica vigente antes de elevar a escritura. La cláusula estatutaria no sustituye las certificaciones ni los actos del liquidador.
+
+### 24.3. Lista de cierre obligatoria antes de declarar el proyecto listo
+
+- [ ] Confirmar estructura final de participaciones y valor nominal.
+- [ ] Fijar el plazo del administrador único.
+- [ ] Obtener criterio de notaría/Registro sobre la designación de tercero encargado de Control y Fiscalización y delimitar facultades.
+- [ ] Resolver jurídicamente el derecho preferente mortis causa y su relación con la sucesión.
+- [ ] Aprobar el plazo inter vivos o sustituirlo por la regla legal/estatutaria que corresponda.
+- [ ] Regular transmisiones gratuitas o sin precio comparable, incluida valoración y forma de pago.
+- [ ] Completar comodato público e inscripción del domicilio.
+- [ ] Obtener aceptación del objeto y actividades por el PAE y las autoridades sectoriales.
+- [ ] Cotejar contra PDF oficial los artículos y plazos notariales citados en disolución/liquidación.
+- [ ] Completar los datos personales y declaraciones exigidos por el procedimiento de constitución, fuera de esta copia de trabajo cuando corresponda.
+
+**Conclusión:** el borrador 2.14 contiene los 34 artículos y dos anexos, pero no es todavía una versión cerrada para presentar. La prioridad de redacción no es añadir facultades genéricas, sino eliminar los campos abiertos cuando el promotor decida, obtener criterio jurídico en los puntos que dependen de interpretación y comprobar la aceptación administrativa del objeto social. Ningún dato personal, plazo, nombramiento, precio o método de valoración se presume aprobado.
