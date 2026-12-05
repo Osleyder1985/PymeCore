@@ -5,7 +5,7 @@
 - **SHA-256 del DOCX:** `b7c0f2000d16f613c47a9dfacaecfdbe73967a1ecc9818ac49181ea675a31320`.
 - **Transcripción de trabajo:** `docs/13-extraccion-documental/textos-extraidos/MODELO_ESTATUTOS_SOCIALES_MIPYMES_PAE.md`.
 - **Borrador comparado:** `docs/02-constitucion-mipyme/PROYECTO_ESTATUTOS_JABEZ_SURL_BORRADOR_01.md`.
-- **SHA del borrador comparado:** `0b8fbaaaf0d2cbe0f9ba4fcc561fd2d18b8c58ec`.
+- **SHA del borrador comparado:** `2b23828ae9432c1e057670b9d004f16b3f121764`.
 
 ## 1. Naturaleza y alcance del modelo PAE
 
@@ -152,3 +152,11 @@ La versión 1.9 no resuelve los pendientes estructurales de Control y Fiscalizac
 - **Publicidad de la liquidación:** el artículo 30 concreta el plazo de quince (15) días contado desde la publicación registral, de acuerdo con el artículo 141.2 del Reglamento de la Ley del Notariado, aprobado por la Resolución 331/2025 del Ministerio de Justicia.
 - **Documentación de extinción:** el artículo 30 exige incorporar a la escritura las certificaciones acreditativas de no adeudos a la ONAT y a la institución bancaria, conforme al artículo 142.2 del mismo Reglamento, además del balance final y la relación de socios y cuotas de liquidación.
 - **Resultado:** se mejora la precisión normativa del plazo del administrador y se completa el procedimiento documental de publicidad y extinción. Permanecen pendientes la fijación del plazo del administrador, la composición jurídicamente admisible del órgano de Control y Fiscalización, los límites cuantitativos de endeudamiento/garantías, el número y valor nominal definitivo de participaciones y las cláusulas de transmisión y sucesión.
+
+
+## 11. Actualización de auditoría: transmisión mortis causa (versión 2.3)
+
+- **Artículo 33.1 p) y artículo 63.2:** el DL 133/2026 modificó el artículo 33.1 p) del DL 88 para exigir que los Estatutos regulen restricciones a la transmisibilidad mortis causa y el derecho de adquisición preferente de las participaciones del socio fallecido frente a sus herederos testamentarios o legales. El artículo 63.2 del DL 88 mantiene, a su vez, el supuesto en que los demás socios pueden adquirir la participación cuando no existan legatarios ni herederos testamentarios o legales y la aportación no tenga carácter común.
+- **Conclusión de auditoría:** la articulación de ambos preceptos requiere criterio jurídico/notarial expreso. No debe afirmarse que los socios supervivientes pueden desplazar a herederos en cualquier supuesto, ni que el artículo 63.2 agota necesariamente el alcance del artículo 33.1 p). El artículo 27 del proyecto ahora identifica expresamente esta cuestión como pendiente y condiciona la incorporación de nuevos socios a su resolución.
+- **Sociedad unipersonal:** mientras JABEZ tenga un solo socio, no hay socios supervivientes que puedan ejercer adquisición preferente sobre las participaciones del socio único fallecido; rigen las normas sucesorias y matrimoniales, y la extinción por fallecimiento sin sucesores se mantiene conforme al artículo 63.3.
+- **Transmisión inter vivos:** se mantiene el plazo de quince días hábiles como propuesta estatutaria no aprobada, no como plazo legal general. La regla de transmisión mortis causa no se considerará cerrada hasta determinar supuestos, procedimiento, plazo, valoración y forma de pago.
