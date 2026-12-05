@@ -226,3 +226,15 @@ La vigencia, modificaciones y aplicabilidad de cada norma deben verificarse en s
 - El artículo 21 concreta los valores éticos y profesionales de socios, administrador y trabajadores para cubrir el inciso k) del artículo 33.1 del DL 88.
 - La matriz de cumplimiento actualiza ese inciso de parcial a cubierto.
 - Commit del borrador estatutario 2.11: `6ef7d99757c92d80f74a4769c7ec458e13b4b116`.
+
+
+## 13. Actualización 4 de diciembre de 2026 — revisión de transmisiones y sucesión (borrador 2.12)
+
+- Se revisaron los artículos 26 y 27 del proyecto estatutario y se mantuvieron como propuestas sujetas a cierre jurídico, sin convertir cuestiones abiertas en decisiones del promotor.
+- El artículo 26 conserva el derecho de adquisición preferente en la futura pluralidad, la notificación acreditable, la prorrata y la nueva comunicación ante cambios sustanciales. El plazo de quince días hábiles sigue siendo una propuesta pendiente de aprobación, no un plazo legal general confirmado.
+- Sigue pendiente definir el tratamiento de transmisiones gratuitas o sin precio comparable, incluido método de valoración y forma de pago. No se adopta fórmula alguna por inferencia.
+- El artículo 27 mantiene la continuidad sucesoria y la posibilidad de adjudicación individual o conjunta a herederos/legatarios determinados válidamente, con representante común cuando proceda. Se mantiene sin resolver la relación entre el artículo 33.1(p), modificado por DL 133/2026, y el artículo 63.2 del DL 88/2024, en conexión con las normas sucesorias y matrimoniales.
+- Condición de prudencia registrada: no incorporar nuevos socios hasta que se cierre jurídicamente el derecho preferente mortis causa y se definan supuestos, procedimiento, plazo, valoración y pago.
+- Próxima acción: preparar consulta concreta para notaría/asesoría jurídica sobre los artículos 33.1(p), 62 y 63 del DL 88/2024 en su texto vigente, y las normas sucesorias y del régimen económico matrimonial.
+- No se modifica la decisión de mantener al promotor como socio único y administrador; no se nombra a tercero alguno; no se aprueba remuneración, plazo de transmisión ni método de valoración.
+- El borrador principal pasa a **versión de trabajo 2.12**. Continúa sin estar listo para firma o presentación al PAE.
