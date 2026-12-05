@@ -213,3 +213,10 @@ La vigencia, modificaciones y aplicabilidad de cada norma deben verificarse en s
 ## Actualización 4 de diciembre de 2026 — borrador estatutario 2.10
 - Se eliminó la repetición de la regla anual de control del artículo 21, sin alterar su contenido.
 - Commit del borrador estatutario 2.10: `232f410acebee816d3d6789b6569299a99a1f3f8`.
+
+
+## Actualización 4 de diciembre de 2026 — auditoría artículo 33.1 DL88/DL133
+- Se incorporó al documento comparativo una matriz de los incisos a) a q) del artículo 33.1, cotejada con el texto del DL133/2026.
+- Brechas principales: inciso g) participaciones y valor nominal sin confirmar; inciso h) plazo del administrador pendiente y configuración instrumental del encargo de Control/Fiscalización por tercero; inciso k) valores éticos y profesionales requieren concretar obligaciones aplicables a trabajadores; inciso p) régimen inter vivos y mortis causa incompleto, en especial gratuidad/valoración y derecho preferente respecto de herederos.
+- También requieren culminar la formalización del domicilio y la aprobación administrativa del objeto/CNAE.
+- No se modificó el estatuto principal en esta pasada: las brechas dependen de decisiones del promotor o criterio jurídico/notarial y no deben rellenarse por inferencia.
