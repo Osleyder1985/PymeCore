@@ -193,3 +193,21 @@ La revisión específica del régimen de órganos sociales permite resolver la d
 **Límite:** esta conclusión es una interpretación sistemática de los artículos citados, no un dictamen vinculante ni una aprobación notarial. Debe confirmarse la instrumentación concreta con la notaría/Registro Mercantil. No se designa a Angela María Acosta Prieto como administradora: su aceptación previa se refería a una propuesta de Control y Fiscalización, no a la Administración, y no puede trasladarse a un cargo distinto sin consentimiento nuevo.
 
 **Decisión pendiente del promotor:** autorizar o rechazar la sustitución del socio único como administrador por otra persona natural. Hasta recibir esa decisión, el artículo 21 y el Anexo II del proyecto principal permanecen condicionados; no se cambia la estructura de administración ya aprobada por el promotor.
+
+
+## 15. Revisión del régimen de Control y Fiscalización a partir de la escritura de SETA EXPRESO (borrador estatutario 2.6)
+
+La escritura de SETA EXPRESO S.U.R.L., Escritura Pública No. 41, de 6 de febrero de 2026, contiene en su artículo 42 la fórmula: «El Socio único podrá designar a un tercero que tenga a su cargo las atribuciones del Órgano de Fiscalización y Control». Su artículo 43 establece acciones de control con frecuencia anual. La escritura documenta, además, decisiones de revocación y designación de personas para funciones de Control y Fiscalización.
+
+El antecedente es relevante porque demuestra el uso de una fórmula notarial que distingue la designación de un tercero encargado de atribuciones de la integración societaria formal. No es, por sí solo, una norma general ni una decisión vinculante para otras notarías.
+
+El Decreto-Ley 88/2024 concordado y actualizado mantiene tres reglas que deben leerse conjuntamente:
+- Artículo 48.1: en la S.U.R.L., el socio único ejerce las competencias de Control y Fiscalización siempre que no ejerza las correspondientes a Administración.
+- Artículo 89.2: dispone que integran formalmente el órgano uno o varios socios.
+- Artículo 90: el socio único que ostenta la condición de administrador no puede formar parte del órgano.
+
+La versión 2.6 del proyecto JABEZ deja de afirmar que la designación de un tercero es jurídicamente imposible. Incorpora una cláusula inspirada en el artículo 42 de SETA EXPRESO: el socio único podrá designar por decisión escrita a una persona natural tercera para tener a su cargo las atribuciones de control, sin que ello transmita participaciones ni le atribuya condición de socio. A la vez, diferencia esta figura del nombramiento formal como integrante del órgano y somete a confirmación notarial/registral el alcance de las facultades que la ley atribuye específicamente al órgano o a sus integrantes, especialmente convocatoria de Junta y legitimación judicial para instar la disolución.
+
+Se incorporan como funciones de trabajo: revisiones de bienes, recursos, documentos, operaciones y controles internos; verificación del cumplimiento normativo y estatutario; acceso razonable a documentación; informes escritos y fundamentados dirigidos al socio único; comunicación inmediata de incidencias graves y posibles causas de disolución. Se propone como mínimo una acción ordinaria de control anual, siguiendo el antecedente del artículo 43 de SETA EXPRESO, sin impedir controles extraordinarios.
+
+**Estado:** redacción incorporada al borrador 2.6, no nombramiento personal. La persona designada, aceptación, alcance definitivo, remuneración y formalización siguen pendientes. Antes de presentar la escritura, debe obtenerse criterio de la notaría/Registro Mercantil sobre la admisibilidad de la figura y el límite entre atribuciones encargables y facultades legalmente indelegables.
