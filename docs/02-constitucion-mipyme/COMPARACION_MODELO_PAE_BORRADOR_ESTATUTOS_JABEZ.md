@@ -281,6 +281,12 @@ El proyecto cubre o desarrolla la mayoría de los incisos, pero los incisos **f,
 El artículo 21 del proyecto principal fue ampliado para identificar expresamente los valores éticos y profesionales aplicables a socios, administrador y trabajadores: legalidad, honestidad, integridad, transparencia, responsabilidad, profesionalidad, diligencia, respeto a la dignidad y derechos de las personas, igualdad y no discriminación, confidencialidad, lealtad al interés social, protección de los recursos, cumplimiento laboral y de seguridad y salud en el trabajo, y prevención de corrupción, fraude, abuso, acoso y conflictos de interés. Por tanto, la matriz actualiza el inciso k) de parcial a cubierto en el texto 2.11.
 
 
+## 23. Revisión del objeto social frente al Decreto 160/2026
+
+La versión 2.14 incorpora al artículo 7 la regla de interpretación literal del artículo 5 del Decreto 160/2026: la descripción del Anexo Único prevalece sobre el código CNAE. Se añade una matriz individual de cotejo de los 29 códigos seleccionados en `MATRIZ_COTEJO_CNAE_DECRETO_160_2026_JABEZ.md`. La matriz distingue las actividades expresamente descritas en el Decreto, las operaciones sometidas a control por productos y las actividades sin coincidencia literal identificada. No declara autorizados los códigos que no aparecen expresamente en el Anexo.
+
+Puntos de especial atención: (i) 4630 incluye tabaco en su descripción, pero el numeral 26 prohíbe la venta mayorista de tabaco torcido y en rama a actores económicos no estatales; (ii) 4661 requiere delimitar combustibles y operaciones y no presumir una autorización general; (iii) 4510, 4530 y 4540 requieren comprobar el producto concreto por las reglas de medios de transporte y normas especiales; (iv) el numeral 27 se refiere a transporte por tuberías/gasolineras (4930), no se extiende por analogía al transporte de carga por carretera (4923); (v) el numeral 21 sobre red nacional eléctrica (3510) no se extiende automáticamente a instalaciones eléctricas interiores (4321). La redacción y admisibilidad final quedan sujetas al PAE y a los órganos sectoriales.
+
 ## 22. Revisión de los artículos 26 y 27 — borrador 2.12 (4 de diciembre de 2026)
 
 Se releyeron los artículos 26 y 27 del borrador principal y se confirmó que el texto actual ya contiene las siguientes salvaguardas:
