@@ -219,7 +219,7 @@ La versión 2.7 del proyecto principal corrige una contradicción interna detect
 
 Esta corrección no resuelve por sí sola la calificación jurídica de la persona designada ni amplía facultades reservadas por ley. La sección 15 de este informe constituye la actualización más reciente sobre la fórmula SETA EXPRESO; las referencias anteriores que describían la propuesta como retirada o jurídicamente imposible deben leerse como antecedentes históricos superados por ese análisis posterior, no como conclusión vigente.
 
-**Estado del proyecto:** borrador 2.8; todavía no listo para presentación. Permanecen abiertos los datos constitutivos y las validaciones indicadas en este informe.
+**Estado del proyecto:** borrador 2.9; todavía no listo para presentación. Permanecen abiertos los datos constitutivos y las validaciones indicadas en este informe.
 
 
 ## 17. Cotejo directo con la cláusula del modelo PAE sobre terceros encargados
@@ -231,3 +231,12 @@ Esta cláusula del PAE coincide sustancialmente con la fórmula del artículo 42
 La guía PAE también deja en blanco la frecuencia de las acciones de control y exige que los Estatutos la determinen. JABEZ adopta en el borrador una periodicidad mínima anual, coherente con el artículo 43 de SETA EXPRESO y con el artículo 92.1 del DL 88, que remite a los Estatutos para fijar la periodicidad. La versión 2.8 mantiene informes escritos fundamentados y comunicación inmediata de incidencias relevantes.
 
 La guía es expresamente orientativa, no vinculante, y advierte que fue concebida para sociedades con dos o más socios; exige adaptar Junta General, participaciones y demás reglas a la unipersonalidad. Por ello, se utiliza como apoyo de redacción y no como sustituto de la legislación vigente.
+
+
+## 18. Adaptación de dos recomendaciones operativas del PAE (borrador 2.9)
+
+El modelo PAE propone que el órgano de Administración informe trimestralmente a la Junta General sobre la marcha de los negocios y eleve los estados financieros correspondientes. Adaptado a la S.U.R.L., el artículo 20 del borrador 2.9 establece que el administrador informe trimestralmente y por escrito al socio único, acompañando los estados financieros pertinentes e indicando incidencias relevantes.
+
+El modelo PAE también dispone que los socios comuniquen una dirección de correo electrónico y sus modificaciones, con anotación en el Libro Registro de socios, y que la dirección de los administradores conste en el acta de nombramiento. El artículo 32 del borrador 2.9 incorpora esa regla, adaptada a la unipersonalidad y evitando duplicaciones cuando socio único y administrador sean la misma persona.
+
+Estas incorporaciones son reglas internas de funcionamiento tomadas de la guía orientativa, no se presentan como nuevas obligaciones legales autónomas. El borrador 2.9 continúa sujeto al cierre de los datos y validaciones pendientes.
