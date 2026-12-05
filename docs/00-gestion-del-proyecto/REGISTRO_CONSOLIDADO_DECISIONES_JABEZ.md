@@ -129,7 +129,7 @@ Las operaciones extraordinarias, garantías, endeudamiento fuera de límites y d
 Archivo principal:
 `docs/02-constitucion-mipyme/PROYECTO_ESTATUTOS_JABEZ_SURL_BORRADOR_01.md`
 
-- Última versión registrada: **Borrador de trabajo 2.10**.
+- Última versión registrada: **Borrador de trabajo 2.11**.
 - 34 artículos y 2 anexos.
 - No está listo para firma o presentación.
 - La estructura de capital y varios datos constitutivos siguen pendientes.
@@ -220,3 +220,9 @@ La vigencia, modificaciones y aplicabilidad de cada norma deben verificarse en s
 - Brechas principales: inciso g) participaciones y valor nominal sin confirmar; inciso h) plazo del administrador pendiente y configuración instrumental del encargo de Control/Fiscalización por tercero; inciso k) valores éticos y profesionales requieren concretar obligaciones aplicables a trabajadores; inciso p) régimen inter vivos y mortis causa incompleto, en especial gratuidad/valoración y derecho preferente respecto de herederos.
 - También requieren culminar la formalización del domicilio y la aprobación administrativa del objeto/CNAE.
 - No se modificó el estatuto principal en esta pasada: las brechas dependen de decisiones del promotor o criterio jurídico/notarial y no deben rellenarse por inferencia.
+
+
+## Actualización 4 de diciembre de 2026 — borrador estatutario 2.11
+- El artículo 21 concreta los valores éticos y profesionales de socios, administrador y trabajadores para cubrir el inciso k) del artículo 33.1 del DL 88.
+- La matriz de cumplimiento actualiza ese inciso de parcial a cubierto.
+- Commit del borrador estatutario 2.11: `6ef7d99757c92d80f74a4769c7ec458e13b4b116`.
