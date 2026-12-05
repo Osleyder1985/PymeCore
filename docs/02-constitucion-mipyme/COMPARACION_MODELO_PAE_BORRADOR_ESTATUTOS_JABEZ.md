@@ -355,3 +355,17 @@ La versión 2.15 del proyecto principal introduce tres ajustes de coherencia:
 3. **Artículo 21:** conserva el encargo funcional, la revisión anual, el informe escrito fundamentado y la comunicación inmediata de incidencias graves; se mantiene la reserva de facultades que exijan legitimación legal específica.
 
 Estos ajustes no resuelven el criterio notarial/registral sobre el encargo a tercero, no nombran persona alguna y no alteran la decisión del promotor de ejercer como administrador único. Tampoco cierran el plazo del administrador, la estructura definitiva de participaciones ni las reglas sucesorias.
+
+
+## 25. Depuración de los artículos 8, 15, 19 y 21 — versión 2.17
+
+La versión 2.17 del proyecto principal incorpora cuatro correcciones de precisión:
+
+- **Capital y participaciones (arts. 8–9):** se distingue el capital total ya definido (100 000,00 CUP) de la estructura interna aún pendiente. La propuesta de 1 000 participaciones de 100,00 CUP se conserva como alternativa técnica, sin convertirla en decisión del promotor. Antes de la escritura debe aparecer una única cifra de participaciones, valor nominal y numeración correlativa, cuya multiplicación coincida exactamente con el capital.
+- **Duración del administrador (art. 15):** se elimina cualquier lectura que permita prórroga tácita o continuidad indefinida. El plazo debe fijarse expresamente y la renovación requiere decisión del socio único. El proyecto no escoge un período en nombre del promotor.
+- **Remuneración (art. 19):** se especifica que el acuerdo escrito del socio único debe determinar cuantía, periodicidad, forma de pago y condiciones. Las modificaciones posteriores no afectan importes ya devengados. No se incorpora una cuantía ni se presume una relación laboral distinta del cargo.
+- **Control y Fiscalización (art. 21):** se elimina la mención personal en el texto estatutario y se establece una regla neutral: una conversación, conformidad previa o propuesta económica no equivale a nombramiento, aceptación formal ni obligación de pago. La persona encargada solo podrá quedar designada mediante decisión escrita posterior, aceptación expresa y formalización compatible con la ley.
+
+La revisión no altera la decisión de que el socio único ejerza inicialmente la Administración. No nombra a tercero, no fija honorarios ni plazo y no declara resuelta la interpretación de los artículos 48.1, 89.2 y 90 del DL 88/2024. Se mantiene la necesidad de criterio notarial/registral sobre el alcance de las atribuciones que pueden encargarse a una persona no socia.
+
+**Pendientes que continúan abiertos:** número y valor nominal definitivos de participaciones; plazo del administrador; identidad, aceptación, alcance y remuneración de la persona encargada de Control y Fiscalización; y validación notarial/registral de esa figura.
