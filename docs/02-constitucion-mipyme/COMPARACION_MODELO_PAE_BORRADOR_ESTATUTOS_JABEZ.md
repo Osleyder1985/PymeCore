@@ -75,7 +75,7 @@ Por tanto, no corresponde reproducir mecánicamente en JABEZ las cláusulas de J
 
 El borrador de JABEZ ya sigue correctamente varias decisiones esenciales del modelo PAE y adapta la estructura a una sociedad unipersonal. No debe convertirse en una copia del modelo: el propio PAE advierte que es orientativo y que sus cláusulas de Junta General y distribución de socios requieren adaptación para S.U.R.L.
 
-La comparación confirma que el borrador **no está todavía listo para presentación**. Los vacíos más importantes son: (1) resolver la incompatibilidad estructural del órgano de Control y Fiscalización cuando el socio único también es administrador; (2) confirmar el número, valor nominal y numeración de participaciones; (3) armonizar transmisión y sucesión; y (4) completar el contenido y las formalidades de los libros societarios. Estos puntos deben cotejarse con el texto vigente del Decreto-Ley 88, modificado por el Decreto-Ley 133, y validarse con la notaría/Registro Mercantil.
+La versión 2.0 también armoniza las facultades bancarias del administrador con el artículo 83.2 (operación de cuentas solo si figura como firmante autorizado) y hace explícita la regla del artículo 34 sobre libros en papel o soporte electrónico e inscripción notarial o registral según corresponda. La comparación confirma que el borrador **no está todavía listo para presentación**. Los vacíos más importantes son: (1) resolver la incompatibilidad estructural del órgano de Control y Fiscalización cuando el socio único también es administrador; (2) confirmar el número, valor nominal y numeración de participaciones; (3) armonizar transmisión y sucesión; y (4) completar el contenido y las formalidades de los libros societarios. Estos puntos deben cotejarse con el texto vigente del Decreto-Ley 88, modificado por el Decreto-Ley 133, y validarse con la notaría/Registro Mercantil.
 
 ## 6. Trazabilidad y límites de esta revisión
 
@@ -137,3 +137,10 @@ La versión 1.9 completa dos puntos de precisión:
 - **Designación del liquidador:** el artículo 30 aclara que, salvo nombramiento expreso de otra persona por el socio único o disposición estatutaria válida, quien ejerza la administración al tiempo de la disolución asumirá la condición de liquidador conforme al artículo 109. Si se designa a otra persona, el acuerdo deberá identificarla y recoger su aceptación y facultades.
 
 La versión 1.9 no resuelve los pendientes estructurales de Control y Fiscalización ni fija el plazo determinado del administrador.
+
+
+## 9. Actualización de auditoría: facultades bancarias y libros (versión 2.0)
+
+- **Facultades bancarias:** el texto anterior decía que el administrador podía abrir, operar y cerrar cuentas de forma individual. La versión 2.0 distingue la competencia legal para autorizar la apertura/cancelación y designar firmantes de la facultad material de operar la cuenta: el administrador solo podrá efectuar operaciones si figura registrado como firmante autorizado y dentro del alcance de su firma. Esta precisión evita confundir el nombramiento societario con la autorización bancaria efectiva.
+- **Libros societarios:** los artículos 13 y 31 se ajustaron al artículo 34 vigente del DL 88: los libros pueden llevarse en soporte papel o electrónico y requieren inscripción notarial o del Registro Mercantil, según corresponda. La sociedad debe asegurar autenticidad, integridad, trazabilidad, disponibilidad y conservación.
+- **Resultado de la revisión:** artículos 15 a 20 revisados en cuanto a duración temporal y revocable, elegibilidad e incompatibilidades, facultades, deberes, remuneración y delegación; artículos 13 y 31 precisados respecto de los libros. Continúan pendientes el plazo concreto del administrador, la estructura legal del órgano de Control y Fiscalización y la validación notarial de las formalidades aplicables a libros electrónicos.
