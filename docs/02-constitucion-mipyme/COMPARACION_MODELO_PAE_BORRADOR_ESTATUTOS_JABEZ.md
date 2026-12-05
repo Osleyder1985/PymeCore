@@ -369,3 +369,15 @@ La versión 2.17 del proyecto principal incorpora cuatro correcciones de precisi
 La revisión no altera la decisión de que el socio único ejerza inicialmente la Administración. No nombra a tercero, no fija honorarios ni plazo y no declara resuelta la interpretación de los artículos 48.1, 89.2 y 90 del DL 88/2024. Se mantiene la necesidad de criterio notarial/registral sobre el alcance de las atribuciones que pueden encargarse a una persona no socia.
 
 **Pendientes que continúan abiertos:** número y valor nominal definitivos de participaciones; plazo del administrador; identidad, aceptación, alcance y remuneración de la persona encargada de Control y Fiscalización; y validación notarial/registral de esa figura.
+
+
+## 26. Delimitación del endeudamiento, garantías y poderes — versión 2.18
+
+La versión 2.18 del proyecto principal refuerza la separación entre la gestión ordinaria del administrador y los actos que deben quedar sujetos a autorización expresa del socio único:
+
+- **Artículo 17 — financiamiento:** se distingue la preparación y tramitación de solicitudes de la aceptación efectiva de obligaciones reembolsables. La deuda que exceda el presupuesto o los límites aprobados requiere decisión escrita previa. La constitución de hipotecas, prendas, fianzas, avales u otras garantías y la afectación de bienes sociales en garantía requieren aprobación previa y expresa, además de las formalidades legales. Se incorpora una cautela para que la sociedad no garantice obligaciones personales del socio, del administrador o de terceros sin decisión expresa, justificación en el interés social y habilitación legal.
+- **Artículo 18 — delegación y poderes:** se diferencia la asignación interna de tareas de la representación jurídica mediante poder. El poder debe identificar a la persona y delimitar actos, facultades, límites, duración y posibilidad de sustitución. Se preservan las competencias exclusivas del socio único, las facultades indelegables, las formalidades exigibles, la rendición de cuentas y la responsabilidad de supervisión del administrador.
+
+La modificación no fija importes máximos, límites porcentuales de endeudamiento ni cuantías de contratación, porque no constan como decisiones aprobadas. Tampoco autoriza por sí misma a otorgar garantías sobre bienes esenciales ni sustituye las aprobaciones, licencias o formalidades que imponga la legislación.
+
+**Pendiente de cierre:** definir mediante decisión del socio único el presupuesto inicial y, si lo considera necesario, límites cuantitativos de contratación y endeudamiento; verificar con la notaría los supuestos que exijan poder especial o escritura pública; y cotejar la redacción final con las disposiciones vigentes sobre representación, garantías y operaciones bancarias.
