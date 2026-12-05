@@ -211,3 +211,12 @@ La versión 2.6 del proyecto JABEZ deja de afirmar que la designación de un ter
 Se incorporan como funciones de trabajo: revisiones de bienes, recursos, documentos, operaciones y controles internos; verificación del cumplimiento normativo y estatutario; acceso razonable a documentación; informes escritos y fundamentados dirigidos al socio único; comunicación inmediata de incidencias graves y posibles causas de disolución. Se propone como mínimo una acción ordinaria de control anual, siguiendo el antecedente del artículo 43 de SETA EXPRESO, sin impedir controles extraordinarios.
 
 **Estado:** redacción incorporada al borrador 2.6, no nombramiento personal. La persona designada, aceptación, alcance definitivo, remuneración y formalización siguen pendientes. Antes de presentar la escritura, debe obtenerse criterio de la notaría/Registro Mercantil sobre la admisibilidad de la figura y el límite entre atribuciones encargables y facultades legalmente indelegables.
+
+
+## 16. Corrección de consistencia del borrador estatutario 2.7
+
+La versión 2.7 del proyecto principal corrige una contradicción interna detectada en el artículo 21: el texto establecía primero una acción ordinaria de control y un informe escrito como mínimo anual, pero después dejaba la periodicidad pendiente de fijación futura. La segunda regla fue sustituida por una disposición coherente: las revisiones ordinarias y los informes escritos se realizarán, como mínimo, una vez al año, sin perjuicio de controles extraordinarios. La periodicidad se aplica a quien tenga legalmente a su cargo las atribuciones de Control y Fiscalización, sin prejuzgar si la designación constituye integración formal del órgano o encargo funcional a un tercero.
+
+Esta corrección no resuelve por sí sola la calificación jurídica de la persona designada ni amplía facultades reservadas por ley. La sección 15 de este informe constituye la actualización más reciente sobre la fórmula SETA EXPRESO; las referencias anteriores que describían la propuesta como retirada o jurídicamente imposible deben leerse como antecedentes históricos superados por ese análisis posterior, no como conclusión vigente.
+
+**Estado del proyecto:** borrador 2.7; todavía no listo para presentación. Permanecen abiertos los datos constitutivos y las validaciones indicadas en este informe.
