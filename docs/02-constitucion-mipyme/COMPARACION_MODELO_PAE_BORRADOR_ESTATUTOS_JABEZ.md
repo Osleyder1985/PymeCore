@@ -5,7 +5,7 @@
 - **SHA-256 del DOCX:** `b7c0f2000d16f613c47a9dfacaecfdbe73967a1ecc9818ac49181ea675a31320`.
 - **Transcripción de trabajo:** `docs/13-extraccion-documental/textos-extraidos/MODELO_ESTATUTOS_SOCIALES_MIPYMES_PAE.md`.
 - **Borrador comparado:** `docs/02-constitucion-mipyme/PROYECTO_ESTATUTOS_JABEZ_SURL_BORRADOR_01.md`.
-- **SHA del borrador comparado:** `14156284463a6a19b44334c82dbbbd0884b3b8b1`.
+- **SHA del borrador comparado:** `0b8fbaaaf0d2cbe0f9ba4fcc561fd2d18b8c58ec`.
 
 ## 1. Naturaleza y alcance del modelo PAE
 
@@ -144,3 +144,11 @@ La versión 1.9 no resuelve los pendientes estructurales de Control y Fiscalizac
 - **Facultades bancarias:** el texto anterior decía que el administrador podía abrir, operar y cerrar cuentas de forma individual. La versión 2.0 distingue la competencia legal para autorizar la apertura/cancelación y designar firmantes de la facultad material de operar la cuenta: el administrador solo podrá efectuar operaciones si figura registrado como firmante autorizado y dentro del alcance de su firma. Esta precisión evita confundir el nombramiento societario con la autorización bancaria efectiva.
 - **Libros societarios:** los artículos 13 y 31 se ajustaron al artículo 34 vigente del DL 88: los libros pueden llevarse en soporte papel o electrónico y requieren inscripción notarial o del Registro Mercantil, según corresponda. La sociedad debe asegurar autenticidad, integridad, trazabilidad, disponibilidad y conservación.
 - **Resultado de la revisión:** artículos 15 a 20 revisados en cuanto a duración temporal y revocable, elegibilidad e incompatibilidades, facultades, deberes, remuneración y delegación; artículos 13 y 31 precisados respecto de los libros. Continúan pendientes el plazo concreto del administrador, la estructura legal del órgano de Control y Fiscalización y la validación notarial de las formalidades aplicables a libros electrónicos.
+
+
+## 10. Actualización de auditoría (versión 2.2)
+
+- **Plazo del administrador:** se corrigió la explicación normativa del artículo 15. El artículo 82.4 atribuye a la Junta General la determinación del tiempo de desempeño; en la S.U.R.L., la competencia se ejerce por el socio único conforme al artículo 48.1. El plazo concreto sigue pendiente de decisión y debe figurar en los Estatutos, pues el cargo es temporal y revocable (artículo 82.1).
+- **Publicidad de la liquidación:** el artículo 30 concreta el plazo de quince (15) días contado desde la publicación registral, de acuerdo con el artículo 141.2 del Reglamento de la Ley del Notariado, aprobado por la Resolución 331/2025 del Ministerio de Justicia.
+- **Documentación de extinción:** el artículo 30 exige incorporar a la escritura las certificaciones acreditativas de no adeudos a la ONAT y a la institución bancaria, conforme al artículo 142.2 del mismo Reglamento, además del balance final y la relación de socios y cuotas de liquidación.
+- **Resultado:** se mejora la precisión normativa del plazo del administrador y se completa el procedimiento documental de publicidad y extinción. Permanecen pendientes la fijación del plazo del administrador, la composición jurídicamente admisible del órgano de Control y Fiscalización, los límites cuantitativos de endeudamiento/garantías, el número y valor nominal definitivo de participaciones y las cláusulas de transmisión y sucesión.
