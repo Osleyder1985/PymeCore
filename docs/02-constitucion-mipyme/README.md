@@ -10,6 +10,8 @@ Organizar aquí el expediente y la secuencia de constitución de PymeCore.
 - [Perfil empresarial preliminar](PERFIL_EMPRESARIAL_PRELIMINAR.md) — decisiones y alcance empresarial registrados; debe utilizarse para definir la actividad principal y redactar el objeto social.
 - [Modelo Empresarial Integral de PymeCore](MODELO_EMPRESARIAL_INTEGRAL_PYMECORE.md) — propuesta de estructura diversificada, siete líneas de negocio, relaciones operativas, organización funcional y desarrollo por etapas.
 
+- [Escritura notarial de referencia: SETA EXPRESO S.U.R.L.](REFERENCIA_ESCRITURA_NOTARIAL_SETA_EXPRESO.md) — análisis de sus 16 páginas, acuerdos sociales y artículo 42 sobre designación de un tercero para las atribuciones de Control y Fiscalización.
+
 ## Criterio de separación de etapas
 
 La preparación del expediente de constitución se distingue de la obtención de licencias, registros y autorizaciones necesarios para iniciar operaciones concretas. No se deben tratar todas las autorizaciones sectoriales de las 29 actividades seleccionadas como requisitos previos generales de constitución, salvo que la norma o la autoridad competente exija expresamente alguna para aprobar el objeto social o la solicitud.
