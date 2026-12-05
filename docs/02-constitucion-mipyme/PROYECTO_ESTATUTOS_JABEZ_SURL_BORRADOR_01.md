@@ -3,9 +3,9 @@
 - **Proyecto:** PymeCore
 - **Denominación empresarial propuesta:** JABEZ
 - **Forma jurídica propuesta:** Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.)
-- **Versión:** Borrador de trabajo 2.16
+- **Versión:** Borrador de trabajo 2.17
 - **Fecha de elaboración:** 4 de diciembre de 2026
-- **Estado:** borrador en construcción; contiene decisiones aprobadas por el promotor y cláusulas pendientes de completar y verificar. Versión 2.16: elimina duplicaciones en los artículos 11 y 21, consolida en una sola cláusula las atribuciones del encargo de Control y Fiscalización y mantiene expresamente las reservas legales sobre facultades indelegables. La versión 2.14 incorporó la lectura literal de los artículos 4 y 5 del Decreto 160/2026 y una matriz individual de cotejo de las 29 actividades seleccionadas; no presume que un CNAE constituya autorización.
+- **Estado:** borrador en construcción; contiene decisiones aprobadas por el promotor y cláusulas pendientes de completar y verificar. Versión 2.16: elimina duplicaciones en los artículos 11 y 21, consolida en una sola cláusula las atribuciones del encargo de Control y Fiscalización y mantiene expresamente las reservas legales sobre facultades indelegables. La versión 2.17 depura los artículos 8, 15, 19 y 21 sin aprobar datos pendientes ni nombrar a persona alguna. La versión 2.14 incorporó la lectura literal de los artículos 4 y 5 del Decreto 160/2026 y una matriz individual de cotejo de las 29 actividades seleccionadas; no presume que un CNAE constituya autorización.
 - **Carácter del documento:** proyecto para revisión y adecuación jurídica, administrativa y notarial. No es todavía escritura pública, estatuto aprobado ni documento constitutivo con eficacia registral.
 
 ## Advertencia de uso y fundamento normativo
@@ -84,9 +84,9 @@ La selección de códigos CNAE constituye una decisión empresarial preparatoria
 
 ### Artículo 8. Capital social y aportación inicial
 
-El capital social se fija en **cien mil pesos cubanos (100 000,00 CUP)**. La totalidad del capital será suscrita por el socio único mediante aportación dineraria, equivalente al cien por ciento (100 %) del capital social.
+El capital social se fija en **cien mil pesos cubanos (100 000,00 CUP)** y será suscrito íntegramente por el socio único mediante aportación dineraria, equivalente al cien por ciento (100 %) del capital social.
 
-El capital se expresará en pesos cubanos y se dividirá en participaciones sociales de igual valor nominal, numeradas correlativamente. El número definitivo y el valor nominal de cada participación deberán fijarse en la escritura constitutiva antes de su otorgamiento, de modo que su producto sea exactamente **100 000,00 CUP**. Se mantiene como propuesta técnica de trabajo una estructura de **1 000 participaciones de 100,00 CUP cada una**, pero no se consigna como decisión aprobada hasta que el promotor confirme que esa cantidad —superior a cien participaciones— es la que desea.
+El capital se dividirá en participaciones sociales de igual valor nominal, expresado en pesos cubanos y numeradas correlativamente. El número de participaciones y su valor nominal unitario deberán quedar determinados de forma expresa y sin alternativas en el texto que se otorgue en escritura pública, y su producto deberá coincidir exactamente con **100 000,00 CUP**. Como propuesta de trabajo —no como decisión aprobada— se conserva la estructura de **1 000 participaciones de 100,00 CUP cada una**, que satisface la preferencia del promotor de que el capital no se divida únicamente en cien participaciones.
 
 El desembolso y la acreditación de la aportación dineraria se efectuarán mediante depósito a la vista en la institución bancaria autorizada y conforme a la Resolución 98/2026 del Banco Central de Cuba, sus disposiciones complementarias y el procedimiento vigente para la constitución. La suscripción estatutaria no sustituye la acreditación bancaria del desembolso.
 
@@ -169,7 +169,7 @@ La sociedad tendrá un administrador único, que podrá ser socio o no, conforme
 
 El cargo será ejercido inicialmente por el socio único, cuyos datos de identidad se incorporarán al instrumento constitutivo: **[PENDIENTE: identificación completa del administrador]**. El nombramiento quedará condicionado a que la persona designada reúna los requisitos legales y no incurra en las incompatibilidades previstas en el artículo 88 del Decreto-Ley 88/2024, en su texto vigente, ni en otras incompatibilidades legales.
 
-El plazo del nombramiento será de **[PENDIENTE: fijar un plazo determinado]**, contado desde la fecha de eficacia del nombramiento, y podrá renovarse mediante decisión expresa del socio único antes de su vencimiento. La duración indefinida inicialmente prevista se sustituye por esta cláusula porque el artículo 82.1 del Decreto-Ley 88/2024 caracteriza a los administradores como temporales y revocables. Su apartado 4 atribuye a la Junta General de Socios la determinación del tiempo de desempeño; en la S.U.R.L., esa competencia corresponde al socio único en virtud del artículo 48.1. El plazo concreto debe quedar fijado en estos Estatutos.
+El plazo del nombramiento será de **[PENDIENTE: fijar un plazo determinado por decisión expresa del promotor]**, contado desde la fecha de eficacia del nombramiento. Podrá renovarse mediante decisión expresa del socio único antes de su vencimiento, con las formalidades de comunicación e inscripción que correspondan. No se entenderá prorrogado por silencio ni por la mera continuidad material en el ejercicio de funciones. El plazo concreto debe quedar fijado en el texto estatutario que se presente a escritura. Esta regla desarrolla el carácter temporal y revocable del cargo previsto en el artículo 82.1 del Decreto-Ley 88/2024 y la competencia para determinar su duración atribuida a la Junta General por el apartado 4, ejercida por el socio único conforme al artículo 48.1.
 
 ### Artículo 16. Nombramiento, renovación, sustitución y revocación del administrador
 
@@ -241,7 +241,7 @@ Las facultades legalmente indelegables, las competencias reservadas al socio ún
 
 El administrador único tendrá derecho a percibir una remuneración por el desempeño de sus funciones.
 
-Su cuantía, periodicidad y condiciones de pago serán determinadas por el socio único mediante acuerdo. El socio único podrá modificarlas, incrementarlas, reducirlas, suspenderlas o restablecerlas, atendiendo a la situación económica y financiera de la sociedad y respetando las disposiciones legales, laborales, tributarias y de seguridad social aplicables.
+Su cuantía, periodicidad, forma de pago y demás condiciones serán determinadas por el socio único mediante acuerdo escrito, atendiendo a la situación económica y financiera de la sociedad y respetando las disposiciones legales, tributarias y de seguridad social aplicables. El acuerdo podrá modificarse mediante decisión posterior, con efectos desde la fecha que expresamente se establezca y sin afectar derechos devengados.
 
 Los acuerdos sobre remuneración quedarán documentados en el libro societario correspondiente. La remuneración por el cargo de administrador se distinguirá de cualquier distribución de utilidades que pudiera corresponder al socio por su participación en el capital.
 
@@ -273,7 +273,7 @@ La convocatoria de la Junta General, cuando la sociedad deje de ser unipersonal,
 
 La designación, renovación, sustitución o revocación de la persona encargada corresponderá al socio único y se documentará por escrito. La designación no libera al administrador de sus deberes de diligencia, lealtad, contabilidad, control interno y rendición de cuentas, ni sustituye el sistema de control interno que aquel debe organizar y ejecutar.
 
-No se tendrá por nombrada a Angela María Acosta Prieto ni a ninguna otra persona externa para integrar este órgano mientras no se confirme que tal integración es jurídicamente admisible. La manifestación de conformidad de Angela y la propuesta de remuneración de 5 000,00 CUP mensuales, pagaderos por transferencia bancaria, quedan sin efecto de nombramiento y no se incorporan como obligación de la sociedad. Si una interpretación autorizada permite esa designación, deberá adoptarse una nueva decisión del socio único y obtenerse la aceptación formal correspondiente.
+La referencia a cualquier persona que haya sido considerada para asumir estas funciones, así como una eventual propuesta de remuneración, no constituye por sí sola nombramiento, aceptación formal del encargo ni obligación de pago para la sociedad. La designación solo surtirá efecto mediante una nueva decisión escrita del socio único, aceptación expresa de la persona designada y cumplimiento de las formalidades y límites legales que correspondan.
 
 La sociedad podrá aprobar políticas internas y códigos de conducta compatibles con estos Estatutos y con la legislación vigente.
 
@@ -631,3 +631,14 @@ El Anexo I conserva la selección empresarial del promotor, pero su incorporaci�
 - **Sin decisiones nuevas:** no se designa persona, no se fija remuneración ni plazo del administrador, no se determina la estructura final de participaciones y no se resuelve la interpretación sucesoria.
 
 **Estado:** versión 2.16. La depuración editorial de los artículos 11 y 21 no cierra las validaciones jurídicas externas ni los datos constitutivos pendientes.
+
+
+## Actualización 4 de diciembre de 2026 — depuración de capital, administración y encargo de control, borrador 2.17
+
+- **Artículo 8:** se eliminó la repetición de la estructura de capital y se aclaró que el importe total de 100 000,00 CUP está definido, mientras que el número y valor nominal unitario de las participaciones deben cerrarse de forma coherente y sin alternativas en la escritura. Se conserva 1 000 x 100,00 CUP únicamente como propuesta técnica no aprobada.
+- **Artículo 15:** se precisó que el plazo del administrador debe fijarse expresamente; no cabe prórroga por silencio ni por continuidad material. No se ha inventado un plazo.
+- **Artículo 19:** se ordenó la cláusula de remuneración para que el acuerdo escrito determine cuantía, periodicidad, forma de pago y condiciones, y para que las modificaciones no afecten derechos ya devengados. No se fija importe.
+- **Artículo 21:** se sustituyó la mención nominal de una persona considerada para el encargo de Control y Fiscalización por una regla general. Se aclara que conversaciones o propuestas económicas anteriores no equivalen a nombramiento, aceptación formal ni obligación de pago; cualquier designación requiere nueva decisión escrita y aceptación expresa, además de la validación legal correspondiente.
+- **Sin decisiones nuevas:** el promotor continúa como administrador único propuesto; no se define plazo, no se fija remuneración, no se confirma la estructura final de participaciones ni se designa a la persona encargada de Control y Fiscalización.
+
+**Estado:** borrador 2.17; depuración textual de los artículos 8, 15, 19 y 21. Siguen pendientes la estructura definitiva de participaciones, el plazo de administración y la validación de la figura de encargo de Control y Fiscalización.
