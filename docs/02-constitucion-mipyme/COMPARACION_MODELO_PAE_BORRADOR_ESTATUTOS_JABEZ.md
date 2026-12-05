@@ -36,7 +36,7 @@ Por tanto, no corresponde reproducir mecánicamente en JABEZ las cláusulas de J
 | Ejercicio económico | Art. 22 fija 1 de enero a 31 de diciembre y contempla primer ejercicio ajustado al inicio. | **Cubierto.** El modelo coincide sustancialmente. |
 | Reservas, utilidades y pérdidas | Arts. 23-25 regulan contabilidad, utilidades y pérdidas. | **Cubierto con verificación.** Contrastar reservas obligatorias, límites de distribución, aprobación y momento de pago con las normas vigentes. No importar sin análisis la reserva voluntaria sugerida por el modelo. |
 | Reintegro al socio que deja de serlo | El proyecto no establece con suficiente precisión valoración, forma y plazo de reembolso. | **Pendiente de decisión y revisión.** Solo incorporar una fórmula si resulta aplicable a la S.U.R.L. y no contradice la sucesión/transmisión ni las reglas de protección del capital. |
-| Disolución y liquidación | Arts. 29-30 regulan causas, liquidación, inventario, balance e intervención del liquidador. | **Cubierto en borrador, sujeto a cotejo final.** Se añadieron bloqueo insuperable en futura pluralidad y el supuesto de incumplimiento de indicadores de empresa mediana; también se incorporaron la expresión «en liquidación», no adeudo y período de publicidad a acreedores. |
+| Disolución y liquidación | Arts. 29-30 regulan causas, liquidación, inventario, balance e intervención del liquidador. | **Ampliado en versión 1.8.** Además de la expresión «en liquidación», no adeudo y publicidad a acreedores, se precisaron el cese de las funciones ordinarias del administrador, la asunción por los liquidadores, la regla supletoria sobre administradores que pasan a liquidadores, la prelación de pagos, la impugnación del balance final y las manifestaciones/documentos de la escritura pública de extinción e inscripción registral. |
 | Solución de conflictos | Art. 28 aborda bloqueo futuro; el borrador remite a vías legales y mecanismos alternos en lo permitido. | **Parcial.** Distinguir conflicto entre socios (solo posible si deja de ser unipersonal), socio y sociedad, y sociedad y terceros. La mediación debe ser voluntaria o legalmente procedente y no impedir acudir al tribunal competente. |
 | Libros societarios y registro de socios | Arts. 13 y 31 enumeran los tres libros obligatorios y desarrollan titular originario, nacionalidad, identidad, domicilio, participaciones, transmisiones y derecho de examen/certificación. | **Cubierto en borrador, sujeto a revisión notarial.** La redacción se alineó con el artículo 34 concordado; confirmar formalidades de habilitación/inscripción y soporte electrónico. |
 
@@ -81,7 +81,7 @@ La comparación confirma que el borrador **no está todavía listo para presenta
 
 Esta comparación se realizó leyendo la transcripción del DOCX recuperado directamente del repositorio y el borrador Markdown indicado arriba. La extracción automática conserva el contenido textual de párrafos y tablas; no sustituye la inspección visual del formato, firmas, sellos, imágenes o elementos no textuales del DOCX original.
 
-Este informe es una comparación documental y de consistencia. No constituye dictamen jurídico ni aprobación administrativa/notarial. El borrador estatutario se actualizó posteriormente a las versiones 0.7 a 1.7 para retirar la integración externa no validada del órgano de Control y Fiscalización, suspender los documentos de nombramiento, completar y depurar el derecho preferente mortis causa, ampliar el contenido del Libro Registro de socios, reforzar el procedimiento de disolución y liquidación, precisar el comodato del domicilio conforme a la Ley 187/2026, completar las competencias del socio único y desarrollar el régimen legal de las participaciones, sus votos y los aumentos de capital; la estructura numérica definitiva sigue pendiente.
+Este informe es una comparación documental y de consistencia. No constituye dictamen jurídico ni aprobación administrativa/notarial. El borrador estatutario se actualizó posteriormente a las versiones 0.7 a 1.8 para retirar la integración externa no validada del órgano de Control y Fiscalización, suspender los documentos de nombramiento, completar y depurar el derecho preferente mortis causa, ampliar el contenido del Libro Registro de socios, reforzar el procedimiento de disolución y liquidación, precisar el comodato del domicilio conforme a la Ley 187/2026, completar las competencias del socio único y desarrollar el régimen legal de las participaciones, sus votos y los aumentos de capital; la estructura numérica definitiva sigue pendiente.
 
 
 ## 7. Actualización posterior: estructura de control y fiscalización
@@ -107,3 +107,23 @@ La autorización societaria de apertura/cancelación de cuentas y designación d
 El artículo 88 actualizado también modificó las incompatibilidades para ser administrador. El borrador no debe reproducir la lista del texto original de 2024; la elegibilidad del administrador se comprobará con el artículo 88 concordado vigente y los documentos que exija la autoridad.
 
 **Resultado:** artículos 15 a 20 revisados en su primera pasada y corregidos en la versión 1.7. Queda pendiente fijar el plazo del cargo y completar el cotejo del órgano de Control y Fiscalización, que es una cuestión distinta y todavía crítica.
+
+
+## 9. Actualización de disolución y liquidación (versión estatutaria 1.8)
+
+El cotejo de los artículos 101-114 del Decreto-Ley 88/2024 concordado confirma que la redacción anterior de liquidación necesitaba desarrollar varias consecuencias legales. En la versión 1.8 del borrador se incorporan expresamente:
+
+- El cese automático de la actividad ordinaria de los administradores al abrirse la liquidación y la asunción de funciones por los liquidadores (artículo 108.2).
+- La regla supletoria del artículo 109, según la cual quienes eran administradores al tiempo de la disolución pasan a ser liquidadores, salvo disposición estatutaria contraria o nombramiento válido distinto.
+- El reparto del patrimonio remanente solo después del cobro de créditos y pago de deudas, respetando la prelación legal (artículo 107).
+- La aprobación del balance final, informe completo y proyecto de división (artículo 110).
+- Las manifestaciones y documentos exigidos para la escritura pública de extinción: vencimiento del plazo de impugnación sin impugnación, pago o consignación de créditos, cobro de créditos pendientes y pago o consignación de las cuotas de liquidación (artículo 113).
+- La inscripción de la escritura de extinción y cancelación de asientos registrales (artículo 114).
+
+Los artículos 29 y 30 mantienen la referencia a las causas legales de disolución, incluida la extinción de la S.U.R.L. por fallecimiento del socio único sin sucesores legalmente reconocidos, y a la inscripción de la disolución. La versión 1.8 no pretende sustituir los procedimientos complementarios de publicidad, no adeudo, liquidación o Registro Mercantil.
+
+## 10. Resultado de la auditoría documental de libros y liquidación
+
+- **Libros (artículos 13 y 31):** la estructura de tres libros coincide con el artículo 34 concordado: actas de Junta General, actas de Administración y Registro de socios. Se prevén soportes físico o electrónico y la inscripción notarial o mercantil según corresponda. La redacción del Libro Registro recoge titular originario, identidad, nacionalidad, domicilio y transmisiones sucesivas. Se mantiene pendiente confirmar con notaría/Registro el modo concreto de habilitación y legalización que se aplicará al expediente.
+- **Disolución y liquidación (artículos 29 y 30):** la primera redacción era demasiado general en el tramo final de liquidación. La versión 1.8 completa las fases y documentos de los artículos 106-114. Sigue pendiente cotejar los procedimientos complementarios que establezcan las disposiciones de desarrollo, especialmente el plazo y medio de publicidad a acreedores.
+- **Pendientes críticos no resueltos:** integración del órgano de Control y Fiscalización cuando el socio único también es administrador; plazo determinado del administrador; número y valor nominal definitivo de participaciones; y procedimiento de adquisición preferente mortis causa si la sociedad pasa a ser pluripersonal.
