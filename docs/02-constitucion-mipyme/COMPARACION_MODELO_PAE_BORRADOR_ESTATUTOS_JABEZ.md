@@ -219,7 +219,7 @@ La versión 2.7 del proyecto principal corrige una contradicción interna detect
 
 Esta corrección no resuelve por sí sola la calificación jurídica de la persona designada ni amplía facultades reservadas por ley. La sección 15 de este informe constituye la actualización más reciente sobre la fórmula SETA EXPRESO; las referencias anteriores que describían la propuesta como retirada o jurídicamente imposible deben leerse como antecedentes históricos superados por ese análisis posterior, no como conclusión vigente.
 
-**Estado del proyecto:** borrador 2.9; todavía no listo para presentación. Permanecen abiertos los datos constitutivos y las validaciones indicadas en este informe.
+**Estado del proyecto:** borrador 2.10; todavía no listo para presentación. Permanecen abiertos los datos constitutivos y las validaciones indicadas en este informe.
 
 
 ## 17. Cotejo directo con la cláusula del modelo PAE sobre terceros encargados
@@ -240,3 +240,8 @@ El modelo PAE propone que el órgano de Administración informe trimestralmente 
 El modelo PAE también dispone que los socios comuniquen una dirección de correo electrónico y sus modificaciones, con anotación en el Libro Registro de socios, y que la dirección de los administradores conste en el acta de nombramiento. El artículo 32 del borrador 2.9 incorpora esa regla, adaptada a la unipersonalidad y evitando duplicaciones cuando socio único y administrador sean la misma persona.
 
 Estas incorporaciones son reglas internas de funcionamiento tomadas de la guía orientativa, no se presentan como nuevas obligaciones legales autónomas. El borrador 2.9 continúa sujeto al cierre de los datos y validaciones pendientes.
+
+
+## 19. Depuración editorial del artículo 21 (borrador 2.10)
+
+Se eliminó una repetición de la regla de periodicidad anual que ya estaba establecida en el párrafo anterior del mismo artículo. No cambia la obligación: se mantiene una revisión ordinaria y un informe escrito fundamentado como mínimo una vez al año, además de comunicaciones inmediatas ante incidencias graves y controles extraordinarios cuando procedan.
