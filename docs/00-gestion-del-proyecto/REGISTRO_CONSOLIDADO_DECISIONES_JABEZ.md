@@ -129,11 +129,11 @@ Las operaciones extraordinarias, garantías, endeudamiento fuera de límites y d
 Archivo principal:
 `docs/02-constitucion-mipyme/PROYECTO_ESTATUTOS_JABEZ_SURL_BORRADOR_01.md`
 
-- Última versión registrada: **Borrador de trabajo 2.7**.
+- Última versión registrada: **Borrador de trabajo 2.8**.
 - 34 artículos y 2 anexos.
 - No está listo para firma o presentación.
 - La estructura de capital y varios datos constitutivos siguen pendientes.
-- La versión 2.7 corrige la periodicidad anual del artículo 21 y conserva la cláusula incorporada en la versión 2.6, inspirada en el artículo 42 de SETA EXPRESO para que el socio único pueda designar a un tercero encargado de atribuciones de Control y Fiscalización, diferenciándolo de la integración formal del órgano; el alcance de las facultades reservadas por ley queda sujeto a confirmación notarial/registral.
+- La versión 2.8 incorpora expresamente la regla del modelo PAE de que el socio único puede designar a un tercero encargado de las atribuciones de Control y Fiscalización y conserva la responsabilidad del socio único; también mantiene la periodicidad anual corregida en la versión 2.7 y la cláusula incorporada en la versión 2.6, inspirada en el artículo 42 de SETA EXPRESO para que el socio único pueda designar a un tercero encargado de atribuciones de Control y Fiscalización, diferenciándolo de la integración formal del órgano; el alcance de las facultades reservadas por ley queda sujeto a confirmación notarial/registral.
 - Artículos 26 y 28 fueron revisados para transmisiones inter vivos, adquisición preferente, plazo propuesto y reglas de bloqueo.
 - La mayoría del 75 % está subordinada a normas imperativas y requiere validación.
 - No cambiar administración, Control y Fiscalización ni anexos sin registrar primero la decisión correspondiente.
@@ -192,3 +192,12 @@ La vigencia, modificaciones y aplicabilidad de cada norma deben verificarse en s
 - La corrección no altera la decisión empresarial sobre quién ejercerá las atribuciones de Control y Fiscalización ni resuelve por sí sola la calificación jurídica del encargo a un tercero.
 - Continúan pendientes la estructura definitiva de participaciones, el plazo del administrador, los datos constitutivos, el comodato, la validación de objeto/actividades y las cuestiones jurídicas de transmisión y pluralidad futura.
 - Commit del borrador estatutario 2.7: `092dd811f354b6b7cc76f8df1b03fc8281940f9f`.
+
+
+## Actualización 4 de diciembre de 2026 — borrador estatutario 2.8
+- Se reabrió y cotejó la transcripción íntegra del modelo PAE, en particular el apartado «Órgano de Fiscalización y Control».
+- El modelo PAE dice expresamente que, en las MIPYMES unipersonales, el socio único puede designar a un tercero para tener a su cargo las atribuciones del órgano y que el socio único responde del control y fiscalización de la MIPYME.
+- Se incorporó esa precisión en el artículo 21 del proyecto: el tercero tendrá a su cargo las atribuciones que se le encomienden y sean legalmente admisibles; el socio único conserva su responsabilidad.
+- No se atribuye automáticamente a la persona designada la condición de socio integrante formal del órgano ni se presume que todas las facultades con legitimación orgánica o procesal sean ejercitables por un tercero; ese alcance se debe formalizar y validar.
+- Se mantiene la periodicidad mínima anual de controles e informes escritos, sin contradicciones internas.
+- Commit del borrador estatutario 2.8: `6439ecd5276bce7a2d4b91b0b46116771c860549`.
