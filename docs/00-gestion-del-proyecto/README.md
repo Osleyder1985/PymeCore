@@ -9,6 +9,8 @@ Definir alcance, objetivos, responsables, tareas, decisiones y control de cambio
 - [Plan de trabajo para la constitución](PLAN_DE_TRABAJO_CONSTITUCION_PYMECORE.md) — registro de decisiones, tareas pendientes, bloqueos y secuencia de preparación del expediente.
 - [Inventario documental inicial](INVENTARIO_DOCUMENTAL_INICIAL.csv) — fotografía histórica del inventario inicial y de las huellas registradas en ese momento.
 
+- [Registro consolidado de decisiones y acuerdos de JABEZ](REGISTRO_CONSOLIDADO_DECISIONES_JABEZ.md) — decisiones expresadas, propuestas de trabajo, antecedentes y asuntos pendientes; distingue expresamente lo aprobado de lo que sigue abierto.
+
 ## Documentos de gestión previstos
 Los siguientes documentos están contemplados para completar esta área; sus nombres indican la estructura deseada y no significan que los archivos ya estén creados:
 - `alcance-y-objetivos.md`: objetivos, actividad económica prevista y límites.
