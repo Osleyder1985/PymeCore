@@ -3,7 +3,7 @@
 - **Proyecto:** PymeCore
 - **Denominación empresarial propuesta:** JABEZ
 - **Forma jurídica propuesta:** Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.)
-- **Versión:** Borrador de trabajo 1.6
+- **Versión:** Borrador de trabajo 1.7
 - **Fecha de elaboración:** 4 de diciembre de 2026
 - **Estado:** borrador en construcción; contiene decisiones aprobadas por el promotor y cláusulas pendientes de completar y verificar.
 - **Carácter del documento:** proyecto para revisión y adecuación jurídica, administrativa y notarial. No es todavía escritura pública, estatuto aprobado ni documento constitutivo con eficacia registral.
@@ -161,17 +161,19 @@ Esta disposición no sustituye las formalidades presenciales, notariales, regist
 
 ### Artículo 15. Nombramiento y duración del administrador único
 
-La sociedad tendrá un administrador único.
+La sociedad tendrá un administrador único, que podrá ser socio o no, conforme a la legislación vigente. El cargo será temporal y revocable.
 
 El cargo será ejercido inicialmente por el socio único, cuyos datos de identidad se incorporarán al instrumento constitutivo: **[PENDIENTE: identificación completa del administrador]**.
 
-El administrador único ejercerá sus funciones por tiempo indefinido, sin perjuicio de su sustitución o separación conforme a la ley y a estos Estatutos.
+El plazo del nombramiento será de **[PENDIENTE: fijar un plazo determinado]**, contado desde la fecha de eficacia del nombramiento, y podrá renovarse mediante decisión expresa del socio único antes de su vencimiento. La duración indefinida inicialmente prevista se sustituye por esta cláusula porque el artículo 82.1 del Decreto-Ley 88/2024 caracteriza a los administradores como temporales y revocables, y su apartado 4 remite a los Estatutos o al órgano de socios la determinación del tiempo de desempeño.
 
-### Artículo 16. Nombramiento, sustitución y separación del administrador
+### Artículo 16. Nombramiento, renovación, sustitución y revocación del administrador
 
-El nombramiento, la sustitución y la separación del administrador único serán competencia del socio único, quien adoptará la decisión correspondiente y la documentará en el libro societario que resulte aplicable.
+El nombramiento, la renovación, la sustitución y la revocación del administrador único serán competencia del socio único, quien adoptará la decisión correspondiente y la documentará por escrito en el libro societario que resulte aplicable.
 
-Los acuerdos se formalizarán, comunicarán e inscribirán cuando así lo exijan las disposiciones vigentes. El cese o sustitución del administrador no afectará por sí solo la validez de los actos realizados legítimamente durante el ejercicio de su cargo.
+El nombramiento y sus modificaciones se formalizarán, comunicarán e inscribirán cuando así lo exijan las disposiciones vigentes. El administrador podrá ser revocado por decisión del socio único, sin perjuicio de las responsabilidades que procedan y de los derechos económicos que legalmente correspondan por el período efectivamente desempeñado.
+
+El vencimiento del plazo no producirá una prórroga indefinida. La continuidad en el cargo requerirá renovación expresa, formalizada antes o en la fecha de vencimiento y comunicada e inscrita cuando corresponda. El cese o sustitución no afectará por sí solo la validez de los actos realizados legítimamente durante el ejercicio del cargo.
 
 ### Artículo 17. Facultades de gestión y representación
 
@@ -209,6 +211,20 @@ En el marco de la gestión ordinaria, el administrador podrá contratar financia
 El administrador podrá, asimismo, identificar, solicitar, tramitar y gestionar, en nombre de la sociedad, créditos, financiamientos, subvenciones, ayudas, incentivos económicos y otros instrumentos de apoyo empresarial ofrecidos por bancos, instituciones financieras, organismos públicos, entidades nacionales o extranjeras y programas de cooperación, siempre que la sociedad y el destino de los fondos reúnan los requisitos legales y de elegibilidad aplicables. Podrá preparar y presentar solicitudes, planes de negocio, presupuestos, garantías documentales e informes, atender requerimientos y suscribir los documentos necesarios para su tramitación y formalización. La aceptación de préstamos, créditos u otras obligaciones reembolsables quedará sujeta a los límites de endeudamiento y a las aprobaciones que correspondan conforme a estos Estatutos y a los acuerdos del socio único; la aceptación de subvenciones, ayudas o incentivos no reembolsables deberá cumplir sus condiciones, destinos, obligaciones de información y control.
 
 Las facultades anteriores no permiten realizar actos prohibidos ni prescindir de licencias, autorizaciones, aprobaciones o controles exigidos por la legislación.
+
+En cumplimiento de las funciones específicas previstas en el artículo 83.2 del Decreto-Ley 88/2024, el administrador único deberá, además:
+
+a) Autorizar la apertura y cancelación de las cuentas bancarias de la sociedad en las monedas en que esté legalmente autorizada a operar y determinar las personas que podrán disponer de firmas autorizadas, con sujeción a los requisitos de la institución financiera. La operación de las cuentas se realizará por las personas y con el alcance de firma que consten debidamente autorizados y registrados; esta cláusula no convierte automáticamente al administrador en firmante bancario si no se completa ese trámite.
+b) Realizar, dentro de sus facultades, las operaciones que procedan con documentos mercantiles, títulos o valores.
+c) Dictar los reglamentos y regulaciones internas necesarios para las actividades y la organización de la sociedad, y establecer el sistema de contabilidad ajustado a las Normas Cubanas de Información Financiera y a las exigencias fiscales.
+d) Informar al socio único sobre la marcha de los negocios y presentarle los estados financieros y demás documentos pertinentes para su examen y decisión.
+e) Proponer al socio único, en la decisión ordinaria anual, la distribución de utilidades y su importe, así como las reservas facultativas que considere procedentes, además del plan de negocios y los objetivos anuales.
+f) Llevar, custodiar y mantener actualizado el Libro Registro de socios, registrar la titularidad y las transmisiones sucesivas de participaciones cuando proceda, y conservar los documentos justificativos.
+g) Declarar y actualizar la información relativa al beneficiario final conforme a la legislación, sin perjuicio de que el socio pueda cumplir directamente esa obligación cuando esté legalmente facultado.
+h) Aprobar los manuales de normas y procedimientos de control interno de las actividades de la sociedad, sin que ello sustituya las funciones propias del órgano societario de Control y Fiscalización.
+i) Elaborar, cuando proceda, la propuesta de transformación o liquidación de la sociedad para someterla a la decisión del socio único y, una vez aprobada la liquidación, solicitar la publicación oficial que exija la legislación.
+
+Estas funciones se ejercerán respetando las competencias exclusivas del socio único, los deberes de información y rendición de cuentas y las formalidades legales aplicables.
 
 ### Artículo 18. Delegación y otorgamiento de poderes
 
@@ -538,7 +554,7 @@ Este borrador recoge decisiones del promotor y formula una primera estructura es
 - requisito legal pendiente de verificación;
 - cláusula validada para presentación.
 
-**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral.** La versión 1.6 precisa que cada participación concede un voto y que la dotación de la Reserva obligatoria para Pérdidas y Contingencias se acuerda por el socio único, conforme al régimen legal. Se mantienen pendientes la armonización del derecho preferente mortis causa con el artículo 63.2, la composición legal del órgano de Control y Fiscalización, la confirmación del número definitivo de participaciones y la formalización del comodato del domicilio.
+**No se considerará versión final para firma o presentación hasta completar los campos pendientes y efectuar la revisión jurídica integral. En la versión 1.7 quedan pendientes la fijación del plazo del administrador y la comprobación de los trámites bancarios para registrar las firmas autorizadas.** La versión 1.7 incorpora el carácter temporal y revocable del administrador, sustituye el plazo indefinido por un plazo determinado pendiente de fijación, y completa las funciones del artículo 83.2 del Decreto-Ley 88/2024 actualizado. La versión 1.6 precisaba que cada participación concede un voto y que la dotación de la Reserva obligatoria para Pérdidas y Contingencias se acuerda por el socio único, conforme al régimen legal. Se mantienen pendientes la armonización del derecho preferente mortis causa con el artículo 63.2, la composición legal del órgano de Control y Fiscalización, la confirmación del número definitivo de participaciones y la formalización del comodato del domicilio.
 
 ---
 
