@@ -5,7 +5,7 @@
 - **SHA-256 del DOCX:** `b7c0f2000d16f613c47a9dfacaecfdbe73967a1ecc9818ac49181ea675a31320`.
 - **Transcripción de trabajo:** `docs/13-extraccion-documental/textos-extraidos/MODELO_ESTATUTOS_SOCIALES_MIPYMES_PAE.md`.
 - **Borrador comparado:** `docs/02-constitucion-mipyme/PROYECTO_ESTATUTOS_JABEZ_SURL_BORRADOR_01.md`.
-- **SHA del borrador comparado:** `2b23828ae9432c1e057670b9d004f16b3f121764`.
+- **SHA del borrador comparado:** `83a12073994886a675e8f4a563a511b36b9d13eb`.
 
 ## 1. Naturaleza y alcance del modelo PAE
 
@@ -160,3 +160,10 @@ La versión 1.9 no resuelve los pendientes estructurales de Control y Fiscalizac
 - **Conclusión de auditoría:** la articulación de ambos preceptos requiere criterio jurídico/notarial expreso. No debe afirmarse que los socios supervivientes pueden desplazar a herederos en cualquier supuesto, ni que el artículo 63.2 agota necesariamente el alcance del artículo 33.1 p). El artículo 27 del proyecto ahora identifica expresamente esta cuestión como pendiente y condiciona la incorporación de nuevos socios a su resolución.
 - **Sociedad unipersonal:** mientras JABEZ tenga un solo socio, no hay socios supervivientes que puedan ejercer adquisición preferente sobre las participaciones del socio único fallecido; rigen las normas sucesorias y matrimoniales, y la extinción por fallecimiento sin sucesores se mantiene conforme al artículo 63.3.
 - **Transmisión inter vivos:** se mantiene el plazo de quince días hábiles como propuesta estatutaria no aprobada, no como plazo legal general. La regla de transmisión mortis causa no se considerará cerrada hasta determinar supuestos, procedimiento, plazo, valoración y forma de pago.
+
+
+## 12. Sincronización del Anexo II (versión 2.4)
+
+- Se actualizó la tabla de decisiones y pendientes para que no presente como resuelto el derecho de adquisición preferente mortis causa. Queda identificado el punto de interpretación entre los artículos 33.1 p) y 63.2 del DL 88, así como la necesidad de definir supuestos, procedimiento, plazo, valoración y pago antes de incorporar nuevos socios.
+- Se corrigió una inconsistencia interna: la fila de operaciones bancarias del Anexo II todavía decía que el administrador podía operar cuentas individualmente sin reflejar el requisito de estar registrado como firmante autorizado. Ahora coincide con el artículo 17 y con la revisión de la versión 2.0.
+- El borrador principal pasa a versión 2.4; no es versión final para firma o presentación.
