@@ -129,7 +129,7 @@ Las operaciones extraordinarias, garantías, endeudamiento fuera de límites y d
 Archivo principal:
 `docs/02-constitucion-mipyme/PROYECTO_ESTATUTOS_JABEZ_SURL_BORRADOR_01.md`
 
-- Última versión registrada: **Borrador de trabajo 2.9**.
+- Última versión registrada: **Borrador de trabajo 2.10**.
 - 34 artículos y 2 anexos.
 - No está listo para firma o presentación.
 - La estructura de capital y varios datos constitutivos siguen pendientes.
@@ -208,3 +208,8 @@ La vigencia, modificaciones y aplicabilidad de cada norma deben verificarse en s
 - Se incorporó al artículo 32 la comunicación y actualización de la dirección electrónica del socio único y del administrador, con constancia en los registros y documentos societarios correspondientes.
 - Estas son reglas estatutarias internas inspiradas en el modelo orientativo del PAE, no se presentan como obligaciones legales autónomas.
 - Commit del borrador estatutario 2.9: `febc2752e668393e9852aa4824afddb9d6596449`.
+
+
+## Actualización 4 de diciembre de 2026 — borrador estatutario 2.10
+- Se eliminó la repetición de la regla anual de control del artículo 21, sin alterar su contenido.
+- Commit del borrador estatutario 2.10: `232f410acebee816d3d6789b6569299a99a1f3f8`.
