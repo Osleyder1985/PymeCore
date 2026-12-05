@@ -3,9 +3,9 @@
 - **Proyecto:** PymeCore
 - **Denominación empresarial propuesta:** JABEZ
 - **Forma jurídica propuesta:** Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.)
-- **Versión:** Borrador de trabajo 2.13
+- **Versión:** Borrador de trabajo 2.14
 - **Fecha de elaboración:** 4 de diciembre de 2026
-- **Estado:** borrador en construcción; contiene decisiones aprobadas por el promotor y cláusulas pendientes de completar y verificar. Versión 2.13: incorpora una revisión de impacto de las Gacetas 62, 69, 73, 78, 94, 95, 97 y 98 de 2026, sin convertir normas operativas o sectoriales en autorizaciones automáticas ni alterar decisiones empresariales.
+- **Estado:** borrador en construcción; contiene decisiones aprobadas por el promotor y cláusulas pendientes de completar y verificar. Versión 2.14: incorpora la lectura literal de los artículos 4 y 5 del Decreto 160/2026 y una matriz individual de cotejo de las 29 actividades seleccionadas; no presume que un CNAE constituya autorización.
 - **Carácter del documento:** proyecto para revisión y adecuación jurídica, administrativa y notarial. No es todavía escritura pública, estatuto aprobado ni documento constitutivo con eficacia registral.
 
 ## Advertencia de uso y fundamento normativo
@@ -78,7 +78,7 @@ La sociedad podrá iniciar y desarrollar las actividades aprobadas de forma grad
 
 La comercialización de productos sujetos a controles especiales, así como la prestación de servicios de transporte, almacenamiento, manipulación de carga, mensajería, instalaciones técnicas, mantenimiento, reparación o alquiler, se realizará únicamente cuando se hayan cumplido los requisitos específicos que correspondan a cada operación.
 
-La selección de códigos CNAE constituye una decisión empresarial preparatoria y no equivale por sí misma a autorización administrativa para operar.
+La selección de códigos CNAE constituye una decisión empresarial preparatoria y no equivale por sí misma a autorización administrativa para operar. A los efectos del Decreto 160/2026, las categorías del artículo 4 distinguen entre prohibición absoluta, actividad no autorizada a actores económicos no estatales, actividad no autorizada a trabajadores por cuenta propia y actividad autorizable o condicionada. La interpretación de las actividades no autorizadas es literal y la descripción del Anexo Único prevalece sobre el código CNAE, conforme al artículo 5. La sociedad no desarrollará una actividad por el solo hecho de que su código figure en este Anexo: deberá comprobarse la descripción material de la operación, el producto concreto, el tipo de cliente, la modalidad de comercialización y las autorizaciones o certificaciones que correspondan. La matriz de cotejo del Decreto 160/2026 que acompaña al expediente es un instrumento de revisión, no una autorización ni una certificación administrativa.
 
 ## CAPÍTULO III. CAPITAL SOCIAL Y PARTICIPACIONES
 
@@ -616,3 +616,14 @@ Esta actualización no significa que cada página de cada PDF haya sido objeto d
 
 **No se consideran cerrados por esta actualización:** número y valor nominal de participaciones; plazo del administrador; formalización del domicilio; aprobación del objeto por el PAE; instrumento y alcance jurídico del encargo de Control y Fiscalización a tercero; régimen de transmisión gratuita y mortis causa; y datos constitutivos/nombramientos.
 
+
+
+## Actualización 4 de diciembre de 2026 — cotejo del Decreto 160/2026, borrador 2.14
+
+Se incorporó al expediente una matriz de revisión individual de los 29 códigos seleccionados. El cotejo distingue: (i) actividades expresamente descritas en el Anexo Único del Decreto 160; (ii) actividades que pueden verse afectadas por restricciones de productos o materias especiales; y (iii) actividades cuyo código CNAE no aparece expresamente en los numerales examinados. No se concluye que estas últimas estén automáticamente autorizadas: el artículo 5.2 ordena que prevalezca la descripción literal de la actividad del Anexo Único sobre el código CNAE.
+
+El artículo 4 distingue cuatro categorías jurídicas, con consecuencias distintas: prohibición absoluta; no autorizada a actores económicos no estatales; no autorizada a trabajadores por cuenta propia (categoría que puede ser admisible para MIPYMES privadas); y autorizable o condicionada, sujeta a autorización, licencia o certificación. En particular, el numeral 25 de la Sección F prohíbe la venta mayorista de tabaco torcido y en rama a todos los actores económicos no estatales; identifica como prohibición absoluta la venta de armas de fuego, neumáticas, accesorios y municiones; y somete otros productos restringidos (entre ellos productos de salud, sellos y monedas, medios no tripulados, medios de transporte, metales y minerales) a sus normas especiales. El numeral 27 relativo al transporte por tuberías y explotación de gasolineras (4930) establece una modalidad autorizable o condicionada para MIPYMES, mediante concesión y otros instrumentos allí descritos. Estas reglas se aplicarán por descripción y operación real, no por analogía a cualquier código parecido.
+
+La actividad 4630 incluye tabaco en su descripción CNAE; por tanto, no puede redactarse como autorización general para vender tabaco al por mayor. El comercio mayorista de tabaco torcido y en rama queda excluido expresamente. La venta mayorista de otros productos restringidos se sujetará a sus normas especiales. Los códigos 4661, 4510, 4530 y 4540 requieren especial control del producto concreto, pues pueden involucrar combustibles o medios de transporte sujetos a reglas especiales. Esta observación no equivale a afirmar que toda operación comprendida en esos códigos esté prohibida: exige delimitar los bienes y obtener la habilitación que proceda.
+
+El Anexo I conserva la selección empresarial del promotor, pero su incorporación final al objeto social deberá depender de la evaluación de admisibilidad del PAE y de las autorizaciones sectoriales. No se eliminan ni agregan códigos por inferencia en esta versión.
