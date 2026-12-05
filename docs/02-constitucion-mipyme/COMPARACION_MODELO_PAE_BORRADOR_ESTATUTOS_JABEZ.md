@@ -104,7 +104,7 @@ La revisión del texto concordado del Decreto-Ley 88/2024 y del Decreto-Ley 133/
 
 La autorización societaria de apertura/cancelación de cuentas y designación de firmantes no equivale a que el administrador pueda operar automáticamente cualquier cuenta: las personas autorizadas y el alcance de sus firmas deben quedar registrados ante la institución financiera.
 
-El artículo 88 actualizado también modificó las incompatibilidades para ser administrador. El borrador no debe reproducir la lista del texto original de 2024; la elegibilidad del administrador se comprobará con el artículo 88 concordado vigente y los documentos que exija la autoridad.
+El artículo 88 actualizado también modificó las incompatibilidades para ser administrador. La versión 1.9 condiciona expresamente el nombramiento al cumplimiento de los requisitos y a la ausencia de incompatibilidades del artículo 88 concordado vigente; la comprobación documental seguirá siendo necesaria.
 
 **Resultado:** artículos 15 a 20 revisados en su primera pasada y corregidos en la versión 1.7. Queda pendiente fijar el plazo del cargo y completar el cotejo del órgano de Control y Fiscalización, que es una cuestión distinta y todavía crítica.
 
@@ -127,3 +127,13 @@ Los artículos 29 y 30 mantienen la referencia a las causas legales de disoluci�
 - **Libros (artículos 13 y 31):** la estructura de tres libros coincide con el artículo 34 concordado: actas de Junta General, actas de Administración y Registro de socios. Se prevén soportes físico o electrónico y la inscripción notarial o mercantil según corresponda. La redacción del Libro Registro recoge titular originario, identidad, nacionalidad, domicilio y transmisiones sucesivas. Se mantiene pendiente confirmar con notaría/Registro el modo concreto de habilitación y legalización que se aplicará al expediente.
 - **Disolución y liquidación (artículos 29 y 30):** la primera redacción era demasiado general en el tramo final de liquidación. La versión 1.8 completa las fases y documentos de los artículos 106-114. Sigue pendiente cotejar los procedimientos complementarios que establezcan las disposiciones de desarrollo, especialmente el plazo y medio de publicidad a acreedores.
 - **Pendientes críticos no resueltos:** integración del órgano de Control y Fiscalización cuando el socio único también es administrador; plazo determinado del administrador; número y valor nominal definitivo de participaciones; y procedimiento de adquisición preferente mortis causa si la sociedad pasa a ser pluripersonal.
+
+
+## 11. Ajustes complementarios de la versión estatutaria 1.9
+
+La versión 1.9 completa dos puntos de precisión:
+
+- **Elegibilidad del administrador:** el artículo 15 condiciona el nombramiento al cumplimiento de los requisitos y a la ausencia de incompatibilidades del artículo 88 del Decreto-Ley 88/2024 concordado y demás legislación.
+- **Designación del liquidador:** el artículo 30 aclara que, salvo nombramiento expreso de otra persona por el socio único o disposición estatutaria válida, quien ejerza la administración al tiempo de la disolución asumirá la condición de liquidador conforme al artículo 109. Si se designa a otra persona, el acuerdo deberá identificarla y recoger su aceptación y facultades.
+
+La versión 1.9 no resuelve los pendientes estructurales de Control y Fiscalización ni fija el plazo determinado del administrador.
