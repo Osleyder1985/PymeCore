@@ -178,7 +178,7 @@ El Decreto 160 menciona expresamente a empresas privadas y MIPYMES privadas, per
 | Decreto-Ley 373 | Creador audiovisual y cinematográfico independiente | Remisión expresa en el numeral 35 y excepciones del 70; revisar texto vigente y desarrollo |
 | Resolución 30/2026 del MINED, GOC-2026-540-O78 | Procedimiento de atención y control de actividades de actores no estatales en educación | Detectada; requiere cotejo del PDF primario, requisitos por actividad y alcance subjetivo |
 
-La Resolución 30/2026 se detectó en la Gaceta Ordinaria No. 78/2026 (GOC-2026-540-O78), publicada el 18 de septiembre de 2026. No se da por verificado su contenido íntegro en esta versión.
+La Resolución 30/2026 del Ministerio de Educación se publicó en la Gaceta Oficial Ordinaria No. 71/2026, identificador **GOC-2026-477-O71**, de 2 de septiembre de 2026 (páginas 2105 y siguientes). No debe confundirse con la Resolución 30/2026 del Ministerio de Cultura publicada en la Gaceta No. 78/2026, que es una norma distinta.
 
 ## 8. Modelo de datos que tendrá cada fila de la matriz final
 
@@ -221,3 +221,54 @@ Se localizó el texto íntegro del PDF de diez páginas mediante una copia digit
 **Fuente de detección secundaria:** https://www.cibercuba.com/s/gacetaoficial/decreto-160-de-2026-de-consejo-de-ministros — útil para localizar texto y referencias, no sustituye la Gaceta oficial.
 
 **Reserva general:** esta versión no constituye dictamen jurídico definitivo ni acredita que todas las normas sectoriales hayan sido localizadas. El inventario es un punto de partida para una revisión normativa por bloques. Ninguna fila autoriza por sí sola a ejercer una actividad.
+
+
+## 11. Primera norma sectorial de desarrollo cotejada: educación
+
+**Resolución 30/2026 del Ministerio de Educación, GOC-2026-477-O71**, Gaceta Oficial Ordinaria No. 71, 2 de septiembre de 2026, páginas 2105–2111. La identificación se ha cotejado con el sumario de la Gaceta No. 71: el mismo número de resolución existe en otros organismos, por lo que siempre se debe registrar ministerio + número + identificador GOC.
+
+La norma actualiza el procedimiento de atención y control de cinco actividades no estatales: cuidado de niños, clases de idioma, servicios de repaso, taquigrafía y mecanografía.
+
+### Requisitos comunes (artículo 1)
+- Graduación de nivel superior o medio superior, salvo cuidado de niños.
+- Certificado de salud de aptitud.
+- Conducta social acorde con los principios y valores que la norma enuncia.
+- Enseñanza de símbolos nacionales conforme a la capacidad de aprendizaje.
+- Presencia personal adecuada.
+- Materiales impresos o audiovisuales conformes a las exigencias educativas establecidas.
+- Ausencia de peligros potenciales en el área de actividad.
+
+### Cuidado de niños (arts. 5–13)
+- Casa de Cuidado Infantil en locales, casas u otros inmuebles destinados al fin.
+- Certificado de curso de habilitación para quienes ejercen.
+- Restricción por sanciones por delitos relacionados con niños.
+- Aval de la Dirección General de Educación Municipal, que acredita delimitación segura del área, espacio de estancia/movilidad y mobiliario/materiales adecuados.
+- Curso de habilitación y certificación de preparación con frecuencia bianual.
+- Cumplimiento de exigencias de afecto, respeto, higiene, alimentación, sueño, seguridad y licencia sanitaria del MINSAP.
+- Posibilidad de retiro de autorización ante violaciones de higiene, atención y seguridad.
+
+### Clases de idioma (art. 14)
+- Local con condiciones higiénico-sanitarias.
+- Certificado de dominio mínimo B1 expedido por escuela de idiomas del MINED o institución acreditada.
+- Materiales y mobiliario apropiados.
+- Actualización de saberes y habilidades cada dos años.
+
+### Servicios de repaso (arts. 17–20)
+- Habilitación de quienes ejercen, con exención para docentes activos en los cursos/certificación que la norma indica.
+- Desarrollo después de que el docente y el estudiante hayan cumplido las actividades y horarios de su institución.
+- Exclusiones: no usar cuadernos de trabajo de estudiantes, locales de instituciones, no expedir títulos/certificaciones ni utilizar el permiso para otros fines.
+- Deberes de control de directores de centros educativos sobre docentes activos y alumnos atendidos.
+
+### Taquigrafía y mecanografía (art. 21)
+- Títulos, certificados o constancias de habilidades técnicas.
+- Iluminación, ventilación y ergonomía.
+- Equipos en buen estado y con protecciones eléctricas.
+- Ambiente de respeto y comunicación.
+
+### Consecuencia para PymeCore
+El Decreto 160, numeral 63, limita algunas actividades educativas a trabajadores por cuenta propia y condiciona otras; la Resolución 30/2026 detalla requisitos individuales para su ejercicio. **No debe interpretarse que la existencia de un procedimiento para actores no estatales habilita automáticamente a una S.R.L./S.U.R.L. a impartir esas actividades**: el tipo de actor permitido debe leerse junto con el numeral 63 y con las disposiciones de constitución/objeto social. Antes de ofrecer un módulo de educación para una sociedad, verificar si la actividad está jurídicamente disponible para empresas privadas o únicamente para TCP, y evitar cualquier versión estatutaria que atribuya a la sociedad una actividad reservada.
+
+**Estado:** texto íntegro de la resolución localizado en reproducción digital de Gaceta; pendiente incorporar PDF binario al repositorio, verificar huella SHA-256 y cotejo visual de sus páginas.
+
+## 12. Corrección de trazabilidad
+La referencia previa en esta matriz a “GOC-2026-540-O78” para la Resolución 30/2026 del MINED era incorrecta y queda sustituida por **GOC-2026-477-O71**. GOC-2026-540-O78 corresponde a la Ley 189/2026, Código de Trabajo. La Resolución 30/2026 del Ministerio de Cultura en Gaceta No. 78 es una norma diferente.
