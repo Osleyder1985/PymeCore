@@ -162,3 +162,100 @@ Para cada nueva Gaceta o disposición:
 
 **Trazabilidad de los adjuntos:** [primer comentario](https://github.com/Osleyder1985/PymeCore/issues/13#issuecomment-7525014655), [segundo comentario](https://github.com/Osleyder1985/PymeCore/issues/13#issuecomment-7526201588) y [tercer comentario](https://github.com/Osleyder1985/PymeCore/issues/13#issuecomment-7526556491). Los once enlaces del manifiesto coinciden con los enlaces registrados en esos comentarios.
 
+
+
+## Cotejo sustantivo inicial de los once PDF
+
+**Alcance:** revisión del texto extraído página por página, portada, sumario, identificadores GOC, normas principales y disposiciones relevantes para la organización, gobierno, contabilidad, fiscalidad, trabajo y seguridad social de PymeCore. Esta es una matriz documental inicial; no sustituye la comprobación de vigencia de cada disposición frente a todas las normas posteriores ni el examen visual de páginas, sellos, firmas, tablas y anexos.
+
+### 1. Matriz de identificación y contenido
+
+| Archivo y publicación | Identificación comprobada | Contenido principal y relevancia para PymeCore |
+|---|---|---|
+| `goc-2024-o78_0.pdf` — Ordinaria 78, 19/08/2024, 167 páginas | `GOC-2024-440-O78` para el DL 88/2024 | Publicación original del DL 88/2024. El sumario contiene además los DL 89 a 93/2024, decretos 107 y 108/2024, resoluciones del BCC 89 y 90/2024, resoluciones MEP 148 y 149/2024, MFP 271 a 273/2024 y otras normas sectoriales. Es el punto de partida histórico, no el texto consolidado vigente del DL 88. |
+| `goc-2026-es12.pdf` — Especial 12, 07/09/2026, 57 páginas | `GOC-2026-496-ES12`, `497-ES12` y `498-ES12` | Publica los textos anotados y concordados de los DL 88, 89 y 90/2024. La nota de la edición explica que cumple el mandato de actualización, revisión y concordancia del DL 133/2026. Para DL 88 es la referencia de lectura sistemática posterior a la reforma, sin desplazar el texto modificativo ni la publicación original como fuentes de trazabilidad. |
+| `goc-2026-o71_0.pdf` — Ordinaria 71, 02/09/2026, 34 páginas | `GOC-2026-475-O71` | Contiene DL 133/2026, que modifica DL 88, 89 y 90/2024. El sumario incluye además Resolución BCC 98/2026 (`GOC-2026-476-O71`), Resolución MINED 30/2026 (`477-O71`) y Resolución INAE 2/2026 (`478-O71`). Las tres complementarias deben conservarse en el mapa normativo: aportaciones de capital en bancos, reglas sectoriales para ciertas actividades y procedimiento de creación, fusión, escisión y extinción. |
+| `goc-2026-o78.pdf` — Ordinaria 78, 18/09/2026, 301 páginas | `GOC-2026-540-O78` | Contiene Ley 189/2026, nuevo Código de Trabajo; Decreto 179/2026 sobre contravenciones y sanciones laborales (`541-O78)); y doce resoluciones complementarias, entre ellas Resolución 57/2026 sobre seguridad y salud en el trabajo (`551-O78`) y Resolución 59/2026 sobre modelos e informaciones laborales (`553-O78`). No debe registrarse como si la edición contuviera únicamente el Código. |
+| `goc-2026-es1.pdf` — Especial 1, 12/01/2026, 147 páginas | `GOC-2026-19-ES1`, `20-ES1` y `21-ES1` | Contiene Ley 113/2012 del Sistema Tributario, anotada y concordada; DL 21/2020 concordado; y Decreto 308/2012, Reglamento de las normas generales y procedimientos tributarios, concordado. La nota editorial identifica modificaciones posteriores incorporadas, incluida Ley 181/2025 y DL 93/2024. Es texto consolidado de consulta, no reemplazo de las normas modificativas originales. |
+| `goc-2026-o97.pdf` — Ordinaria 97, 18/11/2026, 13 páginas | `GOC-2026-655-O97` | Contiene DL 140/2026, que modifica Ley 105/2008 y varios regímenes especiales, incluido DL 92/2024; además, Decreto 186/2026 (`656-O97`), que modifica el Reglamento de la Ley 105 en materia de cálculo de pensiones y acreditación de tiempos de servicio. |
+| `goc-2025-o99_1.pdf` — Ordinaria 99, 29/12/2025, 48 páginas | `GOC-2025-594-O99` según portada, sumario y encabezados de página | Contiene Ley 181/2025, Presupuesto del Estado para 2026, además de siete resoluciones del MFP (347, 348, 350, 353, 354, 355 y 356/2025). Los artículos 19 y 53 son relevantes para contribución patronal a la seguridad social e Impuesto sobre Utilidades durante el ejercicio 2026. **Incidencia del propio ejemplar:** el encabezamiento inmediatamente anterior al texto de la Ley dice `GOC-2025-594-O98`, mientras que portada, sumario y encabezados corridos identifican la edición como O99 y el sumario atribuye a la Ley el código `GOC-2025-594-O99`. Se conserva la discrepancia sin corregirla por inferencia. |
+| `goc-2026-o98.pdf` — Ordinaria 98, 24/11/2026, 2 páginas | `GOC-2026-666-O98` | Contiene DL 142/2026, que modifica únicamente los artículos 3.1 y 41 de la Ley 181/2025: déficit máximo del Presupuesto 2026 y deuda pública máxima. No modifica los artículos 19 ni 53 de la Ley 181; por tanto, no cambia por sí mismo los tipos del 14 % ni del 35 % allí previstos. |
+| `goc-2021-o94.pdf` — Ordinaria 94, 19/08/2021, 175 páginas | Entre otros: `GOC-2021-794-O94` para Resolución MFP 351/2021 | Edición histórica que contiene DL 44 a 49/2021, Decreto 49/2021 y numerosas resoluciones. La Resolución 351/2021 regula el registro contable de las MIPYMES y resulta especialmente relevante; otras normas de la edición fueron sustituidas, modificadas o derogadas por el paquete normativo de 2024. No debe tratarse la edición completa como legislación vigente en bloque. |
+| `goc-2023-o21.pdf` — Ordinaria 21, 28/02/2023, 28 páginas | `GOC-2023-181-O21` | Contiene Ley 158/2022, de la Contraloría General y del Sistema de Control Superior de los Fondos Públicos y de la Gestión Administrativa. Su ámbito de actuación se vincula, entre otros supuestos, a entidades y representaciones que generan, reciben, administran, custodian, tienen asignados, usan o disponen de fondos públicos. |
+| `goc-2023-o90-_0.pdf` — Ordinaria 90, 27/09/2023, 50 páginas | `GOC-2023-803-O90` | Contiene Decreto Presidencial 674/2023, Reglamento de la Ley 158/2022. Desarrolla la organización y funcionamiento de la Contraloría y la implementación de la Ley 158; su lectura debe conectarse con el ámbito de fondos públicos y los sujetos de las acciones de prevención y control. |
+
+### 2. Hallazgos jurídicos y operativos para PymeCore
+
+#### 2.1. Clasificación empresarial y alcance del DL 88/2024, modificado por DL 133/2026
+
+El artículo 4 del DL 88, según el texto concordado y la modificación del artículo 2 del DL 133, clasifica atendiendo al **número de personas ocupadas, incluidos los socios**: micro, de 1 a 10; pequeña, de 11 a 35; mediana, de 36 a 100; y empresa privada, más de 100. El artículo 1 del DL 133, a la vez, mantiene en la denominación y en diversas disposiciones la expresión «empresas privadas con más de cien (100) trabajadores». Para la clasificación, el criterio expreso del artículo 4 es personas ocupadas, incluidos socios; no debe sustituirse por el mero recuento de trabajadores contratados. Los umbrales de trabajadores/plantilla que aparezcan en otras normas deben analizarse conforme a su propio supuesto.
+
+El DL 133 dispone además que las referencias a «MIPYMES» del DL 88 y del resto del ordenamiento jurídico se sustituyan por la denominación ampliada prevista en ese artículo. Este mandato obliga a revisar normas complementarias anteriores que todavía empleen la expresión MIPYMES, sin asumir que quedaron derogadas por el solo cambio terminológico.
+
+#### 2.2. Contenido estatutario obligatorio
+
+El artículo 33 del DL 88, en su texto modificado, exige que los estatutos formen parte de la escritura de constitución y regulen, al menos: denominación; objeto social y actividades; duración; inicio de operaciones; cierre del ejercicio social; domicilio; capital social y participaciones; organización, composición, funciones y duración de los órganos de Junta General, administración y control/fiscalización; retribución de administradores, si existe; asistencia telemática y voto a distancia; valores éticos; reglas de adopción de acuerdos, especialmente ante número par; distribución de utilidades y tratamiento de pérdidas; disolución y liquidación; ausencia reiterada de socios y prevención del bloqueo societario; restricciones a transmisiones inter vivos o mortis causa y adquisición preferente; y demás materias lícitas no imperativas.
+
+El artículo 34 exige libros de actas de la Junta General, del órgano de administración y de registro de socios, en soporte papel o electrónico, con la inscripción correspondiente. El artículo 83 atribuye al órgano de administración, entre otras funciones, establecer el sistema contable conforme a las Normas Cubanas de Información Financiera y exigencias fiscales, informar y presentar estados financieros a la Junta, proponer distribución de utilidades y reservas, declarar/actualizar beneficiario final y aprobar manuales de normas y procedimientos de control interno. Los artículos 89 y 90 regulan el órgano de control y fiscalización y la incompatibilidad de acumular determinadas funciones.
+
+**Consecuencia para la redacción estatutaria:** no basta con nombrar los órganos; el texto debe distribuir competencias, reglas de convocatoria y acuerdos, mecanismos de desempate/bloqueo, información financiera, supervisión, control, conflictos de interés, sucesión/transmisión de participaciones y liquidación, respetando las normas imperativas.
+
+#### 2.3. Contabilidad y control interno
+
+El artículo 7.1 del DL 88, modificado por DL 133, obliga a registrar las operaciones en cuentas bancarias corrientes, cumplir las reglas de comercialización y energía, implementar un sistema de control interno ajustado a las características de la empresa, rendir información estadística y mantener actualizada la información registral, entre otras obligaciones.
+
+La Resolución 351/2021 del MFP dispone la aplicación de las Normas Cubanas de Información Financiera; autoriza el uso de la cuenta 600 «Patrimonio» para aportaciones de socios e incrementos/minoraciones autorizados; exige emitir los estados financieros y utilizar el nomenclador de cuentas e instrumentos contables aprobados; dispone que los sistemas contables-financieros soportados en TIC estén certificados; y prevé la entrega de estados financieros a la ONEI conforme a términos y condiciones acordados. El DL 133 ordena sustituir las referencias a «MIPYMES» en el ordenamiento jurídico por la denominación ampliada; por ello debe comprobarse la aplicación actual de la Resolución 351 a empresas privadas con más de cien personas ocupadas. En los once PDF revisados no se localizó una derogación expresa de la Resolución 351; su vigencia formal y eventuales normas técnicas posteriores requieren comprobación específica antes de fijar una conclusión definitiva.
+
+La Ley 158/2022 y su Reglamento, Decreto Presidencial 674/2023, no deben confundirse con la obligación empresarial de control interno del artículo 7 del DL 88. La Ley 158 delimita la actuación de la Contraloría, entre otros supuestos, respecto de entidades que generan, reciben, administran, custodian, tienen asignados, usan o disponen de fondos públicos. No se concluye de estos artículos que toda empresa privada quede automáticamente sometida a acciones de control superior por el solo hecho de ser privada; habrá que verificar si administra fondos públicos o si queda comprendida como sujeto de una acción legalmente prevista.
+
+#### 2.4. Constitución, capital y trámites societarios
+
+La Resolución 2/2026 del INAE establece el procedimiento de creación, fusión, escisión y extinción; prevé la tramitación por la Plataforma de Actores Económicos, presentación del proyecto de estatutos, plazos de revisión y coordinación con bancos, notaría, Registro Mercantil y ONAT. Su artículo 11 establece hasta veinte días hábiles para aprobar o denegar la solicitud; el artículo 17 regula la cuenta de depósito a la vista y el plazo para realizar aportaciones dinerarias; el artículo 21 prevé el plazo notarial; y el artículo 25 regula la certificación registral. El artículo 30 incluye movimientos que requieren nueva autorización, entre ellos la transformación de categoría a empresa privada por ocupación superior a cien personas.
+
+La Resolución 98/2026 del BCC regula las aportaciones dinerarias de aspirantes a socios fundadores en bancos autorizados. La fuente secundaria consultada la identifica además como derogatoria de la Resolución 89/2024 del BCC; confirmar esta relación contra la disposición derogatoria de la propia resolución antes de incorporarla como conclusión cerrada.
+
+#### 2.5. Régimen laboral
+
+La Ley 189/2026, Código de Trabajo, publicada el 18/09/2026, entra en vigor a los siete días de su publicación: 25/09/2026. Incluye a las MIPYMES, cooperativas, trabajadores por cuenta propia, proyectos de desarrollo local y otras personas naturales o jurídicas reconocidas legalmente como empleadores. Regula derechos y deberes de trabajadores y obligaciones/facultades de empleadores con independencia del sector.
+
+El artículo 20 establece obligaciones del empleador; el artículo 21 reconoce facultades de dirección, organización y control del orden laboral; el artículo 22 reserva determinadas facultades indelegables, incluidas la aprobación de horarios y régimen de trabajo/descanso y del Reglamento Disciplinario Interno. El artículo 23 contempla protección de ingresos en supuestos de interrupción, cese por motivos económicos, extinción y otras causas.
+
+El Decreto 179/2026 establece el régimen de contravenciones y sanciones en materia de trabajo y seguridad social. La Resolución 57/2026 desarrolla la gestión de seguridad y salud en el trabajo. La Resolución 59/2026 es especialmente importante: su Resuelvo Segundo obliga expresamente a los empleadores del sector no estatal a utilizar los modelos y emitir las informaciones de sus anexos, con formatos y periodicidad establecidos; deroga la Resolución 29/2014 y concede hasta noventa días desde la entrada en vigor de la Ley 189 para realizar adecuaciones. Su entrada en vigor también se fija a los siete días de la publicación de 18/09/2026. Debe incorporarse como obligación operativa del empleador, no como simple referencia informativa.
+
+#### 2.6. Seguridad social de socios y contribuciones empresariales
+
+El artículo 11 del DL 140/2026 modifica el DL 92/2024. El régimen especial comprende trabajadores por cuenta propia, socios de CNA, socios de MIPYMES y empresas privadas con más de cien trabajadores, y titulares de proyectos de desarrollo local. La afiliación es obligatoria, con excepciones por edad (mujeres de 60 años o más y hombres de 65 años o más), sin impedir la afiliación voluntaria. Los socios que además se nombran administradores o se contratan en otro cargo quedan afiliados por el régimen especial debido a su condición de socio. La contribución individual se fija en el 20 % de la base definida por el afiliado a partir de sus ingresos, no inferior al salario mínimo. La disposición transitoria ordena actualizar la base durante el último trimestre de 2026 y comenzar a aportar por la nueva base en enero de 2027. El DL 140 entra en vigor a los siete días de su publicación en la Gaceta del 18/11/2026.
+
+Debe distinguirse esta contribución individual del socio de la contribución patronal del artículo 19 de la Ley 181/2025. Para el ejercicio fiscal 2026, la Ley 181 fija el 14 % para entidades y actores económicos no estatales y trabajadores por cuenta propia que empleen a beneficiarios del régimen general de Seguridad Social; del total, el 12,5 % se aporta al Presupuesto y el 1,5 % queda a disposición del empleador para prestaciones de corto plazo. No es correcto presentar el 14 % como contribución individual de cada socio ni aplicarlo sin verificar que el trabajador contratado sea beneficiario del régimen general.
+
+El artículo 53 de la Ley 181 fija con carácter general el 35 % para el Impuesto sobre Utilidades en 2026, salvo las excepciones previstas en la propia legislación tributaria y de inversión. La Ley 113 concordada contiene la estructura tributaria y las bases de cálculo; el artículo 291 remite el tipo de contribución a la Seguridad Social a la Ley anual del Presupuesto y el artículo 294 regula declaración y pago mensual de la contribución patronal. Las obligaciones deben parametrizarse por sujeto, hecho imponible, base, tipo, período, excepción y norma anual aplicable, no como porcentajes universales desvinculados de su supuesto.
+
+#### 2.7. Presupuesto 2026 y DL 142/2026
+
+El DL 142/2026 modifica los artículos 3.1 y 41 de la Ley 181 para actualizar el déficit máximo y la deuda pública máxima del Presupuesto del Estado 2026. No modifica los artículos 19 ni 53 de la Ley 181. Por tanto, su efecto identificado en estos documentos es presupuestario agregado y no una modificación directa de los tipos de contribución patronal o del Impuesto sobre Utilidades.
+
+#### 2.8. Discrepancias y reservas que deben mantenerse visibles
+
+1. **Ley 181/2025:** discrepancia interna del identificador GOC en el propio PDF: O99 en portada, sumario y encabezados; O98 en el encabezamiento que precede al texto de la Ley. No normalizar sin confirmación documental del Ministerio de Justicia.
+2. **Terminología del DL 88:** el título y varias disposiciones aluden a empresas privadas con más de cien trabajadores, mientras que el artículo 4 clasifica expresamente por personas ocupadas, incluidos socios. Aplicar el criterio expreso de clasificación y analizar por separado cualquier umbral laboral específico.
+3. **Resolución 351/2021:** no se detectó derogación expresa dentro del corpus de once PDF, pero la revisión no equivale a una búsqueda exhaustiva de toda disposición posterior del MFP/ONEI. Verificar vigencia y normas contables complementarias.
+4. **Ley 158/2022:** la obligación de implementar control interno del DL 88 es distinta del ámbito de acciones de la Contraloría. La sujeción concreta a Ley 158 debe decidirse según fondos públicos y supuestos normativos aplicables.
+5. **Autenticidad:** el SHA-256 confirma identidad de los bytes descargados desde los adjuntos; no acredita por sí solo autenticidad, integridad previa ni coincidencia con un ejemplar oficial independiente. Se requiere cotejo visual y, cuando proceda, descarga de la fuente oficial.
+6. **Vigencia integral:** el cotejo de once PDF no prueba que no existan modificaciones posteriores en otras ediciones de la Gaceta. Antes de redactar o aprobar una cláusula estatutaria concreta debe realizarse búsqueda de vigencia a la fecha de aprobación.
+
+### 3. Fuentes externas de contraste consultadas
+
+- DL 133/2026 y su texto: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-133-de-2026-de-consejo-de-estado
+- DL 88/2024 anotado y concordado: https://cuba.vlex.com/vid/decreto-ley-no-88-1133638689
+- Ley 189/2026 y publicación: https://cuba.vlex.com/vid/ley-no-189-2026-1134305811
+- Resolución 2/2026 del INAE: https://www.cibercuba.com/s/gacetaoficial/resolucion-2-de-2026-de-instituto-nacional-de-actores-economicos-no-estatales
+- Resolución 98/2026 del BCC: https://www.cibercuba.com/s/gacetaoficial/resolucion-98-de-2026-de-banco-central-de-cuba
+- DL 140/2026: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-140-de-2026-de-consejo-de-estado
+- Ley 181/2025, Gaceta Ordinaria 99/2025: https://www.directoriocubano.com/servicios/gaceta-oficial/2025/ordinaria/99/
+- DL 142/2026: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-142-de-2026-de-consejo-de-estado
+- Resolución 351/2021: https://www.directoriocubano.com/servicios/gaceta-oficial/2021/ordinaria/94/
+- Resolución 57/2026: https://cuba.vlex.com/vid/resolucion-no-57-2026-1134305807
+- Resolución 59/2026: https://cuba.vlex.com/vid/resolucion-no-59-2026-1134305813
+
+Las fuentes secundarias se usan para contraste de identificación y localización; prevalece el texto de la Gaceta Oficial adjunto y la comprobación de la publicación oficial.
+
