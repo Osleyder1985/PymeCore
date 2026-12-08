@@ -11,7 +11,7 @@
 
 1. La norma central ya no es el Decreto-Ley 46/2021. Este fue derogado por el Decreto-Ley 88/2024, publicado en la Gaceta Oficial No. 78 Ordinaria de 19 de agosto de 2024. El Decreto-Ley 88 fue posteriormente modificado por el Decreto-Ley 133/2026, publicado en la Gaceta Oficial No. 71 Ordinaria de 2 de septiembre de 2026, y concordado/republicado en la Gaceta Oficial No. 12 Edición Especial de 7 de septiembre de 2026.
 2. La forma societaria legalmente prevista para las empresas comprendidas en el Decreto-Ley 88 es la **sociedad de responsabilidad limitada (S.R.L.)**. La norma admite propiedad por uno o varios socios y denomina a la variante unipersonal **Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.)**. Por tanto, las siglas funcionales S.R.L. y S.U.R.L. sí aparecen reconocidas expresamente en la regulación especial consultada; no deben presentarse como categorías importadas.
-3. El Decreto-Ley 133/2026 amplió el ámbito regulado al incorporar expresamente empresas privadas con más de cien trabajadores y sustituyó en el Decreto-Ley 88 y en el ordenamiento las referencias genéricas a «mipymes» por la fórmula ampliada que incluye esas empresas. El proyecto debe decidir si su producto se limita a micro, pequeñas y medianas empresas privadas o si pretende cubrir también a las empresas privadas con más de cien trabajadores. La arquitectura estatutaria del artículo 33 reformado alcanza a ambas.
+3. El Decreto-Ley 133/2026 amplió el ámbito regulado al incorporar expresamente empresas privadas con más de cien trabajadores y sustituyó en el Decreto-Ley 88 y en el ordenamiento las referencias genéricas a «mipymes» por la fórmula ampliada que incluye esas empresas. El alcance definitivo del producto no debe darse por aprobado todavía. Como hipótesis operativa de investigación, se mantienen bajo análisis tanto las MIPYMES privadas como las empresas privadas con más de cien trabajadores. La arquitectura estatutaria del artículo 33 reformado alcanza a ambas categorías comprendidas en el régimen, sin que ello sustituya la confirmación del alcance final del proyecto.
 4. El artículo 33 del Decreto-Ley 88, en la redacción dada por el Decreto-Ley 133/2026, enumera un contenido estatutario obligatorio mucho más detallado que el texto original de 2024: incluye asistencia telemática, voto a distancia, valores éticos y profesionales, reglas frente a juntas integradas por número par, pérdidas y utilidades, bloqueo por ausencia reiterada, restricciones de transmisión inter vivos y mortis causa y derecho de adquisición preferente respecto de participaciones del socio fallecido.
 5. Los estatutos son el instrumento rector interno de la empresa y forman parte de la escritura pública de constitución. La Ley 175/2024, «Del Notariado», regula expresamente escrituras mercantiles, constitución, modificaciones estatutarias, transmisiones de participaciones, operaciones estructurales, disolución y liquidación.
 6. El procedimiento administrativo actual también cambió: la Resolución 2/2026 del Instituto Nacional de Actores Económicos No Estatales (INAE) regula la creación, fusión, escisión y extinción y articula el trámite a través de la Plataforma de Actores Económicos, con intervención municipal, bancaria, notarial y registral.
@@ -33,13 +33,14 @@ El Decreto-Ley 88 regula distintas formas de propiedad (estatal, privada, mixta 
 
 ### 2.3. Tamaño y posible extensión a empresas privadas con más de cien trabajadores
 
-La redacción del artículo 4 modificada en 2026 clasifica:
+La redacción del artículo 4 modificada en 2026 clasifica las MIPYMES por personas ocupadas, incluidos los socios:
 - Microempresa: de 1 a 10 personas ocupadas.
-- Pequeña empresa: de 11 a 35.
-- Mediana empresa: de 36 a 100.
-- Empresa privada: más de 100 personas ocupadas.
+- Pequeña empresa: de 11 a 35 personas ocupadas.
+- Mediana empresa: de 36 a 100 personas ocupadas.
 
-El indicador incluye a los socios. El Decreto-Ley 133 también modifica la denominación y el alcance del Decreto-Ley 88 para incluir a empresas privadas con más de cien trabajadores. **Decisión pendiente del responsable:** confirmar si PymeCore desarrollará solo el sistema de estatutos para Mipymes privadas (hasta 100 personas ocupadas) o si extenderá el ámbito a las empresas privadas de mayor dimensión.
+La referencia a empresas privadas con más de cien trabajadores aparece separadamente en la delimitación del ámbito subjetivo ampliado del Decreto-Ley 88, tras la modificación del Decreto-Ley 133/2026. No debe añadirse automáticamente esa categoría a la clasificación del artículo 4 ni equipararse «trabajadores» con «personas ocupadas, incluidos los socios» sin verificar las definiciones y el contexto de cada precepto.
+
+**Alcance operativo provisional:** se mantienen ambas categorías bajo investigación para no excluir obligaciones relevantes. El responsable del proyecto debe confirmar expresamente el alcance definitivo antes de cerrar esta cuestión.
 
 ## 3. Núcleo normativo identificado
 
@@ -135,7 +136,7 @@ Los plazos y documentos deben verificarse en la versión íntegra y vigente de c
 
 ## 6. Cuestiones jurídicas pendientes prioritarias
 
-1. **Alcance del proyecto:** ¿solo Mipymes privadas (hasta 100 personas ocupadas) o también empresas privadas con más de 100 trabajadores, incluidas expresamente por DL 133/2026?
+1. **Alcance del proyecto:** se investigan provisionalmente ambas categorías —MIPYMES privadas y empresas privadas con más de cien trabajadores—; falta confirmación expresa del responsable para convertirlo en decisión definitiva.
 2. **Texto concordado:** cotejar íntegramente el DL 88 publicado en G.O. Edición Especial No. 12 de 7 de septiembre de 2026 con DL 133/2026 y sus referencias cruzadas.
 3. **Vigencia de normas complementarias:** determinar qué disposiciones de 2021 y 2024 quedaron derogadas, sustituidas o parcialmente vigentes por DL 88, DL 133 y Resolución 2/2026.
 4. **Reglamento registral:** localizar y verificar el reglamento vigente del DL 226/2001 y criterios registrales aplicables a las empresas privadas.
