@@ -324,3 +324,50 @@ El ejemplar `goc-2026-o69_0.pdf` fue adjuntado al [Issue #13](https://github.com
 **Resultado técnico (Actions run #8):** ejecución `48157707090` terminó con `success`. El PDF adjunto se descargó como `application/pdf`; tamaño 411.785 bytes; 46 páginas; SHA-256 `e45708f2e634558d709def27162d47c20d651cdba2387b4bd1c441708a85e97f`. Las 46 páginas se extrajeron sin textos vacíos y se renderizaron/revisaron visualmente en hojas de contacto, sin páginas en blanco ni anomalías evidentes de composición. El corpus del workflow contiene 14 PDF, 1.080 páginas y 1.080 archivos de texto no vacíos. Artefacto ID `16214711693`, 14.808.392 bytes, digest ZIP `11af2546acdf0ac0b9e81fb9f10e04f642a7cbf5a477cad4aebc0367ac9f9ce3`, retención hasta el 22/12/2026. [Actions run #8](https://github.com/Osleyder1985/PymeCore/actions/runs/48157707090).
 
 El hash prueba la identidad de los bytes descargados desde el adjunto, no su autenticidad jurídica independiente ni su equivalencia criptográfica con el ejemplar del portal oficial. El análisis jurídico de la sección 14 sigue siendo preliminar y requiere cotejo sustantivo de vigencia, disposiciones complementarias e interpretación normativa.
+
+
+## 16. Módulo agropecuario — actualización del Decreto 143/2025 por Decreto 161/2026
+
+**Norma de modificación:** Decreto 161/2026 del Consejo de Ministros, identificador **GOC-2026-506-O75**, Gaceta Oficial Ordinaria No. 75, 9 de septiembre de 2026, páginas 2295–2297. La publicación del PDF de la edición fue consultada en FAOLEX; el texto visible contiene el articulado y las disposiciones finales. Fuente: https://faolex.fao.org/docs/pdf/cub247630.pdf
+
+El Decreto 161 modifica el Decreto 143 «De la comercialización de productos agropecuarios y forestales», norma marco que abarca producción, transformación y comercialización, incluidas cosecha, sacrificio, acopio, envasado, beneficio, conservación, procesamiento, transporte, distribución y almacenamiento.
+
+### Cambios jurídicamente relevantes
+
+- **Gobiernos territoriales y contratación:** modifica competencias de gobernadores y consejos de administración municipales en la definición de destinos a contratar, balances, prioridades y control del encargo estatal (arts. 1 y 2).
+- **Contratación:** añade que las personas naturales y jurídicas vinculadas a la comercialización que tributan al encargo estatal conciertan los contratos correspondientes (art. 2, nuevo art. 13.3).
+- **Precios:** sustituye la regla del artículo 44.1 por el acuerdo entre partes contractuales; contempla precios diferenciados para productos orgánicos certificados y productos de escenarios certificados mediante el Sistema Participativo de Garantía Agroecológica (art. 3).
+- **Derogaciones parciales:** deja sin efecto una lista concreta de apartados, incisos, artículos y el capítulo de sistema de información del Decreto 143; no deroga íntegramente el Decreto 143 (Disposición Final Primera).
+- **Objeto social/proyecto de trabajo:** elimina expresamente el requisito de tener aprobada la producción y comercialización agropecuaria y forestal en el objeto social o proyecto de trabajo en los artículos enumerados del Decreto 143 (Disposición Final Segunda). Esta modificación no debe confundirse con una dispensa general de objeto social para cualquier actividad, ni con una autorización para actividades que el Decreto 160 reserve o condicione.
+- **Texto concordado:** encarga a la Ministra de Justicia publicar dentro de treinta días una versión actualizada, revisada y concordada del Decreto 143 (Disposición Final Tercera).
+- **Vigencia:** entra en vigor desde su publicación (Disposición Final Cuarta).
+
+### Regla de aplicación en PymeCore
+
+Para producción/comercialización agropecuaria, no bloquear automáticamente una operación por la ausencia de la actividad en el objeto social cuando el supuesto concreto esté comprendido en los artículos expresamente modificados por la Disposición Final Segunda del Decreto 161. La regla de configuración debe, sin embargo, exigir comprobar: (1) sujeto que produce/comercializa; (2) encargo estatal y contrato, cuando procedan; (3) balances/destinos priorizados y reglas territoriales; (4) inocuidad, calidad, sanidad animal/vegetal y demás autorizaciones sectoriales; (5) precios aplicables y certificación orgánica/agroecológica cuando se invoquen; (6) categoría y límites del Decreto 160/2026. La supresión del requisito de objeto social no deroga las restricciones del Anexo del Decreto 160 ni los demás permisos sectoriales.
+
+**Estado:** texto del Decreto 161 cotejado en el PDF publicado por FAOLEX, con identificador GOC y páginas visibles. Pendiente integrar el ejemplar PDF al corpus propio y revisar el texto concordado del Decreto 143 cuya publicación fue ordenada por la Disposición Final Tercera.
+
+## 17. Módulo de petróleo y gas — Decreto-Ley 135/2026 y Decreto 184/2026
+
+**Fuentes normativas:** Decreto-Ley 135/2026 «De Petróleo y Gas», identificador **GOC-2026-605-O85**, y Decreto 184/2026, Reglamento del Decreto-Ley 135, identificador **GOC-2026-606-O85**, ambos publicados en la Gaceta Oficial Ordinaria No. 85 de 12 de octubre de 2026. El reglamento ocupa las páginas 21–67 de la edición. Fichas y texto: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-135-de-2026-de-consejo-de-estado y https://www.cibercuba.com/s/gacetaoficial/decreto-184-de-2026-de-consejo-de-ministros. La ficha de la edición y sus identificadores GOC también se contrastaron en https://www.directoriocubano.com/servicios/gaceta-oficial/2026/ordinaria/85/.
+
+El Decreto-Ley 135 establece el régimen jurídico de exploración, explotación, refinación, transporte, almacenamiento y comercialización de petróleo, gas y derivados, tanto en tierra como en la plataforma continental y zona económica exclusiva. Entró en vigor siete días después de su publicación, el 19 de octubre de 2026. El Decreto 184 desarrolla el régimen y regula, entre otras materias, el Registro Central Minero Petrolero de Permisos y Licencias, la concesión de derechos, la evaluación y acreditación de entidades, contratos de producción compartida, concesiones petroleras, venteo/quema de gas y cierre de pozos/campos.
+
+### Impacto sobre el Anexo del Decreto 160
+
+Los numerales 3, 9, 21, 22 y 27 del Anexo del Decreto 160 ya contienen límites relativos a extracción de petróleo y gas, refinación, energía, combustibles gaseosos y transporte por tuberías/gasolineras. Los nuevos Decreto-Ley 135 y Decreto 184 aportan un régimen sectorial especial y procedimientos de registro, evaluación, acreditación y otorgamiento de derechos. No se deben interpretar como una apertura general del sector a empresas privadas: cualquier admisión debe satisfacer simultáneamente la categoría del numeral aplicable, el régimen especial petrolero y los instrumentos de derecho/concesión correspondientes.
+
+### Regla de configuración
+
+PymeCore debe separar, como mínimo, exploración, explotación, refinación, transporte, almacenamiento, comercialización, servicios auxiliares y actividades técnicas contratadas. Para cada una debe comprobar: (1) numeral del Anexo y categoría; (2) tipo de actor admitido; (3) acreditación/evaluación de entidad; (4) inscripción en el Registro Central Minero Petrolero; (5) permiso, licencia, concesión o contrato de producción compartida; (6) autorizaciones ambientales, de seguridad industrial y cierre; (7) vigencia y obligaciones de información. Los servicios auxiliares o profesionales no se deben equiparar a la titularidad de derechos petroleros.
+
+**Estado:** identificadores, objeto general y estructura del reglamento contrastados con fichas de la Gaceta y texto publicado. La lectura integral artículo por artículo de ambos instrumentos, sus anexos y disposiciones derogatorias queda pendiente; por tanto, no se declara completado el análisis de petróleo y gas.
+
+## 18. Control de calidad y prioridades de la siguiente iteración
+
+1. Obtener e incorporar la versión concordada del Decreto 143 ordenada por el Decreto 161 y cotejarla contra la norma modificativa, para evitar usar artículos derogados o numeraciones desactualizadas.
+2. Incorporar al corpus los PDF de las Gacetas No. 75 y 85 y ejecutar extracción, recuento de páginas, SHA-256 y revisión visual, manteniendo la procedencia declarada por el responsable del proyecto para los ejemplares que él aporte.
+3. Completar lectura integral del Decreto-Ley 135 y Decreto 184 antes de traducir el régimen petrolero a reglas de admisibilidad.
+4. Continuar con transporte, salud y alimentos/inocuidad, priorizando las normas que incidan directamente en numerales AC/TCP/NE del Anexo.
+5. Registrar por separado la fecha de consulta de reproducciones digitales, la identificación GOC y la comprobación técnica del ejemplar PDF. Un hash acredita identidad de bytes, no por sí solo la vigencia o interpretación jurídica.
