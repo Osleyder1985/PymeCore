@@ -30,7 +30,9 @@ No existe un documento integral de Estatutos Sociales previo. Por tanto, el trab
 2. No volver a diseñar una arquitectura paralela ni omitir materias del inventario maestro.
 3. Investigar y verificar la admisibilidad jurídica de cada figura, órgano, modalidad y mecanismo antes de redactarlo como regla.
 4. Diferenciar exigencias legales, opciones estatutarias y recomendaciones de gobernanza.
-5. No inventar datos ni decisiones de una sociedad concreta. Cuando falten, registrar campos pendientes o alternativas condicionadas.
+5. Utilizar la terminología societaria establecida en el artículo 16 del Decreto-Ley 88/2024, según la modificación introducida por el Decreto-Ley 133/2026: Sociedad de Responsabilidad Limitada (S.R.L.) y Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.), según corresponda. Analizar sus diferencias jurídicas y operativas sin presumir que todos sus procedimientos son idénticos.
+6. Contrastar expresamente el contenido estatutario con los requisitos de los artículos 33 y 34 del Decreto-Ley 88/2024, en su redacción vigente, y verificar sus concordancias, modificaciones y disposiciones complementarias.
+7. No inventar datos ni decisiones de una sociedad concreta. Cuando falten, registrar campos pendientes o alternativas condicionadas.
 6. Preparar para cada artículo la ficha jurídica individual exigida por el apartado 14 del PROMPT MAESTRO.
 7. Mantener la matriz de compatibilidad del apartado 13 y la trazabilidad normativa de cada cláusula.
 8. Crear un Issue y un PR por cada artículo, sin agrupar artículos para sustituir su revisión individual.
@@ -61,7 +63,7 @@ Determinar, con base normativa comprobada:
 
 La distinción S.R.L./S.U.R.L. no autoriza a presumir que todos los procedimientos sean idénticos: deben analizarse específicamente las decisiones del socio único, la Junta General en la pluripersonal, administración, representación, control, derechos, transmisión y transición entre configuraciones.
 
-No se presumirá la existencia o admisibilidad de una modalidad por su mención en el PROMPT MAESTRO: este exige expresamente verificarla.
+No se presumirán modalidades societarias adicionales a las reconocidas por la legislación. La admisibilidad de cualquier configuración, órgano o mecanismo concreto deberá verificarse en su contexto normativo.
 
 ### Etapa C. Redacción artículo por artículo
 
