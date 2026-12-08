@@ -9,12 +9,12 @@
 
 ## 1. Objeto y método
 
-Comparar obligaciones de las MIPYMES privadas (hasta cien personas ocupadas) y las empresas privadas con más de cien trabajadores, manteniendo separados ambos criterios legales. En cada materia se distingue:
+Comparar obligaciones de las MIPYMES privadas y las empresas privadas con más de cien trabajadores, considerando que el artículo 4 del DL 88 clasifica todas las categorías por personas ocupadas, incluidos los socios, y diferenciando de ello los umbrales laborales por trabajadores o plantilla que establezcan otras normas. En cada materia se distingue:
 - **Texto normativo localizado:** lo que la fuente consultada expresa.
 - **Lectura jurídica provisional:** alcance que puede derivarse de la relación entre normas.
 - **Pendiente:** extremo que exige cotejo o interpretación adicional.
 
-No se presume que una obligación cambie por superar el umbral. Tampoco se presume que una norma anterior que menciona MIPYMES se extienda automáticamente a las empresas privadas con más de cien trabajadores: debe analizarse la cláusula de sustitución general del artículo 1.2 del DL 133/2026 y la norma sectorial concreta. La clasificación de MIPYMES por personas ocupadas (incluidos los socios) y el criterio de más de cien trabajadores deben mantenerse diferenciados.
+No se presume que una obligación cambie por superar el umbral. Tampoco se presume que una norma anterior que menciona MIPYMES se extienda automáticamente a las empresas privadas con más de cien trabajadores: debe analizarse la cláusula de sustitución general del artículo 1.2 del DL 133/2026 y la norma sectorial concreta. Corrección interpretativa incorporada: el artículo 4 del DL 88 reformado clasifica también la categoría de empresas privadas de mayor dimensión mediante el indicador de personas ocupadas, incluidos los socios; la expresión «más de cien trabajadores» identifica esa categoría en el título y ámbito del régimen. Los umbrales de plantilla o trabajadores previstos por normas laborales específicas sí se analizan separadamente.
 
 ## 2. Hallazgo transversal: sustitución de referencias a “MIPYMES”
 
@@ -212,7 +212,7 @@ La revisión del catálogo anual de normas de 2026 identifica como última publi
 ## 19. Conclusiones comparativas actualizadas
 
 1. **Societario:** núcleo común para MIPYMES y empresas privadas de más de cien, dentro del DL 88 reformado.
-2. **Clasificación:** el artículo 4 clasifica las MIPYMES por personas ocupadas, incluidos los socios; la categoría de empresas privadas con más de cien trabajadores se delimita separadamente en el ámbito subjetivo ampliado del DL 88 reformado.
+2. **Clasificación:** el artículo 4 del DL 88 reformado clasifica las categorías empresariales comprendidas en el régimen por el número de personas ocupadas, incluidos los socios: micro (1–10), pequeña (11–35), mediana (36–100) y empresa privada de mayor dimensión (más de 100). La denominación normativa de esta última es «empresa privada con más de cien trabajadores», pero el artículo 4 formula el indicador de clasificación como personas ocupadas.
 3. **Laboral:** el Código de Trabajo y el Decreto 179 alcanzan a empleadores con independencia del sector. El umbral de cincuenta de los arts. 392–393 se ubica en el régimen de Órganos de Justicia Laboral del sector estatal (art. 389); no debe trasladarse automáticamente a comisiones del sector no estatal.
 4. **Seguridad social:** el DL 140 incluye expresamente a los socios de ambas categorías en el régimen especial del DL 92, con afiliación obligatoria salvo excepciones; contribución y bases sujetas a la redacción vigente y transición aplicable.
 5. **Actividades económicas:** el Decreto 160 regula expresamente tanto empresas privadas como MIPYMES; la autorización depende del tipo de actividad y condiciones del Anexo, no se ha identificado un umbral general de cien.
@@ -278,7 +278,7 @@ La investigación identifica al menos dos umbrales que deben incorporarse a la f
 | Más de 25 trabajadores | Resolución 57/2026, art. 5.1 | Comité de Seguridad y Salud en el Trabajo en cada entidad y centro de trabajo que alcance el umbral; mínimo tres miembros | Precisar el cómputo por centro/entidad y la aplicación en estructuras con varios establecimientos |
 | 50 o más trabajadores según plantilla aprobada | Ley 189/2026, art. 392.1 | Organización de Órgano de Justicia Laboral en el ámbito del capítulo que el art. 389 delimita al sector estatal | No trasladar automáticamente este umbral al régimen de comisiones del sector no estatal del art. 382.2.b |
 
-El límite societario de cien personas ocupadas, incluidos socios, es un tercer indicador distinto. No reemplaza los umbrales laborales anteriores.
+El umbral societario/de clasificación de cien personas ocupadas, incluidos socios, es un indicador distinto de los umbrales laborales específicos de trabajadores o plantilla. No reemplaza estos últimos.
 
 ## 24. Fuentes adicionales de seguridad y salud
 
@@ -509,3 +509,69 @@ Las Resoluciones 28–30, 31, 56, 115 y otras disposiciones del paquete contiene
 - Resolución 116/2026, GOC-2026-550-O78: https://cuba.vlex.com/vid/resolucion-no-116-2026-1134305817
 
 **Reserva de verificación:** las fuentes consultadas reproducen el contenido de la Gaceta, pero no son el portal oficial. Debe cotejarse el PDF auténtico de la Gaceta No. 78 y los anexos íntegros de las resoluciones antes de cerrar la matriz.
+
+
+## 32. Revisión tributaria, contable y de control interno (corte 8 de diciembre de 2026)
+
+### 32.1. Impuesto sobre Utilidades de la persona jurídica
+
+La Ley 113/2012, en su texto concordado publicado como GOC-2026-19-ES1, establece:
+- Artículo 68: el Impuesto sobre Utilidades grava a las personas jurídicas cubanas y extranjeras que obtengan utilidades imponibles, con independencia de su forma de organización o régimen de propiedad.
+- Artículos 70 y 72: las personas jurídicas cubanas tributan por sus ingresos y la base imponible es la utilidad imponible del período.
+- Artículo 73: la utilidad imponible se determina, en términos generales, por ingresos devengados en el año fiscal menos gastos deducibles, proporción de pérdidas fiscales anteriores y reservas autorizadas.
+- Artículo 77: los ingresos y gastos se valoran con arreglo a los libros, registros y documentos contables, aplicando las Normas Cubanas de Información Financiera.
+- Artículo 94: el impuesto se devenga al cierre del año fiscal o cuando se extingue la persona jurídica.
+- Artículo 97: tipo de hasta 35 % sobre la utilidad imponible. La Ley 181/2025, del Presupuesto del Estado para 2026, artículo 53.1, confirma el 35 % como tipo general para el ejercicio 2026, sin perjuicio de excepciones legales o regímenes especiales.
+
+**Conclusión:** la obligación societaria de Impuesto sobre Utilidades se aplica por la condición de persona jurídica y la obtención de utilidad imponible, no por superar el umbral de cien personas ocupadas. El tipo del 35 % es la regla general del ejercicio 2026, no debe fijarse de manera permanente en los estatutos porque puede variar por ley presupuestaria o régimen especial.
+
+### 32.2. Dividendos y extensión del artículo 26.2 de la Ley 113
+
+La versión concordada de la Ley 113 publicada en enero de 2026 conserva en el artículo 26.2 la referencia expresa a socios de MIPYMES y establece: liquidación anual del Impuesto sobre los Ingresos Personales por dividendos devengados mediante declaración jurada; mínimo exento anual de 39 120 CUP; deducción limitada a la Contribución Especial a la Seguridad Social; escala progresiva mensual de 3 %, 5 %, 10 %, 15 % y 20 %; y retención del 5 % por la sociedad sobre distribuciones anticipadas, a ingresar al Presupuesto dentro de diez días hábiles del pago, acreditable al impuesto anual del socio.
+
+**Efecto del artículo 1.2 del DL 133/2026:** ordena sustituir todas las referencias a «MIPYMES» que aparezcan en el DL 88 y en el resto del ordenamiento jurídico por la fórmula ampliada que comprende a las MIPYMES y a las empresas privadas con más de cien trabajadores. Dado que el artículo 26.2 y su párrafo sobre retención contienen referencias a MIPYMES, la lectura literal y sistemática conduce a considerar que ese régimen se extiende también a los socios de empresas privadas con más de cien trabajadores.
+
+Esta conclusión es una interpretación jurídica sólida del mandato de sustitución general, pero debe cotejarse con cualquier disposición tributaria posterior al DL 133/2026 y con instrucciones vigentes de la ONAT/MFP para el ejercicio 2026. No se identificó en las fuentes revisadas una excepción expresa al artículo 1.2 para el artículo 26.2. Los estatutos no deben reproducir escalas, mínimos ni tipos: deben reservar el reparto de utilidades a las reglas legales y a los acuerdos sociales válidos, después de cumplir obligaciones fiscales y contables.
+
+### 32.3. Contabilidad y estados financieros
+
+La Resolución 351/2021 del MFP dispone para las MIPYMES:
+1. Aplicación de las Normas Cubanas de Información Financiera para registrar operaciones.
+2. Uso autorizado de la cuenta «600 Patrimonio» para aportaciones de socios, incrementos y minoraciones autorizados.
+3. Emisión de los estados financieros establecidos para la actividad empresarial y utilización del nomenclador de cuentas e instrumentos contables aprobados.
+4. Certificación de los sistemas contables-financieros soportados en tecnologías de información y comunicación.
+5. Entrega de estados financieros a la ONEI en los términos y condiciones pactados con cada sociedad mercantil.
+
+Por la sustitución general del artículo 1.2 del DL 133/2026, la lectura inicial es que las referencias a MIPYMES de la Resolución 351 se entienden extendidas a empresas privadas con más de cien trabajadores. Se requiere cotejar si normas posteriores del MFP han sustituido, actualizado o exceptuado alguna de estas reglas. El plazo de entrega a ONEI no debe inventarse: la Resolución 351 remite a los términos y condiciones pactados con cada sociedad.
+
+El Decreto-Ley 88 reformado mantiene además la obligación de llevar contabilidad según las Normas Cubanas de Información Financiera y de tributar información contable a los organismos competentes en la forma y plazos que se dispongan. Debe cotejarse el texto concordado y el alcance de cada norma complementaria.
+
+### 32.4. Control interno y auditoría: no confundir ambos regímenes
+
+El artículo 7.1 del DL 88 reformado establece obligaciones comunes para las entidades comprendidas, entre ellas implementar un sistema de control interno atendiendo a sus características, basado esencialmente en los documentos acreditativos de su constitución y en el cumplimiento de la legislación aplicable. Esta obligación expresa alcanza tanto a MIPYMES como a empresas privadas con más de cien trabajadores. El diseño debe ser proporcional a la dimensión, riesgos, procesos y estructura; no implica copiar mecánicamente un modelo estatal.
+
+La Ley 158/2022 (GOC-2023-181-O21) regula la Contraloría General y el Sistema de Control Superior de los Fondos Públicos y de la Gestión Administrativa. Su artículo 2 incluye, en lo atinente, sociedades mercantiles, cooperativas, formas asociativas y otras personas jurídicas, así como personas naturales sujetas a obligaciones tributarias o no tributarias. El objeto de control y los supuestos concretos deben leerse junto a los artículos 3 y 10–11: la Contraloría vela por la administración de fondos públicos y el control superior de la gestión administrativa; la auditoría estatal comprueba políticas y disposiciones y la auditoría externa autorizada constituye un servicio profesional.
+
+**Conclusión prudente:** la obligación de establecer control interno para las empresas comprendidas resulta expresa en el DL 88 reformado. No se ha identificado, por ese solo hecho, una obligación universal de contratar auditoría externa anual para toda SRL privada. La sujeción a acciones de control de la Contraloría y la exigibilidad de auditoría deben determinarse según fondos públicos, recursos estatales, participación mixta, actividad, otras leyes y normas complementarias; no se puede concluir que toda empresa privada esté fuera del control ni que todas estén sometidas a auditoría estatal ordinaria.
+
+La Resolución 60/2011 no debe usarse aisladamente como si su ámbito originario y sujetos no hubieran sido afectados por la posterior Ley 158/2022. Se requiere revisar su vigencia, compatibilidad y normas dictadas al amparo de la Ley 158. La Ley 107/2009 está derogada por la Ley 158/2022; no citarla como norma vigente.
+
+### 32.5. Consecuencias para el diseño de PymeCore
+
+- Separar en la ficha fiscal: impuesto de la persona jurídica, retenciones que practica la sociedad, tributos personales del socio y contribuciones de seguridad social.
+- Incluir un calendario fiscal parametrizable, sin incorporar en estatutos fechas, escalas o porcentajes susceptibles de modificación anual.
+- Prever aprobación de estados financieros, rendición de cuentas de la administración, acceso de socios a información y conservación documental, sin desplazar las competencias legales de la Junta y el órgano de administración.
+- Incorporar controles de autorización, conciliación bancaria, inventario, segregación de funciones proporcional, registro documental, gestión de riesgos y seguimiento de obligaciones.
+- Configurar auditoría externa como obligatoria solo cuando una norma, régimen, contrato, financiación, actividad o decisión social válida lo exija; no asumirla como deber anual general de toda sociedad privada.
+- Mantener trazabilidad de quién prepara, revisa, aprueba y presenta declaraciones, pagos, estados financieros e información estadística.
+
+### 32.6. Fuentes consultadas y reservas
+
+- Ley 113/2012 concordada, GOC-2026-19-ES1: https://www.directoriocubano.info/wp-content/uploads/2026/01/goc-2026-es1.pdf
+- Ley 181/2025, Presupuesto del Estado para 2026, GOC-2025-O99: https://www.cibercuba.com/s/gacetaoficial/ley-181-de-2025-de-asamblea-nacional-del-poder-popular
+- Decreto-Ley 133/2026, GOC-2026-475-O71: https://cuba.vlex.com/vid/decreto-ley-no-133-1134294013
+- Decreto-Ley 88/2024 concordado, GOC-2026-496-ES12: https://cuba.vlex.com/vid/decreto-ley-no-88-1133638689
+- Resolución 351/2021 MFP: https://pymesgrandesnegocios.org/wp-content/uploads/2021/08/Resolucion-351-2021-del-Ministerio-de-Finanzas-y-Precios.pdf
+- Ley 158/2022, GOC-2023-181-O21: https://cuba.vlex.com/vid/ley-no-158-2022-923833790
+
+**Reserva:** los textos consultados son reproducciones digitales o copias de Gaceta alojadas por terceros, no el portal oficial cubano. Antes de cerrar la matriz deben cotejarse los PDF auténticos, las modificaciones posteriores al corte de la Ley 113, las normas MFP/ONAT de declaración y pago y la compatibilidad actual de la Resolución 60/2011 con la Ley 158/2022.
