@@ -36,6 +36,8 @@ Los artículos 3 a 5 establecen:
 
 ## 3. Inventario inicial de los 79 numerales del Anexo Único
 
+**Nota de estructura:** el ejemplar impreso presenta las secciones A–G, I–J y L–Q; no aparecen rótulos H ni K. La matriz conserva la numeración individual de los 79 numerales tal como está publicada.
+
 La siguiente tabla es una transcripción-resumen de trabajo. Antes de usarla para decisiones de admisibilidad o generar cláusulas estatutarias, cada fila debe cotejarse con el PDF de la Gaceta, su descripción íntegra, excepciones, autoridad habilitante y normas sectoriales. La categoría se expresa con las siglas definidas arriba.
 
 | N.º | Sector / actividad descrita en el Anexo | CNAE referencial | Categoría inicial y alcance |
