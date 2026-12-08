@@ -1247,3 +1247,87 @@ Por cada servicio profesional registrar: (1) actor y forma jurídica; (2) activi
 - Ley 149/2022, GOC-2022-832-O90: https://www.directoriocubano.com/servicios/gaceta-oficial/norma/goc-2022-832-o90/
 
 **Pendiente antes de cerrar el módulo:** cotejar literalmente todos los numerales profesionales del Anexo y sus códigos CNAE; verificar texto, vigencia y reglamentos de la Ley 159/2022; completar régimen de ejercicio de abogacía, notariado, representación y tasación; identificar reglas de habilitación de arquitectura/ingeniería y firma de proyectos; inventariar normas de publicidad y servicios inmobiliarios; y confirmar los requisitos de auditoría, contabilidad y consultoría por sector. Esta sección es una matriz de clasificación, no una habilitación profesional ni una autorización para emitir certificaciones oficiales.
+
+
+## 30. Servicios ambientales, residuos, reciclaje, economía circular, limpieza y saneamiento
+
+**Corte:** 8 de diciembre de 2026. Este módulo incorpora el Decreto 180/2026, «De los Servicios Comunales», GOC-2026-668-O99, publicado en la Gaceta Oficial Ordinaria No. 99 de 1 de diciembre de 2026 y vigente desde el 8 de diciembre de 2026. La incorporación de operadores no estatales a servicios comunales debe analizarse conforme a esta norma y a la contratación municipal, sin confundirla con una habilitación general para gestionar cualquier clase de residuo.
+
+### 30.1. Servicios comunales y participación de actores económicos
+
+El Decreto 180/2026 reorganiza la prestación y financiación de servicios comunales. Entre las actividades descritas se incluyen limpieza de calles, recogida de desechos sólidos, mantenimiento de parques y espacios públicos, suministro de agua mediante cisternas, alumbrado público y servicios funerarios. La prestación onerosa queda vinculada a contratos económicos autorizados por el Consejo de la Administración Municipal. La norma reconoce la participación de actores económicos conforme a la legislación vigente; no equivale a una autorización automática para operar en cualquier municipio ni a una concesión nacional general.
+
+La prestación requiere encaje con la planificación y el control municipal, el contrato autorizado, los estándares de calidad, la forma y frecuencia del servicio, los mecanismos de pago y las obligaciones sanitarias y ambientales. El Decreto contempla tarifas diferenciadas: sin subsidio para actores económicos, subsidiadas para hogares según ingresos y vulnerabilidad y acuerdos con residentes; prevé tarifas sociales o gratuidad para hogares en situación de vulnerabilidad. No establece una tarifa nacional uniforme. Los municipios deben adecuar estructuras, normas y planes en el plazo previsto por la disposición.
+
+**Regla PymeCore:** clasificar por municipio, servicio exacto, titular del contrato, autorización municipal, territorio/ruta, usuarios, frecuencia, estándares, tarifa aprobada, moneda, mecanismo de pago, destino de residuos y subcontratistas. No habilitar el servicio solo por objeto social o por el registro como MIPYME/TCP/cooperativa.
+
+### 30.2. Recogida, barrido y limpieza urbana
+
+Diferenciar recogida domiciliaria y comercial de residuos sólidos comunes, barrido manual/mecánico, limpieza de espacios públicos, recogida de escombros, restos de poda, limpieza de solares, limpieza de instalaciones privadas y transporte de residuos a instalaciones de transferencia o tratamiento.
+
+Para los servicios comunales sujetos al Decreto 180/2026, verificar contrato económico y autorización del Consejo de la Administración Municipal, así como estándares y reglas territoriales. Los servicios privados de limpieza de inmuebles o instalaciones no deben confundirse automáticamente con el servicio público comunal; determinar el lugar, el residuo, el destinatario y si se presta por encargo municipal o directamente a un cliente privado.
+
+No asumir que el contrato de recogida autoriza por sí mismo tratamiento, clasificación industrial, almacenamiento prolongado, disposición final, exportación o importación de residuos. Cada etapa y destino debe examinarse separadamente.
+
+### 30.3. Residuos no peligrosos, recuperación y reciclaje
+
+La Ley 150/2022 promueve prevención y minimización de residuos, recuperación, reutilización, reciclaje, aprovechamiento económico de residuales y economía circular. Reconoce la promoción de empresas gestoras de residuos y de ingeniería ambiental. Esto respalda el desarrollo de actividades de recuperación y valorización, pero no elimina las normas técnicas, ambientales, sanitarias, de uso del suelo, transporte, almacenamiento y actividad económica aplicables.
+
+Separar clasificación y separación en origen; recolección selectiva; acopio y almacenamiento temporal; compactación, trituración, lavado y acondicionamiento; recuperación de materiales y reciclaje; transformación industrial de material recuperado; comercialización de materias primas secundarias; compostaje y tratamiento biológico; transferencia, tratamiento y disposición final.
+
+El acopio o reciclaje de papel, cartón, vidrio, metales, plásticos, textiles, neumáticos, residuos de construcción u orgánicos no debe recibir una clasificación universal. Verificar contaminación, composición, volumen, proceso, emisiones, vertimientos, ruido, riesgo de incendio, lixiviados, residuos secundarios, localización y destino. Si el proceso se convierte en manufactura, aplicar además la sección 25 y los numerales pertinentes del Decreto 160.
+
+### 30.4. Desechos peligrosos y residuos especiales
+
+Los artículos 87–89 de la Ley 150/2022 establecen el marco de clasificación y manejo de desechos peligrosos; la importación, exportación, tránsito y disposición requieren autorización previa del CITMA. Los generadores deben crear facilidades y disponer de financiamiento para su gestión; las entidades dedicadas a la disposición final tienen obligaciones adicionales, incluida la utilización de tecnologías avanzadas conforme al estado del conocimiento.
+
+No inferir que una autorización para recoger residuos sólidos comunes cubre aceites usados, baterías, acumuladores, residuos químicos, solventes, pinturas, plaguicidas, residuos infecciosos/sanitarios, lodos contaminados, equipos con componentes peligrosos o envases con restos peligrosos. Exigir clasificación técnica, identificación del generador, compatibilidad, embalaje, etiquetado, almacenamiento, transporte, trazabilidad y destino autorizado, según la regulación específica aplicable.
+
+Para residuos sanitarios, revisar además la Ley 165/2023 de Salud Pública y las disposiciones sanitarias específicas: los establecimientos deben disponer de planes de manejo, inventarios y controles; el manejo fuera de la entidad generadora puede requerir licencia ambiental para los residuos priorizados. No extrapolar esas reglas a todos los residuos municipales, ni tratar residuos sanitarios como residuos comunes.
+
+### 30.5. Tratamiento, disposición final y economía circular
+
+Separar instalaciones de transferencia, plantas de clasificación, reciclaje, compostaje, digestión, tratamiento físico-químico, incineración, rellenos sanitarios, vertederos, celdas de seguridad y disposición de desechos peligrosos. Cada instalación puede activar evaluación de impacto ambiental, licencia ambiental, compatibilidad territorial, autorizaciones hidráulicas, sanitarias, de construcción, seguridad contra incendios y controles de emisiones/vertimientos.
+
+La licencia ambiental no debe presumirse sustituida por el contrato municipal ni por la aprobación de un proyecto de economía circular. Tampoco la condición de reciclador o recuperador autoriza a disponer residuos de terceros o gestionar desechos peligrosos.
+
+### 30.6. Saneamiento, aguas residuales, limpieza de fosas y servicios hidráulicos
+
+Distinguir limpieza de fosas sépticas, desobstrucción de redes interiores privadas, succión y transporte de lodos, tratamiento de aguas residuales, operación de plantas, mantenimiento de redes públicas, suministro de agua en cisternas y servicios de saneamiento comunal.
+
+La Ley 124/2017 «De las Aguas Terrestres» y su Reglamento, Decreto 337/2017, regulan protección, conservación, uso racional, planificación y control de recursos e infraestructura hidráulica. La descarga o vertimiento, extracción/captación, intervención en cauces, conexión a redes y operación de infraestructura pública no se deducen de una licencia de limpieza o transporte. Requieren comprobar autorización y autoridad competente, parámetros de calidad, destino de lodos, permisos ambientales y condiciones municipales.
+
+El Decreto 180/2026 incluye el suministro alternativo de agua mediante cisternas dentro de servicios comunales; no debe interpretarse como permiso general para captar agua, explotar fuentes, distribuir agua potable sin control sanitario o operar redes de acueducto. Verificar contrato/encargo municipal, origen del agua, calidad, transporte, limpieza de cisternas, trazabilidad y control sanitario.
+
+### 30.7. Limpieza industrial, control de plagas y servicios ambientales
+
+La limpieza de instalaciones, desinfección, control de vectores y plagas, monitoreo ambiental, consultoría, muestreo, laboratorio, remediación de suelos, restauración ecológica y operación de equipos anticontaminación son actividades distintas. Verificar sustancias empleadas, exposición de trabajadores, licencias sanitarias, seguridad química, registro de productos, gestión de envases y residuos, uso de biocidas/plaguicidas, autorizaciones ambientales y alcance de acreditación de laboratorios.
+
+La consultoría o el muestreo no equivalen a certificación oficial, inspección estatal ni aprobación de cumplimiento ambiental. La limpieza de un sitio contaminado no autoriza la manipulación o disposición de los residuos peligrosos generados.
+
+### 30.8. Reglas de decisión y bloqueos
+
+1. **Residuo común municipal:** admitir evaluación de servicio privado/comunal conforme al Decreto 180/2026, sujeto a contrato económico y autorización municipal, requisitos sanitarios y ambientales.
+2. **Residuo comercial/industrial no peligroso:** identificar generador, clasificación, transporte, almacenamiento, tratamiento y destino; verificar requisitos ambientales y territoriales.
+3. **Residuo peligroso:** bloquear contratación/operación hasta acreditar clasificación, autorizaciones y trazabilidad exigibles; aplicar artículos 87–89 de Ley 150.
+4. **Importación, exportación o tránsito de desechos peligrosos:** bloquear sin autorización previa del CITMA.
+5. **Tratamiento o disposición final:** exigir evaluación de instalación y licencia ambiental, permisos sectoriales y controles operativos aplicables.
+6. **Aguas residuales y lodos:** no equiparar limpieza/aspiración con autorización de vertimiento o tratamiento.
+7. **Agua en cisternas:** exigir origen autorizado, calidad sanitaria, contrato o habilitación territorial y controles de transporte/almacenamiento.
+8. **Reciclaje y valorización:** evaluar el proceso real y el producto resultante; si existe transformación manufacturera, aplicar también sección 25.
+9. **Servicios comunales:** el objeto social no reemplaza autorización contractual municipal ni la aprobación local de estándares y tarifas.
+10. **Servicios ambientales profesionales:** la consultoría no sustituye certificación, inspección, licencia ambiental ni acto de autoridad.
+
+### 30.9. Datos que debe capturar PymeCore
+
+Actor y forma jurídica; servicio y CNAE; municipio y área de operación; modalidad pública/comunal o privada; entidad contratante; autorización del Consejo de la Administración Municipal; contrato y vigencia; frecuencia y estándares; tipo/código de residuo; origen y generador; peligrosidad y composición; cantidades y unidades; segregación y embalaje; vehículos y rutas; instalaciones y capacidad; almacenamiento máximo; tratamiento y tecnología; destino final y receptor autorizado; licencias ambientales/sanitarias/hidráulicas; permisos de construcción y uso del suelo; emisiones, vertimientos, lixiviados y ruido; trabajadores y seguridad; subcontratistas; tarifas y régimen de subsidio; trazabilidad y comprobantes de entrega.
+
+### 30.10. Fuentes y reservas documentales
+
+- Decreto 180/2026 «De los Servicios Comunales», GOC-2026-668-O99, Gaceta Oficial Ordinaria No. 99, 1 de diciembre de 2026: https://www.directoriocubano.com/servicios/gaceta-oficial/norma/goc-2026-668-o99/
+- Ley 150/2022 «Del Sistema de los Recursos Naturales y el Medio Ambiente», GOC-2023-771-O87, especialmente artículos 11, 73 y 87–89: https://www.directoriocubano.com/servicios/gaceta-oficial/norma/goc-2023-771-o87/
+- Ley 124/2017 «De las Aguas Terrestres» y Decreto 337/2017, GOC-2017-716-EX51: https://faolex.fao.org/docs/pdf/cub184134.pdf
+- Ley 165/2023 «De la Salud Pública», GOC-2026-122-O9, reglas sobre residuos sólidos y sanitarios, planes de manejo e inventarios: https://www.directoriocubano.com/servicios/gaceta-oficial/2026/ordinaria/9/
+- Decreto 160/2026, GOC-2026-412-O62, Anexo Único, numerales de actividades ambientales, residuos y servicios comunales: https://www.directoriocubano.com/servicios/gaceta-oficial/2026/ordinaria/62/
+
+**Reservas:** se identificó la ficha de publicación del Decreto 180/2026 y referencias coincidentes a sus artículos y vigencia; antes de parametrizar cada requisito deberá cotejarse el PDF íntegro de Gaceta No. 99, especialmente definiciones, sujetos, alcance de servicios, régimen contractual, disposiciones transitorias y anexos. También queda pendiente inventariar normas complementarias de residuos no peligrosos, residuos especiales, transporte y almacenamiento, licencias ambientales, saneamiento y vertimientos, tarifas y procedimientos municipales. No se presume una autorización general para todas las operaciones de residuos ni una tarifa municipal ya aprobada por el solo hecho de la entrada en vigor del Decreto 180.
