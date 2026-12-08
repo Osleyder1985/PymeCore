@@ -58,7 +58,19 @@ def download(name: str, url: str) -> Path:
 
 
 def main() -> None:
-    raw = os.environ.get("GAZETTE_FILES", "")
+    raw = os.environ.get("GAZETTE_FILES", "").strip()
+    if not raw:
+        raw = """goc-2024-o78_0.pdf|https://github.com/user-attachments/files/36050407/goc-2024-o78_0.pdf
+ goc-2026-es12.pdf|https://github.com/user-attachments/files/36050425/goc-2026-es12.pdf
+ goc-2026-o78.pdf|https://github.com/user-attachments/files/36050426/goc-2026-o78.pdf
+ goc-2026-es1.pdf|https://github.com/user-attachments/files/36050453/goc-2026-es1.pdf
+ goc-2026-o71_0.pdf|https://github.com/user-attachments/files/36052050/goc-2026-o71_0.pdf
+ goc-2026-o97.pdf|https://github.com/user-attachments/files/36052062/goc-2026-o97.pdf
+ goc-2025-o99_1.pdf|https://github.com/user-attachments/files/36052091/goc-2025-o99_1.pdf
+ goc-2026-o98.pdf|https://github.com/user-attachments/files/36052350/goc-2026-o98.pdf
+ goc-2021-o94.pdf|https://github.com/user-attachments/files/36052711/goc-2021-o94.pdf
+ goc-2023-o21.pdf|https://github.com/user-attachments/files/36052710/goc-2023-o21.pdf
+ goc-2023-o90-_0.pdf|https://github.com/user-attachments/files/36052712/goc-2023-o90-_0.pdf"""
     entries = []
     for line in raw.splitlines():
         line = line.strip()
