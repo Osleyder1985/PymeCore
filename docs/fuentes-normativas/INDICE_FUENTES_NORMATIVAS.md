@@ -75,7 +75,21 @@ Comentario: [issuecomment-7525014655](https://github.com/Osleyder1985/PymeCore/i
 
 **Estado de almacenamiento:** los cuatro PDF están adjuntos al Issue #13 y sus enlaces directos quedaron registrados aquí. La herramienta GitHub conectada en esta sesión permite leer comentarios, pero no descargar estos PDF binarios para comparar nuevamente sus hashes; por tanto, la verificación SHA-256 posterior a la carga sigue pendiente. Los hashes registrados en las fichas anteriores no deben interpretarse como hashes comprobados de estos cuatro adjuntos.
 
-**Documento aún pendiente:** la Gaceta Oficial, Edición Ordinaria No. 71, de 2 de septiembre de 2026 (GOC-2026-475-O71), que contiene el Decreto-Ley 133/2026, no aparece entre los cuatro adjuntos del comentario. Debe añadirse para completar ese bloque de fuentes.
+**Actualización:** la Gaceta Oficial, Edición Ordinaria No. 71, de 2 de septiembre de 2026 (GOC-2026-475-O71), ya fue adjuntada en el segundo comentario y registrada en la sección de nuevos adjuntos.
+
+
+
+## Nuevos adjuntos recibidos en el comentario del Issue #13
+
+Comentario: [issuecomment-7526201588](https://github.com/Osleyder1985/PymeCore/issues/13#issuecomment-7526201588).
+
+| Archivo adjunto | Identificación de la Gaceta | Contenido relevante | Enlace |
+|---|---|---|---|
+| `goc-2026-o71_0.pdf` | Edición Ordinaria No. 71, 2 de septiembre de 2026; GOC-2026-475-O71 | Decreto-Ley 133/2026, modificativo de los decretos-leyes 88, 89 y 90/2024 | [Abrir PDF](https://github.com/user-attachments/files/36052050/goc-2026-o71_0.pdf) |
+| `goc-2026-o97.pdf` | Edición Ordinaria No. 97, 2026; GOC-2026-655-O97 | Decreto-Ley 140/2026; fuente para verificar el régimen de seguridad social de socios y otros sujetos comprendidos | [Abrir PDF](https://github.com/user-attachments/files/36052062/goc-2026-o97.pdf) |
+| `goc-2025-o99_1.pdf` | Edición Ordinaria No. 99, 29 de diciembre de 2025; GOC-2025-594-O99 | Ley 181/2025, Presupuesto del Estado para 2026 | [Abrir PDF](https://github.com/user-attachments/files/36052091/goc-2025-o99_1.pdf) |
+
+**Estado:** los tres PDF están adjuntos al Issue #13 y sus enlaces directos se registran en este índice. La herramienta GitHub conectada permite recuperar los enlaces del comentario, pero no descargar estos PDF binarios para efectuar la comparación SHA-256 posterior a la carga. La verificación de integridad binaria permanece pendiente.
 
 ## Verificaciones documentales iniciales
 
@@ -107,8 +121,9 @@ Para cada nueva Gaceta o disposición:
 
 ## Pendientes de esta primera incorporación
 
-- [ ] Adjuntar los tres PDF al comentario del Issue #13.
-- [ ] Registrar las tres URL `user-attachments` en este índice.
-- [ ] Descargar los adjuntos y verificar SHA-256 contra los ejemplares originales antes de marcar el almacenamiento como completado.
-- [ ] Añadir los PDF de Ley 113/2012 concordada y Ley 181/2025, una vez aportados.
+- [x] Recibir y registrar los siete PDF adjuntos en los dos comentarios del Issue #13.
+- [x] Registrar las URL `user-attachments` de los siete documentos en este índice.
+- [ ] Descargar los siete adjuntos y verificar SHA-256 contra los ejemplares originales antes de marcar el almacenamiento como completado.
+- [x] Recibir la Ley 181/2025, Presupuesto del Estado para 2026.
+- [ ] Añadir la Resolución 351/2021 del MFP, la Ley 158/2022 y su reglamento, y otras fuentes complementarias pendientes.
 - [ ] Añadir las demás fuentes auténticas y normas complementarias según su relevancia para PymeCore.
