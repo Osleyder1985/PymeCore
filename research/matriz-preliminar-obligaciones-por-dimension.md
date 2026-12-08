@@ -115,20 +115,20 @@ No debe crearse una cláusula que imponga auditoría, comités, órganos o proce
 
 **Estado final de esta entrega:** avance de investigación y matriz preliminar; no es dictamen cerrado, no redacta estatutos definitivos ni acredita la verificación de todas las fuentes oficiales.
 
-
 ## 11. Hallazgo laboral específico: umbral de cincuenta trabajadores
 
-La lectura de los artículos 382 y 389–393 de la Ley 189/2026 identifica una diferencia de organización y solución de conflictos laborales que sí depende de la plantilla, aunque **no coincide con el umbral de cien personas ocupadas**:
+La lectura de los artículos 382 y 389–393 de la Ley 189/2026 identifica una diferencia de organización y solución de conflictos laborales que depende de la plantilla, aunque **no coincide con el umbral de cien personas ocupadas**:
 
-- El artículo 392.1 dispone la constitución del Órgano de Justicia Laboral en entidades que cuenten con **cincuenta o más trabajadores según la plantilla aprobada**, atendiendo también a la cantidad promedio de trabajadores, turnos y ubicación territorial.
-- El artículo 393.1 establece que en entidades con **menos de cincuenta trabajadores según la plantilla aprobada** no se constituye ese Órgano; en tal caso, el Director Municipal de Trabajo y Seguridad Social determina por escrito el Órgano de Justicia Laboral de otra entidad que conocerá las reclamaciones.
-- El artículo 382.2 diferencia vías de solución según el sector. Para el sector no estatal menciona órganos o comisiones encargadas de resolver conflictos en las entidades que cuenten con una instancia prejudicial prevista en sus normas internas, incluyendo cooperativas, MIPYMES, formas asociativas y otras que se aprueben; prevé acceso directo a tribunales para otros supuestos sin procedimiento interno previo.
+- El artículo 392.1 dispone la constitución del Órgano de Justicia Laboral en entidades que cuentan con **cincuenta o más trabajadores según la plantilla aprobada**, en el marco del capítulo dedicado a los Órganos de Justicia Laboral.
+- El artículo 393.1 establece que en entidades con **menos de cincuenta trabajadores según la plantilla aprobada** no se constituye ese Órgano; en ese supuesto, el Director Municipal de Trabajo y Seguridad Social determina por escrito el Órgano de Justicia Laboral de otra entidad que conocerá las reclamaciones.
+- El artículo 389 delimita expresamente el régimen de los Órganos de Justicia Laboral como vía prejudicial obligatoria para las entidades del **sector estatal**.
+- El artículo 382.2 diferencia las vías según el sector. Para el sector no estatal, el inciso b) contempla órganos o comisiones encargadas de solucionar conflictos en entidades que cuenten con instancia prejudicial prevista en sus normas internas; menciona cooperativas y MIPYMES, entre otras formas. El inciso c) contempla acceso directo a tribunales en los supuestos no estatales sin procedimiento interno previo.
 
-**Precaución interpretativa:** los artículos 392–393 se refieren a la constitución de Órganos de Justicia Laboral en entidades, mientras que el artículo 382 distingue la vía prejudicial aplicable por sector y forma de gestión. La relación entre estas disposiciones para una empresa privada con más de cien trabajadores debe verificarse en el texto completo y en las normas complementarias, y no debe darse por supuesto que la regla del sector estatal del artículo 389 se traslada íntegramente al sector privado.
+**Precaución interpretativa:** los artículos 392–393 regulan la organización y excepciones de los Órganos de Justicia Laboral del capítulo cuyo artículo 389 delimita el sector estatal. No debe trasladarse automáticamente el umbral de cincuenta a la organización de las comisiones u órganos internos del sector no estatal.
 
-**Impacto para PymeCore:** incorporar un indicador laboral independiente del indicador de clasificación empresarial. La ficha de configuración deberá preguntar por la plantilla aprobada y no solo por el número de personas ocupadas, para determinar si se activa el umbral de cincuenta trabajadores y qué mecanismo de solución de conflictos resulta aplicable. No incluir una cláusula estatutaria que sustituya o contradiga el procedimiento legal; en su caso, prever remisión a la legislación y un reglamento interno compatible.
+Además, el artículo 1.2 del DL 133/2026 dispone una sustitución general de referencias a MIPYMES en el ordenamiento jurídico. La lectura sistemática permite sostener provisionalmente que la mención del artículo 382.2.b puede comprender también a empresas privadas con más de cien personas, sin perjuicio de cotejar el alcance literal y temporal de esa regla.
 
-Fuente: Ley 189/2026, GOC-2026-540-O78, arts. 382, 389, 392 y 393. Texto localizado en la reproducción digital de la norma; cotejo con PDF auténtico y normas complementarias pendiente.
+**Conclusión provisional corregida:** para las empresas privadas no se ha identificado un umbral general de cincuenta trabajadores que obligue a constituir el Órgano de Justicia Laboral regulado para el sector estatal. El sistema PymeCore debe registrar la plantilla aprobada y la existencia de procedimientos internos, pero determinar el mecanismo prejudicial aplicable a cada empleador privado según el artículo 382.2 y sus normas de desarrollo.
 
 ## 12. Hallazgo tributario específico: impuesto personal sobre dividendos y contribución territorial
 
@@ -143,7 +143,6 @@ La edición concordada de enero de 2026 es anterior al DL 133/2026. Por tanto, e
 
 Fuentes: Ley 113/2012 concordada GOC-2026-19-ES1, art. 26.2 y arts. 305–309; DL 133/2026, art. 1.2. Reproducción digital de la Gaceta consultada; cotejo de PDF oficial y análisis de disposiciones fiscales posteriores pendiente.
 
-
 ## 13. Precisión necesaria sobre el umbral laboral de cincuenta trabajadores
 
 Debe evitarse una conclusión excesiva a partir de los artículos 392 y 393 de la Ley 189/2026. El artículo 382.2 distingue expresamente las vías prejudiciales por sector:
@@ -151,21 +150,21 @@ Debe evitarse una conclusión excesiva a partir de los artículos 392 y 393 de l
 - sector no estatal: órganos o comisiones internas de solución de conflictos en las entidades que cuenten con instancia prejudicial prevista en sus normas internas; el texto menciona cooperativas, MIPYMES, formas asociativas y otras aprobadas;
 - acceso directo a tribunales en los supuestos no estatales sin procedimiento interno previo que describe el propio artículo.
 
-Los artículos 392 y 393 regulan la organización y excepciones de los Órganos de Justicia Laboral en entidades a partir de la plantilla aprobada. No debe equipararse sin análisis el Órgano de Justicia Laboral del régimen general con los órganos o comisiones internos del sector no estatal del artículo 382.2.b. La extensión de la mención “MIPYMES” a empresas privadas con más de cien debe examinarse junto al artículo 1.2 del DL 133/2026 y al contexto procesal específico.
+Los artículos 392 y 393 regulan la organización y excepciones de los Órganos de Justicia Laboral en el ámbito delimitado por el artículo 389. No debe equipararse sin análisis el Órgano de Justicia Laboral del régimen estatal con los órganos o comisiones internos del sector no estatal del artículo 382.2.b. La extensión de la mención “MIPYMES” a empresas privadas con más de cien debe examinarse junto al artículo 1.2 del DL 133/2026 y al contexto procesal específico.
 
-**Conclusión corregida:** existe un umbral legal de cincuenta trabajadores para la organización de Órganos de Justicia Laboral en los supuestos a los que se aplican los artículos 392–393, pero aún no se ha demostrado que ese mecanismo se aplique de forma idéntica a todas las empresas privadas. La ficha PymeCore registrará plantilla aprobada y número de personas ocupadas como datos distintos, y marcará el régimen de conflictos laborales como “pendiente de determinación jurídica” hasta completar esta articulación.
+**Conclusión corregida:** existe un umbral legal de cincuenta trabajadores para la organización de Órganos de Justicia Laboral en el ámbito al que se aplican los artículos 392–393, pero no se ha demostrado que ese mecanismo se aplique de forma idéntica a las empresas privadas. La ficha PymeCore registrará plantilla aprobada y número de personas ocupadas como datos distintos, y marcará el régimen de conflictos laborales como “pendiente de determinación jurídica” hasta completar esta articulación.
 
 ## 14. Inspección y sanciones laborales: Decreto 179/2026
 
 El Decreto 179/2026, GOC-2026-541-O78, publicado junto a la Ley 189/2026 en la Gaceta Oficial No. 78 Ordinaria de 18 de septiembre de 2026, regula contravenciones y sanciones en materia de trabajo y seguridad social.
 
-- Artículo 1.2: se aplica a empleadores radicados en Cuba, con independencia del sector.
-- Artículo 3: cuando el empleador es persona jurídica, responde la entidad, sin perjuicio de la responsabilidad personal del infractor.
-- El Decreto clasifica contravenciones como graves o muy graves y prevé sanciones administrativas.
+- Su fundamento normativo parte del artículo 500 de la Ley 189, que somete a inspección a empleadores radicados en Cuba, con independencia del sector.
+- El Decreto regula contravenciones y sanciones en materia laboral y de seguridad social.
+- La responsabilidad de la entidad y la responsabilidad personal del infractor deben analizarse conforme a sus preceptos concretos.
 
 **Comparación por dimensión:** no se identifica en el ámbito general del Decreto 179 un umbral de cien personas que excluya o modifique su aplicación. La sujeción deriva de la condición de empleador. Deben revisarse los tipos concretos de infracción, sanciones y normas especiales por actividad.
 
-**Impacto PymeCore:** no reproducir en estatutos el catálogo sancionador. Incorporar en el módulo de cumplimiento laboral una referencia a la responsabilidad de la persona jurídica y a la necesidad de reglamentos, contratos y controles internos conformes con la legislación.
+**Impacto PymeCore:** no reproducir en estatutos el catálogo sancionador. Incorporar en el módulo de cumplimiento laboral una referencia a la responsabilidad y a la necesidad de reglamentos, contratos y controles internos conformes con la legislación.
 
 ## 15. Seguridad social: desarrollo reglamentario posterior
 
@@ -214,8 +213,8 @@ La revisión del catálogo anual de normas de 2026 identifica como última publi
 
 1. **Societario:** núcleo común para MIPYMES y empresas privadas de más de cien, dentro del DL 88 reformado.
 2. **Clasificación:** el umbral de cien personas ocupadas, incluidos los socios, define las categorías empresariales.
-3. **Laboral:** el Código de Trabajo y el Decreto 179 alcanzan a empleadores con independencia del sector; existe un umbral de cincuenta trabajadores según plantilla aprobada para los Órganos de Justicia Laboral en el ámbito correspondiente, pero su articulación con los mecanismos prejudiciales del sector no estatal requiere análisis.
-4. **Seguridad social:** el DL 140 incluye expresamente a los socios de ambas categorías en el régimen especial del DL 92, con afiliación obligatoria salvo excepciones; contribución del veinte por ciento de la base definida, no inferior al salario mínimo, sujeto a las reglas de actualización y transición.
+3. **Laboral:** el Código de Trabajo y el Decreto 179 alcanzan a empleadores con independencia del sector. El umbral de cincuenta de los arts. 392–393 se ubica en el régimen de Órganos de Justicia Laboral del sector estatal (art. 389); no debe trasladarse automáticamente a comisiones del sector no estatal.
+4. **Seguridad social:** el DL 140 incluye expresamente a los socios de ambas categorías en el régimen especial del DL 92, con afiliación obligatoria salvo excepciones; contribución y bases sujetas a la redacción vigente y transición aplicable.
 5. **Actividades económicas:** el Decreto 160 regula expresamente tanto empresas privadas como MIPYMES; la autorización depende del tipo de actividad y condiciones del Anexo, no se ha identificado un umbral general de cien.
 6. **Tributación:** no se ha probado una tasa general diferenciada por superar cien. Hay reglas para socios/dividendos y contribuciones específicas, además de incentivos focalizados como Resolución 208/2026; se requiere concordar Ley 113 con DL 133 y normas posteriores.
 7. **Contabilidad:** el alcance de Resolución 351/2021 respecto de empresas privadas de más de cien y cualquier obligación diferenciada sigue pendiente.
@@ -224,10 +223,9 @@ La revisión del catálogo anual de normas de 2026 identifica como última publi
 
 **Estado:** investigación ampliada, todavía preliminar. Requiere cotejo con PDF auténticos, revisión de las normas complementarias laborales y contables, textos concordados de seguridad social, y verificación de vigencia. No es dictamen final ni habilita redacción de estatutos definitivos.
 
-
 ## 20. Seguridad y salud en el trabajo: umbral de más de veinticinco trabajadores
 
-La Resolución 57/2026 del Ministerio de Trabajo y Seguridad Social, GOC-2026-542-O78, publicada en la Gaceta Oficial No. 78 Ordinaria de 18 de septiembre de 2026, aprueba el Reglamento sobre la Gestión de la Seguridad y Salud en el Trabajo.
+La Resolución 57/2026 del Ministerio de Trabajo y Seguridad Social, GOC-2026-551-O78, publicada en la Gaceta Oficial No. 78 Ordinaria de 18 de septiembre de 2026, aprueba el Reglamento sobre la Gestión de la Seguridad y Salud en el Trabajo.
 
 Hallazgos expresos:
 - Artículo 1.3: los empleadores, con independencia del sector donde desarrollen sus actividades, están obligados a cumplir el Reglamento con las adecuaciones correspondientes.
@@ -237,7 +235,7 @@ Hallazgos expresos:
 - Artículos 10–20: establecen reglas específicas para equipos, procesos y actividades de alto riesgo, coordinación, certificación, supervisión y auditoría.
 - Artículos 23–25: regulan selección, conservación y uso de equipos de protección personal.
 
-**Comparación por dimensión:** este umbral es independiente del límite de cien personas ocupadas. Puede activarse en una micro, pequeña o mediana empresa, o en una empresa de más de cien, siempre que el centro/entidad alcance más de veinticinco trabajadores conforme a la norma. El cómputo exacto para entidades con varios centros o estructuras requiere aplicar el texto y las instrucciones administrativas pertinentes; no debe agregarse el personal de varios centros sin base normativa.
+**Comparación por dimensión:** este umbral es independiente del límite de cien personas ocupadas. Puede activarse en una micro, pequeña o mediana empresa, o en una empresa de más de cien, siempre que la entidad o el centro de trabajo alcance más de veinticinco trabajadores. El cómputo exacto para entidades con varios centros o estructuras requiere aplicar el texto y las instrucciones administrativas pertinentes; no debe agregarse el personal de varios centros sin base normativa.
 
 **Impacto PymeCore:** la ficha debe registrar trabajadores por entidad y por centro de trabajo, además de plantilla aprobada y personas ocupadas. El módulo laboral deberá activar revisión de Comité de Seguridad y Salud cuando corresponda, y el módulo de cumplimiento debe exigir programa, evaluación de riesgos, procedimientos seguros, capacitación, investigación de incidentes y equipos de protección según riesgos.
 
@@ -278,15 +276,36 @@ La investigación identifica al menos dos umbrales que deben incorporarse a la f
 | Umbral | Norma | Consecuencia localizada | Cautela |
 |---|---|---|---|
 | Más de 25 trabajadores | Resolución 57/2026, art. 5.1 | Comité de Seguridad y Salud en el Trabajo en cada entidad y centro de trabajo que alcance el umbral; mínimo tres miembros | Precisar el cómputo por centro/entidad y la aplicación en estructuras con varios establecimientos |
-| 50 o más trabajadores según plantilla aprobada | Ley 189/2026, art. 392.1 | Organización de Órgano de Justicia Laboral en el ámbito al que se aplican los arts. 392–393 | Articular con art. 382.2 para el sector no estatal; no extrapolar automáticamente |
+| 50 o más trabajadores según plantilla aprobada | Ley 189/2026, art. 392.1 | Organización de Órgano de Justicia Laboral en el ámbito del capítulo que el art. 389 delimita al sector estatal | No trasladar automáticamente este umbral al régimen de comisiones del sector no estatal del art. 382.2.b |
 
 El límite societario de cien personas ocupadas, incluidos socios, es un tercer indicador distinto. No reemplaza los umbrales laborales anteriores.
 
 ## 24. Fuentes adicionales de seguridad y salud
 
-14. Resolución 57/2026 MTSS, GOC-2026-542-O78: https://www.cibercuba.com/s/gacetaoficial/resolucion-57-de-2026-de-ministerio-de-trabajo-y-seguridad-social
+14. Resolución 57/2026 MTSS, GOC-2026-551-O78: https://www.cibercuba.com/s/gacetaoficial/resolucion-57-de-2026-de-ministerio-de-trabajo-y-seguridad-social
 15. Resolución 116/2026 MINSAP, GOC-2026-544-O78: https://www.cibercuba.com/s/gacetaoficial/resolucion-116-de-2026-de-ministerio-de-salud-publica
 16. Resolución 59/2026 MTSS, Gaceta Oficial No. 78 Ordinaria: https://www.cibercuba.com/s/gacetaoficial/resolucion-59-de-2026-de-ministerio-de-trabajo-y-seguridad-social
 17. Índice de Gaceta Oficial No. 78 Ordinaria de 18 de septiembre de 2026: https://www.cibercuba.com/s/gacetaoficial/gaceta-oficial-no-78-ordinaria-de-2026
 
-**Conclusión complementaria:** la dimensión empresarial debe medirse mediante una matriz de indicadores legales independientes: personas ocupadas (clasificación societaria), plantilla aprobada (reglas laborales específicas), trabajadores por centro de trabajo (seguridad y salud), actividad y riesgos (habilitaciones/exámenes), además de condición de socio y naturaleza de la relación laboral.
+## 25. Precisión de fuentes y corrección interpretativa
+
+La consulta directa de la reproducción digital íntegra de la Resolución 57/2026 permite precisar su identificador de publicación: **GOC-2026-551-O78** (no confundir con el código de la Ley 189 ni con el de otras normas de la Gaceta 78). Su artículo 1.3 obliga a los empleadores con independencia del sector; el artículo 2 exige el programa de gestión de seguridad y salud; y el artículo 5.1 establece el Comité en cada entidad y centro de trabajo con más de veinticinco trabajadores. El texto no ofrece base para sustituir el cómputo por el umbral societario de cien personas ocupadas.
+
+La consulta del texto íntegro de la Ley 189/2026 confirma:
+- Artículo 382.2.a: vía prejudicial obligatoria de Órganos de Justicia Laboral para el sector estatal enumerado.
+- Artículo 382.2.b: órganos o comisiones de solución prejudicial en entidades del sector no estatal que tengan instancia prevista en sus normas internas; incluye expresamente a MIPYMES.
+- Artículo 382.2.c: acceso directo a tribunales para los supuestos no estatales allí descritos cuando no exista procedimiento interno previo.
+- Artículo 389: delimita la vía del Órgano de Justicia Laboral como propia de las entidades del sector estatal.
+- Artículos 392–393: regulan la organización de esos Órganos de Justicia Laboral según plantilla aprobada (50 o más / menos de 50).
+
+**Lectura sistemática provisional:** el umbral de 50 de los artículos 392–393 no se traslada automáticamente a las comisiones u órganos prejudiciales internos del sector no estatal. La mención de MIPYMES en el artículo 382.2.b debe examinarse con la cláusula de sustitución del artículo 1.2 del DL 133/2026, vigente con anterioridad a la publicación de la Ley 189. Es razonable considerar que esa sustitución puede comprender a las empresas privadas de más de cien, pero esta conclusión debe quedar marcada como interpretación sistemática pendiente de cotejo oficial, no como texto literal de la Ley 189.
+
+**Implicación de configuración:** PymeCore debe registrar por separado (i) personas ocupadas, incluidos socios, (ii) plantilla aprobada, (iii) trabajadores por centro y (iv) existencia de normas internas que establezcan instancia prejudicial. Solo así puede determinarse el régimen laboral pertinente sin aplicar umbrales por analogía.
+
+Fuentes de consulta:
+- Ley 189/2026, GOC-2026-540-O78: https://www.cibercuba.com/s/gacetaoficial/ley-189-de-2026-de-asamblea-nacional-del-poder-popular
+- Resolución 57/2026, GOC-2026-551-O78: https://www.cibercuba.com/s/gacetaoficial/resolucion-57-de-2026-de-ministerio-de-trabajo-y-seguridad-social
+- Decreto 179/2026, GOC-2026-541-O78: https://cuba.vlex.com/vid/decreto-no-179-2026-1134305816
+- Decreto 186/2026, GOC-2026-656-O97: https://www.cibercuba.com/s/gacetaoficial/decreto-186-de-2026-de-consejo-de-ministros
+
+**Estado:** investigación ampliada y precisada, todavía preliminar. Se requiere cotejo con PDF auténticos del portal oficial, lectura artículo por artículo de las normas complementarias pertinentes y cierre de las cuestiones tributarias, contables y de seguridad social. No es dictamen definitivo ni habilita todavía la redacción de estatutos definitivos.
