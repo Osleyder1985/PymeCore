@@ -283,3 +283,35 @@ El PDF fue adjuntado al Issue #13: [comentario de recepción](https://github.com
 La ejecución procesó los 13 PDF del corpus: 1.034 páginas y 1.034 archivos de texto por página, sin extracciones vacías. Artefacto: ID `16207754075`, digest ZIP `493060e41b51701964d2aa1c28f799440e9cb9f3f2177a53b1a5e77b191944b0`. [Actions run #6](https://github.com/Osleyder1985/PymeCore/actions/runs/48145705995).
 
 La revisión del ejemplar confirma 79 numerales en el Anexo Único, artículos 1–5, dos disposiciones especiales y cuatro finales. La matriz sigue siendo una línea base inicial: cada numeral y sus excepciones deben someterse a revisión jurídica sectorial individual, así como a búsqueda de normas de implementación. El hash identifica los bytes descargados y no acredita por sí solo autenticidad jurídica ni cotejo criptográfico con el portal oficial.
+
+
+## 14. Módulo sectorial de comercio interior — Gaceta No. 69/2026
+
+Se identificó la Gaceta Oficial Ordinaria No. 69, de 28/08/2026 (46 páginas), con ocho disposiciones relevantes: Decreto-Ley 129/2026 GOC-2026-466-O69; Decreto 167/2026 GOC-2026-467-O69; Decreto 168/2026 GOC-2026-468-O69; Resolución 195/2026 MFP GOC-2026-469-O69; Resoluciones 15, 23, 24 y 25/2026 MINCIN GOC-2026-470/471/472/473-O69.
+
+**Estado de la fuente:** texto consultado en reproducción digital de la Gaceta; PDF oficial identificado en https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-o69.pdf, pero no accesible durante esta revisión. Copia digital de consulta: https://www.cibercuba.com/s/gacetaoficial/pdf/goc-2026-o69.pdf. El PDF binario no se ha adjuntado ni procesado en Actions; no se atribuye hash ni autenticidad técnica.
+
+### 14.1 Decreto 167/2026 — Del Comercio Interior (GOC-2026-467-O69)
+
+Establece el marco general del comercio interior mayorista y minorista, derechos y obligaciones de comercializadores y régimen de contravenciones. El artículo 6 exige comercializadores debidamente autorizados; los artículos 15 y 16 regulan derechos y obligaciones; el artículo 73 sanciona ejercer actividad comercial sin licencia con multa y clausura temporal hasta obtenerla. Su Disposición Final Segunda encarga al MINCIN dictar normas de implementación en treinta días. Debe integrarse con el numeral 25 del Anexo del Decreto 160: el comercio mayorista no está autorizado a TCP; las restantes operaciones siguen sujetas a productos restringidos y licencias.
+
+### 14.2 Decreto 168/2026 — Del Registro Central Comercial (GOC-2026-468-O69)
+
+El Registro Central es un registro público de permisos y licencias. La inscripción obligatoria es condición de legitimidad de la actividad comercial (arts. 1.2 y 4.a). Para personas jurídicas, el artículo 5.1 exige, entre otros documentos y condiciones, actividad aprobada en objeto social o actividades secundarias, certificado de personalidad jurídica, canales de pago electrónico y declaración responsable de cumplimiento técnico. La declaración se comprueba dentro de los 60 días naturales posteriores a la licencia; el incumplimiento puede determinar su revocación (art. 5.2–3).
+
+El artículo 21 establece inscripción obligatoria para comercio mayorista y minorista; cuando se realicen ambos se solicitan inscripciones diferenciadas. Si se comercializa en CUP y divisas, se requieren licencias para cada moneda. El artículo 26 prevé hasta 10 días naturales para tramitar inscripción/reinscripción/actualización/duplicado y otorgar licencia. El artículo 28 establece licencias en CUP o divisas con vigencia de hasta tres años. La licencia es específica del establecimiento/actividad y no sustituye la admisibilidad sectorial del Decreto 160.
+
+### 14.3 Resoluciones de implementación MINCIN/MFP
+
+- **Resolución 15/2026 MINCIN (GOC-2026-470-O69):** deroga las Resoluciones 56/2024 y 18/2025 sobre comercio mayorista. No deroga el requisito de licencia ni las restricciones del Decreto 160.
+- **Resolución 23/2026 MINCIN (GOC-2026-471-O69):** aprueba el Clasificador de Establecimientos Comerciales y deroga la Resolución 139/2019.
+- **Resolución 24/2026 MINCIN (GOC-2026-472-O69):** requisitos técnicos generales: canales de pago electrónico, permisos/licencias, correspondencia del objeto social, identificador visual, instrumentos de medición certificados y condiciones para comprobar bienes/equipos. Mayorista: almacén propio o contratado categorizado al menos en primer nivel tecnológico. Minorista: información al consumidor sobre productos/precios/unidades, medios de manipulación de refrigerantes cuando proceda, higiene de utensilios/materiales. Establece verificación posterior y revocación si no se cumplen los requisitos.
+- **Resolución 195/2026 MFP (GOC-2026-469-O69):** tarifas máximas en divisas para servicios de trámites de licencia comercial, aplicables a comercializadores que operan en divisas.
+- **Resolución 25/2026 MINCIN (GOC-2026-473-O69):** tarifas máximas en CUP para servicios del Registro Central Comercial.
+- **Decreto-Ley 129/2026 (GOC-2026-466-O69):** deroga el Decreto-Ley 155 sobre decomiso vinculado al régimen registral anterior; revisar articulación con el régimen contravencional del Decreto 167 y las normas vigentes de sanciones.
+
+### 14.4 Consecuencias para PymeCore
+
+La matriz y los formularios estatutarios deben tratar separadamente: (1) objeto social/personería, (2) admisibilidad del actor conforme al Decreto 160, (3) inscripción y licencia comercial del establecimiento o actividad, (4) declaración responsable y verificación técnica posterior, (5) clasificación tipológica del establecimiento, (6) moneda de operación y licencia correspondiente, y (7) sanciones y revocación. No debe generarse una conclusión de “actividad habilitada” solo porque el objeto social la contemple o porque se haya derogado una restricción previa.
+
+**Pendiente:** cotejar estas disposiciones contra el PDF binario de Gaceta No. 69, incorporar dicho ejemplar al Issue #13 y al workflow del PR #15, y verificar posibles normas complementarias posteriores al 28/08/2026.
