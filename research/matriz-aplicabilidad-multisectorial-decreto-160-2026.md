@@ -464,3 +464,165 @@ Para cada servicio o línea de negocio de transporte, el formulario y el motor d
 
 **Reservas pendientes:** incorporar los ejemplares PDF de las Gacetas No. 65, 73 y Edición Especial No. 10 al corpus documental y ejecutar los controles técnicos ya definidos para los PDF aportados por el responsable; verificar si existen modificaciones posteriores a las Resoluciones 140/2024 y 70/2026; cotejar artículos, anexos y disposiciones de vigencia contra los ejemplares completos; localizar normas de desarrollo de concesiones, transporte marítimo, puertos, servicios aéreos y terminales; y precisar el régimen de los servicios logísticos auxiliares que puedan confundirse con el numeral 32. La lectura aquí documentada es una clasificación de riesgos y dependencias normativas, no una afirmación de que todas las licencias o concesiones estén abiertas o sean otorgables a cualquier sociedad.
 
+## 20. Módulo de salud, cuidados y servicios sanitarios autorizables
+
+**Corte de investigación:** 8 de diciembre de 2026. Este módulo se refiere a los límites de los numerales 64–66 del Anexo del Decreto 160/2026 y a las habilitaciones específicas identificadas. No convierte la excepción para servicios concretos en autorización para prestar atención médica general.
+
+### 20.1. Regla de admisibilidad del Decreto 160
+
+El numeral 64 (CNAE 8610) declara no autorizadas a actores económicos no estatales las actividades técnicas y profesionales de atención médica y social o vinculadas a los servicios de salud, incluidos los odontológicos, dentro y fuera del Sistema Nacional de Salud, por la reserva del Sistema y el principio de gratuidad. El propio numeral, sin embargo, permite que empresas privadas, MIPYMES privadas y cooperativas no agropecuarias ejerzan, previa autorización, los servicios farmacéuticos, ópticos, de cuidado y de rehabilitación.
+
+El numeral 65 (CNAE 8620) reserva a entidades autorizadas y certificadas por el comité de ética, mediante asociación con la industria biofarmacéutica, las investigaciones médicas y científicas en seres humanos; no es una habilitación general para que una sociedad privada realice ensayos clínicos o investigación biomédica por cuenta propia.
+
+El numeral 66 (CNAE 8720) no autoriza a actores económicos no estatales la atención institucional a personas con trastornos psicosociales y adicciones. Debe diferenciarse de los servicios de cuidado de adultos mayores o personas con discapacidad que el propio Anexo y sus normas de desarrollo habilitan bajo condiciones específicas.
+
+**Regla de lectura:** el objeto social o la autorización de una actividad auxiliar no permite anunciar, contratar ni prestar consultas médicas, odontología, diagnóstico, tratamiento clínico, hospitalización, investigación en seres humanos o atención institucional de adicciones si el supuesto cae dentro de las reservas expresas. La excepción debe corresponder exactamente al servicio autorizado.
+
+### 20.2. Marco general — Ley 165/2023 de Salud Pública
+
+La Ley 165/2023, identificador **GOC-2026-122-O9**, fue publicada en la Gaceta Oficial Ordinaria No. 9 de 23 de enero de 2026. Establece principios de organización y funcionamiento de los servicios de prevención, atención, protección y recuperación de la salud; reconoce el carácter público y gratuito de los servicios de atención, protección y recuperación, e identifica al Ministerio de Salud Pública como órgano rector.
+
+Su enfoque de «Una Salud» integra salud humana, animal, vegetal y ambiental. Para PymeCore, esto exige separar la actividad económica privada autorizable de las funciones y servicios propios del Sistema Nacional de Salud, y enlazar el análisis de salud humana con los controles veterinarios, alimentarios y ambientales cuando corresponda.
+
+### 20.3. Servicios de cuidado de adultos mayores y personas con discapacidad
+
+La Resolución 247/2025 del MINSAP, **GOC-2026-272-O35**, fue publicada en la Gaceta Oficial Ordinaria No. 35 de 21 de abril de 2026. Regula el funcionamiento y control de los servicios de cuidados autorizados a ofrecer por actores económicos no estatales a personas adultas mayores o en situación de discapacidad.
+
+Requisitos y controles que deben convertirse en campos independientes:
+
+- Aval de cumplimiento de requisitos previos emitido por el Director General de Salud municipal; la norma prevé un plazo de cinco días desde la solicitud.
+- Local en buenas condiciones, accesible y sin barreras arquitectónicas, con electricidad, agua potable, iluminación y ventilación adecuadas, y entorno ambiental sano.
+- Personal de cuidado certificado por las escuelas territoriales; el titular también debe acreditar su capacitación.
+- Licencia sanitaria y autorización de la autoridad competente.
+- Reserva de al menos el 10 % de las capacidades para necesidades de interés social.
+- Modalidades diurnas, permanentes y combinadas; máximo de 60 personas por local.
+- Protocolos de atención, coordinación con el área de salud, evaluación médica periódica, manejo de medicamentos dentro de los límites descritos por la norma, traslado a centros sanitarios y atención de urgencias por el Sistema Integral de Urgencia.
+- Requisitos de infraestructura, accesibilidad, suministro alternativo de energía, agua, saneamiento, ropa, camas y espacio entre camas.
+- Control municipal mensual durante el primer año y trimestral después; la autorización puede retirarse ante hechos que afecten la dignidad, autodeterminación, seguridad, salud o calidad de vida de las personas cuidadas.
+
+La Resolución entra en vigor treinta días después de su publicación. La atención médica que brinda el área de salud a los beneficiarios forma parte de los servicios gratuitos del Sistema y no puede incluirse en las tarifas del titular del servicio de cuidado. La tarifa de capacitación de cuidadores fue objeto además de la Resolución 50/2026 del MFP, GOC-2026-273-O35.
+
+### 20.4. Licencia sanitaria y servicios ópticos — Resolución 245/2024 MINSAP
+
+La Resolución 245/2024 del MINSAP, **GOC-2024-457-O78**, publicada en la Gaceta Oficial Ordinaria No. 78 de 19 de agosto de 2024, establece requisitos sanitarios y procedimientos de licencia sanitaria para actividades que incluyen tratamiento de alimentos, cuidados de niños, enfermos, personas con discapacidad y adultos mayores, residencias de cuidado y servicios ópticos autorizados. Deroga la Resolución 137/2021.
+
+La regulación establece licencia sanitaria para actividades o proyectos de producción, almacenamiento, transportación o expendio de alimentos y para determinados servicios de cuidado; incluye requisitos comunes sobre aptitud médica del personal, abasto suficiente de agua y disposición de residuos. Para alimentos establece condiciones estructurales e higiénicas, limpieza, desinfección, control de temperaturas y condiciones especiales para productores y expendio ambulatorio.
+
+**Advertencia de trazabilidad:** una ficha digital consultada bajo el título erróneo «Decreto-Ley 90/2024» mezclaba el encabezado de otra norma con el texto de la Resolución 245/2024. La identificación correcta de esta disposición es Resolución 245/2024 MINSAP, GOC-2024-457-O78. PymeCore debe conservar el identificador correcto y evitar propagar el error de catálogo.
+
+### 20.5. Otras normas sanitarias de 2026 detectadas
+
+- Resolución 174/2025 MINSAP, publicada en Gaceta Ordinaria No. 40 de 6 de mayo de 2026, regula la organización de los servicios de salud sexual y reproductiva dentro del Sistema Nacional de Salud, con protocolos y responsabilidades públicas específicas. No constituye una habilitación para que una sociedad privada preste atención clínica sexual o reproductiva.
+- Resolución 115/2026 MINSAP, Gaceta Ordinaria No. 78 de 18 de septiembre de 2026, regula contratación, ubicación, reubicación, promoción, suspensión e inhabilitación de profesionales y técnicos de la salud. Debe revisarse antes de configurar contratación de personal sanitario, aunque la sociedad no preste atención clínica reservada.
+- Resoluciones 114/2026 y 116/2026 MINSAP, también publicadas en Gaceta No. 78, regulan enfermedades profesionales y exámenes médicos ocupacionales. Son relevantes para cumplimiento laboral y salud ocupacional, no títulos de admisibilidad de servicios sanitarios privados.
+- Resolución 4/2026 MINSAP, Gaceta No. 7 Extraordinaria de 17 de enero de 2026, regula la importación excepcional sin carácter comercial de medicamentos e insumos médicos. No equivale a licencia para importar comercialmente, fabricar, distribuir o vender medicamentos.
+
+### 20.6. Parametrización y bloqueos
+
+Para cada actividad relacionada con salud, PymeCore debe registrar: (1) servicio literal; (2) numeral 64, 65 o 66 aplicable; (3) tipo de actor expresamente admitido; (4) autoridad competente; (5) autorización y licencia sanitaria; (6) establecimiento, alcance y capacidad; (7) profesionales, titulaciones y habilitación; (8) registros de productos o equipos; (9) protocolos, inspección, calidad y seguridad; (10) vigencia, suspensión y revocación.
+
+Bloquear o escalar a revisión jurídica si se intenta: (a) transformar una autorización de óptica, farmacia, rehabilitación o cuidado en una autorización de consulta médica general; (b) ofrecer servicios odontológicos o de diagnóstico clínico bajo nombres comerciales distintos; (c) realizar investigación en seres humanos sin la habilitación y asociación expresamente exigidas; (d) abrir una institución para atención de adicciones o trastornos psicosociales; o (e) cobrar dentro del servicio de cuidado la atención médica gratuita que corresponde al Sistema Nacional de Salud.
+
+**Estado:** marco general, reserva del Decreto 160 y regulación de cuidados contrastados en textos publicados. Quedan pendientes la lectura integral y cotejo con PDF de la Resolución 245/2024, revisión de los procedimientos de autorización de farmacia, óptica y rehabilitación, y análisis de las normas sobre dispositivos médicos, medicamentos, establecimientos y profesionales. No se declara cerrado el sector salud.
+
+## 21. Módulo de alimentos e inocuidad — cadena alimentaria, licencias y trazabilidad
+
+**Corte de investigación:** 8 de diciembre de 2026. Este módulo conecta el Decreto-Ley 9/2020 y su Reglamento con la Ley 165/2023 de Salud Pública, la Resolución 245/2024 MINSAP, el Decreto 161/2026 y las normas de comercio interior. La inocuidad se trata como obligación transversal de la cadena y no como una sola licencia de establecimiento.
+
+### 21.1. Autoridad y alcance de la inocuidad alimentaria
+
+El Decreto-Ley 9/2020 «Inocuidad Alimentaria» (GOC-2020-676-O76), su Reglamento aprobado por Decreto 18/2020 (GOC-2020-677-O76), y la Ley 165/2023 de Salud Pública (GOC-2026-122-O9) forman el núcleo normativo localizado.
+
+La Ley 165 atribuye al MINSAP la rectoría de la vigilancia de la inocuidad de los alimentos y dispone que las reglas sanitarias alcancen elaboración, manipulación, almacenamiento, transportación y expendio. También atribuye al MINSAP las disposiciones de registro sanitario y control de importación, exportación y comercialización de alimentos y aditivos. La gestión se coordina con los órganos competentes de agricultura, industria alimentaria, comercio, normalización y otras autoridades.
+
+El Decreto 18/2020 se aplica a personas naturales y jurídicas que intervienen en la cadena alimentaria, desde o en el territorio nacional, incluidas las inversiones en el sector. Por tanto, el cumplimiento no se limita al vendedor final: comprende producción primaria, procesamiento, envase, almacenamiento, transporte, distribución, servicios de comida, importación y exportación.
+
+### 21.2. Licencias sanitarias de establecimientos, transporte y productos
+
+El Decreto 18/2020, artículos 35–43, regula las licencias Sanitaria y Sanitaria Veterinaria:
+
+- Son obligatorias para actividades de cualquier índole relacionadas con alimentos, según la competencia sanitaria o veterinaria aplicable.
+- Se solicitan ante los centros municipales o provinciales correspondientes para establecimientos o instalaciones donde se produzcan, beneficien, procesen, envasen, comercialicen, almacenen, distribuyan o exporten alimentos y productos/materiales conexos.
+- Se otorgan después de inspección sanitaria y cumplimiento de requisitos de la autoridad reguladora.
+- La licencia ampara exclusivamente el establecimiento o transporte, la actividad y el tipo de producto indicados; no debe tratarse como una habilitación general transferible a toda la sociedad o a todas sus sucursales.
+- La autoridad puede retirar la licencia cuando se incumplen las disposiciones sanitarias.
+
+Los artículos 44–53 regulan el Registro Sanitario de alimentos para consumo humano y el registro de alimentos destinados a alimentación animal. El certificado sanitario es relevante para importación y comercialización; la inscripción no exime de inspecciones, certificación ni controles posteriores. Determinados alimentos, aditivos, envases, materiales en contacto, equipos y productos de interés sanitario requieren evaluación y aprobación.
+
+### 21.3. Requisitos operativos a lo largo de la cadena
+
+Los artículos 3–19 del Decreto 18/2020 exigen, entre otros:
+
+- capacitación de manipuladores y productores y evidencia de certificación;
+- exámenes médicos preempleo y periódicos de manipuladores;
+- higiene personal, buenas prácticas y limpieza/desinfección documentada de establecimientos;
+- aprobación y conformidad de contenedores, envases, embalajes y medios auxiliares en contacto con alimentos;
+- control de tiempo y temperatura en elaboración, almacenamiento, distribución y venta;
+- exclusión de alimentos nocivos, adulterados, contaminados, vencidos o preparados, almacenados y transportados en condiciones insalubres;
+- gestión de aditivos, contaminantes, alérgenos y micotoxinas; trazabilidad de cosecha y poscosecha.
+
+Los artículos 54–72 asignan responsabilidad a productores, manipuladores y demás actores; exigen programas de control de alimentos, sistemas de trazabilidad interna, hacia atrás y hacia delante según la función de cada eslabón, registros de origen, materias primas, procesos, controles, fechas y destinos, e información veraz y etiquetado que no induzca a error.
+
+Los artículos 73–80 estructuran el Sistema Nacional de Control y Vigilancia, con inspección basada en riesgos y participación de autoridades y laboratorios reconocidos/acreditados. Los artículos 81–85 regulan controles sanitarios en importación y exportación.
+
+### 21.4. Requisitos específicos de la Resolución 245/2024 MINSAP
+
+La Resolución 245/2024 (GOC-2024-457-O78) desarrolla requisitos sanitarios para producción, almacenamiento, manipulación, transporte y expendio de alimentos. Entre los requisitos descritos en el texto publicado figuran: superficies de trabajo lisas e impermeables, áreas de fregado y utensilios adecuados, limpieza y desinfección sistemáticas, ropa sanitaria, envases autorizados, lavado de manos, cocción por encima de 70 °C durante el tiempo requerido y conservación de refrigerados a 5 °C y congelados a −18 °C. También exige fuentes seguras de materias primas, control de vectores y flujo tecnológico conforme a las disposiciones de la industria alimentaria para productores.
+
+El expendio ambulatorio se limita a productos de bajo riesgo epidemiológico que no requieran conservación especial y cuya exposición ambiental no genere riesgo. No debe extrapolarse esta excepción a comidas preparadas, productos cárnicos, lácteos u otros alimentos perecederos.
+
+### 21.5. Transporte y almacenamiento de alimentos
+
+La licencia sanitaria del transporte es específica para el medio y tipo de producto amparados. PymeCore debe relacionar la matriz de inocuidad con la sección 19 de transporte, sin confundir la LOT con la licencia sanitaria:
+
+- LOT: autoriza el servicio de transporte en el ámbito y modalidad correspondientes.
+- Licencia Sanitaria/Sanitaria Veterinaria: habilita el vehículo o instalación y el tipo de producto para la actividad alimentaria.
+- Controles de inocuidad: limpieza, segregación, control de temperatura, protección contra contaminación, trazabilidad, documentación de carga y condiciones de transporte.
+
+La posesión de una licencia no debe presumirse extensiva a otros vehículos, almacenes, sucursales, categorías de alimentos o modalidades no descritas en ella.
+
+### 21.6. Agricultura, contratación y comercialización
+
+El Decreto 161/2026 (GOC-2026-506-O75) actualiza parcialmente el Decreto 143 sobre comercialización agropecuaria y forestal, según la sección 16 de esta matriz. La eliminación puntual del requisito de incluir determinadas actividades agropecuarias/forestales en el objeto social o proyecto de trabajo no suprime las obligaciones de inocuidad, sanidad animal/vegetal, trazabilidad, calidad, almacenamiento, transporte ni las categorías del Decreto 160.
+
+El módulo debe vincular cada lote con productor/proveedor, origen, fecha, certificado o declaración aplicable, controles de calidad, almacenamiento, transporte, destinatario y destino comercial. Para productos orgánicos o agroecológicos certificados, conservar la evidencia de certificación cuando se pretenda aplicar el tratamiento diferenciado de precios descrito en la sección 16.
+
+### 21.7. Comercio interior y requisitos del establecimiento
+
+Los Decretos 167/2026 y 168/2026, y las Resoluciones 23, 24 y 25/2026 del MINCIN (Gaceta Ordinaria No. 69 de 28 de agosto de 2026), ya se describen en la sección 14. Para alimentos deben combinarse con las licencias sanitarias, sin sustituirlas:
+
+1. autorización de la actividad y correspondencia con el objeto social cuando proceda;
+2. inscripción/licencia del Registro Central Comercial y clasificación correcta del establecimiento;
+3. requisitos técnicos del comercio, pagos, información al consumidor y condiciones de almacenamiento;
+4. licencia Sanitaria o Sanitaria Veterinaria para establecimiento, transporte y tipo de producto;
+5. registro sanitario del producto cuando sea exigible;
+6. trazabilidad, etiquetado, control de temperatura, capacitación, limpieza y vigilancia sanitaria.
+
+Una licencia del Registro Central Comercial no equivale a una licencia sanitaria. Del mismo modo, una licencia sanitaria no sustituye el registro comercial ni resuelve la admisibilidad del actor bajo el numeral 25 del Anexo del Decreto 160.
+
+### 21.8. Modelo de datos y bloqueos de PymeCore
+
+Para cada actividad alimentaria, producto, local y vehículo, registrar de forma separada:
+
+- eslabón de cadena: producción primaria, beneficio, procesamiento, envasado, almacenamiento, transporte, distribución, expendio, restauración/catering, importación o exportación;
+- actor y actividad admitida bajo el Decreto 160, Decreto 161 y demás normas sectoriales;
+- autoridad sanitaria o veterinaria y licencia aplicable;
+- identificador del establecimiento/vehículo, domicilio, alcance, tipo de producto, fecha de emisión y vencimiento;
+- registro sanitario/certificado del producto, lote, fabricante, origen y destino;
+- capacitación y aptitud médica del personal;
+- plan de limpieza, desinfección y control de plagas;
+- controles de tiempo/temperatura, agua, residuos, envases y materiales en contacto;
+- sistema de trazabilidad y registros de proveedores, transformación, transporte y destinatarios;
+- inspecciones, hallazgos, medidas correctivas, retención, retirada o revocación.
+
+**Bloqueos recomendados:** (a) no habilitar la venta/producción de alimentos por el mero objeto social o licencia comercial; (b) no reutilizar una licencia sanitaria de un establecimiento o vehículo en otro; (c) no permitir producto sin registro sanitario cuando sea obligatorio; (d) impedir distribución de lotes sin trazabilidad mínima; (e) no aceptar alimentos vencidos, contaminados o transportados fuera de condiciones seguras; (f) exigir revisión de autoridad cuando el producto, aditivo, envase o tecnología requiera aprobación; y (g) escalar cualquier incidente de inocuidad, alerta o fraude alimentario.
+
+### 21.9. Fuentes y reservas
+
+- Ley 165/2023, GOC-2026-122-O9, Gaceta Ordinaria No. 9, 23/01/2026: https://www.cibercuba.com/s/gacetaoficial/ley-165-de-2023-de-asamblea-nacional-del-poder-popular.
+- Decreto-Ley 9/2020, GOC-2020-676-O76, y Decreto 18/2020, GOC-2020-677-O76, Gaceta Ordinaria No. 76, 30/10/2020: https://www.cibercuba.com/s/gacetaoficial/decreto-18-de-2020-de-consejo-de-ministros.
+- Resolución 245/2024 MINSAP, GOC-2024-457-O78, Gaceta Ordinaria No. 78, 19/08/2024: https://www.directoriocubano.com/servicios/gaceta-oficial/norma/goc-2024-457-o78/.
+- Resolución 247/2025 MINSAP, GOC-2026-272-O35, y Resolución 50/2026 MFP, GOC-2026-273-O35, Gaceta Ordinaria No. 35, 21/04/2026: https://www.directoriocubano.com/servicios/gaceta-oficial/2026/ordinaria/35/.
+- Decreto 161/2026, GOC-2026-506-O75, Gaceta Ordinaria No. 75, 09/09/2026: https://faolex.fao.org/docs/pdf/cub247630.pdf.
+
+**Reservas pendientes:** incorporar al corpus los PDF de las Gacetas No. 9/2026, 35/2026 y 78/2024, así como los ejemplares de 2020 si no están ya en el repositorio; cotejar los textos íntegros y anexos de la Resolución 245/2024 y de las normas de higiene específicas; revisar procedimientos actuales del Registro Sanitario y licencias sanitarias/veterinarias; identificar normas sectoriales de sanidad vegetal y animal, producción industrial, mataderos, lácteos, pesca, agua y envases; y comprobar modificaciones posteriores al Decreto 18/2020 y Resolución 245/2024. El módulo es una base de cumplimiento, no una certificación sanitaria ni una autorización para comercializar productos.
