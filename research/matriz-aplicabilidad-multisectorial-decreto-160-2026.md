@@ -759,3 +759,86 @@ La Resolución 91/2023 del CITMA regula la declaración y valoración del daño 
 - Resolución 91/2023 CITMA, daño ambiental: https://www.cibercuba.com/s/gacetaoficial/resolucion-91-de-2023-de-ministerio-de-ciencia-tecnologia-y-medio-ambiente
 
 **Pendiente antes de cerrar el módulo:** cotejar el PDF de la Gaceta No. 87/2023 y los ejemplares de las normas de aguas y construcción con el corpus documental del proyecto; identificar modificaciones posteriores de la Ley 124/2017, Decreto 337/2017 y Decreto 327/2014; obtener el texto íntegro de las normas de desarrollo sobre residuos ordinarios y reciclaje; verificar el alcance de los numerales 24, 46 y 72 del Decreto 160 frente a cada modelo de negocio; y revisar los procedimientos territoriales vigentes de licencias de obra y compatibilidad urbanística. Este módulo no constituye autorización ambiental, hidráulica ni constructiva.
+
+
+## 24. Energía, minería y recursos naturales
+
+**Corte:** 8 de diciembre de 2026. Este módulo complementa las secciones 17 (petróleo y gas) y 23 (medio ambiente, aguas y residuos). Distingue generación para autoconsumo, entrega de excedentes al Sistema Electroenergético Nacional (SEN), prestación de servicios energéticos a terceros, explotación de recursos minerales y actividades reservadas o concesionadas.
+
+### 24.1. Correspondencia con el Anexo Único del Decreto 160/2026
+
+Los numerales directamente relacionados son:
+
+- **Numeral 3:** extracción de petróleo crudo y gas natural, bajo el régimen específico de concesión/asociación/inversión descrito en el Anexo y concordante con el Decreto-Ley 135/2026 y el Decreto 184/2026, ya tratados en la sección 17.
+- **Numeral 4:** extracción de minerales metalíferos; el Anexo diferencia el tratamiento del TCP, la pequeña minería en zonas controladas y los proyectos de gran minería mediante los mecanismos previstos.
+- **Numeral 5:** explotación de otras minas y canteras, sujeta a autorizaciones y licencias.
+- **Numeral 21:** transmisión, distribución y comercialización de energía eléctrica por la red nacional, categoría AC y sometida a los límites y habilitaciones que establece el propio numeral.
+- **Numeral 22:** fabricación de gas y distribución de combustibles gaseosos por tuberías, no autorizada a actores económicos no estatales.
+- **Numeral 24:** descontaminación y otros servicios de gestión de desechos, condicionados y sujetos a la delimitación literal de sus excepciones.
+
+La generación eléctrica para autoconsumo mediante paneles solares no debe confundirse con operar la red nacional, prestar servicios de distribución o comercializar electricidad como negocio independiente. Tampoco la autorización para vender excedentes al SEN convierte al productor en operador de red ni le concede una licencia general para suministrar electricidad a terceros.
+
+### 24.2. Fuentes renovables y eficiencia energética: Decreto-Ley 345/2017
+
+El Decreto-Ley 345/2017, «Del desarrollo de las fuentes renovables y el uso eficiente de la energía», publicado en Gaceta Ordinaria No. 95 de 28/11/2019 (GOC-2019-1063-O95), promueve el uso de fuentes renovables, el autoabastecimiento y la venta de excedentes al SEN. Su artículo 15 reconoce la producción de energía por consumidores, incluido el sector residencial, y prevé la venta de excedentes bajo las condiciones del régimen eléctrico.
+
+Esta habilitación de productor-consumidor debe leerse junto con las normas técnicas, los contratos con la Unión Eléctrica, la conexión a la red, los equipos de medición y protección, y las reglas de seguridad eléctrica. No constituye autorización general para construir y operar parques generadores comerciales, comercializar electricidad a terceros o gestionar redes.
+
+### 24.3. Decreto 110/2024: control de portadores energéticos
+
+El Decreto 110/2024, «Regulaciones para el Control y Uso Eficiente de los Portadores Energéticos y las Fuentes Renovables de Energía» (GOC-2024-648-O115, Gaceta Ordinaria No. 115, 26/11/2024), incluye expresamente en su ámbito a los actores económicos no estatales, entre ellos MIPYMES privadas, TCP y cooperativas no agropecuarias. Establece reglas de control y uso eficiente de portadores energéticos y fuentes renovables, así como medidas y autoridades de inspección y control, incluso en régimen de contingencia eléctrica.
+
+**Consecuencia para PymeCore:** la gestión energética no es solo una cuestión de costos internos. Debe registrarse el consumo por portador, la asignación y control de combustibles, el cumplimiento de medidas de ahorro y contingencia, los responsables, las inspecciones y las medidas correctivas. La matriz debe evitar tratar las obligaciones del Decreto 110 como si fueran una licencia para prestar servicios energéticos a terceros.
+
+### 24.4. Contratos fotovoltaicos y venta de energía al SEN
+
+La Resolución 76/2025 del MINEM (GOC-2026-242-O30, Gaceta Ordinaria No. 30, 26/03/2026) contiene indicaciones a la Unión Eléctrica para elaborar contratos de potencia instalada en parques solares fotovoltaicos con personas naturales y jurídicas. Deroga la Resolución 242/2021. Su aplicación es contractual y no debe transformarse en una licencia universal de generación o comercialización.
+
+La Resolución 179/2026 del MFP (GOC-2026-439-O66, Gaceta Ordinaria No. 66, 07/08/2026) modificó la tarifa aprobada por la Resolución 114/2026 y estableció 90 CUP/kWh para la electricidad producida con fuentes renovables y entregada al SEN por productores residenciales y no residenciales, en cualquier horario. La tarifa se refiere a energía efectivamente entregada al SEN; no equivale a un precio general de venta de electricidad entre particulares ni elimina los requisitos de conexión y contratación.
+
+La Resolución 180/2026 del MFP, publicada en la misma Gaceta No. 66, se identifica como norma de incentivos fiscales para fuentes renovables. Debe revisarse su texto íntegro y su interacción con las reglas tributarias generales antes de calcular exenciones o beneficios para un proyecto concreto.
+
+### 24.5. Minería: Ley 76/1994 y Decreto 222/1997
+
+La Ley 76/1994, Ley de Minas, y su Reglamento, Decreto 222/1997, establecen el régimen de permisos y concesiones mineras. La Ley contempla concesiones de investigación geológica, explotación y procesamiento; los derechos concretos dependen del acto concesional, sus minerales, área, plazo, fase y condiciones. La existencia de una concesión de investigación no autoriza automáticamente explotación comercial, y una concesión de explotación no debe presumirse extensiva a minerales, áreas o procesos que no estén comprendidos expresamente.
+
+La Ley 150/2022 añade un requisito ambiental transversal: su artículo 65 exige evaluación de impacto ambiental para investigación geológica, explotación y procesamiento minero, con independencia de la escala o forma de producción, directa o indirecta. El artículo 66 obliga a rehabilitar las áreas degradadas o aplicar las medidas de compensación dispuestas por la autoridad ambiental. Por tanto, el expediente minero debe contener tanto el título minero como la licencia ambiental y sus condiciones.
+
+La actividad minera debe modelarse por fase: reconocimiento; investigación geológica/prospección; exploración; explotación; procesamiento/beneficio; transporte; almacenamiento; comercialización; cierre y rehabilitación. Cada fase debe asociarse a los derechos y autorizaciones que expresamente la cubren. No inferir que el contratista de un concesionario se convierte en titular de derechos mineros ni que un contrato privado sustituye el título otorgado por autoridad competente.
+
+### 24.6. Actos mineros individualizados publicados en 2026
+
+La revisión de las publicaciones del MINEM identifica en 2026 resoluciones y acuerdos particulares sobre otorgamiento, prórroga, ampliación y extinción de concesiones o permisos, entre ellos las Resoluciones 16, 17, 22, 24 y 25/2026 y acuerdos publicados en Gacetas Extraordinarias No. 49 y 76. Estos actos no crean una habilitación general para cualquier sociedad: documentan decisiones sobre titulares, minerales, áreas y plazos concretos.
+
+PymeCore debe almacenar cada título como autorización individualizada con: titular legal; tipo de derecho; mineral o recurso; coordenadas y superficie; fase autorizada; vigencia y prórrogas; obligaciones de inversión e información; servidumbres; condiciones ambientales; plan de cierre; garantías; y causas de suspensión, extinción o caducidad. Antes de admitir una actividad minera se debe comprobar el acto concesional vigente y que la persona jurídica solicitante sea su titular o actúe bajo una relación jurídicamente válida que no implique transferencia informal del derecho.
+
+### 24.7. Petróleo, gas y otros recursos energéticos
+
+La sección 17 ya incorpora el Decreto-Ley 135/2026 y el Decreto 184/2026 para exploración, explotación, refinación, transporte, almacenamiento y comercialización de petróleo, gas y derivados. Este módulo no duplica su análisis, pero establece las conexiones necesarias:
+
+- Numeral 3 del Anexo Decreto 160: admisibilidad del actor y mecanismo de concesión/asociación/inversión.
+- Decreto-Ley 135/2026 y Decreto 184/2026: derechos y permisos sectoriales, registro y control minero-petrolero.
+- Ley 150/2022: evaluación ambiental de actividades mineras, perforación, depósitos, refinerías, instalaciones de hidrocarburos y proyectos con impacto significativo.
+- Decreto 110/2024: control de portadores energéticos y contingencias.
+- Normas de seguridad industrial, transporte, almacenamiento, prevención de derrames, emisiones y cierre: habilitaciones adicionales según instalación y actividad.
+
+No extender las reglas de petróleo y gas a generación renovable ni aplicar las autorizaciones de autoconsumo fotovoltaico a extracción, refinación o comercialización de combustibles.
+
+### 24.8. Modelo de datos y bloqueos de PymeCore
+
+Registrar por separado: (1) autoconsumo o actividad económica energética para terceros; (2) fuente primaria y tecnología; (3) potencia instalada y energía generada/entregada; (4) punto de conexión, contrato y medición con la empresa eléctrica; (5) licencia o autorización sectorial; (6) permisos de construcción y uso del suelo; (7) licencia ambiental y evaluación de impacto; (8) portadores energéticos consumidos y controles del Decreto 110; (9) título minero y fase autorizada; (10) mineral, área, coordenadas y plazo; (11) contratos con titular concesionario y alcance real del servicio; (12) seguridad industrial y planes de contingencia; (13) rehabilitación, cierre y garantías; y (14) inspecciones, incidentes, sanciones y vencimientos.
+
+**Bloqueos:** (a) no confundir autoconsumo fotovoltaico con operación de red o comercialización eléctrica; (b) no reconocer venta de excedentes sin contrato y conexión conforme al régimen aplicable; (c) no aplicar la tarifa de 90 CUP/kWh a operaciones distintas de la energía entregada al SEN; (d) no iniciar investigación geológica, explotación o procesamiento minero sin los títulos y evaluación ambiental que correspondan; (e) no presumir que concesión de investigación permite explotación; (f) no extender una concesión a minerales, áreas, fases o sociedades no cubiertos; (g) bloquear fabricación de gas/distribución por tuberías cuando corresponda al numeral 22; (h) no aceptar contratos privados como sustitutos de concesiones; y (i) exigir revisión jurídica para servicios auxiliares prestados a concesionarios cuando puedan constituir ejercicio indirecto de actividad reservada.
+
+### 24.9. Fuentes y reservas
+
+- Decreto-Ley 345/2017, GOC-2019-1063-O95, y Resoluciones 123 y 124/2019 MINEM: https://www.directoriocubano.com/servicios/gaceta-oficial/2019/ordinaria/95/
+- Decreto 110/2024, GOC-2024-648-O115: https://www.directoriocubano.com/servicios/gaceta-oficial/2024/ordinaria/115/
+- Resolución 76/2025 MINEM, GOC-2026-242-O30: https://www.directoriocubano.com/servicios/gaceta-oficial/norma/goc-2026-242-o30/
+- Resolución 179/2026 MFP, GOC-2026-439-O66: https://www.cibercuba.com/s/gacetaoficial/resolucion-179-de-2026-de-ministerio-de-finanzas-y-precios
+- Resolución 180/2026 MFP, Gaceta Ordinaria No. 66/2026: https://www.directoriocubano.com/servicios/gaceta-oficial/2026/ordinaria/66/
+- Ley 76/1994, Ley de Minas, y Decreto 222/1997, Reglamento: https://faolex.fao.org/docs/pdf/cub43005.pdf
+- Ley 150/2022, GOC-2023-771-O87: https://www.directoriocubano.com/servicios/gaceta-oficial/norma/goc-2023-771-o87/
+- Actos particulares mineros de 2026: https://www.cibercuba.com/s/gacetaoficial/organismo/ministerio-de-energia-y-minas
+
+**Pendiente antes de cerrar el módulo:** cotejar en PDF oficial la Ley 76 y el Decreto 222 con sus modificaciones; verificar el texto íntegro y vigencia de las Resoluciones 76/2025 y 180/2026; inventariar normas técnicas de conexión, seguridad eléctrica, generación distribuida, almacenamiento en baterías y comercialización; revisar las concesiones y actos particulares relevantes para cada proyecto; y cotejar integralmente las normas de hidrocarburos ya registradas en la sección 17. La revisión web de actos concesionales es un mapa de fuentes, no un registro exhaustivo ni una certificación de titularidad.
