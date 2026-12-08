@@ -142,3 +142,84 @@ La edición concordada de enero de 2026 es anterior al DL 133/2026. Por tanto, e
 **Impacto para PymeCore:** el modelo no debe incluir porcentajes ni escalas tributarias como reglas estatutarias permanentes. Debe prever que la distribución de utilidades y dividendos se acuerde y ejecute con cumplimiento de las obligaciones tributarias vigentes, manteniendo los detalles en una matriz fiscal actualizable.
 
 Fuentes: Ley 113/2012 concordada GOC-2026-19-ES1, art. 26.2 y arts. 305–309; DL 133/2026, art. 1.2. Reproducción digital de la Gaceta consultada; cotejo de PDF oficial y análisis de disposiciones fiscales posteriores pendiente.
+
+
+## 13. Precisión necesaria sobre el umbral laboral de cincuenta trabajadores
+
+Debe evitarse una conclusión excesiva a partir de los artículos 392 y 393 de la Ley 189/2026. El artículo 382.2 distingue expresamente las vías prejudiciales por sector:
+- sector estatal: Órganos de Justicia Laboral como vía prejudicial obligatoria;
+- sector no estatal: órganos o comisiones internas de solución de conflictos en las entidades que cuenten con instancia prejudicial prevista en sus normas internas; el texto menciona cooperativas, MIPYMES, formas asociativas y otras aprobadas;
+- acceso directo a tribunales en los supuestos no estatales sin procedimiento interno previo que describe el propio artículo.
+
+Los artículos 392 y 393 regulan la organización y excepciones de los Órganos de Justicia Laboral en entidades a partir de la plantilla aprobada. No debe equipararse sin análisis el Órgano de Justicia Laboral del régimen general con los órganos o comisiones internos del sector no estatal del artículo 382.2.b. La extensión de la mención “MIPYMES” a empresas privadas con más de cien debe examinarse junto al artículo 1.2 del DL 133/2026 y al contexto procesal específico.
+
+**Conclusión corregida:** existe un umbral legal de cincuenta trabajadores para la organización de Órganos de Justicia Laboral en los supuestos a los que se aplican los artículos 392–393, pero aún no se ha demostrado que ese mecanismo se aplique de forma idéntica a todas las empresas privadas. La ficha PymeCore registrará plantilla aprobada y número de personas ocupadas como datos distintos, y marcará el régimen de conflictos laborales como “pendiente de determinación jurídica” hasta completar esta articulación.
+
+## 14. Inspección y sanciones laborales: Decreto 179/2026
+
+El Decreto 179/2026, GOC-2026-541-O78, publicado junto a la Ley 189/2026 en la Gaceta Oficial No. 78 Ordinaria de 18 de septiembre de 2026, regula contravenciones y sanciones en materia de trabajo y seguridad social.
+
+- Artículo 1.2: se aplica a empleadores radicados en Cuba, con independencia del sector.
+- Artículo 3: cuando el empleador es persona jurídica, responde la entidad, sin perjuicio de la responsabilidad personal del infractor.
+- El Decreto clasifica contravenciones como graves o muy graves y prevé sanciones administrativas.
+
+**Comparación por dimensión:** no se identifica en el ámbito general del Decreto 179 un umbral de cien personas que excluya o modifique su aplicación. La sujeción deriva de la condición de empleador. Deben revisarse los tipos concretos de infracción, sanciones y normas especiales por actividad.
+
+**Impacto PymeCore:** no reproducir en estatutos el catálogo sancionador. Incorporar en el módulo de cumplimiento laboral una referencia a la responsabilidad de la persona jurídica y a la necesidad de reglamentos, contratos y controles internos conformes con la legislación.
+
+## 15. Seguridad social: desarrollo reglamentario posterior
+
+Además del DL 140/2026, debe considerarse el Decreto 186/2026, GOC-2026-656-O97, publicado en la Gaceta Oficial No. 97 Ordinaria de 18 de noviembre de 2026. Modifica el Decreto 283/2009, Reglamento de la Ley de Seguridad Social, en materia de cálculo de pensiones, acreditación de tiempos de servicio y cuidado de familiares.
+
+El Decreto 186 explica que el DL 140/2026 elimina límites de escalas de contribución en regímenes especiales del sector no estatal, regula la pluriactividad y perfecciona reglas de contribución y cálculo de prestaciones. Su texto modifica los artículos 195, 216 y 217 del Decreto 283 y ordena publicar una versión actualizada, anotada y concordada del Reglamento.
+
+El Decreto 186 no establece, en los artículos revisados, una diferencia general de afiliación entre MIPYMES y empresas privadas de más de cien; la afiliación de socios de ambas categorías queda expresamente contemplada por el DL 140 al modificar el DL 92.
+
+**Pendiente:** obtener y revisar la versión concordada de los Decretos 283 y DL 92 prometida por las disposiciones finales, así como las normas de implementación. No declarar cerrado el cálculo de bases o prestaciones solo con el DL 140.
+
+## 16. Actividades autorizadas, condicionadas o no autorizadas: Decreto 160/2026
+
+El Decreto 160/2026, GOC-2026-412-O62, publicado en la Gaceta Oficial No. 62 Ordinaria de 28 de julio de 2026, regula actividades no autorizadas o condicionadas para empresas privadas, MIPYMES privadas, cooperativas no agropecuarias y trabajadores por cuenta propia.
+
+- Artículo 1: incluye expresamente a las empresas privadas y a las MIPYMES.
+- Artículo 3: permite actividades lícitas salvo las identificadas como no autorizadas o condicionadas en el Anexo Único, sin perjuicio de licencias, certificaciones y límites aplicables.
+- Artículo 4: diferencia prohibición absoluta, actividad no autorizada a actores no estatales, actividad no autorizada a trabajadores por cuenta propia (pero admisible para empresas privadas, MIPYMES y cooperativas) y actividad autorizable o condicionada.
+- Artículo 5: exige interpretación literal, sin analogía ni extensión, y establece que la descripción del Anexo prevalece sobre el código CNAE, que sirve como referencia estadística e interpretativa.
+- Disposición derogatoria: deroga el Decreto 107/2024.
+
+**Comparación por dimensión:** el Decreto 160 diferencia categorías de actores económicos, pero no se ha identificado en el texto general un umbral de cien personas ocupadas que por sí mismo cambie la autorización de actividades entre MIPYMES y empresas privadas de más de cien. Cada actividad debe cotejarse con la descripción literal del Anexo y con sus habilitaciones sectoriales.
+
+**Impacto PymeCore:** la ficha de objeto social debe incorporar un control de actividad por descripción literal, autorización/licencia, condiciones y autoridad competente. No debe confiar únicamente en el código CNAE ni permitir que la cláusula de objeto social describa una actividad prohibida o no habilitada.
+
+## 17. Actualización tributaria hasta el 8 de diciembre de 2026
+
+La Resolución 208/2026 del MFP, GOC-2026-653-O95, publicada en la Gaceta Oficial No. 95 Ordinaria de 16 de noviembre de 2026, establece incentivos fiscales para actores económicos estatales y no estatales que inviertan en proyectos de infraestructura social o realicen donaciones a entidades estatales dedicadas a fines sociales. Incluye bonificaciones sobre Impuesto sobre Utilidades e Impuesto sobre los Ingresos Personales y beneficios para actores dedicados fundamentalmente a actividades y servicios sociales, sujetos a las condiciones y autorizaciones de la norma.
+
+**Comparación por dimensión:** el texto localizado formula los beneficios para actores estatales y no estatales conforme a sus supuestos, no como un beneficio reservado exclusivamente a MIPYMES ni como una obligación distinta para empresas de más de cien. La elegibilidad depende del tipo de contribuyente, inversión/donación, actividad, porcentaje de ingresos y autorización aplicable.
+
+El Decreto-Ley 142/2026, GOC-2026-666-O98, publicado en la Gaceta Oficial No. 98 Ordinaria de 24 de noviembre de 2026, modifica los artículos 3.1 y 41 de la Ley 181/2025 del Presupuesto del Estado para 2026, relativos al déficit y deuda pública máximos. En el texto localizado no introduce una modificación directa de los tipos o deberes tributarios empresariales comparados en esta matriz.
+
+La revisión del catálogo anual de normas de 2026 identifica como última publicación a la fecha de corte la Gaceta Oficial No. 99 Ordinaria de 3 de diciembre de 2026, con el Decreto 185/2026 sobre relaciones de trabajo de funcionarios y trabajadores designados de la Aduana General de la República. No se ha identificado en esa publicación una regla general nueva para MIPYMES o empresas privadas de más de cien.
+
+## 18. Fuentes adicionales consultadas
+
+8. Decreto 160/2026, GOC-2026-412-O62: https://www.cibercuba.com/s/gacetaoficial/decreto-160-de-2026-de-consejo-de-ministros
+9. Decreto 179/2026, GOC-2026-541-O78: https://www.cibercuba.com/s/gacetaoficial/decreto-179-de-2026-de-consejo-de-ministros
+10. Decreto 186/2026, GOC-2026-656-O97: https://www.cibercuba.com/s/gacetaoficial/decreto-186-de-2026-de-consejo-de-ministros
+11. Resolución 208/2026, GOC-2026-653-O95: https://www.cibercuba.com/s/gacetaoficial/resolucion-208-de-2026-de-ministerio-de-finanzas-y-precios
+12. Decreto-Ley 142/2026, GOC-2026-666-O98: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-142-de-2026-de-consejo-de-estado
+13. Catálogo de normas publicadas en 2026 (corte de consulta 8/12/2026): https://www.cibercuba.com/s/gacetaoficial/2026
+
+## 19. Conclusiones comparativas actualizadas
+
+1. **Societario:** núcleo común para MIPYMES y empresas privadas de más de cien, dentro del DL 88 reformado.
+2. **Clasificación:** el umbral de cien personas ocupadas, incluidos los socios, define las categorías empresariales.
+3. **Laboral:** el Código de Trabajo y el Decreto 179 alcanzan a empleadores con independencia del sector; existe un umbral de cincuenta trabajadores según plantilla aprobada para los Órganos de Justicia Laboral en el ámbito correspondiente, pero su articulación con los mecanismos prejudiciales del sector no estatal requiere análisis.
+4. **Seguridad social:** el DL 140 incluye expresamente a los socios de ambas categorías en el régimen especial del DL 92, con afiliación obligatoria salvo excepciones; contribución del veinte por ciento de la base definida, no inferior al salario mínimo, sujeto a las reglas de actualización y transición.
+5. **Actividades económicas:** el Decreto 160 regula expresamente tanto empresas privadas como MIPYMES; la autorización depende del tipo de actividad y condiciones del Anexo, no se ha identificado un umbral general de cien.
+6. **Tributación:** no se ha probado una tasa general diferenciada por superar cien. Hay reglas para socios/dividendos y contribuciones específicas, además de incentivos focalizados como Resolución 208/2026; se requiere concordar Ley 113 con DL 133 y normas posteriores.
+7. **Contabilidad:** el alcance de Resolución 351/2021 respecto de empresas privadas de más de cien y cualquier obligación diferenciada sigue pendiente.
+8. **Auditoría y control:** DL 88 impone control interno atendiendo a características; no se ha localizado obligación universal de auditoría externa por superar cien.
+9. **Corte temporal:** se revisó el catálogo de normas de 2026 hasta la Gaceta No. 99 Ordinaria, de 3 de diciembre de 2026; la búsqueda no sustituye el cotejo de los PDF oficiales.
+
+**Estado:** investigación ampliada, todavía preliminar. Requiere cotejo con PDF auténticos, revisión de las normas complementarias laborales y contables, textos concordados de seguridad social, y verificación de vigencia. No es dictamen final ni habilita redacción de estatutos definitivos.
