@@ -33,12 +33,13 @@ El Decreto-Ley 88 regula distintas formas de propiedad (estatal, privada, mixta 
 
 ### 2.3. Tamaño y posible extensión a empresas privadas con más de cien trabajadores
 
-La redacción del artículo 4 modificada en 2026 clasifica las MIPYMES por personas ocupadas, incluidos los socios:
+La redacción del artículo 4, modificada por el DL 133/2026, clasifica las categorías comprendidas en el régimen por el indicador de personas ocupadas, incluidos los socios:
 - Microempresa: de 1 a 10 personas ocupadas.
 - Pequeña empresa: de 11 a 35 personas ocupadas.
 - Mediana empresa: de 36 a 100 personas ocupadas.
+- Empresa privada de mayor dimensión: más de 100 personas ocupadas.
 
-La referencia a empresas privadas con más de cien trabajadores aparece separadamente en la delimitación del ámbito subjetivo ampliado del Decreto-Ley 88, tras la modificación del Decreto-Ley 133/2026. No debe añadirse automáticamente esa categoría a la clasificación del artículo 4 ni equipararse «trabajadores» con «personas ocupadas, incluidos los socios» sin verificar las definiciones y el contexto de cada precepto.
+La denominación del ámbito ampliado en el título y en otros preceptos es «empresas privadas con más de cien (100) trabajadores»; sin embargo, el artículo 4 formula expresamente el indicador de clasificación como personas ocupadas, incluidos los socios. Por tanto, para clasificar la dimensión empresarial conforme al DL 88 reformado debe aplicarse ese indicador legal y no separar artificialmente dos magnitudes en el umbral de cien. Los umbrales de trabajadores, plantilla aprobada o trabajadores por centro que establezcan normas laborales específicas sí deben registrarse de manera independiente.
 
 **Alcance operativo provisional:** se mantienen ambas categorías bajo investigación para no excluir obligaciones relevantes. El responsable del proyecto debe confirmar expresamente el alcance definitivo antes de cerrar esta cuestión.
 
@@ -197,3 +198,10 @@ Dos disposiciones requieren tratamiento específico en la matriz de obligaciones
 La Resolución 57/2026, GOC-2026-551-O78, ya identificada en el diagnóstico, regula la gestión de seguridad y salud en el trabajo y contiene el umbral de más de veinticinco trabajadores para el Comité de Seguridad y Salud. Estos indicadores se determinan por entidad/centro, riesgo y puesto, y no se confunden con el criterio societario de personas ocupadas.
 
 **Reserva:** el índice y los textos se consultaron en reproducciones digitales de la Gaceta. El cotejo del PDF auténtico oficial, anexos íntegros y alcance individual de las disposiciones sectoriales permanece pendiente.
+
+
+## 10. Precisión interpretativa del umbral de dimensión empresarial
+
+La revisión del texto íntegro del DL 133/2026 (GOC-2026-475-O71), artículo 2, y del DL 88/2024 concordado (GOC-2026-496-ES12), artículo 4, obliga a precisar la redacción anterior: el artículo 4 utiliza el indicador de personas ocupadas, incluidos los socios, para clasificar tanto las MIPYMES como la categoría de empresa privada de mayor dimensión (más de cien). La expresión «más de cien trabajadores» aparece en la denominación y delimitación del ámbito legal, pero no debe llevar a ignorar el indicador de clasificación que el propio artículo 4 establece. Se mantienen separados únicamente los umbrales laborales específicos (trabajadores por centro, plantilla aprobada, etc.) previstos en otras normas.
+
+Esta precisión corrige cualquier formulación previa del diagnóstico que presentara «trabajadores» y «personas ocupadas» como dos umbrales independientes para clasificar la dimensión societaria.
