@@ -91,6 +91,14 @@ Comentario: [issuecomment-7526201588](https://github.com/Osleyder1985/PymeCore/i
 
 **Estado:** los tres PDF están adjuntos al Issue #13 y sus enlaces directos se registran en este índice. La herramienta GitHub conectada permite recuperar los enlaces del comentario, pero no descargar estos PDF binarios para efectuar la comparación SHA-256 posterior a la carga. La verificación de integridad binaria permanece pendiente.
 
+## Fuente posterior identificada: modificación del Presupuesto 2026
+
+La revisión de las normas posteriores a la Ley 181/2025 identificó el Decreto-Ley 142/2026, publicado en la Gaceta Oficial, Edición Ordinaria No. 98, de 24 de noviembre de 2026, identificador GOC-2026-666-O98. Modifica los artículos 3.1 y 41 de la Ley 181/2025: actualiza el déficit máximo del Presupuesto 2026 y el límite de deuda pública. No modifica los artículos 19 ni 53 de la Ley 181, que contienen respectivamente la contribución patronal del 14 % para empleadores de beneficiarios del régimen general y el tipo general del 35 % del Impuesto sobre Utilidades para 2026, sin perjuicio de excepciones.
+
+**PDF auténtico pendiente:** Gaceta Ordinaria No. 98/2026 (GOC-2026-666-O98), que contiene el DL 142/2026. El texto se identificó en reproducciones digitales, pero el PDF no ha sido adjuntado todavía al Issue #13. Debe solicitarse para completar la trazabilidad primaria.
+
+Enlace de consulta del texto: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-142-de-2026-de-consejo-de-estado
+
 ## Verificaciones documentales iniciales
 
 1. La Edición Especial No. 12 de 2026 identifica expresamente el Decreto-Ley 88/2024 como «Anotada y Concordada», código GOC-2026-496-ES12. Su nota inicial indica que cumple el mandato de actualización, revisión y concordancia previsto en la Disposición Final Segunda del Decreto-Ley 133/2026.
