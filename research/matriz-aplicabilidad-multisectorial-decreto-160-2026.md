@@ -272,3 +272,12 @@ El Decreto 160, numeral 63, limita algunas actividades educativas a trabajadores
 
 ## 12. Corrección de trazabilidad
 La referencia previa en esta matriz a “GOC-2026-540-O78” para la Resolución 30/2026 del MINED era incorrecta y queda sustituida por **GOC-2026-477-O71**. GOC-2026-540-O78 corresponde a la Ley 189/2026, Código de Trabajo. La Resolución 30/2026 del Ministerio de Cultura en Gaceta No. 78 es una norma diferente.
+
+
+## 13. Recepción del PDF de Gaceta No. 62/2026 y estado de cotejo
+
+El PDF `goc-2026-o62.pdf` fue adjuntado al Issue #13 el 8 de diciembre de 2026: [comentario de recepción](https://github.com/Osleyder1985/PymeCore/issues/13#issuecomment-7529024109). Enlace directo: https://github.com/user-attachments/files/36060366/goc-2026-o62.pdf.
+
+La identificación bibliográfica se mantiene como Gaceta Oficial Ordinaria No. 62, de 28 de julio de 2026, GOC-2026-412-O62, Decreto 160/2026. La recepción del archivo corrige el estado previo de “PDF no adjuntado”; no equivale a verificación técnica. Tamaño, número de páginas, SHA-256, extracción de texto y examen visual quedan pendientes del workflow actualizado en el PR #15.
+
+La matriz conserva su condición de línea base inicial. No se declarará cotejo binario/visual completo ni certificación de autenticidad hasta completar esos controles y contrastar el ejemplar con la publicación oficial. La interpretación sustantiva ya incorporada debe seguir sujeta a revisión contra el PDF recibido, especialmente las excepciones y descripciones literales de los 79 numerales.
