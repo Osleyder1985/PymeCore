@@ -1331,3 +1331,19 @@ Actor y forma jurídica; servicio y CNAE; municipio y área de operación; modal
 - Decreto 160/2026, GOC-2026-412-O62, Anexo Único, numerales de actividades ambientales, residuos y servicios comunales: https://www.directoriocubano.com/servicios/gaceta-oficial/2026/ordinaria/62/
 
 **Reservas:** se identificó la ficha de publicación del Decreto 180/2026 y referencias coincidentes a sus artículos y vigencia; antes de parametrizar cada requisito deberá cotejarse el PDF íntegro de Gaceta No. 99, especialmente definiciones, sujetos, alcance de servicios, régimen contractual, disposiciones transitorias y anexos. También queda pendiente inventariar normas complementarias de residuos no peligrosos, residuos especiales, transporte y almacenamiento, licencias ambientales, saneamiento y vertimientos, tarifas y procedimientos municipales. No se presume una autorización general para todas las operaciones de residuos ni una tarifa municipal ya aprobada por el solo hecho de la entrada en vigor del Decreto 180.
+
+
+### 30.11. Aclaración de jerarquía y concordancia con los numerales 23 y 24 del Decreto 160/2026
+
+La lectura literal del Anexo Único del Decreto 160/2026 es determinante para clasificar estas actividades:
+
+- **Numeral 23 — recogida y manejo de desechos peligrosos (CNAE 3812, 3822):** actividad no autorizada a los actores económicos no estatales. El Decreto 180/2026 sobre servicios comunales no debe interpretarse como derogación tácita ni como excepción general a esta reserva. No habilitar a un actor no estatal para recoger o manejar desechos peligrosos por el solo hecho de obtener un contrato municipal de recogida de residuos comunes.
+- **Numeral 24 — descontaminación y otros servicios de gestión de desechos (CNAE 3900):** actividad autorizable o condicionada, requiere autorización y certificación ambiental. El propio Anexo dispone expresamente que la gestión de residuos sólidos urbanos, plásticos y aprovechables puede ser ejercida por actores económicos no estatales.
+
+Esta regla especial del numeral 24 debe reflejarse en la decisión de PymeCore: la gestión de residuos sólidos urbanos, plásticos y aprovechables no se clasifica como prohibida en general; debe comprobarse la autorización y certificación ambiental exigidas y las demás condiciones del proceso concreto. La excepción expresa no se extiende a desechos peligrosos del numeral 23, ni autoriza automáticamente instalaciones de tratamiento, disposición final, importación/exportación, vertimientos o transporte de sustancias peligrosas.
+
+El Decreto 180/2026 regula el marco de prestación de servicios comunales y sus contratos económicos municipales; el numeral 24 del Decreto 160/2026 delimita la actividad económica y sus condiciones ambientales. Son controles acumulativos cuando ambos regímenes resultan aplicables: **clasificación de actividad + habilitación ambiental + contrato/autorización municipal**, sin que uno sustituya al otro.
+
+**Corrección de implementación:** en las reglas de decisión de esta sección, interpretar «residuo común municipal» en armonía con la autorización expresa del numeral 24 para residuos sólidos urbanos, plásticos y aprovechables; mantener bloqueo del numeral 23 para desechos peligrosos y no extender el régimen de servicios comunales a residuos peligrosos. El código CNAE 3900 no debe tratarse como una autorización indivisible para todas las operaciones: clasificar por actividad real, tipo de residuo y etapa de gestión.
+
+Fuente literal: Decreto 160/2026, GOC-2026-412-O62, Anexo Único, numerales 23 y 24: https://www.directoriocubano.com/servicios/gaceta-oficial/2026/ordinaria/62/ . La ficha de la edición reproduce expresamente ambas reglas y los CNAE correspondientes.
