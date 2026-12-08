@@ -70,7 +70,8 @@ def main() -> None:
  goc-2026-o98.pdf|https://github.com/user-attachments/files/36052350/goc-2026-o98.pdf
  goc-2021-o94.pdf|https://github.com/user-attachments/files/36052711/goc-2021-o94.pdf
  goc-2023-o21.pdf|https://github.com/user-attachments/files/36052710/goc-2023-o21.pdf
- goc-2023-o90-_0.pdf|https://github.com/user-attachments/files/36052712/goc-2023-o90-_0.pdf"""
+ goc-2023-o90-_0.pdf|https://github.com/user-attachments/files/36052712/goc-2023-o90-_0.pdf
+ goc-2026-o95.pdf|https://github.com/user-attachments/files/36055967/goc-2026-o95.pdf"""
     entries = []
     for line in raw.splitlines():
         line = line.strip()
