@@ -315,3 +315,10 @@ El artículo 21 establece inscripción obligatoria para comercio mayorista y min
 La matriz y los formularios estatutarios deben tratar separadamente: (1) objeto social/personería, (2) admisibilidad del actor conforme al Decreto 160, (3) inscripción y licencia comercial del establecimiento o actividad, (4) declaración responsable y verificación técnica posterior, (5) clasificación tipológica del establecimiento, (6) moneda de operación y licencia correspondiente, y (7) sanciones y revocación. No debe generarse una conclusión de “actividad habilitada” solo porque el objeto social la contemple o porque se haya derogado una restricción previa.
 
 **Pendiente:** cotejar estas disposiciones contra el PDF binario de Gaceta No. 69, incorporar dicho ejemplar al Issue #13 y al workflow del PR #15, y verificar posibles normas complementarias posteriores al 28/08/2026.
+
+
+## 15. Adenda de trazabilidad — recepción del PDF de Gaceta No. 69/2026
+
+El ejemplar `goc-2026-o69_0.pdf` fue adjuntado al [Issue #13](https://github.com/Osleyder1985/PymeCore/issues/13#issuecomment-7530713746) y añadido al script y al workflow del [PR #15](https://github.com/Osleyder1985/PymeCore/pull/15). Ejecuciones automáticas de verificación: [Actions #7](https://github.com/Osleyder1985/PymeCore/actions/runs/48157697776) y [Actions #8](https://github.com/Osleyder1985/PymeCore/actions/runs/48157707090).
+
+**Estado probatorio al actualizar esta matriz:** incorporación al pipeline completada; resultado de descarga, firma PDF, tamaño, páginas, SHA-256 y extracción por página todavía pendiente. El análisis normativo de la sección 14 conserva carácter preliminar basado en reproducción digital; no debe elevarse a cotejado con el PDF primario hasta que finalice la verificación y se realice la revisión visual pertinente.
