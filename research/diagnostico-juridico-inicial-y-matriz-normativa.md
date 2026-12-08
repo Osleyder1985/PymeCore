@@ -1,0 +1,180 @@
+# Diagnóstico jurídico inicial e inventario normativo
+## PymeCore — Fases 1 y 2
+**Issue:** #7 — Iniciar Fase 1 y Fase 2: diagnóstico jurídico e investigación normativa  
+**Fecha de corte de esta revisión:** 8 de diciembre de 2026  
+**Documento rector consultado:** PROMPT MAESTRO 3.1, `docs/prompts/PROMPT_MAESTRO_3.1.md`, `main`, commit `800766a7b398addb77cfc21886c930e1b72c2d81`.  
+**Documento integral de Estatutos Sociales:** no localizado en `main`; no existe una versión aprobada disponible para esta revisión.
+
+> **Alcance y cautela.** Este documento es un diagnóstico inicial de fuentes y cuestiones jurídicas. No es un dictamen legal definitivo, no acredita por sí solo la vigencia integral de todas las disposiciones y no contiene redacción de artículos estatutarios. Las referencias de la Gaceta se identifican por sus códigos oficiales; parte de los textos accesibles para esta revisión procede de reproducciones digitales de las publicaciones oficiales. Antes de cerrar la matriz normativa se debe cotejar cada PDF con el portal de la Gaceta Oficial y revisar todas las normas modificativas, derogatorias, complementarias y transitorias.
+
+## 1. Diagnóstico ejecutivo
+
+1. La norma central ya no es el Decreto-Ley 46/2021. Este fue derogado por el Decreto-Ley 88/2024, publicado en la Gaceta Oficial No. 78 Ordinaria de 19 de agosto de 2024. El Decreto-Ley 88 fue posteriormente modificado por el Decreto-Ley 133/2026, publicado en la Gaceta Oficial No. 71 Ordinaria de 2 de septiembre de 2026, y concordado/republicado en la Gaceta Oficial No. 12 Edición Especial de 7 de septiembre de 2026.
+2. La forma societaria legalmente prevista para las empresas comprendidas en el Decreto-Ley 88 es la **sociedad de responsabilidad limitada (S.R.L.)**. La norma admite propiedad por uno o varios socios y denomina a la variante unipersonal **Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.)**. Por tanto, las siglas funcionales S.R.L. y S.U.R.L. sí aparecen reconocidas expresamente en la regulación especial consultada; no deben presentarse como categorías importadas.
+3. El Decreto-Ley 133/2026 amplió el ámbito regulado al incorporar expresamente empresas privadas con más de cien trabajadores y sustituyó en el Decreto-Ley 88 y en el ordenamiento las referencias genéricas a «mipymes» por la fórmula ampliada que incluye esas empresas. El proyecto debe decidir si su producto se limita a micro, pequeñas y medianas empresas privadas o si pretende cubrir también a las empresas privadas con más de cien trabajadores. La arquitectura estatutaria del artículo 33 reformado alcanza a ambas.
+4. El artículo 33 del Decreto-Ley 88, en la redacción dada por el Decreto-Ley 133/2026, enumera un contenido estatutario obligatorio mucho más detallado que el texto original de 2024: incluye asistencia telemática, voto a distancia, valores éticos y profesionales, reglas frente a juntas integradas por número par, pérdidas y utilidades, bloqueo por ausencia reiterada, restricciones de transmisión inter vivos y mortis causa y derecho de adquisición preferente respecto de participaciones del socio fallecido.
+5. Los estatutos son el instrumento rector interno de la empresa y forman parte de la escritura pública de constitución. La Ley 175/2024, «Del Notariado», regula expresamente escrituras mercantiles, constitución, modificaciones estatutarias, transmisiones de participaciones, operaciones estructurales, disolución y liquidación.
+6. El procedimiento administrativo actual también cambió: la Resolución 2/2026 del Instituto Nacional de Actores Económicos No Estatales (INAE) regula la creación, fusión, escisión y extinción y articula el trámite a través de la Plataforma de Actores Económicos, con intervención municipal, bancaria, notarial y registral.
+7. La investigación estatutaria debe integrar las normas de capital, bancos, registro, notariado, socios, órganos sociales, contabilidad, tributación, trabajo, seguridad social, actividades autorizadas, prevención de ilícitos, contratación, medioambiente, propiedad y sucesiones. No basta con transcribir el Decreto-Ley 88.
+
+## 2. Delimitación del objeto jurídico
+
+### 2.1. Sujeto y forma jurídica
+
+El Decreto-Ley 88/2024, artículo 14, establece que las Mipymes se constituyen como sociedades mercantiles que adoptan la forma de S.R.L., mediante escritura pública como requisito esencial de validez; la inscripción en el Registro Mercantil determina la adquisición de personalidad jurídica. El artículo 15 caracteriza la S.R.L. como sociedad con personalidad jurídica propia, capital dividido en participaciones sociales y responsabilidad social separada, sin responsabilidad personal de los socios por las deudas sociales, con la excepción de supuestos legales específicos.
+
+Los artículos 44 a 49 del Decreto-Ley 88 regulan la S.U.R.L.: un socio único; unipersonalidad originaria o sobrevenida; constancia de esa condición en la escritura y documentación; ejercicio por el socio único de competencias de la Junta General y, bajo las condiciones del artículo 48 reformado en 2024, del órgano de Control y Fiscalización; y aplicación supletoria de las reglas pluripersonales en lo que corresponda.
+
+**Conclusión inicial:** el modelo debe diseñarse sobre una forma societaria común de responsabilidad limitada, con variante unipersonal expresamente reconocida, no como dos tipos societarios autónomos creados por el proyecto.
+
+### 2.2. Ámbito de propiedad
+
+El Decreto-Ley 88 regula distintas formas de propiedad (estatal, privada, mixta y de organizaciones políticas, de masas y sociales). El presente proyecto se dirige a la empresa privada. Deben excluirse del modelo base las reglas propias de las formas estatal, mixta o institucional, salvo que se identifiquen como referencias comparativas y se justifique su pertinencia.
+
+### 2.3. Tamaño y posible extensión a empresas privadas con más de cien trabajadores
+
+La redacción del artículo 4 modificada en 2026 clasifica:
+- Microempresa: de 1 a 10 personas ocupadas.
+- Pequeña empresa: de 11 a 35.
+- Mediana empresa: de 36 a 100.
+- Empresa privada: más de 100 personas ocupadas.
+
+El indicador incluye a los socios. El Decreto-Ley 133 también modifica la denominación y el alcance del Decreto-Ley 88 para incluir a empresas privadas con más de cien trabajadores. **Decisión pendiente del responsable:** confirmar si PymeCore desarrollará solo el sistema de estatutos para Mipymes privadas (hasta 100 personas ocupadas) o si extenderá el ámbito a las empresas privadas de mayor dimensión.
+
+## 3. Núcleo normativo identificado
+
+| Norma | Publicación / identificador | Relevancia inicial | Estado de revisión |
+|---|---|---|---|
+| Constitución de la República de Cuba (2019) | G.O. Extraordinaria No. 5, 10-04-2019; GOC-2019-EX5 | Marco constitucional de propiedad, actividad económica, legalidad y competencias estatales | Pendiente de análisis artículo por artículo y concordancias |
+| Decreto-Ley 46/2021 | G.O. Ordinaria No. 94, 19-08-2021 | Antecedente histórico del régimen Mipyme | **Derogado** por DL 88/2024; no usar como norma vigente |
+| Decreto-Ley 88/2024 | G.O. Ordinaria No. 78, 19-08-2024; GOC-2024-440-O78 | Norma especial básica sobre constitución, funcionamiento y extinción; S.R.L./S.U.R.L.; estatutos, socios, órganos, capital, utilidades y liquidación | Texto reformado en 2026; usar junto a DL 133 y republicación concordada |
+| Decreto-Ley 133/2026 | G.O. Ordinaria No. 71, 02-09-2026; GOC-2026-475-O71 | Modifica DL 88 (entre otros), amplía ámbito, redefine socios, aportes, contenido estatutario, administración y conflictos | Reforma identificada; requiere cotejo con texto concordado |
+| Decreto-Ley 88/2024, edición anotada y concordada | G.O. Edición Especial No. 12, 07-09-2026; GOC-2026-496-ES12 | Texto consolidado de referencia para lectura conjunta de DL 88 y sus reformas | Debe cotejarse PDF completo; no sustituye la consulta de normas modificativas |
+| Resolución 2/2026, INAE | G.O. Ordinaria No. 71, 02-09-2026; páginas 30–35 | Procedimiento de creación, fusión, escisión y extinción; plataforma; solicitud, estatutos, trámites notariales y registrales | Texto consultado parcialmente; completar capítulos y disposiciones finales |
+| Resolución 98/2026, Banco Central de Cuba | G.O. Ordinaria No. 71, 02-09-2026; GOC-2026-476-O71 | Depósito inicial del capital, cuenta a la vista, licitud de fondos y apertura de cuenta corriente | Texto consultado; verificar anexos y derogación de normas anteriores |
+| Decreto 160/2026 | G.O. Ordinaria No. 62, 28-07-2026; GOC-2026-412-O62 | Actividades no autorizadas o condicionadas para empresas privadas y Mipymes privadas; deroga Decreto 107/2024 | Texto y anexo identificados; actividad concreta exige consulta del anexo y regulación sectorial |
+| Resolución 208/2026, MFP | G.O. Ordinaria No. 95, 16-11-2026; GOC-2026-653-O95 | Incentivos fiscales para inversiones y donaciones a infraestructura/servicios sociales | Norma reciente; verificar condiciones de aplicación y concordancia tributaria |
+| Ley 175/2024, «Del Notariado» | G.O. Ordinaria No. 62, 07-07-2025; GOC-2025-281-O62 | Escrituras mercantiles, constitución, estatutos como parte de la escritura, beneficiario final, modificaciones, transmisiones, operaciones estructurales | Artículos 178–181 revisados; verificar reglamento y entrada en vigor |
+| Decreto-Ley 226/2001, «Del Registro Mercantil» | G.O. Extraordinaria No. 4, 20-07-2021 (republicación concordada) | Inscripción, publicidad, oponibilidad, calificación registral y hoja registral | Debe verificarse reglamento y concordancias posteriores |
+| Decreto-Ley 26/2020 | G.O. Ordinaria No. 63, 07-06-2021 | Modificativo del DL 226/2001 | Integrado en texto concordado del DL 226; cotejo pendiente |
+| Decreto-Ley 14/2020 | G.O. Extraordinaria No. 58, 23-10-2020 | Modifica el régimen registral en aspectos relacionados con prenda e hipoteca | Verificar alcance concreto en el texto concordado |
+| Ley 59/1987, Código Civil | G.O. Extraordinaria No. 9, 15-10-1987 | Persona jurídica, bienes, obligaciones, contratos, sucesiones | Texto modificado; no usar edición anterior sin concordar |
+| Decreto-Ley 130/2026 | G.O. Ordinaria No. 74, 03-09-2026; GOC-2026-493-O74 | Modifica artículos del Código Civil sobre usufructo y superficie y deroga artículos 470 y 473 | Relevancia patrimonial indirecta; revisar para aportes/uso de inmuebles y derechos reales |
+| Ley 156/2022, Código de las Familias | G.O. Ordinaria No. 99, 27-09-2022 | Régimen económico matrimonial, sucesiones familiares y capacidad/representación | Requiere análisis específico para participaciones comunes y fallecimiento |
+| Ley 113/2012, del Sistema Tributario, y normas modificativas | G.O. Extraordinaria No. 53, 21-11-2012, y modificaciones posteriores | Impuestos, obligaciones fiscales, distribución de utilidades y beneficios | Pendiente de texto concordado vigente |
+| Ley 116/2013, Código de Trabajo | G.O. Extraordinaria No. 29, 17-06-2014 | Relaciones laborales de la empresa con trabajadores | Pendiente de modificaciones, reglamentos y concordancias |
+| Decreto-Ley 49/2021 y normas contables posteriores | G.O. Ordinaria No. 94, 19-08-2021 | Contabilidad de Mipymes y estados financieros | Verificar texto vigente y alcance tras DL 88/2024 |
+| Decreto 108/2024 | G.O. Ordinaria No. 78, 19-08-2024 | Creación del INAE y atribuciones institucionales | Identificado; revisar junto con DL 133/2026 |
+| Normas sectoriales sobre inversión extranjera, medioambiente, propiedad intelectual, comercio electrónico, protección al consumidor, prevención de lavado de activos y contratación | Varias | Límites externos a la autonomía y a las actividades de la sociedad | Inventario pendiente por actividad económica y materia |
+
+## 4. Hallazgos estatutarios preliminares
+
+### 4.1. Naturaleza, función y forma
+
+- El artículo 32 del DL 88 califica los estatutos como instrumento rector interno, aprobado por los socios al constituir la empresa y modificable por acuerdo de la Junta General. Dispone que los acuerdos o decisiones se formalicen en escritura pública y se inscriban cuando corresponda conforme a la legislación.
+- El artículo 33 reformado por DL 133 dispone que los estatutos forman parte de la escritura de constitución. Su contenido mínimo debe reflejarse fielmente en la arquitectura del proyecto.
+- La Ley 175/2024, artículo 178, regula las escrituras de constitución y actos mercantiles; confirma que los estatutos forman parte de la escritura y exige identificar aportaciones y participaciones. Los artículos 179 y 180 regulan declaración de beneficiario final y formalización de modificaciones/operaciones estructurales.
+
+### 4.2. Contenido estatutario mínimo del artículo 33 reformado
+
+La redacción reformada exige considerar, al menos:
+1. Denominación.
+2. Objeto social a partir de las actividades que lo integran.
+3. Duración determinada o indeterminada.
+4. Inicio de operaciones.
+5. Fecha de cierre del ejercicio social.
+6. Domicilio social.
+7. Capital social en pesos cubanos, participaciones, valor nominal, numeración y aportación atribuida a cada socio.
+8. Organización, funciones y composición de Junta General, administración y control/fiscalización; número de administradores o mínimo y máximo; duración del cargo y retribución, si existe.
+9. Asistencia telemática a la Junta.
+10. Voto por medios de comunicación a distancia.
+11. Valores de conducta ética y profesional de socios y trabajadores.
+12. Forma de adopción de acuerdos, especialmente ante número par de miembros.
+13. Distribución de utilidades y tratamiento de pérdidas.
+14. Procedimientos de disolución y liquidación.
+15. Procedimiento ante ausencias reiteradas de socios para evitar paralización o bloqueo.
+16. Restricciones a la transmisibilidad inter vivos o mortis causa y derecho de adquisición preferente sobre participaciones del socio fallecido respecto de herederos testamentarios o legales.
+17. Otras materias disponibles a los socios, siempre que no sean imperativas ni contrarias al ordenamiento.
+
+El artículo 34 reformado exige libros de actas de Junta General, administración y registro de socios; admite soporte papel o electrónico y requiere inscripción notarial o registral, según el caso.
+
+### 4.3. Socios y participaciones
+
+La redacción de los artículos 54, 55 y 57 fue modificada por DL 133/2026. Entre los cambios detectados, para empresas privadas pueden ser socios personas naturales cubanas residentes en Cuba o en el exterior y extranjeros con residencia permanente en Cuba, mayores de 18 años, con la excepción mortis causa prevista para menores; una persona natural puede participar en más de una empresa. Deben verificarse las incompatibilidades completas del artículo 55 reformado antes de diseñar reglas de admisión.
+
+El régimen de transmisión, salida, fallecimiento y derecho de adquisición preferente requiere lectura conjunta de los artículos 57–64 y del artículo 33 reformado. El proyecto no debe inventar mecanismos de exclusión, compra forzosa o pérdida automática de participaciones más allá de lo que permita la norma.
+
+### 4.4. Órganos sociales y configuración unipersonal
+
+El DL 88 establece, como mínimo, Junta General de Socios, órgano de Administración y órgano de Control y Fiscalización; la estructura puede ajustarse al tamaño y actividad, y los órganos pueden ser unipersonales. La S.U.R.L. requiere adaptar la actuación de la Junta y del control a las reglas especiales de los artículos 44–49. Si el socio único también ejerce la administración, debe atenderse a la incompatibilidad del artículo 90 para integrar el órgano de Control y Fiscalización.
+
+La reforma de 2026 afecta los artículos 83 y 88 relativos a administración. Se debe cotejar su texto nuevo con los artículos no modificados sobre nombramiento, duración, deberes, consejo de administración, control y fiscalización antes de proponer cualquier distribución de competencias.
+
+### 4.5. Capital y aportaciones
+
+El DL 88 regula capital y participaciones en los artículos 23–31. El DL 133 reformó el artículo 24 para contemplar aportaciones dinerarias en pesos cubanos o divisas, así como bienes tangibles/intangibles y derechos patrimoniales, con comprobación notarial de titularidad y licitud bancaria; excluye trabajo y servicios. La Resolución 98/2026 regula el depósito de aportaciones dinerarias en una cuenta a la vista y su posterior transferencia a cuenta corriente. Debe distinguirse capital social, patrimonio neto, aportaciones no dinerarias, reservas y financiación ajena.
+
+### 4.6. Conflictos y disolución
+
+El artículo 100 fue modificado por DL 133/2026. La lectura del régimen de conflictos debe armonizarse con la Ley 141/2021, Código de Procesos, y con las reglas de métodos alternos de solución de conflictos que resulten aplicables. El DL 88 regula causas de disolución, liquidación y extinción en sus artículos 101–114. La Ley 175/2024 añade formalidades notariales y comunicación/inscripción registral.
+
+## 5. Procedimiento constitutivo: reglas que inciden en el diseño
+
+- La Resolución 2/2026 establece la tramitación de solicitudes por la Dirección de Desarrollo Municipal a través de la Plataforma de Actores Económicos.
+- El artículo 5 incluye entre los documentos/informaciones el proyecto de estatutos.
+- La Resolución regula la intervención bancaria y notarial; el artículo 21 prevé un plazo de hasta veinte días para la autorización de la escritura desde la recepción del expediente digital, según el texto consultado.
+- La Resolución 98/2026 regula la apertura de cuenta de depósito a la vista, depósito del capital y certificación bancaria, y requiere posteriormente escritura y certificación de inscripción para la cuenta corriente.
+- La inscripción mercantil es constitutiva de la personalidad jurídica según el artículo 14 del DL 88 y se rige además por el DL 226/2001 y sus modificaciones.
+- La Ley 175/2024, artículos 178–180, exige que las escrituras mercantiles reflejen los elementos constitutivos, aportaciones, socios, órganos y actos que requieran formalización.
+
+Los plazos y documentos deben verificarse en la versión íntegra y vigente de cada norma antes de usarlos como instrucciones operativas definitivas.
+
+## 6. Cuestiones jurídicas pendientes prioritarias
+
+1. **Alcance del proyecto:** ¿solo Mipymes privadas (hasta 100 personas ocupadas) o también empresas privadas con más de 100 trabajadores, incluidas expresamente por DL 133/2026?
+2. **Texto concordado:** cotejar íntegramente el DL 88 publicado en G.O. Edición Especial No. 12 de 7 de septiembre de 2026 con DL 133/2026 y sus referencias cruzadas.
+3. **Vigencia de normas complementarias:** determinar qué disposiciones de 2021 y 2024 quedaron derogadas, sustituidas o parcialmente vigentes por DL 88, DL 133 y Resolución 2/2026.
+4. **Reglamento registral:** localizar y verificar el reglamento vigente del DL 226/2001 y criterios registrales aplicables a las empresas privadas.
+5. **Reglamento de la Ley del Notariado:** localizar el reglamento y disposiciones de implementación de la Ley 175/2024.
+6. **Régimen tributario actual:** elaborar texto concordado de Ley 113/2012 y modificaciones, incluidas las normas de 2024 y Resolución 208/2026; comprobar los efectos de reservas, utilidades, dividendos, remuneración de socios y beneficios fiscales.
+7. **Seguridad social de socios y administradores:** identificar el régimen especial vigente y sus modificaciones; no asumir que el régimen de trabajadores contratados se aplica de igual modo a socios.
+8. **Contabilidad y reservas:** confirmar las normas cubanas de información financiera aplicables, reservas obligatorias, cierre fiscal y estados financieros.
+9. **Beneficiario final y prevención de ilícitos:** identificar deberes actuales, sujetos obligados, declaraciones notariales, bancarias y registrales, y legislación de prevención de lavado de activos.
+10. **Sucesiones y régimen económico matrimonial:** armonizar transmisión mortis causa, comunidad de bienes, herederos menores, representación y derecho de adquisición preferente.
+11. **Medios telemáticos:** identificar requisitos legales y técnicos para convocatoria, identidad, deliberación, voto a distancia, firma y conservación de actas.
+12. **Mecanismos de bloqueo:** precisar qué soluciones pueden establecerse estatutariamente sin contrariar derechos inderogables ni crear transferencias forzosas no autorizadas.
+13. **Actividades y objeto social:** aplicar Decreto 160/2026 y revisar habilitaciones sectoriales, pues el objeto social no convierte en libre una actividad condicionada o prohibida.
+14. **Inmuebles y aportes no dinerarios:** revisar propiedad, usufructo, superficie, arrendamiento, autorizaciones y Registro Central de la Propiedad Inmobiliaria, teniendo en cuenta DL 130/2026 y normas especiales.
+15. **Normas posteriores al 2 de septiembre de 2026:** continuar la búsqueda de disposiciones publicadas hasta el 8 de diciembre de 2026 que afecten directamente a empresas privadas, especialmente tributación, inversión, actividad, bancos, trabajo y control.
+
+## 7. Recomendación técnica inicial
+
+No iniciar todavía la redacción del estatuto maestro ni de artículos individuales. La siguiente actividad debe ser completar la matriz normativa con:
+- texto oficial íntegro y concordado;
+- vigencia y modificaciones por norma;
+- artículos concretos que afectan cada una de las 84 materias del PROMPT MAESTRO;
+- clasificación de cada regla como imperativa, facultativa, supletoria o pendiente de interpretación;
+- distinción entre estatutos, escritura, acuerdos sociales, reglamentos internos y contratos/pactos separados.
+
+Solo después de cerrar las cuestiones críticas de los apartados 6.1–6.8 debe diseñarse la arquitectura estatutaria. La existencia de un artículo 33 con materias mínimas no elimina la necesidad de verificar cada materia frente al resto del ordenamiento.
+
+## 8. Fuentes consultadas en esta revisión
+
+**Publicaciones y reproducciones de textos de Gaceta Oficial:**
+- Decreto-Ley 88/2024 (GOC-2024-440-O78), texto y antecedentes: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-88-de-2024-de-consejo-de-estado
+- Decreto-Ley 133/2026 (GOC-2026-475-O71): https://www.cibercuba.com/s/gacetaoficial/decreto-ley-133-de-2026-de-consejo-de-estado
+- Decreto-Ley 88/2024, edición concordada GOC-2026-496-ES12: https://cuba.vlex.com/vid/decreto-ley-no-88-1133638689
+- Resolución 2/2026 INAE: https://www.cibercuba.com/s/gacetaoficial/resolucion-2-de-2026-de-instituto-nacional-de-actores-economicos-no-estatales
+- Resolución 98/2026 BCC: https://www.cibercuba.com/s/gacetaoficial/resolucion-98-de-2026-de-banco-central-de-cuba
+- Decreto 160/2026: https://www.cibercuba.com/s/gacetaoficial/decreto-160-de-2026-de-consejo-de-ministros
+- Resolución 208/2026 MFP: https://www.cibercuba.com/s/gacetaoficial/resolucion-208-de-2026-de-ministerio-de-finanzas-y-precios
+- Ley 175/2024, Del Notariado: https://www.cibercuba.com/s/gacetaoficial/ley-175-de-2024-de-asamblea-nacional-del-poder-popular
+- Decreto-Ley 226/2001, Del Registro Mercantil, texto republicado/concordado: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-226-de-2001-de-consejo-de-estado-0
+- Decreto-Ley 130/2026, modificativo del Código Civil: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-130-de-2026-de-consejo-de-estado
+- Índice temático de normas relativas a Mipymes y actores económicos no estatales: https://www.cibercuba.com/s/gacetaoficial/tema/mipymes-y-cuentapropistas
+- Base FAOLEX para Decreto-Ley 133/2026: https://www.fao.org/faolex/es/documents/LEX-FAOC247653/decreto-ley-n-133-2026-modificativo-de-los-decretos-leyes-88-cub-2026
+
+**Advertencia sobre fuentes:** Cibercuba, vLex, Directorio Cubano y FAOLEX son repositorios/reproductores o bases secundarias. Sus textos ayudan a localizar y leer las normas, pero no reemplazan el PDF auténtico de la Gaceta Oficial. La matriz final debe enlazar, cuando esté disponible, al PDF oficial de cada edición y dejar constancia de la fecha de cotejo.
+
+---
+**Estado:** diagnóstico preliminar de trabajo; no constituye matriz normativa cerrada ni aprobación jurídica final.
