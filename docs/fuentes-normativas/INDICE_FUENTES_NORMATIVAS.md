@@ -95,7 +95,7 @@ Comentario: [issuecomment-7526201588](https://github.com/Osleyder1985/PymeCore/i
 
 La revisión de las normas posteriores a la Ley 181/2025 identificó el Decreto-Ley 142/2026, publicado en la Gaceta Oficial, Edición Ordinaria No. 98, de 24 de noviembre de 2026, identificador GOC-2026-666-O98. Modifica los artículos 3.1 y 41 de la Ley 181/2025: actualiza el déficit máximo del Presupuesto 2026 y el límite de deuda pública. No modifica los artículos 19 ni 53 de la Ley 181, que contienen respectivamente la contribución patronal del 14 % para empleadores de beneficiarios del régimen general y el tipo general del 35 % del Impuesto sobre Utilidades para 2026, sin perjuicio de excepciones.
 
-**PDF auténtico pendiente:** Gaceta Ordinaria No. 98/2026 (GOC-2026-666-O98), que contiene el DL 142/2026. El texto se identificó en reproducciones digitales, pero el PDF no ha sido adjuntado todavía al Issue #13. Debe solicitarse para completar la trazabilidad primaria.
+**PDF recibido:** Gaceta Ordinaria No. 98/2026 (GOC-2026-666-O98), que contiene el DL 142/2026. El archivo `goc-2026-o98.pdf` fue adjuntado al Issue #13 (comentario [issuecomment-7526556491](https://github.com/Osleyder1985/PymeCore/issues/13#issuecomment-7526556491)) y se incluyó en la ejecución de verificación descrita más abajo.
 
 Enlace de consulta del texto: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-142-de-2026-de-consejo-de-estado
 
@@ -131,7 +131,34 @@ Para cada nueva Gaceta o disposición:
 
 - [x] Recibir y registrar los siete PDF adjuntos en los dos comentarios del Issue #13.
 - [x] Registrar las URL `user-attachments` de los siete documentos en este índice.
-- [ ] Descargar los siete adjuntos y verificar SHA-256 contra los ejemplares originales antes de marcar el almacenamiento como completado.
+- [x] Descargar los once adjuntos desde sus URL y calcular SHA-256, tamaño y páginas en la ejecución documentada más abajo. La comparación con ejemplares originales independientes queda fuera de lo que acredita el hash de descarga.
 - [x] Recibir la Ley 181/2025, Presupuesto del Estado para 2026.
-- [ ] Añadir la Resolución 351/2021 del MFP, la Ley 158/2022 y su reglamento, y otras fuentes complementarias pendientes.
+- [x] Recibir la Resolución 351/2021 del MFP, la Ley 158/2022 y su reglamento; registrar sus enlaces y resultados de verificación más abajo.
 - [ ] Añadir las demás fuentes auténticas y normas complementarias según su relevancia para PymeCore.
+
+
+## Verificación técnica de los once PDF adjuntos — GitHub Actions
+
+**Ejecución:** [GitHub Actions run #2, resultado `success`](https://github.com/Osleyder1985/PymeCore/actions/runs/48130171476)  
+**Commit de la rama de herramientas:** `98b518e002c3f72fea9b2d09ebc670023358d478`  
+**Artefacto:** `gazette-pdf-verification`, 13,931,082 bytes; SHA-256 del ZIP: `ba59d64f81aefbcfe5f36122164c547c26978ceb99b089b3643b83b84e8563`. Retención configurada por GitHub hasta el 22 de diciembre de 2026.  
+**Resultado agregado:** 11/11 descargas válidas; 11/11 firmas PDF reconocidas; 1.022 páginas detectadas; 1.022 archivos de texto por página; 0 páginas con extracción de texto vacía. El manifiesto y los textos se generaron y se empaquetaron como artefacto.
+
+| Archivo | Bytes | Páginas | SHA-256 |
+|---|---:|---:|---|
+| `goc-2024-o78_0.pdf` | 1.028.038 | 167 | `2d5365f29bda9f22e46024626e4eead9bd8b3966b9db8e0e85d8ccae1e887089` |
+| `goc-2026-es12.pdf` | 461.810 | 57 | `9419e6b11012c44cf9add2b6161b3b152b04c828977dfce4406e45e6111805cd` |
+| `goc-2026-o78.pdf` | 2.079.801 | 301 | `62f3dc1eebbd0e66684b5ed09ac2a6c45be910a364f0be7421bdd3fd81c86133` |
+| `goc-2026-es1.pdf` | 983.352 | 147 | `a70b93c9551b4508a2954a4a8e66da63450427552b1f8c921169fceca597815e` |
+| `goc-2026-o71_0.pdf` | 398.346 | 34 | `d6172a4efc7f8ed4d5ca029a832bc8f977e55fe302cc640728fcd40c7456fe4c` |
+| `goc-2026-o97.pdf` | 257.835 | 13 | `effc92d367045b860893b7ff05dc405c4b0d5dc8d0fb9c08561bf7a51e0aa851` |
+| `goc-2025-o99_1.pdf` | 852.803 | 48 | `585c30985dedbc10012935ae9ce12c84ce09380e5789730df0a07922c12384cd` |
+| `goc-2026-o98.pdf` | 192.824 | 2 | `abfe5cb2400aef857283d1407354fd81645b6f6a9227cd810598f2811b476223` |
+| `goc-2021-o94.pdf` | 7.485.623 | 175 | `4a36d063fc4b027f8ce65715eeaf573083db9ac82c643849dfd877ce7cc392a6` |
+| `goc-2023-o21.pdf` | 469.424 | 28 | `3080bcdf8e24ec66d40c4d21f1fe6df36391560f85901f2affee22aa14fb5ec7` |
+| `goc-2023-o90-_0.pdf` | 605.407 | 50 | `3d7ea1ec732d05c4f8c170bb169557400a0905073498cf1feb60f2215d09f1fc` |
+
+**Alcance y reservas:** los SHA-256 identifican los bytes exactos descargados desde las once URL del Issue #13 durante esta ejecución. No prueban por sí solos autenticidad jurídica, integridad anterior a la descarga ni correspondencia con un ejemplar oficial independiente. La extracción de texto tampoco sustituye la inspección visual de páginas escaneadas, sellos, firmas, tablas y elementos gráficos. La ausencia de páginas con texto vacío significa que el extractor produjo texto en todas las páginas, no que todo el contenido visual haya sido interpretado correctamente.
+
+**Trazabilidad de los adjuntos:** [primer comentario](https://github.com/Osleyder1985/PymeCore/issues/13#issuecomment-7525014655), [segundo comentario](https://github.com/Osleyder1985/PymeCore/issues/13#issuecomment-7526201588) y [tercer comentario](https://github.com/Osleyder1985/PymeCore/issues/13#issuecomment-7526556491). Los once enlaces del manifiesto coinciden con los enlaces registrados en esos comentarios.
+
