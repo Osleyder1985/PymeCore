@@ -61,6 +61,22 @@ Esta biblioteca conserva las fuentes normativas utilizadas en el análisis jurí
 | Estado | Adjuntar al comentario del Issue #13; enlace GitHub y hash por reconfirmar |
 | Páginas | 167 |
 
+
+## Adjuntos recibidos en el comentario del Issue #13
+
+Comentario: [issuecomment-7525014655](https://github.com/Osleyder1985/PymeCore/issues/13#issuecomment-7525014655).
+
+| Archivo adjunto | Identificación de la Gaceta | Contenido relevante | Enlace |
+|---|---|---|---|
+| `goc-2024-o78_0.pdf` | Edición Ordinaria No. 78, 19 de agosto de 2024; GOC-2024-440-O78 | Publicación original del Decreto-Ley 88/2024 y otras disposiciones | [Abrir PDF](https://github.com/user-attachments/files/36050407/goc-2024-o78_0.pdf) |
+| `goc-2026-es12.pdf` | Edición Especial No. 12, 7 de septiembre de 2026; GOC-2026-496-ES12 | Decreto-Ley 88/2024 anotado y concordado | [Abrir PDF](https://github.com/user-attachments/files/36050425/goc-2026-es12.pdf) |
+| `goc-2026-o78.pdf` | Edición Ordinaria No. 78, 18 de septiembre de 2026; GOC-2026-540-O78 | Ley 189/2026, Código de Trabajo, y normas complementarias | [Abrir PDF](https://github.com/user-attachments/files/36050426/goc-2026-o78.pdf) |
+| `goc-2026-es1.pdf` | Edición Especial No. 1, 12 de enero de 2026; GOC-2026-19-ES1 | Ley 113/2012, Del Sistema Tributario, texto concordado | [Abrir PDF](https://github.com/user-attachments/files/36050453/goc-2026-es1.pdf) |
+
+**Estado de almacenamiento:** los cuatro PDF están adjuntos al Issue #13 y sus enlaces directos quedaron registrados aquí. La herramienta GitHub conectada en esta sesión permite leer comentarios, pero no descargar estos PDF binarios para comparar nuevamente sus hashes; por tanto, la verificación SHA-256 posterior a la carga sigue pendiente. Los hashes registrados en las fichas anteriores no deben interpretarse como hashes comprobados de estos cuatro adjuntos.
+
+**Documento aún pendiente:** la Gaceta Oficial, Edición Ordinaria No. 71, de 2 de septiembre de 2026 (GOC-2026-475-O71), que contiene el Decreto-Ley 133/2026, no aparece entre los cuatro adjuntos del comentario. Debe añadirse para completar ese bloque de fuentes.
+
 ## Verificaciones documentales iniciales
 
 1. La Edición Especial No. 12 de 2026 identifica expresamente el Decreto-Ley 88/2024 como «Anotada y Concordada», código GOC-2026-496-ES12. Su nota inicial indica que cumple el mandato de actualización, revisión y concordancia previsto en la Disposición Final Segunda del Decreto-Ley 133/2026.
