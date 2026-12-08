@@ -9,12 +9,12 @@
 
 ## 1. Objeto y método
 
-Comparar obligaciones de las MIPYMES privadas (hasta cien personas ocupadas) y las empresas privadas con más de cien personas ocupadas. En cada materia se distingue:
+Comparar obligaciones de las MIPYMES privadas (hasta cien personas ocupadas) y las empresas privadas con más de cien trabajadores, manteniendo separados ambos criterios legales. En cada materia se distingue:
 - **Texto normativo localizado:** lo que la fuente consultada expresa.
 - **Lectura jurídica provisional:** alcance que puede derivarse de la relación entre normas.
 - **Pendiente:** extremo que exige cotejo o interpretación adicional.
 
-No se presume que una obligación cambie por superar cien personas ocupadas. Tampoco se presume que una norma anterior que menciona MIPYMES se extienda automáticamente a las empresas de más de cien: debe analizarse la cláusula de sustitución general del artículo 1.2 del DL 133/2026 y la norma sectorial concreta.
+No se presume que una obligación cambie por superar el umbral. Tampoco se presume que una norma anterior que menciona MIPYMES se extienda automáticamente a las empresas privadas con más de cien trabajadores: debe analizarse la cláusula de sustitución general del artículo 1.2 del DL 133/2026 y la norma sectorial concreta. La clasificación de MIPYMES por personas ocupadas (incluidos los socios) y el criterio de más de cien trabajadores deben mantenerse diferenciados.
 
 ## 2. Hallazgo transversal: sustitución de referencias a “MIPYMES”
 
@@ -212,7 +212,7 @@ La revisión del catálogo anual de normas de 2026 identifica como última publi
 ## 19. Conclusiones comparativas actualizadas
 
 1. **Societario:** núcleo común para MIPYMES y empresas privadas de más de cien, dentro del DL 88 reformado.
-2. **Clasificación:** el umbral de cien personas ocupadas, incluidos los socios, define las categorías empresariales.
+2. **Clasificación:** el artículo 4 clasifica las MIPYMES por personas ocupadas, incluidos los socios; la categoría de empresas privadas con más de cien trabajadores se delimita separadamente en el ámbito subjetivo ampliado del DL 88 reformado.
 3. **Laboral:** el Código de Trabajo y el Decreto 179 alcanzan a empleadores con independencia del sector. El umbral de cincuenta de los arts. 392–393 se ubica en el régimen de Órganos de Justicia Laboral del sector estatal (art. 389); no debe trasladarse automáticamente a comisiones del sector no estatal.
 4. **Seguridad social:** el DL 140 incluye expresamente a los socios de ambas categorías en el régimen especial del DL 92, con afiliación obligatoria salvo excepciones; contribución y bases sujetas a la redacción vigente y transición aplicable.
 5. **Actividades económicas:** el Decreto 160 regula expresamente tanto empresas privadas como MIPYMES; la autorización depende del tipo de actividad y condiciones del Anexo, no se ha identificado un umbral general de cien.
@@ -340,7 +340,7 @@ La Resolución 351/2021, GOC-2021-794-O94, dispone que las MIPYMES:
 
 ### 26.4. Resultado comparativo provisional
 
-| Materia | Hasta 100 personas ocupadas | Más de 100 personas ocupadas | Diferencia por superar 100 |
+| Materia | MIPYMES: hasta 100 personas ocupadas | Empresas privadas: más de 100 trabajadores | Diferencia por umbral |
 |---|---|---|---|
 | Dividendos de socios (Ley 113, art. 26.2) | Régimen aplicable a socios de MIPYMES | Referencia ampliada por DL 133, art. 1.2 | No se identifica diferencia por tamaño en la regla general |
 | Contribución Territorial (Ley 113, arts. 305–309) | Según sujeto, establecimiento, ingresos y Presupuesto | Referencias a MIPYMES sustituidas en principio; además, régimen general de empresas y sociedades | No se identifica tasa general distinta por el umbral |
