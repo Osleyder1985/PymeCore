@@ -114,3 +114,31 @@ No debe crearse una cláusula que imponga auditoría, comités, órganos o proce
 - Confirmar si aparece una versión aprobada del Documento integral de Estatutos Sociales en `main`; hasta ahora no se ha localizado.
 
 **Estado final de esta entrega:** avance de investigación y matriz preliminar; no es dictamen cerrado, no redacta estatutos definitivos ni acredita la verificación de todas las fuentes oficiales.
+
+
+## 11. Hallazgo laboral específico: umbral de cincuenta trabajadores
+
+La lectura de los artículos 382 y 389–393 de la Ley 189/2026 identifica una diferencia de organización y solución de conflictos laborales que sí depende de la plantilla, aunque **no coincide con el umbral de cien personas ocupadas**:
+
+- El artículo 392.1 dispone la constitución del Órgano de Justicia Laboral en entidades que cuenten con **cincuenta o más trabajadores según la plantilla aprobada**, atendiendo también a la cantidad promedio de trabajadores, turnos y ubicación territorial.
+- El artículo 393.1 establece que en entidades con **menos de cincuenta trabajadores según la plantilla aprobada** no se constituye ese Órgano; en tal caso, el Director Municipal de Trabajo y Seguridad Social determina por escrito el Órgano de Justicia Laboral de otra entidad que conocerá las reclamaciones.
+- El artículo 382.2 diferencia vías de solución según el sector. Para el sector no estatal menciona órganos o comisiones encargadas de resolver conflictos en las entidades que cuenten con una instancia prejudicial prevista en sus normas internas, incluyendo cooperativas, MIPYMES, formas asociativas y otras que se aprueben; prevé acceso directo a tribunales para otros supuestos sin procedimiento interno previo.
+
+**Precaución interpretativa:** los artículos 392–393 se refieren a la constitución de Órganos de Justicia Laboral en entidades, mientras que el artículo 382 distingue la vía prejudicial aplicable por sector y forma de gestión. La relación entre estas disposiciones para una empresa privada con más de cien trabajadores debe verificarse en el texto completo y en las normas complementarias, y no debe darse por supuesto que la regla del sector estatal del artículo 389 se traslada íntegramente al sector privado.
+
+**Impacto para PymeCore:** incorporar un indicador laboral independiente del indicador de clasificación empresarial. La ficha de configuración deberá preguntar por la plantilla aprobada y no solo por el número de personas ocupadas, para determinar si se activa el umbral de cincuenta trabajadores y qué mecanismo de solución de conflictos resulta aplicable. No incluir una cláusula estatutaria que sustituya o contradiga el procedimiento legal; en su caso, prever remisión a la legislación y un reglamento interno compatible.
+
+Fuente: Ley 189/2026, GOC-2026-540-O78, arts. 382, 389, 392 y 393. Texto localizado en la reproducción digital de la norma; cotejo con PDF auténtico y normas complementarias pendiente.
+
+## 12. Hallazgo tributario específico: impuesto personal sobre dividendos y contribución territorial
+
+El texto concordado de la Ley 113/2012, GOC-2026-19-ES1, publicado el 12 de enero de 2026, contiene reglas expresas referidas a MIPYMES:
+
+- Artículo 26.2: regula la liquidación anual por los socios de MIPYMES del Impuesto sobre los Ingresos Personales por dividendos devengados, con mínimo exento, escala progresiva y retención del cinco por ciento sobre distribuciones anticipadas.
+- Artículos 305–309: regulan la Contribución Territorial para el Desarrollo Local y mencionan empresas, MIPYMES, sociedades mercantiles y cooperativas, con reglas sobre hecho imponible, sujetos, base y tipo.
+
+La edición concordada de enero de 2026 es anterior al DL 133/2026. Por tanto, el alcance de las referencias a MIPYMES debe analizarse junto al artículo 1.2 del DL 133, que dispone la sustitución general de esas referencias en el resto del ordenamiento. No se concluye aquí que cada regla se aplique sin matices a toda empresa de más de cien: se requiere verificar el texto de DL 133, la norma tributaria concreta, la Ley del Presupuesto 2026 y cualquier disposición fiscal posterior.
+
+**Impacto para PymeCore:** el modelo no debe incluir porcentajes ni escalas tributarias como reglas estatutarias permanentes. Debe prever que la distribución de utilidades y dividendos se acuerde y ejecute con cumplimiento de las obligaciones tributarias vigentes, manteniendo los detalles en una matriz fiscal actualizable.
+
+Fuentes: Ley 113/2012 concordada GOC-2026-19-ES1, art. 26.2 y arts. 305–309; DL 133/2026, art. 1.2. Reproducción digital de la Gaceta consultada; cotejo de PDF oficial y análisis de disposiciones fiscales posteriores pendiente.
