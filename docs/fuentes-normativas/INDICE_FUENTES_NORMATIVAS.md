@@ -299,3 +299,11 @@ Se conserva como referencia principal la Gaceta Oficial, Edición Ordinaria No. 
 ### 5. Reserva metodológica
 
 El presente barrido amplía la revisión sustantiva, pero no constituye certificación de vigencia normativa integral. Los índices de repositorios secundarios ayudan a localizar publicaciones; la conclusión definitiva debe basarse en el ejemplar de Gaceta Oficial y en las disposiciones derogatorias, modificativas y transitorias aplicables. El examen visual de los PDF adjuntos y la confirmación independiente de la discrepancia de la Ley 181 siguen pendientes.
+
+
+
+### 6. Inspección visual de portadas y primeras páginas
+
+Se generó y examinó una lámina de contacto con la primera página de cada uno de los once PDF descargados en la ejecución #48130171476. Las portadas y primeras páginas corresponden visualmente a publicaciones de la Gaceta Oficial, con encabezados, edición/número/fecha y sumarios o inicio de disposiciones legibles en los ejemplares examinados. Esta inspección visual confirma la discrepancia de la Ley 181/2025 en la propia primera página de la Gaceta No. 99: el sumario identifica la Ley como `GOC-2025-594-O99`, pero el encabezamiento inmediatamente anterior a su texto imprime `GOC-2025-594-O98`. El encabezado de página siguiente usa la referencia general `GOC-2025-O99`.
+
+**Límite de esta inspección:** no se ha hecho una revisión visual página por página de los 1.022 folios ni una comprobación visual completa de todas las tablas, anexos, firmas, sellos o elementos gráficos. La lámina de contacto es una comprobación de portadas, no una certificación paleográfica ni de autenticidad. Se mantienen pendientes los folios interiores que contienen tablas/anexos y el cotejo con copias descargadas directamente del portal oficial del Ministerio de Justicia.
