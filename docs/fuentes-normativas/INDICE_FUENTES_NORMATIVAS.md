@@ -431,3 +431,33 @@ Se confirma en el ejemplar: (i) ámbito que comprende empresas privadas, MIPYMES
 **Estado de fuente:** PDF adjunto descargado, técnicamente validado, extraído y revisado visualmente en su conjunto. La comprobación contra el portal oficial y la búsqueda exhaustiva de disposiciones sectoriales posteriores siguen siendo controles separados. La matriz de 79 numerales debe continuar con cotejo jurídico individual de excepciones y requisitos sectoriales; esta verificación técnica no convierte la matriz inicial en certificación de admisibilidad o licencia.
 
 Esta sección **sustituye las reservas anteriores** que indicaban que el PDF No. 62 no estaba adjuntado o que su procesamiento seguía pendiente.
+
+
+## Fuente sectorial identificada — Gaceta Ordinaria No. 69/2026 (comercio)
+
+**Publicación:** Gaceta Oficial de la República de Cuba, Edición Ordinaria No. 69, 28 de agosto de 2026, 46 páginas. El sumario de la copia digital consultada identifica:
+
+- Decreto-Ley 129/2026, **GOC-2026-466-O69**, derogatorio del Decreto-Ley 155 sobre decomiso de mercancías por infracciones del Registro Central Comercial.
+- Decreto 167/2026, **GOC-2026-467-O69**, “Del Comercio Interior”.
+- Decreto 168/2026, **GOC-2026-468-O69**, “Del Registro Central Comercial”.
+- Resolución 195/2026 MFP, **GOC-2026-469-O69**, tarifas máximas en divisas para trámites de licencia comercial.
+- Resolución 15/2026 MINCIN, **GOC-2026-470-O69**, flexibilización del comercio mayorista.
+- Resolución 23/2026 MINCIN, **GOC-2026-471-O69**, Clasificador de Establecimientos Comerciales.
+- Resolución 24/2026 MINCIN, **GOC-2026-472-O69**, requisitos técnicos para actividades comerciales y procedimiento de comprobación.
+- Resolución 25/2026 MINCIN, **GOC-2026-473-O69**, tarifas máximas en CUP de servicios del Registro Central Comercial.
+
+**Fuentes de consulta:** PDF oficial identificado: https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-o69.pdf (no accesible durante esta sesión). Copia digital de consulta y extracción del ejemplar de 46 páginas: https://www.cibercuba.com/s/gacetaoficial/pdf/goc-2026-o69.pdf. Sumario: https://www.cibercuba.com/s/gacetaoficial/gaceta-oficial-no-69-ordinaria-de-2026.
+
+**Estado documental:** norma y textos identificados en reproducción digital; el PDF binario no está adjuntado al Issue #13 ni verificado en Actions. No se asigna hash ni se declara autenticidad del ejemplar. Se solicita el PDF de Gaceta No. 69 para incorporarlo al corpus y ejecutar controles técnicos y visuales.
+
+### Relevancia inicial para PymeCore
+
+1. **Decreto 167/2026:** establece el marco general de comercio interior, mayorista y minorista; exige autorización previa de comercializadores, regula obligaciones de información, calidad, garantía, canales de pago, inspección y sanciones. Su artículo 73 contempla multa y clausura temporal por ejercer comercio sin licencia; su Disposición Final Segunda encarga al MINCIN dictar normas de implementación en treinta días.
+2. **Decreto 168/2026:** convierte la inscripción en el Registro Central Comercial en requisito obligatorio para las actividades comerciales comprendidas; la inscripción es condición de legitimidad del ejercicio. El artículo 5 exige, para personas jurídicas, actividad aprobada en objeto social o actividades secundarias, personalidad jurídica inscrita, canales de pago electrónico y declaración responsable de requisitos técnicos. La comprobación posterior puede provocar revocación de licencia. El artículo 21 exige inscripción de comercio mayorista y minorista; si se desarrollan ambos, deben solicitarse inscripciones diferenciadas; si se opera en CUP y divisas, se requieren licencias para cada moneda. El artículo 26 fija hasta diez días naturales para tramitar inscripción y licencia; el artículo 28 prevé vigencia de hasta tres años.
+3. **Resolución 15/2026 MINCIN:** deroga las Resoluciones 56/2024 y 18/2025 sobre comercio mayorista. No elimina la licencia comercial ni las restricciones materiales del numeral 25 del Anexo del Decreto 160.
+4. **Resolución 23/2026 MINCIN:** actualiza la clasificación de establecimientos comerciales y deroga la Resolución 139/2019.
+5. **Resolución 24/2026 MINCIN:** establece requisitos generales para comercio mayorista y minorista: medios de pago electrónico, permisos/licencias, correspondencia del objeto social, identificador visual, instrumentos de medición certificados y condiciones de comprobación de bienes. Para mayoristas exige almacén propio o contratado previamente categorizado al menos en primer nivel tecnológico. Para minoristas agrega información de productos/precios/unidades, manejo de refrigerantes cuando corresponda e higiene de utensilios. Regula comprobación posterior y posible revocación de licencia.
+6. **Resoluciones 195/2026 MFP y 25/2026 MINCIN:** fijan tarifas de servicios registrales, diferenciadas para trámites en divisas y en CUP; revisar sujeto, moneda y supuesto antes de calcular.
+7. **Decreto-Ley 129/2026:** deroga el Decreto-Ley 155 sobre decomiso en el régimen anterior; revisar las normas de contravenciones vigentes del nuevo sistema y las reglas transitorias.
+
+**Criterio para el diseño estatutario:** PymeCore debe separar (a) aprobación del objeto social y personalidad jurídica, (b) admisibilidad sectorial conforme al Decreto 160, (c) licencia/inscripción comercial del establecimiento o actividad, (d) cumplimiento técnico y (e) moneda y modalidad de operación. La inclusión de comercio mayorista/minorista en objeto social no sustituye inscripción ni licencia. La posibilidad de comercio mayorista para empresa privada/MIPYME debe leerse con el numeral 25 del Anexo del Decreto 160 y la norma de producto aplicable; la Resolución 15/2026 no es una autorización general irrestricta.
