@@ -366,3 +366,20 @@ El texto del PDF oficial adjunto confirma:
 **Reserva:** el cotejo confirma el contenido del ejemplar adjunto y su lectura visual; no constituye dictamen sobre compatibilidad con todos los regímenes tributarios especiales, normas posteriores, instrucciones administrativas o criterios interpretativos de la ONAT/MFP. No se ha afirmado que exista un procedimiento reglamentario complementario localizado.
 
 La ejecución #4 sustituye, para los doce adjuntos registrados, la reserva técnica anterior que señalaba pendiente el PDF No. 95. Se mantienen las reservas generales sobre autenticidad independiente y revisión de vigencia normativa integral.
+
+
+## Adenda — Gaceta Ordinaria No. 62/2026: Decreto 160/2026
+
+**Fuente identificada:** Gaceta Oficial de la República de Cuba, Edición Ordinaria No. 62, 28 de julio de 2026; identificador de la disposición **GOC-2026-412-O62**; Decreto 160/2026, «De las actividades no autorizadas o condicionadas para el ejercicio por las empresas privadas, micro, pequeñas y medianas empresas privadas, las cooperativas no agropecuarias y trabajadores por cuenta propia».
+
+- PDF anunciado en el portal oficial: https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-o62.pdf
+- Copia digital de consulta, diez páginas: https://www.cibercuba.com/s/gacetaoficial/pdf/goc-2026-o62.pdf
+- Sumario y texto de lectura: https://www.directoriocubano.com/servicios/gaceta-oficial/2026/ordinaria/62/
+- Estado en el expediente: **identificado y cotejado en texto digital; PDF binario aún no adjuntado al Issue #13 ni procesado por el workflow de verificación**.
+- Tamaño, páginas verificadas localmente y SHA-256 del archivo almacenado: pendientes. No atribuir hash ni estado de autenticidad al ejemplar hasta descargar el binario, adjuntarlo, volverlo a descargar y ejecutar el workflow.
+
+### Relevancia jurídica
+
+El Decreto 160/2026 deroga expresamente el Decreto 107/2024 y amplía el régimen a las empresas privadas además de las MIPYMES privadas. Los artículos 3–5 y el Anexo Único constituyen la línea base actual para la matriz de actividades de PymeCore. El Anexo establece cuatro categorías: prohibición absoluta, actividad no autorizada a actores económicos no estatales, actividad no autorizada a trabajadores por cuenta propia y actividad autorizable/condicionada. La interpretación de las restricciones es literal y la descripción de la actividad prevalece sobre el código CNAE.
+
+**Instrucción de uso:** el Decreto 107/2024 se conserva como antecedente histórico, no como norma vigente. La matriz de aplicabilidad se desarrolla en el Issue #19 y PR #20. Deben localizarse también las disposiciones ministeriales de implementación previstas en la Disposición Final Segunda del Decreto 160/2026.
