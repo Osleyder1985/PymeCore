@@ -461,3 +461,12 @@ Esta sección **sustituye las reservas anteriores** que indicaban que el PDF No.
 7. **Decreto-Ley 129/2026:** deroga el Decreto-Ley 155 sobre decomiso en el régimen anterior; revisar las normas de contravenciones vigentes del nuevo sistema y las reglas transitorias.
 
 **Criterio para el diseño estatutario:** PymeCore debe separar (a) aprobación del objeto social y personalidad jurídica, (b) admisibilidad sectorial conforme al Decreto 160, (c) licencia/inscripción comercial del establecimiento o actividad, (d) cumplimiento técnico y (e) moneda y modalidad de operación. La inclusión de comercio mayorista/minorista en objeto social no sustituye inscripción ni licencia. La posibilidad de comercio mayorista para empresa privada/MIPYME debe leerse con el numeral 25 del Anexo del Decreto 160 y la norma de producto aplicable; la Resolución 15/2026 no es una autorización general irrestricta.
+
+
+## Adenda — recepción e incorporación al verificador de Gaceta No. 69/2026
+
+El PDF `goc-2026-o69_0.pdf` fue adjuntado al [Issue #13, comentario de recepción](https://github.com/Osleyder1985/PymeCore/issues/13#issuecomment-7530713746). En fecha 08/12/2026 se incorporó su URL al conjunto predeterminado del script y al input manual del workflow del [PR #15](https://github.com/Osleyder1985/PymeCore/pull/15): https://github.com/user-attachments/files/36063135/goc-2026-o69_0.pdf.
+
+Commits del PR #15: script `52b99559b5639c5e4a740864642a3bd9a38bc696`; workflow `91aaf98bc926e12949f15bf046c642d7d6892f4a`. Ejecuciones [#7](https://github.com/Osleyder1985/PymeCore/actions/runs/48157697776) y [#8](https://github.com/Osleyder1985/PymeCore/actions/runs/48157707090) iniciadas automáticamente por push.
+
+**Estado de verificación:** pendiente de que Actions complete la descarga, validación de firma PDF, tamaño, número de páginas, SHA-256 y extracción por página. No se atribuye todavía hash ni se afirma que la revisión visual esté completada. La descripción del corpus verificado no debe incrementarse hasta disponer de un resultado satisfactorio.
