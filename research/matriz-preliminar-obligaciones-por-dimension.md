@@ -309,3 +309,58 @@ Fuentes de consulta:
 - Decreto 186/2026, GOC-2026-656-O97: https://www.cibercuba.com/s/gacetaoficial/decreto-186-de-2026-de-consejo-de-ministros
 
 **Estado:** investigación ampliada y precisada, todavía preliminar. Se requiere cotejo con PDF auténticos del portal oficial, lectura artículo por artículo de las normas complementarias pertinentes y cierre de las cuestiones tributarias, contables y de seguridad social. No es dictamen definitivo ni habilita todavía la redacción de estatutos definitivos.
+
+
+## 26. Efecto de la sustitución general del DL 133/2026 en tributación y contabilidad
+
+La lectura conjunta del artículo 1.2 del DL 133/2026 con la Ley 113/2012 concordada y la Resolución 351/2021 permite precisar la conclusión preliminar: la regla no se limita al DL 88. Ordena sustituir **todas las referencias a “MIPYMES” que aparecen en el resto del ordenamiento jurídico** por la fórmula que comprende a las micro, pequeñas y medianas empresas y a las empresas privadas con más de cien trabajadores.
+
+### 26.1. Impuesto sobre los Ingresos Personales por dividendos
+
+El artículo 26.2 de la Ley 113/2012, en el texto concordado GOC-2026-19-ES1, regula la liquidación anual por los socios de MIPYMES del Impuesto sobre los Ingresos Personales por dividendos devengados y prevé una retención del cinco por ciento (5 %) sobre distribuciones anticipadas.
+
+**Lectura sistemática:** al ser una referencia a MIPYMES en una norma del ordenamiento, queda alcanzada en principio por la sustitución del artículo 1.2 del DL 133. Por tanto, el régimen del artículo 26.2 debe considerarse aplicable también a los socios de empresas privadas con más de cien trabajadores, salvo que una norma posterior, especial o una interpretación administrativa vinculante establezca una excepción. La escala, el mínimo exento y las reglas de retención deben verificarse en la versión normativa vigente para el ejercicio fiscal correspondiente; no deben fijarse en estatutos.
+
+### 26.2. Contribución Territorial para el Desarrollo Local
+
+Los artículos 305 y 306 de la Ley 113, modificados por el DL 93/2024, enumeran entre los sujetos y hechos gravados a empresas, MIPYMES, sociedades mercantiles y cooperativas; el artículo 308 regula la base imponible a partir de ingresos por ventas y servicios.
+
+La sustitución general del DL 133 alcanza, en principio, las referencias a MIPYMES que permanecen en esos artículos. La obligación concreta y su cuantía dependen, además, de la Ley anual del Presupuesto, los establecimientos, ingresos atribuibles y reglas tributarias aplicables. No se identifica una tasa general más alta por superar cien personas ocupadas.
+
+### 26.3. Contabilidad: Resolución 351/2021
+
+La Resolución 351/2021, GOC-2021-794-O94, dispone que las MIPYMES:
+- apliquen las Normas Cubanas de Información Financiera;
+- utilicen la cuenta 600 “Patrimonio” para las aportaciones de socios y movimientos autorizados;
+- emitan estados financieros conforme a las normas cubanas y utilicen el nomenclador de cuentas e instrumentos contables aprobados;
+- utilicen sistemas contables-financieros soportados en TIC que estén certificados; y
+- entreguen estados financieros a la ONEI según los términos y condiciones pactados con cada sociedad mercantil.
+
+**Lectura sistemática:** las referencias subjetivas a MIPYMES de esta Resolución quedan, en principio, comprendidas en la sustitución general del DL 133. Por ello, el régimen contable específico de la Resolución 351/2021 debe considerarse extendido a las empresas privadas con más de cien trabajadores, sin perjuicio de comprobar normas posteriores o especiales que establezcan requisitos adicionales o sustituyan disposiciones concretas.
+
+### 26.4. Resultado comparativo provisional
+
+| Materia | Hasta 100 personas ocupadas | Más de 100 personas ocupadas | Diferencia por superar 100 |
+|---|---|---|---|
+| Dividendos de socios (Ley 113, art. 26.2) | Régimen aplicable a socios de MIPYMES | Referencia ampliada por DL 133, art. 1.2 | No se identifica diferencia por tamaño en la regla general |
+| Contribución Territorial (Ley 113, arts. 305–309) | Según sujeto, establecimiento, ingresos y Presupuesto | Referencias a MIPYMES sustituidas en principio; además, régimen general de empresas y sociedades | No se identifica tasa general distinta por el umbral |
+| Contabilidad (Resolución 351/2021) | Normas cubanas, cuenta 600, estados financieros, sistema certificado y entrega ONEI | La sustitución general comprende en principio las referencias a MIPYMES | No se identifica una exención por superar cien; verificar normas especiales posteriores |
+
+**Reserva jurídica:** esta es una interpretación del mandato expreso de sustitución general del DL 133/2026. Antes de cerrar el dictamen, debe cotejarse el PDF oficial del DL 133, verificar vigencia de cada disposición sectorial y comprobar si existen normas posteriores o instrucciones del MFP/ONEI que hayan ajustado su aplicación.
+
+## 27. Incentivos fiscales transversales: Resolución 208/2026
+
+La Resolución 208/2026 del MFP, GOC-2026-653-O95, se dirige a actores económicos estatales y no estatales, no exclusivamente a MIPYMES. Entre los beneficios identificados:
+- deducción del impuesto a pagar equivalente al 20 % de inversiones en proyectos de infraestructura social, aplicable hasta en cinco años;
+- reducción equivalente al 10 % de donaciones en efectivo o especie a entidades estatales dedicadas a fines sociales; y
+- posibilidad de solicitar tipo reducido del Impuesto sobre Utilidades, bonificación del Impuesto sobre los Ingresos Personales y exención del Impuesto Aduanero en determinados servicios sociales, si al menos el 50 % de los ingresos brutos provienen de esas actividades y se obtiene autorización ministerial.
+
+La elegibilidad depende del supuesto, la actividad, la documentación justificativa y, cuando corresponda, autorización del MFP; no del umbral de cien personas por sí solo. La norma entra en vigor desde su publicación.
+
+Fuentes de consulta:
+- DL 133/2026, GOC-2026-475-O71, art. 1.2: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-133-de-2026-de-consejo-de-estado
+- Ley 113/2012, texto concordado GOC-2026-19-ES1, arts. 26.2 y 305–309: https://www.cibercuba.com/s/gacetaoficial/ley-113-de-2012-de-asamblea-nacional-del-poder-popular-1
+- Resolución 351/2021, GOC-2021-794-O94: https://pymesgrandesnegocios.org/wp-content/uploads/2021/08/Resolucion-351-2021-del-Ministerio-de-Finanzas-y-Precios.pdf
+- Resolución 208/2026, GOC-2026-653-O95: https://www.cibercuba.com/s/gacetaoficial/resolucion-208-de-2026-de-ministerio-de-finanzas-y-precios
+
+**Estado de verificación:** texto de Resolución 351/2021 cotejado con reproducción PDF que reproduce la Gaceta Oficial; texto concordado de Ley 113 y texto de DL 133 consultados en reproducciones digitales. Falta cotejo de los PDF auténticos descargados del portal oficial y revisión de las normas tributarias y contables posteriores al corte.
