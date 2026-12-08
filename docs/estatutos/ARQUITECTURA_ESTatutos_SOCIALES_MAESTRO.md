@@ -2,7 +2,7 @@
 
 - **Proyecto:** PymeCore
 - **Documento:** plan de ejecución subordinado al PROMPT MAESTRO 3.1
-- **Versión:** 0.2.0
+- **Versión:** 0.3.0
 - **Fecha:** 8 de diciembre de 2026
 - **Estado:** documento operativo; no sustituye ni modifica el PROMPT MAESTRO
 - **Issue:** #16
@@ -14,7 +14,7 @@ La arquitectura, las materias y la metodología de elaboración del Estatuto Soc
 
 `docs/prompts/PROMPT_MAESTRO_3.1.md`
 
-En particular, el apartado 9 contiene el inventario integral de materias del Estatuto Maestro, organizado en diez bloques y setenta y siete contenidos numerados. Los apartados 10 a 16 desarrollan gobierno corporativo, continuidad, protección de socios, matriz de compatibilidad, ficha jurídica individual de cada artículo, auditoría notarial/registral y actualización normativa. El apartado 17 establece el trabajo por fases.
+En particular, el apartado 9 contiene el inventario integral de materias del Estatuto Maestro, organizado en diez bloques y ochenta y cuatro materias numeradas. Los apartados 10 a 16 desarrollan gobierno corporativo, continuidad, protección de socios, matriz de compatibilidad, ficha jurídica individual de cada artículo, auditoría notarial/registral y actualización normativa. El apartado 17 establece el trabajo por fases.
 
 **Este plan no propone una arquitectura alternativa, no resume ni reemplaza el índice del apartado 9 y no requiere volver a aprobar el diseño conceptual ya establecido en el PROMPT MAESTRO.** Toda discrepancia se resolverá a favor del PROMPT MAESTRO vigente, salvo modificación expresa y controlada de ese documento.
 
@@ -53,11 +53,13 @@ Estos PR siguen abiertos y no fusionados. Sus contenidos son materiales de inves
 ### Etapa B. Parametrización jurídica del modelo
 
 Determinar, con base normativa comprobada:
-- Forma societaria y terminología legal exacta.
+- Forma societaria y terminología legal exacta: S.R.L. para la configuración pluripersonal y S.U.R.L. para la unipersonal, conforme al artículo 16 del Decreto-Ley 88/2024 modificado por el Decreto-Ley 133/2026; comprobar el texto vigente y no extender estas denominaciones fuera de su ámbito legal.
 - Alcance subjetivo del modelo y su relación con las categorías de empresas.
 - Configuraciones societarias realmente admitidas.
 - Materias comunes y variantes legalmente condicionadas.
 - Contenido que pertenece a los estatutos frente al que corresponde a escritura, acuerdos, poderes, reglamentos o pactos separados.
+
+La distinción S.R.L./S.U.R.L. no autoriza a presumir que todos los procedimientos sean idénticos: deben analizarse específicamente las decisiones del socio único, la Junta General en la pluripersonal, administración, representación, control, derechos, transmisión y transición entre configuraciones.
 
 No se presumirá la existencia o admisibilidad de una modalidad por su mención en el PROMPT MAESTRO: este exige expresamente verificarla.
 
@@ -70,9 +72,11 @@ Para cada artículo:
 4. Elaborar la ficha jurídica individual prevista en el apartado 14.
 5. Redactar el texto y registrar variantes, campos pendientes y remisiones.
 6. Revisar coherencia con artículos ya trabajados, sin dar por aprobados los que estén en PR abierto.
-7. Crear PR individual vinculado al Issue.
-8. Registrar fuentes, decisiones, reservas y cuestiones pendientes.
-9. Mantener el PR sin fusionar hasta autorización expresa.
+7. En el bloque de control y cumplimiento, desarrollar expresamente los libros obligatorios previstos en el artículo 34 del Decreto-Ley 88/2024, en su redacción vigente: libro de actas de la Junta General de Socios, libro de actas del órgano de administración y libro de registro de socios. Precisar contenido, soporte papel o electrónico, inscripción notarial o registral según corresponda, custodia, actualización, acceso y valor informativo/probatorio, sin inventar formalidades.
+8. Contrastar las cláusulas obligatorias del artículo 33.1 con cada materia del apartado 9 del PROMPT MAESTRO; documentar la correspondencia y señalar expresamente cualquier exigencia legal sin ubicación o desarrollo suficiente.
+9. Crear PR individual vinculado al Issue.
+10. Registrar fuentes, decisiones, reservas y cuestiones pendientes.
+11. Mantener el PR sin fusionar hasta autorización expresa.
 
 El orden de los artículos seguirá el inventario del apartado 9 del PROMPT MAESTRO, salvo que la investigación justifique una secuencia de trabajo distinta sin alterar ni omitir el contenido requerido.
 
@@ -90,7 +94,7 @@ Una vez desarrollados los artículos:
 
 | Elemento | Estado |
 |---|---|
-| PROMPT MAESTRO 3.1 | Aprobado en `main`, PR #6 |
+| PROMPT MAESTRO 3.1 | Aprobado en `main`, PR #6; apartado 9 contiene 84 materias numeradas |
 | Documento integral de Estatutos Sociales | No existe; debe construirse desde cero |
 | Diagnóstico jurídico | PR #8 abierto, no fusionado |
 | Delimitación de alcance | PR #10 abierto, no fusionado; alcance final pendiente |
@@ -105,7 +109,15 @@ No hace falta aprobar una nueva arquitectura: esa función ya la cumple el PROMP
 
 El primer artículo se tramitará con su propio Issue y PR, conforme a las reglas de gobernanza. La selección del primer artículo se hará siguiendo el orden del apartado 9 y la secuencia de investigación de las fases del apartado 17.
 
-## 7. Límites y estado
+## 7. Correcciones de precisión incorporadas en la versión 0.3.0
+
+- Corregida la referencia errónea a 77 contenidos: el inventario del apartado 9 contiene 84 materias numeradas en diez bloques.
+- Explicitada la terminología S.R.L. y S.U.R.L. conforme al artículo 16 del Decreto-Ley 88/2024, modificado por el Decreto-Ley 133/2026, sin presumir identidad de régimen entre ambas configuraciones.
+- Incorporada una comprobación expresa de los contenidos mínimos del artículo 33.1.
+- Incorporados los tres libros societarios obligatorios del artículo 34 y los aspectos que deben verificarse sobre soporte, inscripción, contenido, custodia y acceso.
+- Estas precisiones orientan la investigación y la redacción; no sustituyen el cotejo de fuentes primarias ni constituyen una validación anticipada de cláusulas.
+
+## 8. Límites y estado
 
 Este plan organiza la ejecución, pero no constituye texto estatutario ni dictamen jurídico. No certifica la vigencia integral del corpus normativo ni la aceptación notarial o registral de un futuro documento.
 
