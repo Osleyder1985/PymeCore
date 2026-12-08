@@ -324,3 +324,45 @@ Se generó y examinó una lámina de contacto con la primera página de cada uno
 **Estado del corpus:** doce PDF recibidos y enlazados; once cuentan con verificación técnica en la ejecución #48130171476. El duodécimo, GOC-2026-653-O95, queda registrado pero pendiente de descarga automatizada, validación de firma PDF, conteo de páginas, extracción por página y cálculo SHA-256. La recepción del adjunto y la identificación de su contenido no sustituyen ese control técnico ni el cotejo jurídico del texto oficial.
 
 La referencia anterior que indicaba que el PDF oficial de la Gaceta No. 95 aún no estaba incorporado queda superada por esta adenda: el archivo ya está adjunto al PR #14. Sigue pendiente su verificación técnica y el cotejo primario de la Resolución 208/2026.
+
+
+## Adenda — verificación técnica de la Gaceta Ordinaria No. 95/2026
+
+**Ejecución:** GitHub Actions run #4, iniciada por el push a la rama de automatización el 8 de diciembre de 2026.  
+**Run:** https://github.com/Osleyder1985/PymeCore/actions/runs/48135721232  
+**Artefacto:** `gazette-pdf-verification`, ID `16202685168`, disponible hasta el 22 de diciembre de 2026.  
+**Digest SHA-256 del ZIP:** `beabd3c8ea7bf4edd5939f2fa8be8d54ff93f658b56ea96470c6b2ac1ad3f5c4`.
+
+### Resultado consolidado del corpus
+
+- 12/12 PDF descargados desde los adjuntos registrados y con cabecera PDF válida.
+- 1.024 páginas detectadas por `pdfinfo`.
+- 1.024 archivos de texto por página generados por `pdftotext -layout`.
+- 0 archivos de texto vacíos.
+- Tamaño total de los doce PDF: 15.019.361 bytes.
+
+### Ficha técnica del duodécimo PDF
+
+- Archivo: `goc-2026-o95.pdf`.
+- Fuente: https://github.com/user-attachments/files/36055967/goc-2026-o95.pdf
+- Tamaño: 204.098 bytes.
+- Páginas: 2.
+- SHA-256: `f75c689aa4bad1d5d83d3a75b0c2bd7810d329a6f1a402048c658510b107b928`.
+- Identificación impresa: Gaceta Oficial de la República de Cuba, Edición Ordinaria No. 95, La Habana, 16 de noviembre de 2026, página inicial 4023; Resolución 208/2026, código `GOC-2026-653-O95`.
+- Las dos páginas se renderizaron y examinaron visualmente. Encabezado, sumario, identificación, texto dispositivo y cierre/firma ministerial son legibles. La comprobación visual se limita a este ejemplar de dos páginas; no acredita autenticidad criptográfica del PDF ni equivalencia independiente con una copia descargada directamente del portal oficial.
+
+### Cotejo primario de la Resolución 208/2026
+
+El texto del PDF oficial adjunto confirma:
+
+1. **Resuelvo Primero y Segundo:** bonifica los impuestos sobre Utilidades o sobre los Ingresos Personales, según corresponda, a actores económicos estatales y no estatales que inviertan en proyectos de infraestructura social (incluye construcción, rehabilitación o equipamiento de escuelas, policlínicos, hogares de ancianos, centros culturales e instalaciones deportivas, entre otros). La bonificación consiste en deducir del impuesto a pagar un importe equivalente al 20 % de la inversión, aplicable en un plazo de hasta cinco años. La entidad receptora incorpora los bienes a sus activos fijos tangibles y determina su valor a partir de facturas y documentación acreditativa del costo.
+2. **Resuelvo Tercero:** donaciones en efectivo o especie a entidades estatales dedicadas a fines sociales generan una reducción de la cuantía a pagar por Impuesto sobre Utilidades o sobre Ingresos Personales, según corresponda, equivalente al 10 % de la donación.
+3. **Resuelvo Cuarto:** las bonificaciones de los apartados Segundo y Tercero se hacen efectivas en la liquidación anual al cierre del ejercicio fiscal. El contribuyente aporta a la ONAT documentación que avale el costo de la inversión social ejecutada y la conformidad de la entidad presupuestada beneficiada. Para donaciones, el expediente debe permitir acreditar la donación y su destino/recepción; no se debe presumir que una factura de inversión sustituye esa prueba.
+4. **Resuelvo Quinto:** los actores estatales y no estatales dedicados fundamentalmente a actividades y servicios sociales pueden solicitar, durante sus primeros cinco años de operación, un tipo impositivo reducido del Impuesto sobre Utilidades o una bonificación del Impuesto sobre Ingresos Personales, según corresponda, y exención del Impuesto Aduanero sobre importación de equipos y tecnologías necesarios, si el 50 % o más de sus ingresos brutos procede de esas actividades. Estos beneficios requieren solicitud y autorización puntual previa del MFP; no son automáticos.
+5. **Disposiciones finales:** el MFP controla el beneficio en coordinación con la Administración Tributaria; la Resolución entra en vigor desde su publicación en la Gaceta Oficial.
+
+**Implicaciones para PymeCore:** registrar estos incentivos como beneficios condicionados y diferenciados por tributo, sujeto, operación, período y evidencia documental; no convertirlos en tipos impositivos generales ni reconocerlos automáticamente en proyecciones o liquidaciones. Para inversiones, conservar facturas, soporte del costo y conformidad de la entidad receptora; para donaciones, conservar evidencia de entrega, valoración y recepción/destino social; para el régimen del Resuelvo Quinto, acreditar actividad fundamental, proporción de ingresos brutos, antigüedad y autorización expresa del MFP. Debe verificarse con la ONAT/MFP el procedimiento operativo, modelos, forma de cuantificación de la deducción y tratamiento de donaciones en especie antes de parametrizar cálculos.
+
+**Reserva:** el cotejo confirma el contenido del ejemplar adjunto y su lectura visual; no constituye dictamen sobre compatibilidad con todos los regímenes tributarios especiales, normas posteriores, instrucciones administrativas o criterios interpretativos de la ONAT/MFP. No se ha afirmado que exista un procedimiento reglamentario complementario localizado.
+
+La ejecución #4 sustituye, para los doce adjuntos registrados, la reserva técnica anterior que señalaba pendiente el PDF No. 95. Se mantienen las reservas generales sobre autenticidad independiente y revisión de vigencia normativa integral.
