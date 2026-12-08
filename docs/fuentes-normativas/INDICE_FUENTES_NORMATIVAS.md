@@ -1,0 +1,85 @@
+# Biblioteca de fuentes normativas — PymeCore
+
+## Propósito y regla de uso
+
+Esta biblioteca conserva las fuentes normativas utilizadas en el análisis jurídico de PymeCore. Se priorizan los ejemplares auténticos descargados de la Gaceta Oficial de la República de Cuba.
+
+**Regla de integridad:** los PDF originales no se modifican. Cada ejemplar incorporado debe registrarse con su identificación oficial, fecha, tamaño y hash SHA-256. Una ficha en este índice no significa que el PDF binario esté ya almacenado en el repositorio: el estado de cada ejemplar se indica expresamente.
+
+**Regla de interpretación:** cuando exista texto original y texto anotado/concordado, se conservarán ambos y se distinguirá su función. El texto anotado/concordado sirve como referencia de lectura sistemática; las disposiciones modificativas y la publicación original se mantienen como fuentes independientes para trazabilidad.
+
+## Inventario
+
+### Gaceta Oficial de 2026
+
+| Campo | Registro |
+|---|---|
+| Publicación | Gaceta Oficial de la República de Cuba |
+| Edición | Especial |
+| Número | 12 |
+| Fecha | 7 de septiembre de 2026 |
+| Identificador de la disposición principal | GOC-2026-496-ES12 |
+| Contenido relevante | Decreto-Ley 88/2024, «Sobre las micro, pequeñas y medianas empresas y empresas privadas con más de cien (100) trabajadores» (anotada y concordada); también incluye los decretos-leyes 89/2024 y 90/2024 anotados y concordados |
+| Archivo previsto | `gaceta-oficial/2026/GOC-2026-ES12.pdf` |
+| Archivo recibido | `goc-2026-es12(1).pdf` |
+| Tamaño | 451 KiB (462,848 bytes) |
+| SHA-256 | `9419e6b11012c44cf9add2b6161b3b152b04c828977dfce4406e45e6111805cd` |
+| Estado | PDF recibido y verificado en esta conversación; binario pendiente de incorporación al repositorio |
+| Páginas | 57 |
+
+| Campo | Registro |
+|---|---|
+| Publicación | Gaceta Oficial de la República de Cuba |
+| Edición | Ordinaria |
+| Número | 71 |
+| Fecha | 2 de septiembre de 2026 |
+| Identificador | GOC-2026-475-O71 |
+| Contenido relevante | Decreto-Ley 133/2026, modificativo de los decretos-leyes 88, 89 y 90; la misma edición incluye, entre otras disposiciones, la Resolución 98/2026 del BCC y la Resolución 2/2026 del INAE |
+| Archivo previsto | `gaceta-oficial/2026/GOC-2026-O71.pdf` |
+| Archivo recibido | `goc-2026-o71_0.pdf` |
+| Tamaño | 390 KiB (399,360 bytes) |
+| SHA-256 | `d6172a4efc7f8ed4d5ca029a832bc8f977e55fe302cc640728fcd40c7456fe4c` |
+| Estado | PDF recibido y verificado en esta conversación; binario pendiente de incorporación al repositorio |
+| Páginas | 34 |
+
+### Gaceta Oficial de 2024
+
+| Campo | Registro |
+|---|---|
+| Publicación | Gaceta Oficial de la República de Cuba |
+| Edición | Ordinaria |
+| Número | 78 |
+| Fecha | 19 de agosto de 2024 |
+| Identificador principal de interés | GOC-2024-440-O78 |
+| Contenido relevante | Publicación original del Decreto-Ley 88/2024. El sumario incluye también los decretos-leyes 89 a 93/2024, el Decreto 107/2024, el Decreto 108/2024 y otras resoluciones |
+| Archivo previsto | `gaceta-oficial/2024/GOC-2024-O78.pdf` |
+| Archivo recibido | `goc-2024-o78_0.pdf` |
+| Tamaño | 1,004 KiB (1,028,096 bytes) |
+| SHA-256 | `2d5365f29bda9f22e46024626e4eead9bd8b3966b9db8e0e85d8ccae1e887089` |
+| Estado | PDF recibido y verificado en esta conversación; binario pendiente de incorporación al repositorio |
+| Páginas | 167 |
+
+## Verificaciones documentales iniciales
+
+1. La Edición Especial No. 12 de 2026 identifica expresamente el Decreto-Ley 88/2024 como «Anotada y Concordada», código GOC-2026-496-ES12. Su nota inicial indica que cumple el mandato de actualización, revisión y concordancia previsto en la Disposición Final Segunda del Decreto-Ley 133/2026.
+2. La Edición Ordinaria No. 71 de 2026 contiene el Decreto-Ley 133/2026, código GOC-2026-475-O71.
+3. La Edición Ordinaria No. 78 de 2024 contiene el texto original del Decreto-Ley 88/2024, código GOC-2024-440-O78. No debe confundirse con la Edición Ordinaria No. 78 de 2026 que publica la Ley 189/2026, Código de Trabajo.
+4. En el texto concordado de 2026, el artículo 4 del Decreto-Ley 88 clasifica atendiendo al número de personas ocupadas, incluidos los socios. El criterio de clasificación no debe confundirse con umbrales de trabajadores o de plantilla previstos en otras disposiciones.
+
+## Incorporación de futuras fuentes
+
+Para cada nueva Gaceta o disposición:
+
+1. Comprobar portada, número, edición, fecha, sumario e identificador GOC.
+2. Registrar título normativo exacto, órgano emisor, fecha de disposición y fecha de publicación cuando consten.
+3. Conservar el PDF original sin alteraciones y calcular SHA-256.
+4. Anotar páginas relevantes y relación con normas modificadas, derogadas o complementarias.
+5. Incorporar cambios mediante Issue, rama y Pull Request. No escribir directamente en `main` ni fusionar sin autorización expresa.
+6. Si el tamaño o las limitaciones técnicas impiden almacenar el binario en GitHub, registrar el pendiente y proponer almacenamiento alternativo estable; nunca marcar el archivo como incorporado hasta verificarlo.
+
+## Pendientes de esta primera incorporación
+
+- [ ] Incorporar los tres PDF binarios a las rutas previstas.
+- [ ] Verificar los hashes después de la incorporación y comparar con los valores registrados.
+- [ ] Añadir los PDF de Ley 113/2012 concordada y Ley 181/2025, una vez aportados.
+- [ ] Añadir las demás fuentes auténticas y normas complementarias según su relevancia para PymeCore.
