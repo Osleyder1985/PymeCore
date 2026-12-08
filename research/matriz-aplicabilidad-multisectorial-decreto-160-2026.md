@@ -684,3 +684,78 @@ Registrar separadamente: (1) tesorería propia o servicio a terceros; (2) titula
 - Resoluciones 113 y 114/2026 BCC, Gaceta Ordinaria No. 100, 07/12/2026; PDF y anexos pendientes de incorporación/cotejo.
 
 Prioridades: lectura integral y concordada de DL 362 y DL 100; cotejo íntegro de Resoluciones 113/114 y sus reglas transitorias; análisis de Resoluciones 100, 102, 103 y 118/2026; identificar régimen vigente de seguros y su autoridad; revisar AML/CFT, activos virtuales, protección de datos, ciberseguridad y capital mínimo. Este módulo es una clasificación de riesgo regulatorio, no una licencia ni un dictamen de admisibilidad de una actividad concreta.
+
+
+## 23. Construcción, medio ambiente, recursos hídricos y residuos
+
+**Corte:** 8 de diciembre de 2026. Este módulo separa la admisibilidad de la actividad económica bajo el Decreto 160/2026 de las autorizaciones que recaen sobre el proyecto, la obra, el emplazamiento, el recurso natural o la instalación. La existencia de una actividad constructiva o de servicios ambientales en el objeto social no sustituye licencias de construcción, permisos hidráulicos ni licencia ambiental.
+
+### 23.1. Correspondencia con el Anexo Único del Decreto 160/2026
+
+Los numerales con relación más directa son:
+
+- **Numeral 4:** extracción de minerales metalíferos; su tratamiento diferenciado para TCP y empresas debe leerse con la legislación minera y las concesiones aplicables.
+- **Numeral 5:** explotación de otras minas y canteras, sujeta a autorizaciones y licencias.
+- **Numeral 23:** recogida y manejo de desechos peligrosos, clasificado como no autorizado a actores económicos no estatales.
+- **Numeral 24:** descontaminación y otros servicios de gestión de desechos, condicionados a autorización/certificación ambiental y con excepciones que deben interpretarse literalmente.
+- **Numeral 72:** gestión de reservas naturales y preservación de flora/fauna, con restricciones y excepciones expresas para actividades ambientales y turísticas.
+- **Numeral 46:** actividades profesionales y técnicas reguladas, relevante para proyectos, ingeniería, arquitectura, inspección, ensayos y consultoría; requiere comprobar la habilitación profesional y los límites concretos del numeral.
+
+El Anexo no contiene una autorización general para ejecutar cualquier obra ni para explotar recursos naturales. Tampoco debe extenderse la restricción de los numerales 23 o 24 a residuos ordinarios o materiales aprovechables sin cotejar la descripción literal y el régimen específico.
+
+### 23.2. Régimen ambiental general: Ley 150/2022
+
+La Ley 150/2022, «Del Sistema de los Recursos Naturales y el Medio Ambiente» (GOC-2023-771-O87, Gaceta Ordinaria No. 87, 13/09/2023), establece el marco transversal de protección y uso sostenible de los recursos naturales. Sus disposiciones alcanzan entidades y establecimientos donde se desarrollan actividades laborales, sean estatales o no estatales y cualquiera que sea su forma de gestión. Por ello, una sociedad privada no queda fuera del régimen ambiental por su naturaleza jurídica.
+
+La ley exige integrar prevención, control, monitoreo y gestión ambiental en la actividad. Para PymeCore deben registrarse, según proceda, emisiones y vertimientos, consumo y captación de agua, residuos generados, almacenamiento de sustancias peligrosas, medidas de prevención, contingencias, monitoreo y evidencia de cumplimiento. Los artículos 87–89 regulan desechos peligrosos: la importación, exportación, tránsito y disposición requieren autorización previa del CITMA; los generadores deben crear facilidades y disponer de financiamiento para su gestión.
+
+### 23.3. Evaluación de impacto y licencia ambiental
+
+Los artículos 123 y 124 de la Ley 150 estructuran el proceso de Evaluación de Impacto Ambiental bajo control del CITMA. El proceso comprende solicitud de licencia ambiental, estudio de impacto cuando proceda, evaluación y decisión sobre el otorgamiento de la licencia. La obligación de someter un proyecto a evaluación antes de ejecutarlo alcanza, entre otros, presas y embalses, canales de riego, acueductos, alcantarillados, drenajes, dragados y alteraciones significativas de cursos de agua; instalaciones de manejo, transporte, almacenamiento, tratamiento y disposición final de productos químicos y desechos peligrosos; actividades mineras; centrales eléctricas y líneas de transmisión; y determinadas infraestructuras lineales y obras de gran impacto.
+
+La lista legal y sus restantes incisos deben cotejarse en el texto íntegro antes de convertirla en reglas automáticas. No toda reparación o pequeña obra queda automáticamente sometida a un estudio de impacto ambiental; la evaluación depende del tipo de proyecto, su localización, escala y criterios de la autoridad competente. La Resolución 90/2023 del CITMA regula la Evaluación Ambiental Estratégica de políticas, planes y programas; no debe confundirse con la evaluación de impacto ambiental de un proyecto individual.
+
+### 23.4. Aguas terrestres y obras hidráulicas
+
+La Ley 124/2017 «De las Aguas Terrestres» y su Reglamento, Decreto 337/2017 (GOC-2017-716-EX51), constituyen el marco específico identificado para protección, seguridad y conservación de la infraestructura hidráulica y ejecución de inversiones en obras hidráulicas. Deben examinarse antes de modelar actividades que impliquen captación, aprovechamiento, conducción, almacenamiento, tratamiento, vertimiento o modificación de cauces y cuerpos de agua.
+
+**Regla provisional de PymeCore:** no habilitar automáticamente pozos, captaciones, bombeos, acueductos, obras de drenaje, canalizaciones, represamientos, vertimientos ni explotación comercial del agua por el solo hecho de incluirlos en el objeto social. Exigir identificación del titular, fuente y volumen, destino, emplazamiento, autorización hidráulica aplicable, evaluación/licencia ambiental cuando proceda, condiciones de medición y control, y permisos de obra. La distribución de agua potable y el saneamiento deben tratarse además como servicios regulados, sin asumir que un permiso de captación habilita su prestación a terceros.
+
+### 23.5. Construcción, inversión y licencias de obra
+
+El Decreto 327/2014, Reglamento del Proceso Inversionista, figura como norma modificada y publicada en la Gaceta Extraordinaria No. 5/2015. La regulación contempla sujetos estatales y no estatales y fases de preparación, planificación, contratación, ejecución y control de inversiones. Su texto y modificaciones deben cotejarse antes de parametrizar procedimientos generales para empresas privadas.
+
+La Ley 187/2026, Ley de la Vivienda, y el Decreto 176/2026, Reglamento General de la Ley de la Vivienda, contienen reglas específicas de licencias de construcción/obra para intervenciones en viviendas, edificios, locales e instalaciones productivas en el ámbito que regulan. No deben extrapolarse sus trámites particulares a toda obra industrial, comercial, vial o de infraestructura sin revisar la legislación urbanística y del proceso inversionista correspondiente.
+
+**Controles mínimos por proyecto:** titularidad o derecho de uso del terreno; compatibilidad urbanística y territorial; proyecto ejecutivo; profesionales y proyectistas habilitados; licencia de construcción/obra o autorización que corresponda; permisos sectoriales; evaluación y licencia ambiental; autorización hidráulica cuando proceda; permisos de tecnologías/equipos/materiales si son exigibles; inspecciones; acta de aceptación; certificado de habitable/utilizable; y cierre documental. La licencia de obra no equivale a licencia ambiental, ni el certificado de habitable acredita por sí solo la habilitación de la actividad económica.
+
+### 23.6. Residuos ordinarios, aprovechables y peligrosos
+
+Deben mantenerse tres clases operativas separadas:
+
+1. **Residuos propios ordinarios:** obligaciones de segregación, almacenamiento, higiene, transporte y entrega a los servicios o gestores habilitados. Su generación incidental por una empresa no la convierte en gestora de residuos.
+2. **Materiales y residuos aprovechables:** clasificación, recuperación, reciclaje y comercialización requieren comprobar las reglas de gestión, comercio y autorizaciones ambientales aplicables. No presumir que todo residuo aprovechable es de libre recogida o transporte.
+3. **Desechos peligrosos:** el numeral 23 del Anexo del Decreto 160 reserva la recogida y manejo a actores no estatales; la Ley 150 exige autorizaciones previas para importación, exportación, tránsito y disposición, y obligaciones específicas al generador. No ofrecer recogida, tratamiento o disposición de residuos peligrosos como servicio privado sin resolver expresamente la prohibición del Anexo y las habilitaciones legales.
+
+La Resolución 96/2023 del CITMA regula consumo y producción sostenibles, economía circular y reducción paulatina de plásticos desechables o de un solo uso. Las Resoluciones 93/2023 y 95/2023 añaden, respectivamente, el control de emisiones y transferencias de contaminantes y el reconocimiento del manejo sostenible de tierras. Su aplicación concreta debe cotejarse con el proceso y sector de que se trate.
+
+### 23.7. Responsabilidad, daños y controles de cumplimiento
+
+La Resolución 91/2023 del CITMA regula la declaración y valoración del daño ambiental y el procedimiento administrativo de reclamaciones. La matriz debe contemplar inspecciones, incidentes, medidas correctivas, reclamaciones, restauración, reparación y resarcimiento de daños. La Ley 150 también impone deberes preventivos al empleador respecto de las condiciones ambientales del trabajo, el manejo de residuos y sustancias peligrosas y la capacitación del personal.
+
+**Datos que PymeCore debe conservar:** expediente del proyecto; ubicación y coordenadas; titularidad y uso del suelo; actividad y numeral del Decreto 160; permisos y autoridad emisora; alcance, vigencia y condiciones de cada licencia; fuentes y volúmenes de agua; balances de consumo y vertimiento; inventario y clasificación de residuos; gestor receptor y comprobantes de entrega; emisiones y monitoreos; sustancias peligrosas; plan de contingencia; inspecciones; incidentes; medidas correctivas; y evidencia de cierre o restauración.
+
+**Bloqueos recomendados:** (a) impedir inicio de obras sujetas a licencia sin el documento correspondiente; (b) impedir ejecución de proyectos sometidos a evaluación ambiental antes de completar el procedimiento; (c) bloquear captación, vertimiento u obras hidráulicas sin autorización aplicable; (d) bloquear gestión privada de desechos peligrosos por conflicto con el numeral 23; (e) no inferir que la autorización para descontaminación habilita recogida o disposición de peligrosos; (f) separar la generación propia de residuos de la prestación comercial de servicios de gestión; y (g) exigir revisión humana cuando la clasificación del residuo, impacto o alcance de una licencia sea incierto.
+
+### 23.8. Fuentes y reservas de verificación
+
+- Ley 150/2022, GOC-2023-771-O87, Gaceta Ordinaria No. 87, 13/09/2023: https://www.directoriocubano.com/servicios/gaceta-oficial/norma/goc-2023-771-o87/
+- Gaceta Ordinaria No. 87/2023, con Ley 150 y Resoluciones CITMA 90–96/2023: https://www.directoriocubano.com/servicios/gaceta-oficial/2023/ordinaria/87/
+- Ley 124/2017 y Decreto 337/2017, Reglamento de la Ley de las Aguas Terrestres, GOC-2017-716-EX51: https://faolex.fao.org/docs/pdf/cub184134.pdf
+- Decreto 327/2014, Reglamento del Proceso Inversionista, Gaceta Extraordinaria No. 5/2015: https://www.directoriocubano.com/servicios/gaceta-oficial/norma/decreto-327-de-2014-de-consejo-de-ministros/
+- Ley 187/2026, Ley de la Vivienda: https://www.cibercuba.com/s/gacetaoficial/ley-187-de-2026-de-asamblea-nacional-del-poder-popular
+- Decreto 176/2026, Reglamento General de la Ley de la Vivienda: https://www.cibercuba.com/s/gacetaoficial/decreto-176-de-2026-de-consejo-de-ministros
+- Resolución 90/2023 CITMA, Evaluación Ambiental Estratégica: https://www.cibercuba.com/s/gacetaoficial/resolucion-90-de-2023-de-ministerio-de-ciencia-tecnologia-y-medio-ambiente
+- Resolución 91/2023 CITMA, daño ambiental: https://www.cibercuba.com/s/gacetaoficial/resolucion-91-de-2023-de-ministerio-de-ciencia-tecnologia-y-medio-ambiente
+
+**Pendiente antes de cerrar el módulo:** cotejar el PDF de la Gaceta No. 87/2023 y los ejemplares de las normas de aguas y construcción con el corpus documental del proyecto; identificar modificaciones posteriores de la Ley 124/2017, Decreto 337/2017 y Decreto 327/2014; obtener el texto íntegro de las normas de desarrollo sobre residuos ordinarios y reciclaje; verificar el alcance de los numerales 24, 46 y 72 del Decreto 160 frente a cada modelo de negocio; y revisar los procedimientos territoriales vigentes de licencias de obra y compatibilidad urbanística. Este módulo no constituye autorización ambiental, hidráulica ni constructiva.
