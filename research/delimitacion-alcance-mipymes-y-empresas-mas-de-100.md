@@ -7,16 +7,18 @@
 
 > **Estado:** documento de delimitación y análisis comparativo inicial. No es dictamen jurídico definitivo, no cierra la matriz normativa y no contiene artículos estatutarios para formalización.
 
-## 1. Decisión de alcance
+## 1. Alcance de trabajo y reserva sobre su aprobación
 
-Por decisión expresa del responsable del proyecto, PymeCore abarcará:
+Para continuar la investigación sin excluir ningún supuesto relevante, el alcance operativo provisional de PymeCore comprende el análisis de:
 
-1. Micro, pequeñas y medianas empresas privadas con hasta cien (100) personas ocupadas.
-2. Empresas privadas con más de cien (100) personas ocupadas.
+1. Micro, pequeñas y medianas empresas privadas, clasificadas conforme al umbral legal de hasta cien (100) personas ocupadas.
+2. Empresas privadas que superen el umbral de cien (100) trabajadores previsto para su inclusión en el ámbito del Decreto-Ley 88/2024, según la modificación del Decreto-Ley 133/2026.
 
-El indicador legal de clasificación es el número de **personas ocupadas, incluidos los socios**, conforme al artículo 4 del Decreto-Ley 88/2024, en la redacción modificada por el Decreto-Ley 133/2026 y recogida en el texto concordado GOC-2026-496-ES12.
+**Reserva:** esta formulación permite estudiar ambas categorías y diseñar un sistema común con módulos cuando proceda. No debe presentarse como una decisión definitiva y expresamente aprobada por el responsable del proyecto hasta que este la confirme de manera inequívoca.
 
-La clasificación legal queda identificada así:
+El artículo 4 del Decreto-Ley 88/2024, en la redacción modificada por el Decreto-Ley 133/2026 y recogida en el texto concordado GOC-2026-496-ES12, utiliza el indicador de **personas ocupadas, incluidos los socios**, para clasificar las MIPYMES. La inclusión de empresas privadas de más de cien se formula en el ámbito del Decreto-Ley 88 mediante la referencia normativa a **más de cien trabajadores**. Son expresiones legales que deben conservarse diferenciadas; no se debe presumir que son magnitudes idénticas sin cotejar las definiciones y el contexto de cada precepto.
+
+La clasificación legal de las MIPYMES queda identificada así:
 
 | Categoría | Personas ocupadas |
 |---|---:|
@@ -29,9 +31,9 @@ No debe sustituirse el indicador legal por el número de trabajadores contratado
 
 ## 2. Fundamento normativo y ampliación del ámbito
 
-El Decreto-Ley 133/2026 modificó el título y el ámbito del Decreto-Ley 88/2024 para incluir expresamente a las empresas privadas con más de cien (100) trabajadores. El texto concordado publicado como GOC-2026-496-ES12 dispone en su artículo 1 que regula la creación, funcionamiento y extinción de las MIPYMES y de las empresas privadas con más de cien trabajadores.
+El Decreto-Ley 133/2026 modificó el título y el ámbito del Decreto-Ley 88/2024 para incluir expresamente a las empresas privadas con más de cien (100) trabajadores. El artículo 1 del texto concordado GOC-2026-496-ES12 utiliza esa expresión para delimitar el ámbito subjetivo ampliado.
 
-El artículo 4 clasifica las unidades por personas ocupadas, incluidos los socios. El artículo 5 establece que las entidades comprendidas se rigen por la Constitución, el Decreto-Ley 88, sus normas complementarias, estatutos, reglamentos internos, acuerdos de sus órganos y demás disposiciones aplicables.
+Por separado, el artículo 4 clasifica las MIPYMES por personas ocupadas, incluidos los socios. La matriz debe mantener diferenciados ambos criterios —trabajadores para la inclusión de la categoría ampliada y personas ocupadas para la clasificación de las MIPYMES— hasta verificar si una norma definitoria permite equipararlos en algún supuesto concreto. El artículo 5 establece que las entidades comprendidas se rigen por la Constitución, el Decreto-Ley 88, sus normas complementarias, estatutos, reglamentos internos, acuerdos de sus órganos y demás disposiciones aplicables.
 
 **Conclusión normativa inicial:** las empresas privadas de más de cien personas ocupadas quedan dentro del ámbito del régimen especial del Decreto-Ley 88, según su texto reformado. La superación del umbral no determina, por sí sola, que deba adoptarse una forma societaria distinta. Esta conclusión no excluye que otras normas puedan establecer obligaciones específicas por dimensión, actividad, volumen, plantilla o condición del sujeto.
 
