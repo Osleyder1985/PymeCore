@@ -65,7 +65,7 @@ La estructura se establecerá progresivamente mediante Issues y Pull Requests. S
 - Mantener historial de cambios y versiones; no sobrescribir silenciosamente documentos relevantes.
 - No presentar borradores como documentos jurídicamente validados o formalizables sin la revisión correspondiente.
 
-## Issues de gobernanza
+## Registro de gobernanza
 
-- [Issue #1 — Establecer flujo de trabajo y gobernanza documental](https://github.com/Osleyder1985/PymeCore/issues/1).
-- [Issue #2 — Establecer revisión y control individual de cada artículo](https://github.com/Osleyder1985/PymeCore/issues/2).
+- [Issue #1 — Establecer flujo de trabajo y gobernanza documental](https://github.com/Osleyder1985/PymeCore/issues/1): implementación inicial de la gobernanza; cierre propuesto mediante el Pull Request que actualiza este registro.
+- [Issue #2 — Establecer revisión y control individual de cada artículo](https://github.com/Osleyder1985/PymeCore/issues/2): completado mediante el Pull Request #3.
