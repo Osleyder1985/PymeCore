@@ -124,3 +124,16 @@ El primer artículo se tramitará con su propio Issue y PR, conforme a las regla
 Este plan organiza la ejecución, pero no constituye texto estatutario ni dictamen jurídico. No certifica la vigencia integral del corpus normativo ni la aceptación notarial o registral de un futuro documento.
 
 **Estado:** plan operativo propuesto para revisión. El PROMPT MAESTRO 3.1 continúa siendo la fuente rectora de la arquitectura, el contenido y la metodología.
+
+
+## 9. Decisiones de alcance confirmadas por el responsable — 8 de diciembre de 2026
+
+Para ejecutar el PROMPT MAESTRO 3.1 y este plan operativo, quedan confirmadas estas decisiones:
+
+1. **Ámbito empresarial:** MIPYMES privadas y empresas privadas con más de cien (100) personas ocupadas. Se aplicará el indicador legal de personas ocupadas, incluidos los socios, para clasificar la dimensión; los umbrales de trabajadores, plantilla o centro de trabajo establecidos por normas específicas se controlarán separadamente.
+2. **Estructura documental:** un único Estatuto Maestro con núcleo común y variantes S.R.L./S.U.R.L. jurídicamente diferenciadas. De él se prepararán versiones formalizables separadas para cada configuración. No se presumirá identidad de competencias, procedimientos ni formalidades entre S.R.L. y S.U.R.L.
+3. **Actividades:** cobertura de todos los sectores económicos, con módulos especiales para actividades sujetas a licencias, autorizaciones, prohibiciones, requisitos técnicos o regímenes sectoriales específicos. La cobertura no significa que toda actividad esté autorizada.
+
+La parametrización deberá cruzar dimensión, forma societaria, número y condición de socios, actividad, licencias, plantilla y regímenes especiales. Cada cláusula y módulo se clasificará como obligación legal, opción estatutaria, obligación regulatoria externa o recomendación de gobernanza. Las versiones formalizables solo se producirán tras validar la aplicabilidad de cada cláusula y completar los datos de la sociedad concreta.
+
+Estas decisiones fijan el alcance del producto, pero no validan anticipadamente cláusulas ni sustituyen el cotejo jurídico artículo por artículo.
