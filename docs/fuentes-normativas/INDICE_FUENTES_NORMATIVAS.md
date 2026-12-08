@@ -24,7 +24,7 @@ Esta biblioteca conserva las fuentes normativas utilizadas en el análisis jurí
 | Contenido relevante | Decreto-Ley 88/2024, «Sobre las micro, pequeñas y medianas empresas y empresas privadas con más de cien (100) trabajadores» (anotada y concordada); también incluye los decretos-leyes 89/2024 y 90/2024 anotados y concordados |
 | Archivo previsto | `gaceta-oficial/2026/GOC-2026-ES12.pdf` |
 | Archivo recibido | `goc-2026-es12(1).pdf` |
-| Tamaño | 451 KiB (462,848 bytes) |
+| Tamaño | 451 KiB aprox. (461,810 bytes) |
 | SHA-256 | `9419e6b11012c44cf9add2b6161b3b152b04c828977dfce4406e45e6111805cd` |
 | Estado | Adjuntar al comentario del Issue #13; enlace GitHub y hash por reconfirmar |
 | Páginas | 57 |
@@ -56,7 +56,7 @@ Esta biblioteca conserva las fuentes normativas utilizadas en el análisis jurí
 | Contenido relevante | Publicación original del Decreto-Ley 88/2024. El sumario incluye también los decretos-leyes 89 a 93/2024, el Decreto 107/2024, el Decreto 108/2024 y otras resoluciones |
 | Archivo previsto | `gaceta-oficial/2024/GOC-2024-O78.pdf` |
 | Archivo recibido | `goc-2024-o78_0.pdf` |
-| Tamaño | 1,004 KiB (1,028,096 bytes) |
+| Tamaño | 1,004 KiB aprox. (1,028,038 bytes) |
 | SHA-256 | `2d5365f29bda9f22e46024626e4eead9bd8b3966b9db8e0e85d8ccae1e887089` |
 | Estado | Adjuntar al comentario del Issue #13; enlace GitHub y hash por reconfirmar |
 | Páginas | 167 |
@@ -73,7 +73,7 @@ Comentario: [issuecomment-7525014655](https://github.com/Osleyder1985/PymeCore/i
 | `goc-2026-o78.pdf` | Edición Ordinaria No. 78, 18 de septiembre de 2026; GOC-2026-540-O78 | Ley 189/2026, Código de Trabajo, y normas complementarias | [Abrir PDF](https://github.com/user-attachments/files/36050426/goc-2026-o78.pdf) |
 | `goc-2026-es1.pdf` | Edición Especial No. 1, 12 de enero de 2026; GOC-2026-19-ES1 | Ley 113/2012, Del Sistema Tributario, texto concordado | [Abrir PDF](https://github.com/user-attachments/files/36050453/goc-2026-es1.pdf) |
 
-**Estado de almacenamiento:** los cuatro PDF están adjuntos al Issue #13 y sus enlaces directos quedaron registrados aquí. La herramienta GitHub conectada en esta sesión permite leer comentarios, pero no descargar estos PDF binarios para comparar nuevamente sus hashes; por tanto, la verificación SHA-256 posterior a la carga sigue pendiente. Los hashes registrados en las fichas anteriores no deben interpretarse como hashes comprobados de estos cuatro adjuntos.
+**Estado de almacenamiento:** los cuatro PDF están adjuntos al Issue #13 y sus enlaces directos quedaron registrados aquí. La ejecución posterior de GitHub Actions #48130171476 descargó los once adjuntos desde sus URL y calculó sus hashes; véase el manifiesto técnico más abajo. Esa verificación identifica los bytes descargados, pero no acredita autenticidad ni coincidencia con un ejemplar oficial independiente.
 
 **Actualización:** la Gaceta Oficial, Edición Ordinaria No. 71, de 2 de septiembre de 2026 (GOC-2026-475-O71), ya fue adjuntada en el segundo comentario y registrada en la sección de nuevos adjuntos.
 
@@ -89,7 +89,7 @@ Comentario: [issuecomment-7526201588](https://github.com/Osleyder1985/PymeCore/i
 | `goc-2026-o97.pdf` | Edición Ordinaria No. 97, 2026; GOC-2026-655-O97 | Decreto-Ley 140/2026; fuente para verificar el régimen de seguridad social de socios y otros sujetos comprendidos | [Abrir PDF](https://github.com/user-attachments/files/36052062/goc-2026-o97.pdf) |
 | `goc-2025-o99_1.pdf` | Edición Ordinaria No. 99, 29 de diciembre de 2025; GOC-2025-594-O99 | Ley 181/2025, Presupuesto del Estado para 2026 | [Abrir PDF](https://github.com/user-attachments/files/36052091/goc-2025-o99_1.pdf) |
 
-**Estado:** los tres PDF están adjuntos al Issue #13 y sus enlaces directos se registran en este índice. La herramienta GitHub conectada permite recuperar los enlaces del comentario, pero no descargar estos PDF binarios para efectuar la comparación SHA-256 posterior a la carga. La verificación de integridad binaria permanece pendiente.
+**Estado:** los tres PDF están adjuntos al Issue #13 y sus enlaces directos se registran en este índice. La ejecución posterior de GitHub Actions #48130171476 descargó los once adjuntos y calculó sus hashes; véase el manifiesto técnico más abajo. El hash identifica los bytes descargados, no su autenticidad jurídica.
 
 ## Fuente posterior identificada: modificación del Presupuesto 2026
 
@@ -129,8 +129,8 @@ Para cada nueva Gaceta o disposición:
 
 ## Pendientes de esta primera incorporación
 
-- [x] Recibir y registrar los siete PDF adjuntos en los dos comentarios del Issue #13.
-- [x] Registrar las URL `user-attachments` de los siete documentos en este índice.
+- [x] Recibir y registrar los once PDF adjuntos en los tres comentarios del Issue #13.
+- [x] Registrar las URL `user-attachments` de los once documentos en este índice.
 - [x] Descargar los once adjuntos desde sus URL y calcular SHA-256, tamaño y páginas en la ejecución documentada más abajo. La comparación con ejemplares originales independientes queda fuera de lo que acredita el hash de descarga.
 - [x] Recibir la Ley 181/2025, Presupuesto del Estado para 2026.
 - [x] Recibir la Resolución 351/2021 del MFP, la Ley 158/2022 y su reglamento; registrar sus enlaces y resultados de verificación más abajo.
@@ -259,3 +259,43 @@ El DL 142/2026 modifica los artículos 3.1 y 41 de la Ley 181 para actualizar el
 
 Las fuentes secundarias se usan para contraste de identificación y localización; prevalece el texto de la Gaceta Oficial adjunto y la comprobación de la publicación oficial.
 
+
+
+## Adenda de vigencia y normas posteriores — 8 de diciembre de 2026
+
+### 1. Resolución 351/2021 del MFP: alcance y estado de vigencia
+
+Se revisó el texto íntegro de la Resolución 351/2021 (GOC-2021-794-O94), en particular sus cinco apartados resolutivos. Establece que las MIPYMES aplican las Normas Cubanas de Información Financiera; autoriza la cuenta 600 «Patrimonio» para aportaciones de socios e incrementos/minoraciones autorizados; exige estados financieros, nomenclador de cuentas e instrumentos contables empresariales; exige certificación de los sistemas contables-financieros soportados en TIC; y dispone la entrega de estados financieros a la ONEI según los términos y condiciones pactados con cada sociedad mercantil.
+
+**Conclusión provisional de vigencia:** en el texto de la Resolución 351/2021 no aparece una cláusula de caducidad; en las disposiciones posteriores examinadas de los once PDF tampoco se identificó una derogación expresa de esta Resolución. El DL 133/2026 dispone que las referencias a «MIPYMES» en el ordenamiento jurídico se sustituyan por la denominación ampliada. Por tanto, la Resolución 351 debe incorporarse al análisis de las empresas privadas comprendidas en el DL 88 modificado, sin limitar la revisión a las antiguas categorías micro, pequeña y mediana. No obstante, la búsqueda realizada no es un inventario exhaustivo de todas las resoluciones posteriores del MFP y de la ONEI: la vigencia formal y, especialmente, la vigencia técnica de los nomencladores, modelos, sistemas certificados y condiciones de reporte requieren confirmación adicional con las disposiciones contables y estadísticas posteriores. No se declara aquí una vigencia plena e incondicionada.
+
+Fuente de texto íntegro contrastada: https://oncubanews.com/wp-content/uploads/2024/03/goc-2021-o94-1.pdf#page=128 (Resolución 351/2021, GOC-2021-794-O94, páginas impresas 2818–2819). El PDF adjunto al Issue #13 continúa siendo la copia de referencia del expediente.
+
+### 2. Resolución 208/2026 del MFP: incentivos fiscales para actores económicos
+
+Se identificó una norma posterior relevante que no estaba entre los once PDF iniciales: Resolución 208/2026 del MFP, emitida el 25 de septiembre de 2026 y publicada en la Gaceta Oficial, Edición Ordinaria No. 95, de 16 de noviembre de 2026 (GOC-2026-653-O95).
+
+La norma alcanza a actores económicos estatales y no estatales y establece, en síntesis:
+
+- Bonificación del Impuesto sobre Utilidades o del Impuesto sobre los Ingresos Personales, según corresponda, mediante deducción equivalente al 20 % de la inversión en proyectos de infraestructura social; la deducción puede aplicarse en un plazo de hasta cinco años.
+- Reducción equivalente al 10 % de la donación en efectivo o especie a entidades estatales dedicadas a fines sociales.
+- Posibilidad de solicitar tipo impositivo reducido del Impuesto sobre Utilidades o bonificación del Impuesto sobre los Ingresos Personales durante los primeros cinco años de operación para actores dedicados fundamentalmente a actividades y servicios sociales, cuando al menos el 50 % de sus ingresos brutos procedan de esas actividades.
+- Exención del Impuesto Aduanero sobre equipos y tecnologías necesarios para prestar esos servicios sociales, previa autorización ministerial en los supuestos previstos.
+
+Las bonificaciones de los apartados Segundo y Tercero se hacen efectivas en la liquidación anual y requieren documentación justificativa y conformidad de la entidad presupuestada beneficiaria. No son reducciones automáticas ni deben reflejarse como un tipo general aplicable a todas las empresas. PymeCore debe contemplarlas como beneficios condicionados, con expediente probatorio, requisitos de elegibilidad, autorización cuando corresponda y tratamiento contable/fiscal separado.
+
+Texto consultado: https://www.cibercuba.com/s/gacetaoficial/resolucion-208-de-2026-de-ministerio-de-finanzas-y-precios. Se requiere incorporar el PDF oficial de la Gaceta No. 95 al expediente documental para completar el cotejo primario.
+
+### 3. Barrido de publicaciones posteriores a los once PDF
+
+El archivo de Gacetas de 2026 consultado registra publicaciones posteriores a los documentos iniciales, incluidas las Gacetas Ordinarias No. 95 (16/11/2026), No. 96 (17/11/2026), No. 97 (18/11/2026), No. 98 (24/11/2026), Edición Especial No. 24 (23/11/2026) y No. 99 (03/12/2026). De ellas, la Resolución 208/2026 es directamente relevante para incentivos fiscales; el DL 140/2026 y Decreto 186/2026 ya están en el corpus; la republicación de la Ley 105/2008 y varios regímenes de seguridad social en la Edición Especial No. 24 es útil como referencia consolidada. El Decreto 185/2026 de la Gaceta No. 99 regula relaciones laborales de funcionarios y otros trabajadores designados de la Aduana General, sin indicio de aplicación general a empresas privadas.
+
+El barrido por índices temáticos y organismo no sustituye la lectura completa de todas las 238 ediciones publicadas en 2026 ni permite certificar ausencia de otras normas sectoriales. Para el expediente de PymeCore debe priorizarse la incorporación de la Gaceta No. 95/2026 y un barrido dirigido de las normas MFP, ONEI, MTSS, BCC e INAE que puedan afectar a actores privados.
+
+### 4. Discrepancia de identificación de la Ley 181/2025
+
+Se conserva como referencia principal la Gaceta Oficial, Edición Ordinaria No. 99, de 29 de diciembre de 2025. La publicación consultada reproduce en el encabezamiento interno de la Ley el código «GOC-2025-594-098», mientras que portada, sumario y encabezados corridos sitúan el ejemplar en la Edición Ordinaria No. 99. La anomalía queda documentada sin alterar el PDF ni sustituir el código por inferencia. La confirmación formal requiere cotejo con el ejemplar alojado en el portal oficial del Ministerio de Justicia o aclaración de su Dirección de Publicaciones.
+
+### 5. Reserva metodológica
+
+El presente barrido amplía la revisión sustantiva, pero no constituye certificación de vigencia normativa integral. Los índices de repositorios secundarios ayudan a localizar publicaciones; la conclusión definitiva debe basarse en el ejemplar de Gaceta Oficial y en las disposiciones derogatorias, modificativas y transitorias aplicables. El examen visual de los PDF adjuntos y la confirmación independiente de la discrepancia de la Ley 181 siguen pendientes.
