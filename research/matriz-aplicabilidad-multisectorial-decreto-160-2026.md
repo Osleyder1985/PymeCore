@@ -371,3 +371,96 @@ PymeCore debe separar, como mínimo, exploración, explotación, refinación, tr
 3. Completar lectura integral del Decreto-Ley 135 y Decreto 184 antes de traducir el régimen petrolero a reglas de admisibilidad.
 4. Continuar con transporte, salud y alimentos/inocuidad, priorizando las normas que incidan directamente en numerales AC/TCP/NE del Anexo.
 5. Registrar por separado la fecha de consulta de reproducciones digitales, la identificación GOC y la comprobación técnica del ejemplar PDF. Un hash acredita identidad de bytes, no por sí solo la vigencia o interpretación jurídica.
+
+
+## 19. Módulo de transporte y logística — Decreto 160/2026 y habilitaciones sectoriales
+
+**Corte de investigación:** 8 de diciembre de 2026. **Estado:** análisis normativo inicial; no equivale a dictamen de admisibilidad ni acredita que una licencia concreta esté disponible para un actor determinado.
+
+### 19.1. Regla matriz: numerales 27–32 del Anexo Único
+
+La Sección G del Anexo del Decreto 160/2026 diferencia seis grupos y no permite tratar «transporte» como una actividad única:
+
+| Numeral | Actividad | Regla expresa del Decreto 160/2026 | Consecuencia para la evaluación |
+|---:|---|---|---|
+| 27 | Transporte por tuberías, incluida explotación de gasolineras (4930) | No autorizado a TCP; autorizable/condicionado para empresas privadas, MIPYMES privadas y CNA mediante concesión administrativa, asociación económica, empresa mixta nacional y modalidades de inversión extranjera; servicentros sujetos a normas especiales | Exigir identificar si se trata de conducción por tuberías o explotación de servicentro; no inferir habilitación solo del objeto social. Coordinar con el módulo petrolero de la sección 17 |
+| 28 | Transporte marítimo internacional, de crucero y turístico (5011, 5012) | No autorizado a actores no estatales; se ordena mediante concesión administrativa, asociación económica, empresa mixta nacional y modalidades de inversión extranjera | No presentar como actividad directamente abierta a una empresa privada. Identificar la modalidad de participación y el título concesional/asociativo |
+| 29 | Explotación de terminales, estaciones ferroviarias, carreteras, peajes, puentes y túneles (5221) | No autorizado a TCP; empresas privadas, MIPYMES privadas y CNA pueden ejercerla mediante concesión administrativa, arrendamiento y demás derechos reales sobre activos estatales | Verificar titularidad del activo, derecho de uso/explotación, plazo, alcance, obligaciones de servicio e inversiones |
+| 30 | Servicios vinculados al transporte acuático (5222) | Autorizable/condicionado; el salvamento de embarcaciones menores y la operación de marinas autorizadas pueden ser ejercidos por actores no estatales; marinas por arrendamiento, usufructo oneroso o concesión | Separar servicios auxiliares, salvamento y operación de marina; comprobar autorización y título sobre la instalación |
+| 31 | Servicios vinculados al transporte aéreo (5223) | No autorizado a TCP; servicios no críticos y otros que no pongan en riesgo la seguridad aérea pueden ser ejercidos por empresas privadas, MIPYMES privadas y CNA previa autorización o mediante asociación económica | Identificar el servicio concreto y su criticidad; no extender la excepción de servicios no críticos a operación aeroportuaria, navegación o funciones de seguridad |
+| 32 | Servicios transitarios, agentes de aduanas y de buques, y documentos de transporte (5229) | No autorizado a actores económicos no estatales | No habilitar como actividad propia de la sociedad por la sola obtención de una licencia general de transporte; diferenciar tareas auxiliares contratadas que no constituyan la actividad reservada |
+
+La interpretación debe respetar los artículos 3–5 del Decreto 160: las restricciones se interpretan literalmente, sin analogía ni extensión; la descripción del Anexo prevalece sobre el CNAE. La condición de actividad no incluida o de servicio auxiliar no sustituye las licencias, concesiones y límites establecidos por otras normas.
+
+### 19.2. Licencia de Operación de Transporte — Resolución 140/2024
+
+La Resolución 140/2024 del Ministerio del Transporte, publicada en Gaceta Oficial Ordinaria No. 78 de 19 de agosto de 2024, regula el procedimiento de la Licencia de Operación de Transporte (LOT) y se mantiene como referencia sectorial localizada en esta investigación. Su artículo 2 alcanza a personas naturales y jurídicas nacionales o extranjeras radicadas o autorizadas en Cuba que presten servicios terrestres, marítimos, fluviales o lacustres, así como servicios auxiliares y conexos.
+
+Puntos que deben reflejarse en el modelo:
+
+- La licencia es nominativa e intransferible; se expide a quien la solicita y reúne los requisitos.
+- Se otorga una licencia o comprobante por cada actividad aprobada, según corresponda.
+- El documento identifica el objeto y descripción del servicio, medio, ámbito geográfico y modalidades autorizadas.
+- El artículo 6 enumera servicios sujetos a licencia, incluidos transporte de cargas y pasajeros, renta/arrendamiento de medios, operación de terminales, marinas, contenedores, agencias y servicios auxiliares/conexos.
+- Las actividades no incluidas en el listado y no comprendidas en las actividades no autorizadas requieren consulta al Ministro del Transporte para su tramitación.
+
+**Regla de diseño:** registrar la LOT como habilitación distinta del objeto social y del permiso de uso del activo. Una LOT no desplaza las prohibiciones del numeral 28 o 32 ni sustituye concesiones y autorizaciones específicas. Antes de aplicar la Resolución 140/2024 a una actividad concreta, comprobar que no haya sido modificada o complementada por disposiciones posteriores y cotejar el texto íntegro en el ejemplar oficial.
+
+### 19.3. Transporte turístico y alquiler — Resolución 70/2026
+
+La Resolución 70/2026 del Ministerio de Turismo, de 31 de agosto de 2026, se publicó en la Gaceta Oficial Ordinaria No. 73 de 3 de septiembre de 2026, páginas 40–45. Aprueba el Reglamento para la Actividad de Transporte Turístico y deroga la Resolución 121/2005.
+
+Su ámbito comprende empresas estatales, modalidades de inversión extranjera y formas de gestión no estatal autorizadas para transporte turístico terrestre. Distingue el alquiler de vehículos de la prestación de transporte turístico. Entre los requisitos de alquiler figuran flota asegurada, inspección de transporte vigente, licencia operativa de entidad y flota, asistencia técnica vial, atención al cliente, infraestructura de mantenimiento y matrícula turística. Para transporte turístico añade, entre otros, requisitos de equipamiento, limpieza, equipaje, extintor, botiquín y chequeos médicos de conductores profesionales.
+
+La habilitación se solicita ante el Ministerio de Turismo. El texto consultado prevé decisión en treinta días hábiles desde la admisión y licencia por tres años, renovable; después de obtenerla, procede la inscripción en el Registro Turístico Nacional. También exige declaración anual de la flota.
+
+**Regla de aplicación:** la Resolución 70/2026 no debe interpretarse como apertura irrestricta de todo transporte turístico a cualquier actor no estatal. La propia norma limita su ámbito a formas autorizadas y exige licencia del MININTUR; la admisibilidad del servicio debe comprobarse primero frente al numeral pertinente del Decreto 160, el tipo de actor, la modalidad de transporte y la regulación específica. El alquiler turístico de vehículos no se debe confundir automáticamente con la prestación de transporte público o regular de pasajeros.
+
+### 19.4. Vehículos, ensamblaje y seguridad vial — normas de 2026
+
+La Gaceta Oficial Ordinaria No. 65 de 4 de agosto de 2026 publicó tres instrumentos que inciden en la infraestructura material del transporte:
+
+1. **Decreto-Ley 122/2026 (GOC-2026-425-O65):** modificó el artículo 229 de la Ley 109, Código de Seguridad Vial, para autorizar la fabricación y el ensamblaje de vehículos, remolques y semirremolques a partir de la adquisición lícita de partes y piezas, conforme a lo que disponga el Consejo de Ministros. Entró en vigor siete días después de su publicación.
+2. **Decreto 163/2026 (GOC-2026-426-O65):** regula transmisión de propiedad, comercialización e importación de vehículos de motor, remolques y semirremolques. Su objeto incluye transmisiones por herencia, compraventa, permuta o donación, inscripción registral, compraventa en comercializadoras, importación y comercialización de piezas y accesorios.
+3. **Resolución 52/2026 del MITRANS (GOC-2026-434-O65):** desarrolla aspectos técnicos y administrativos de comercialización, importación, fabricación/ensamblaje y desarme. Regula el Comité Evaluador de Medios Automotores (CEMA), requisitos técnicos de vehículos y condiciones de proveedores, garantías, servicio posventa, compatibilidad con infraestructura vial y normas ambientales.
+
+Estas normas afectan la adquisición, fabricación, ensamblaje y disponibilidad de flota, pero no son por sí mismas títulos para prestar servicios de transporte. Tampoco deben confundirse con la autorización de fabricación/ensamblaje que exige el numeral 16 o el numeral 20 del Anexo del Decreto 160, cuyas condiciones por tipo de actor y certificación técnica deben comprobarse separadamente.
+
+### 19.5. Código de Seguridad Vial concordado
+
+La Edición Especial No. 10, de 10 de agosto de 2026, publicó la Ley 109/2010 «Código de Seguridad Vial» anotada y concordada (GOC-2026-441-ES10), en cumplimiento de la Disposición Final Primera del Decreto-Ley 122. El texto concordado contiene reglas operativas que inciden directamente en transportistas y poseedores legales de vehículos, entre ellas:
+
+- hoja de ruta y recorrido por vías establecidas para vehículos de carga;
+- acondicionamiento, sujeción y límites dimensionales de la carga;
+- autorizaciones previas para vehículos sobredimensionados o cargas que excedan límites;
+- restricciones de circulación y transporte de sustancias peligrosas;
+- deberes de identificación de vehículos de carga y pasajeros, registros de flota y documentación entregada al conductor.
+
+La matriz debe registrar estas exigencias como **condiciones operativas y de seguridad vial**, no como criterios que por sí solos resuelvan la admisibilidad societaria. Deben consultarse los artículos concretos del texto concordado y las autorizaciones adicionales aplicables a la carga, vehículo y ruta.
+
+### 19.6. Implicaciones para PymeCore y controles mínimos
+
+Para cada servicio o línea de negocio de transporte, el formulario y el motor de reglas deben exigir una clasificación más precisa que «transporte»:
+
+1. Modalidad: terrestre, ferroviaria, marítima/fluvial/acuática o aérea.
+2. Objeto: carga, pasajeros, turístico, alquiler, transporte propio, servicio auxiliar/conexo, terminal/infraestructura, tubería/servicentro o actividad transitara/aduanal.
+3. Actor: empresa privada, MIPYME privada, CNA, TCP, empresa estatal o modalidad de inversión extranjera.
+4. Numeral y tratamiento del Decreto 160, incluida la literalidad de excepciones.
+5. Título sobre los activos: propiedad, arrendamiento, usufructo, concesión u otro derecho habilitante.
+6. Habilitaciones: LOT, licencia turística, autorización sectorial, registro y certificación técnica que procedan.
+7. Flota: propiedad/posesión legal, matrícula, inspección, seguro, capacidad, mantenimiento y personal habilitado.
+8. Seguridad y operación: ruta, hoja de ruta, carga, sustancias peligrosas, equipamiento, trazabilidad, atención al usuario y obligaciones de información.
+9. Vigencia, autoridad emisora, alcance geográfico, modalidad y condiciones de renovación de cada título.
+
+**Bloqueos sugeridos:** no permitir que un objeto social genérico de «servicios de transporte y logística» active automáticamente todas las subactividades; no equiparar una licencia de operación con una concesión de infraestructura; no clasificar transitarios/agentes aduanales como simples transportistas; no asumir que la autorización de transporte turístico permite operar transporte marítimo internacional o servicios aéreos; y no extrapolar a TCP las excepciones expresamente limitadas a empresas privadas/MIPYMES/CNA.
+
+### 19.7. Fuentes localizadas y reservas
+
+- Decreto 160/2026, GOC-2026-412-O62, Gaceta Ordinaria No. 62, 28/07/2026: https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-o62.pdf. Se cotejó la transcripción digital del Anexo, numerales 27–32, con la matriz existente.
+- Resolución 140/2024, Gaceta Ordinaria No. 78, 19/08/2024: https://www.cibercuba.com/s/gacetaoficial/resolucion-140-de-2024-de-ministerio-del-transporte.
+- Resolución 70/2026, GOC de 03/09/2026, Gaceta Ordinaria No. 73, pp. 40–45: https://www.cibercuba.com/s/gacetaoficial/resolucion-70-de-2026-de-ministerio-de-turismo.
+- Decreto-Ley 122/2026, Decreto 163/2026 y Resolución 52/2026, GOC-2026-425-O65, 426-O65 y 434-O65, Gaceta Ordinaria No. 65, 04/08/2026: https://cuba.vlex.com/vid/diario-oficial-republica-cuba-1131524079.
+- Ley 109/2010 concordada, GOC-2026-441-ES10, Edición Especial No. 10, 10/08/2026: https://www.directoriocubano.com/wp-content/uploads/dc-gaceta/archive/pdf/2026/08/edicion-especial/010/gaceta.pdf.
+
+**Reservas pendientes:** incorporar los ejemplares PDF de las Gacetas No. 65, 73 y Edición Especial No. 10 al corpus documental y ejecutar los controles técnicos ya definidos para los PDF aportados por el responsable; verificar si existen modificaciones posteriores a las Resoluciones 140/2024 y 70/2026; cotejar artículos, anexos y disposiciones de vigencia contra los ejemplares completos; localizar normas de desarrollo de concesiones, transporte marítimo, puertos, servicios aéreos y terminales; y precisar el régimen de los servicios logísticos auxiliares que puedan confundirse con el numeral 32. La lectura aquí documentada es una clasificación de riesgos y dependencias normativas, no una afirmación de que todas las licencias o concesiones estén abiertas o sean otorgables a cualquier sociedad.
+
