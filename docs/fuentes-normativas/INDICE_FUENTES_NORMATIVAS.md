@@ -404,3 +404,30 @@ Se añadió el adjunto a la lista predeterminada del workflow y al conjunto de r
 **Límite probatorio:** la recepción del adjunto y su identificación bibliográfica no prueban por sí solas la validez técnica ni la autenticidad jurídica. El hash identificará los bytes descargados en la ejecución; deberá mantenerse separado del cotejo visual y de la comparación con la publicación del portal oficial.
 
 Esta adenda sustituye la afirmación anterior de que el PDF no estaba adjuntado al Issue #13. Hasta que concluya el workflow, sigue pendiente la verificación binaria y visual del ejemplar.
+
+
+## Resultado de verificación técnica — Gaceta Ordinaria No. 62/2026 (Actions run #6)
+
+**Ejecución:** [GitHub Actions #6 — run 48145705995](https://github.com/Osleyder1985/PymeCore/actions/runs/48145705995), conclusión `success`, 8 de diciembre de 2026. Artefacto: `gazette-pdf-verification`, ID `16207754075`, ZIP de 14.380.036 bytes, digest SHA-256 `493060e41b51701964d2aa1c28f799440e9cb9f3f2177a53b1a5e77b191944b0`.
+
+**Resultado del archivo recibido:**
+- Archivo: `goc-2026-o62.pdf`.
+- URL: https://github.com/user-attachments/files/36060366/goc-2026-o62.pdf
+- Identificación impresa en portada/sumario: Gaceta Oficial de la República de Cuba, Edición Ordinaria No. 62, La Habana, 28 de julio de 2026; Decreto 160/2026, GOC-2026-412-O62.
+- Tamaño descargado: **260.866 bytes**.
+- Páginas PDF: **10**.
+- SHA-256 del archivo descargado: **`a73c32446a5f8ec7eb038c80780fe4f5a8ed9ca712b8dcd458959c0802b8b163`**.
+- Extracción: 10 archivos de texto por página, ninguno vacío.
+- Revisión visual: hoja de contacto de las 10 páginas renderizadas; portada, articulado, disposiciones y Anexo Único aparecen legibles en la revisión general. No equivale a peritaje de autenticidad, verificación de firma digital ni cotejo criptográfico con el servidor oficial.
+
+**Corpus completo de esta ejecución:** 13 PDF descargados; **1.034 páginas**; 1.034 archivos de texto por página; **0 extracciones vacías**. La ejecución no reportó fallos. La huella SHA-256 identifica los bytes descargados en esta ejecución y no prueba por sí sola autenticidad jurídica ni integridad anterior a la descarga.
+
+### Revisión documental sustantiva del Decreto 160/2026
+
+El texto extraído confirma: artículos 1–5; dos disposiciones especiales; cuatro disposiciones finales; y un Anexo Único con **79 numerales** distribuidos en secciones A–Q (la clasificación impresa salta de J a L). El sumario y la portada identifican el código GOC-2026-412-O62; en encabezados interiores se utiliza la forma abreviada GOC-2026-O62. Se conserva el código completo de portada/sumario como identificador de la disposición, sin tratar la abreviatura interior como discrepancia invalidante.
+
+Se confirma en el ejemplar: (i) ámbito que comprende empresas privadas, MIPYMES privadas, CNA y TCP; (ii) exclusión de MIPYMES estatales, asociaciones entre entidades estatales y no estatales y organizaciones políticas, de masas y sociales; (iii) cuatro categorías del artículo 4; (iv) interpretación literal y prevalencia de la descripción sobre CNAE, artículo 5; (v) actividades fuera del Anexo permitidas sin perjuicio de licencias y límites sectoriales, artículo 3.2; (vi) consulta para Zona Priorizada para la Conservación; (vii) deber de los organismos rectores de emitir disposiciones de implementación en siete días; (viii) derogación expresa del Decreto 107/2024; y (ix) entrada en vigor siete días después de publicación.
+
+**Estado de fuente:** PDF adjunto descargado, técnicamente validado, extraído y revisado visualmente en su conjunto. La comprobación contra el portal oficial y la búsqueda exhaustiva de disposiciones sectoriales posteriores siguen siendo controles separados. La matriz de 79 numerales debe continuar con cotejo jurídico individual de excepciones y requisitos sectoriales; esta verificación técnica no convierte la matriz inicial en certificación de admisibilidad o licencia.
+
+Esta sección **sustituye las reservas anteriores** que indicaban que el PDF No. 62 no estaba adjuntado o que su procesamiento seguía pendiente.
