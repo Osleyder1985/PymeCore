@@ -364,3 +364,102 @@ Fuentes de consulta:
 - Resolución 208/2026, GOC-2026-653-O95: https://www.cibercuba.com/s/gacetaoficial/resolucion-208-de-2026-de-ministerio-de-finanzas-y-precios
 
 **Estado de verificación:** texto de Resolución 351/2021 cotejado con reproducción PDF que reproduce la Gaceta Oficial; texto concordado de Ley 113 y texto de DL 133 consultados en reproducciones digitales. Falta cotejo de los PDF auténticos descargados del portal oficial y revisión de las normas tributarias y contables posteriores al corte.
+
+
+## 28. Seguridad social de socios: contenido operativo del DL 140/2026
+
+La lectura íntegra disponible del Decreto-Ley 140/2026, GOC-2026-655-O97, permite precisar los elementos del régimen especial aplicable a socios de MIPYMES y de empresas privadas con más de cien trabajadores:
+
+1. **Ámbito subjetivo:** el artículo 11 del DL 140 sustituye el artículo 1 del DL 92/2024 e incluye expresamente a los socios de micro, pequeñas y medianas empresas y de empresas privadas con más de cien trabajadores.
+2. **Afiliación:** el artículo 5.1 del DL 92, en la nueva redacción, establece afiliación obligatoria como requisito para ejercer el trabajo y recibir prestaciones.
+3. **Excepciones por edad:** quedan exceptuadas de la obligación las mujeres de 60 años o más y los hombres de 65 años o más. Pueden afiliarse voluntariamente y contribuir para recibir las prestaciones previstas.
+4. **Socio que además administra o trabaja:** el artículo 5.4 dispone expresamente que el socio que también sea nombrado administrador o contratado en otro cargo se afilia por el régimen especial debido a su condición de socio.
+5. **Contribución individual:** el artículo 9 establece una contribución del 20 % de la base que define el afiliado a partir de sus ingresos, con un mínimo equivalente al salario mínimo establecido en el país.
+6. **Cambio de base:** puede modificarse en el último trimestre del año natural y la nueva base se aplica desde enero del año siguiente. No se permite modificarla durante los cinco años anteriores a la edad aprobada para acceder a la pensión por edad.
+7. **Pluriactividad:** el DL 140 añade reglas generales de afiliación y contribución independiente por cada régimen que corresponda, así como reglas de cómputo para prestaciones cuando se realizan varias actividades.
+
+### Transición 2026–2027
+
+La disposición transitoria única ordena a los sujetos de los regímenes especiales actualizar la base de contribución en el último trimestre de 2026 y comenzar a contribuir por la nueva base en enero de 2027. Por tanto, es un asunto de cumplimiento inmediato para los socios que estén afiliados al régimen especial.
+
+### Distinción indispensable: socio frente a trabajador contratado
+
+El régimen del DL 92, modificado por el DL 140, es el régimen especial del socio por su condición de socio. No debe confundirse con las obligaciones de la sociedad empleadora respecto de sus trabajadores contratados, que se analizan conforme al régimen general de seguridad social, la legislación laboral y las obligaciones tributarias de nómina. La empresa debe llevar registros diferenciados de:
+- socios afiliados por el régimen especial;
+- administradores que sean socios;
+- administradores o trabajadores contratados que no sean socios; y
+- trabajadores cubiertos por el régimen general.
+
+**Impacto PymeCore:** incorporar un control anual de afiliación y actualización de bases de contribución de socios, con alerta en el último trimestre y aplicación desde enero; y separar expresamente el expediente de seguridad social del socio del expediente laboral del trabajador contratado.
+
+## 29. Pluriactividad y compatibilidad de regímenes
+
+El DL 140/2026 adiciona los artículos 4 y 5 a la Ley 105/2008. En síntesis:
+- quien realiza pluriactividad debe afiliarse a los regímenes general y especiales que correspondan a las actividades realizadas;
+- la contribución se efectúa de forma independiente por cada régimen;
+- para determinar determinadas pensiones se suman los salarios promedio y las bases de contribución de los regímenes especiales que correspondan, con reglas específicas para períodos simultáneos;
+- el tiempo de contribución a regímenes especiales se considera tiempo de servicio, aunque los períodos simultáneos se computan una sola vez a esos efectos.
+
+La norma exceptúa de la obligación de contribuir por el régimen especial a pensionados por edad que se reincorporan al trabajo y realizan pluriactividad, en los términos de la nueva regulación.
+
+**Consecuencia:** no debe suponerse que la afiliación por ser socio elimina toda obligación derivada de otra actividad. La ficha de cada persona debe recoger sus actividades y regímenes concurrentes, y la administración de la empresa debe facilitar la documentación pertinente sin asumir competencias de la ONAT o de la autoridad de seguridad social.
+
+## 30. Decreto 186/2026: repercusión sobre el cálculo de prestaciones
+
+El Decreto 186/2026, GOC-2026-656-O97, modifica los artículos 195, 216 y 217 del Decreto 283/2009:
+- para el régimen general, la base de cálculo de pensiones por edad e invalidez total se determina sobre los cinco años de mayores salarios dentro de los últimos quince años naturales anteriores a la solicitud;
+- para sujetos de regímenes especiales, la base se determina sobre la base de contribución definida por el afiliado;
+- introduce una escala regresiva para el exceso de determinadas cuantías al calcular la base de pensión;
+- amplía/precisa la documentación que puede acreditar tiempos de servicio cuando no existen las certificaciones ordinarias, incluyendo nóminas, contratos, documentos de nombramiento y terminación, libros de registro y otros documentos oficiales;
+- deroga el Decreto 99/2023 modificativo anterior del Decreto 283.
+
+**Impacto PymeCore:** conservar con trazabilidad contratos, nombramientos, bajas, nóminas, constancias de afiliación y pagos de contribuciones. No es una obligación estatutaria societaria directa, pero sí una recomendación de gestión documental y cumplimiento laboral/previsional.
+
+## 31. Seguridad social: comparación entre categorías empresariales
+
+| Elemento | MIPYME privada | Empresa privada de más de cien |
+|---|---|---|
+| Socio sujeto al DL 92 | Incluido | Incluido expresamente por DL 140 |
+| Afiliación ordinaria | Obligatoria, salvo excepciones legales | Igual |
+| Excepción por edad | Mujeres desde 60; hombres desde 65 | Igual |
+| Socio que además es administrador/contratado | Afiliación por su condición de socio | Igual |
+| Contribución individual | 20 % de base definida por el afiliado, no inferior al salario mínimo | Igual |
+| Cambio de base | Último trimestre; aplicación en enero siguiente | Igual |
+| Régimen de trabajadores contratados | Régimen general, según corresponda | Régimen general, según corresponda |
+
+**Conclusión:** no se identifica una diferencia de afiliación o porcentaje por el hecho de superar cien trabajadores. La diferencia relevante es la inclusión expresa de la categoría empresarial ampliada, no una tasa distinta para las empresas grandes.
+
+## 32. Tributación de la fuerza de trabajo: obligación distinta del régimen de socios
+
+La Ley 113/2012 concordada, en sus artículos 224–231, establece el Impuesto por la Utilización de la Fuerza de Trabajo:
+- artículos 224–226: grava a personas naturales y jurídicas, cubanas o extranjeras, que utilicen fuerza de trabajo remunerada;
+- artículos 228–229: la base se integra por remuneraciones en efectivo o especie derivadas de la relación laboral o contractual, incluyendo salarios y pagos a directores, gerentes, administradores o miembros de consejos directivos;
+- artículo 230: enumera exclusiones de la base;
+- artículo 231: contiene una escala progresiva de tipos que, según el texto concordado, llega al 5 % en el quinto año y siguientes.
+
+La obligación deriva de utilizar fuerza de trabajo remunerada, no de superar cien personas. Su cálculo concreto requiere verificar la legislación anual del Presupuesto, las modificaciones posteriores y las reglas de determinación vigentes.
+
+También debe diferenciarse:
+- **Impuesto por la Utilización de la Fuerza de Trabajo:** obligación tributaria de la entidad empleadora, conforme a la Ley 113 y reglas aplicables.
+- **Contribución a la Seguridad Social del régimen general:** obligación relacionada con trabajadores contratados y sus bases, conforme a las normas aplicables.
+- **Contribución especial de socios al régimen especial del DL 92:** contribución individual del socio, conforme al DL 140.
+
+No deben confundirse estos tres conceptos ni incorporarse tipos fijos en los estatutos.
+
+## 33. Resultado actualizado de la investigación de seguridad social y tributación
+
+1. El DL 140/2026 incluye expresamente a socios de empresas privadas con más de cien trabajadores en el régimen especial del DL 92.
+2. La afiliación del socio es obligatoria salvo excepciones legales por edad; la contribución individual es del 20 % de la base definida por el afiliado, no inferior al salario mínimo.
+3. El socio que también sea administrador o contratado se afilia por su condición de socio bajo el régimen especial.
+4. La transición requiere actualizar la base en el último trimestre de 2026 y aplicar la nueva desde enero de 2027.
+5. La pluriactividad puede exigir afiliaciones y contribuciones independientes en más de un régimen.
+6. El Decreto 186/2026 afecta el cálculo de prestaciones y los medios documentales para acreditar tiempo de servicio; no introduce un umbral empresarial de cien.
+7. El Impuesto por la Utilización de la Fuerza de Trabajo se vincula al uso de fuerza de trabajo remunerada y no a superar cien trabajadores.
+8. No se identifica una tasa general tributaria o previsional superior para las empresas privadas de más de cien por el solo tamaño.
+
+Fuentes consultadas:
+- DL 140/2026, GOC-2026-655-O97, arts. 1–5 y 11: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-140-de-2026-de-consejo-de-estado
+- Decreto 186/2026, GOC-2026-656-O97: https://www.cibercuba.com/s/gacetaoficial/decreto-186-de-2026-de-consejo-de-ministros
+- Ley 113/2012 concordada GOC-2026-19-ES1, arts. 224–231: https://www.cibercuba.com/s/gacetaoficial/ley-113-de-2012-de-asamblea-nacional-del-poder-popular-1
+
+**Reserva:** textos consultados en reproducciones digitales de Gaceta Oficial; cotejo final con PDF auténticos y revisión de las disposiciones de implementación posteriores pendiente. Este análisis no sustituye la determinación individual de afiliación y contribuciones por la autoridad competente.
