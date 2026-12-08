@@ -231,3 +231,55 @@ No pedir datos personales sensibles ni documentos de identidad completos en la f
 Este complemento refuerza el método; no es una opinión legal independiente ni certifica el cumplimiento de ninguna sociedad concreta. Se aplicará junto con el PROMPT MAESTRO 3.1 solo cuando la versión 3.2 sea aprobada mediante el proceso de revisión del repositorio.
 
 **Changelog 3.2:** se incorporan matriz de artículo 33.1, control del artículo 34, matriz de aplicabilidad, test de admisibilidad por cláusula, auditoría cruzada, rúbrica ponderada con bloqueos no compensables, puertas de aprobación y lista de datos de configuración. Se conserva íntegro el inventario de 84 materias.
+
+
+## 13. Adenda de alcance confirmado y control de actividades económicas — 8 de diciembre de 2026
+
+### 13.1 Decisiones de alcance confirmadas
+
+El responsable del proyecto ha confirmado expresamente:
+- Cobertura de MIPYMES privadas y empresas privadas con más de cien personas ocupadas.
+- Un Estatuto Maestro común con variantes S.R.L./S.U.R.L. y versiones formalizables separadas.
+- Cobertura de todos los sectores económicos, con módulos especiales cuando sean necesarios.
+
+Estas decisiones sustituyen, a efectos del proyecto, las preguntas de alcance que aparecen en el apartado 11. No deben volver a solicitarse como decisiones pendientes. Se mantienen pendientes los datos de una sociedad concreta y la investigación normativa necesaria para ejecutar el alcance.
+
+### 13.2 Decreto 160/2026 como control de admisibilidad sectorial
+
+Antes de proponer o incorporar una actividad al objeto social, consultar el Decreto 160/2026, GOC-2026-412-O62, Gaceta Oficial Ordinaria No. 62, de 28 de julio de 2026, que derogó el Decreto 107/2024 y comprende expresamente empresas privadas y MIPYMES privadas, además de otros actores no estatales.
+
+Aplicar sus cuatro categorías:
+1. Prohibición absoluta.
+2. Actividad no autorizada a actores económicos no estatales.
+3. Actividad no autorizada a trabajadores por cuenta propia, admisible para empresas privadas/MIPYMES/CNA en los términos literales del numeral.
+4. Actividad autorizable o condicionada.
+
+Los artículos 3–5 y el Anexo Único se interpretan con estas reglas:
+- Las actividades lícitas no comprendidas en el Anexo se consideran permitidas, sin perjuicio de licencias, autorizaciones, certificaciones y límites establecidos en otras normas.
+- Las restricciones del Anexo se interpretan literalmente, sin analogía ni extensión.
+- La descripción literal de la actividad prevalece sobre el código CNAE; el código es solo referencia estadística e interpretativa.
+- No trasladar automáticamente a empresas privadas de más de cien personas ocupadas excepciones o habilitaciones expresamente limitadas a MIPYMES; tampoco negarles facultades que el texto les reconozca. Registrar los sujetos nombrados en cada numeral y justificar cualquier conclusión de aplicabilidad.
+- No equiparar la inclusión de una actividad en el objeto social con la obtención de la licencia o autorización necesaria para ejercerla.
+
+### 13.3 Matriz de aplicabilidad obligatoria
+
+La investigación sectorial debe mantener una fila individual por numeral del Anexo Único y, además, filas para las actividades no incluidas que requieran autorización por normas especiales. Cada fila debe registrar: descripción literal, numeral, CNAE referencial, categoría, tipo de actor, autoridad, instrumento habilitante, condiciones, norma complementaria, vigencia, evidencia, aplicación a MIPYME/empresa >100 y efecto para el objeto social.
+
+Separar expresamente:
+- Admisibilidad del actor económico.
+- Admisibilidad de la forma S.R.L. o S.U.R.L., si la norma establece una diferencia.
+- Aprobación del objeto social y su actividad principal/secundarias.
+- Licencias, permisos, certificaciones, concesiones, registros y habilitaciones profesionales.
+- Condiciones técnicas y obligaciones durante la operación.
+
+La matriz multisectorial se tramita en el Issue #19 y PR #20. No declarar una actividad habilitada si no se ha identificado la autoridad y el instrumento requerido, o si la habilitación depende de una norma de desarrollo aún no localizada.
+
+### 13.4 Norma sectorial detectada: educación
+
+La Resolución 30/2026 del Ministerio de Educación, identificador GOC-2026-477-O71, Gaceta Ordinaria No. 71/2026, desarrolla requisitos para cuidado infantil, clases de idioma, servicios de repaso, taquigrafía y mecanografía. Debe leerse junto con el numeral 63 del Anexo del Decreto 160/2026. La existencia de un procedimiento y requisitos para actores no estatales no amplía por sí sola los tipos de actor autorizados por el Decreto 160. Comprobar individualmente si la actividad corresponde a TCP o puede ser ejercida por una sociedad privada.
+
+### 13.5 Control de actualización
+
+El Decreto 160 prevé revisión como mínimo cada dos años y la emisión de disposiciones de implementación por los organismos rectores. La investigación debe localizar las normas de desarrollo, comprobar modificaciones/derogaciones y fijar fecha de corte. El Decreto 107/2024 queda únicamente como antecedente histórico, no como base de admisibilidad vigente.
+
+**Fuente primaria identificada:** https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-o62.pdf. El PDF binario debe incorporarse al expediente de fuentes y someterse a validación técnica antes de declarar cerrado su cotejo documental.
