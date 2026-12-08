@@ -183,3 +183,17 @@ Solo después de cerrar las cuestiones críticas de los apartados 6.1–6.8 debe
 
 ---
 **Estado:** diagnóstico preliminar de trabajo; no constituye matriz normativa cerrada ni aprobación jurídica final.
+
+
+## 9. Actualización de revisión del paquete complementario de la Ley 189/2026
+
+La consulta del índice completo de la Gaceta Oficial No. 78 Ordinaria, de 18 de septiembre de 2026, permite precisar que junto a la Ley 189/2026 se publicaron trece disposiciones complementarias: el Decreto 179/2026 y doce resoluciones (28, 29, 30, 31, 56, 203, 114, 115, 116, 57, 58 y 59/2026). No todas son de aplicación general a cualquier empleador; varias tienen alcance profesional o sectorial y deben activarse según actividad y puesto.
+
+Dos disposiciones requieren tratamiento específico en la matriz de obligaciones:
+
+- **Resolución 59/2026, MTSS, GOC-2026-553-O78:** su apartado segundo incluye expresamente a los empleadores del sector no estatal entre los sujetos que utilizan los modelos y emiten las informaciones de los anexos. Establece una transición de hasta noventa días desde la entrada en vigor de la Ley 189 y deroga la Resolución 29/2014 del MTSS. La obligación documental no debe tratarse como exclusiva de entidades estatales.
+- **Resolución 116/2026, MINSAP, GOC-2026-550-O78:** regula exámenes médicos de salud ocupacional según riesgos higiénico-epidemiológicos, con modalidades preempleo, periódica, reintegro, extraordinaria y retiro/egreso, así como dictamen de aptitud laboral. El empleador debe asegurar los exámenes que correspondan según riesgo y cumplir las recomendaciones médicas aplicables.
+
+La Resolución 57/2026, GOC-2026-551-O78, ya identificada en el diagnóstico, regula la gestión de seguridad y salud en el trabajo y contiene el umbral de más de veinticinco trabajadores para el Comité de Seguridad y Salud. Estos indicadores se determinan por entidad/centro, riesgo y puesto, y no se confunden con el criterio societario de personas ocupadas.
+
+**Reserva:** el índice y los textos se consultaron en reproducciones digitales de la Gaceta. El cotejo del PDF auténtico oficial, anexos íntegros y alcance individual de las disposiciones sectoriales permanece pendiente.
