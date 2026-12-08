@@ -223,3 +223,70 @@ La revisión del catálogo anual de normas de 2026 identifica como última publi
 9. **Corte temporal:** se revisó el catálogo de normas de 2026 hasta la Gaceta No. 99 Ordinaria, de 3 de diciembre de 2026; la búsqueda no sustituye el cotejo de los PDF oficiales.
 
 **Estado:** investigación ampliada, todavía preliminar. Requiere cotejo con PDF auténticos, revisión de las normas complementarias laborales y contables, textos concordados de seguridad social, y verificación de vigencia. No es dictamen final ni habilita redacción de estatutos definitivos.
+
+
+## 20. Seguridad y salud en el trabajo: umbral de más de veinticinco trabajadores
+
+La Resolución 57/2026 del Ministerio de Trabajo y Seguridad Social, GOC-2026-542-O78, publicada en la Gaceta Oficial No. 78 Ordinaria de 18 de septiembre de 2026, aprueba el Reglamento sobre la Gestión de la Seguridad y Salud en el Trabajo.
+
+Hallazgos expresos:
+- Artículo 1.3: los empleadores, con independencia del sector donde desarrollen sus actividades, están obligados a cumplir el Reglamento con las adecuaciones correspondientes.
+- Artículo 2: el empleador elabora un programa de seguridad y salud en el trabajo, que incluye políticas, evaluación de riesgos, prevención de incendios, contingencias, higiene, salud ocupacional, equipos de protección, capacitación, investigación de accidentes, auditoría/inspección y seguimiento.
+- Artículo 5.1: el Comité de Seguridad y Salud en el Trabajo se constituye en cada entidad y centro de trabajo que cuente con **más de veinticinco trabajadores**, con un mínimo de tres miembros.
+- Artículos 7–9: exigen procedimientos de trabajo seguro basados en identificación de peligros, evaluación de riesgos, investigación de incidentes y actualización ante cambios de procesos o accidentes.
+- Artículos 10–20: establecen reglas específicas para equipos, procesos y actividades de alto riesgo, coordinación, certificación, supervisión y auditoría.
+- Artículos 23–25: regulan selección, conservación y uso de equipos de protección personal.
+
+**Comparación por dimensión:** este umbral es independiente del límite de cien personas ocupadas. Puede activarse en una micro, pequeña o mediana empresa, o en una empresa de más de cien, siempre que el centro/entidad alcance más de veinticinco trabajadores conforme a la norma. El cómputo exacto para entidades con varios centros o estructuras requiere aplicar el texto y las instrucciones administrativas pertinentes; no debe agregarse el personal de varios centros sin base normativa.
+
+**Impacto PymeCore:** la ficha debe registrar trabajadores por entidad y por centro de trabajo, además de plantilla aprobada y personas ocupadas. El módulo laboral deberá activar revisión de Comité de Seguridad y Salud cuando corresponda, y el módulo de cumplimiento debe exigir programa, evaluación de riesgos, procedimientos seguros, capacitación, investigación de incidentes y equipos de protección según riesgos.
+
+## 21. Exámenes médicos de salud ocupacional
+
+La Resolución 116/2026 del Ministerio de Salud Pública, GOC-2026-544-O78, publicada en la misma Gaceta Oficial No. 78, regula exámenes médicos de salud ocupacional para actividades con riesgos higiénico-epidemiológicos.
+
+- Artículo 2: el empleador coordina con las instituciones de salud de atención primaria los exámenes de salud ocupacional.
+- Artículos 3–5: regulan exámenes preempleo, periódicos, de reintegro, extraordinarios y de retiro/egreso, y el dictamen de aptitud laboral.
+- Segundo y Cuarto resuelvos: el empleador debe cumplir las recomendaciones médicas y asegurar que los trabajadores tengan los exámenes de acuerdo con el riesgo y la periodicidad aplicable.
+- La norma enumera riesgos químicos, físicos, ergonómicos y biológicos, con requisitos específicos.
+
+**Comparación por dimensión:** el criterio determinante que muestra el texto no es el tamaño empresarial sino la exposición al riesgo y la actividad/puesto. Se aplica a empleadores conforme al alcance de la norma, sin identificar un umbral general de cien personas.
+
+**Impacto PymeCore:** incorporar al perfil de actividad una evaluación de riesgos laborales y las obligaciones de exámenes médicos correspondientes. No fijar una obligación uniforme para puestos sin exposición contemplada, ni sustituir el criterio de salud ocupacional por el tamaño de la empresa.
+
+## 22. Normas complementarias laborales localizadas en Gaceta No. 78
+
+La Gaceta Oficial No. 78 Ordinaria de 18 de septiembre de 2026 contiene la Ley 189/2026 y trece normas complementarias. La relación consultada incluye:
+- Decreto 179/2026: contravenciones y sanciones en trabajo y seguridad social.
+- Resoluciones 28, 29 y 30/2026 del Ministerio de Cultura: modalidades de contratación, evaluación y contratación/comercialización de presentaciones artísticas.
+- Resolución 31/2026 del Ministerio de Educación: evaluación del trabajo docente.
+- Resolución 56/2026 del Ministerio de Educación Superior: evaluación de profesores.
+- Resolución 203/2026 del MFP: tratamiento financiero de movilizaciones militares.
+- Resolución 114/2026 del MINSAP: enfermedades profesionales y prevención/diagnóstico/control.
+- Resolución 115/2026 del MINSAP: contratación y movimientos de profesionales y técnicos de salud.
+- Resolución 116/2026 del MINSAP: exámenes médicos de salud ocupacional.
+- Resolución 57/2026 del MTSS: gestión de seguridad y salud en el trabajo.
+- Resolución 58/2026 del MTSS: planificación de formación y asignación de fuerza de trabajo calificada.
+- Resolución 59/2026 del MTSS: modelos e informaciones que complementan el Código de Trabajo.
+
+**Alcance de la revisión:** se han identificado las trece normas complementarias a partir del índice de la Gaceta y se han examinado con mayor detalle Decreto 179, Resolución 57 y Resolución 116. No se ha realizado todavía una lectura artículo por artículo de las trece normas. Las disposiciones sectoriales de Cultura, Educación, Educación Superior y Salud solo serán aplicables cuando la empresa y la relación de trabajo estén dentro de sus ámbitos específicos.
+
+## 23. Umbrales laborales independientes del umbral societario
+
+La investigación identifica al menos dos umbrales que deben incorporarse a la ficha de configuración, sin confundirlos con el límite de cien personas ocupadas:
+
+| Umbral | Norma | Consecuencia localizada | Cautela |
+|---|---|---|---|
+| Más de 25 trabajadores | Resolución 57/2026, art. 5.1 | Comité de Seguridad y Salud en el Trabajo en cada entidad y centro de trabajo que alcance el umbral; mínimo tres miembros | Precisar el cómputo por centro/entidad y la aplicación en estructuras con varios establecimientos |
+| 50 o más trabajadores según plantilla aprobada | Ley 189/2026, art. 392.1 | Organización de Órgano de Justicia Laboral en el ámbito al que se aplican los arts. 392–393 | Articular con art. 382.2 para el sector no estatal; no extrapolar automáticamente |
+
+El límite societario de cien personas ocupadas, incluidos socios, es un tercer indicador distinto. No reemplaza los umbrales laborales anteriores.
+
+## 24. Fuentes adicionales de seguridad y salud
+
+14. Resolución 57/2026 MTSS, GOC-2026-542-O78: https://www.cibercuba.com/s/gacetaoficial/resolucion-57-de-2026-de-ministerio-de-trabajo-y-seguridad-social
+15. Resolución 116/2026 MINSAP, GOC-2026-544-O78: https://www.cibercuba.com/s/gacetaoficial/resolucion-116-de-2026-de-ministerio-de-salud-publica
+16. Resolución 59/2026 MTSS, Gaceta Oficial No. 78 Ordinaria: https://www.cibercuba.com/s/gacetaoficial/resolucion-59-de-2026-de-ministerio-de-trabajo-y-seguridad-social
+17. Índice de Gaceta Oficial No. 78 Ordinaria de 18 de septiembre de 2026: https://www.cibercuba.com/s/gacetaoficial/gaceta-oficial-no-78-ordinaria-de-2026
+
+**Conclusión complementaria:** la dimensión empresarial debe medirse mediante una matriz de indicadores legales independientes: personas ocupadas (clasificación societaria), plantilla aprobada (reglas laborales específicas), trabajadores por centro de trabajo (seguridad y salud), actividad y riesgos (habilitaciones/exámenes), además de condición de socio y naturaleza de la relación laboral.
