@@ -463,3 +463,49 @@ Fuentes consultadas:
 - Ley 113/2012 concordada GOC-2026-19-ES1, arts. 224–231: https://www.cibercuba.com/s/gacetaoficial/ley-113-de-2012-de-asamblea-nacional-del-poder-popular-1
 
 **Reserva:** textos consultados en reproducciones digitales de Gaceta Oficial; cotejo final con PDF auténticos y revisión de las disposiciones de implementación posteriores pendiente. Este análisis no sustituye la determinación individual de afiliación y contribuciones por la autoridad competente.
+
+
+## 31. Revisión específica del paquete complementario de la Ley 189/2026
+
+La Gaceta Oficial No. 78 Ordinaria, de 18 de septiembre de 2026, contiene la Ley 189/2026 y trece disposiciones complementarias (un Decreto y doce Resoluciones). El índice de la edición permite identificar el paquete completo, evitando la referencia genérica a «trece normas» sin inventario:
+
+| Disposición | Identificador | Materia resumida | Relevancia preliminar para empleadores privados |
+|---|---|---|---|
+| Decreto 179/2026 | GOC-2026-541-O78 | Contravenciones y sanciones en trabajo y seguridad social | General; revisar infracciones, sujetos responsables y procedimiento |
+| Resolución 28/2026, Cultura | GOC-2026-542-O78 | Modalidades contractuales y remuneración en rama artística | Sectorial; aplicable si se contrata en la rama regulada |
+| Resolución 29/2026, Cultura | GOC-2026-543-O78 | Evaluación de artistas | Sectorial; verificar ámbito subjetivo |
+| Resolución 30/2026, Cultura | GOC-2026-544-O78 | Contratación y comercialización de presentaciones artísticas | Sectorial; relevante para actividades artísticas y espectáculos |
+| Resolución 31/2026, Educación | GOC-2026-545-O78 | Evaluación del personal docente | Sectorial; verificar si alcanza empleadores privados de educación |
+| Resolución 56/2026, Educación Superior | GOC-2026-546-O78 | Evaluación de profesores de educación superior | Sectorial; verificar ámbito |
+| Resolución 203/2026, MFP | GOC-2026-547-O78 | Tratamiento financiero de participantes en movilizaciones militares | No se identifica como obligación general de plantilla empresarial; verificar supuestos de aplicación |
+| Resolución 114/2026, MINSAP | GOC-2026-548-O78 | Listado y procedimiento sobre enfermedades profesionales | Transversal a prevención, diagnóstico y control de enfermedades profesionales; cotejar con normativa de seguridad y salud |
+| Resolución 115/2026, MINSAP | GOC-2026-549-O78 | Contratación, ubicación, promoción y otras situaciones de profesionales y técnicos de salud | Sectorial; relevante para empleadores que contraten personal sanitario sujeto al régimen |
+| Resolución 116/2026, MINSAP | GOC-2026-550-O78 | Exámenes médicos de salud ocupacional según riesgos higiénico-epidemiológicos | General por riesgo/puesto; el empleador debe asegurar los exámenes que correspondan y cumplir recomendaciones |
+| Resolución 57/2026, MTSS | GOC-2026-551-O78 | Gestión de seguridad y salud en el trabajo | General; incluye obligaciones preventivas y Comité en cada entidad y centro de trabajo con más de 25 trabajadores, conforme al artículo 5.1 |
+| Resolución 58/2026, MTSS | GOC-2026-552-O78 | Planificación de formación, ubicación anticipada y asignación de fuerza de trabajo calificada | Revisar alcance institucional y posibles efectos en empleadores privados; no presumir obligación universal |
+| Resolución 59/2026, MTSS | GOC-2026-553-O78 | Modelos e informaciones que complementan el Código de Trabajo | General; su apartado segundo incluye expresamente empleadores del sector no estatal |
+
+### 31.1. Efecto concreto de la Resolución 59/2026
+
+El apartado segundo de la Resolución 59/2026 incluye, entre los sujetos que utilizan los modelos y emiten las informaciones de sus anexos, a los empleadores del sector no estatal. Por tanto, no es una disposición exclusivamente administrativa para entidades estatales: incide directamente en las obligaciones documentales y de información de los empleadores privados.
+
+La disposición transitoria única concede hasta noventa días, contados desde la entrada en vigor de la Ley 189/2026, para que los sujetos comprendidos realicen las adecuaciones necesarias. La Resolución 59 deroga la Resolución 29/2014 del MTSS y entra en vigor a los siete días de su publicación en la Gaceta.
+
+**Impacto PymeCore:** el módulo laboral/documental debe prever registros y modelos laborales actualizados, control de versiones, responsable de emisión, periodicidad y conservación. No debe fijar formularios concretos en el texto estatutario; es preferible remitir su gestión a procedimientos internos adaptables a la normativa vigente.
+
+### 31.2. Efecto concreto de la Resolución 116/2026
+
+La Resolución 116/2026 exige exámenes médicos de salud ocupacional según riesgos higiénico-epidemiológicos. Entre sus modalidades se incluyen exámenes de preempleo, periódicos, de reintegro, extraordinarios y de retiro/egreso; al concluir se emite dictamen de aptitud laboral. El empleador debe asegurar que los trabajadores tengan realizados los exámenes que correspondan según el riesgo y cumplir las recomendaciones médicas aplicables.
+
+**Impacto PymeCore:** la obligación depende de la actividad, el puesto y la exposición, no del umbral societario de cien. El sistema debe activar una revisión por matriz de riesgos y no imponer exámenes indiscriminados a todos los trabajadores sin atender a los supuestos normativos.
+
+### 31.3. Criterio de aplicación por actividad
+
+Las Resoluciones 28–30, 31, 56, 115 y otras disposiciones del paquete contienen materias profesionales o sectoriales. No deben incorporarse como obligaciones universales de toda empresa privada. La matriz debe activar su análisis cuando el objeto social y las actividades efectivamente realizadas coincidan con su ámbito.
+
+**Fuentes de esta actualización:**
+- Gaceta Oficial No. 78 Ordinaria, 18-09-2026, sumario completo: https://cuba.vlex.com/vid/diario-oficial-republica-cuba-1134305820
+- Resolución 59/2026, GOC-2026-553-O78: https://cuba.vlex.com/vid/resolucion-no-59-2026-1134305813
+- Resolución 116/2026, GOC-2026-550-O78: https://cuba.vlex.com/vid/resolucion-no-116-2026-1134305817
+
+**Reserva de verificación:** las fuentes consultadas reproducen el contenido de la Gaceta, pero no son el portal oficial. Debe cotejarse el PDF auténtico de la Gaceta No. 78 y los anexos íntegros de las resoluciones antes de cerrar la matriz.
