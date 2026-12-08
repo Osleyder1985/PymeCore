@@ -1166,3 +1166,84 @@ Por cada servicio turístico/cultural registrar: (1) actor y forma jurídica; (2
 - Legislación de vivienda, patrimonio cultural, espectáculos públicos, seguridad contra incendios y derechos de autor: pendiente de cotejo integral y consolidación de modificaciones.
 
 **Pendiente antes de cerrar el módulo:** cotejar el texto literal y códigos CNAE de los numerales del Anexo Decreto 160 que afectan alojamiento, gastronomía, agencias, recreación y cultura; inventariar resoluciones MINTUR vigentes para alojamiento, agencias, guías y registros; verificar requisitos territoriales de arrendamiento y compatibilidad urbanística; cotejar íntegramente Resolución 70/2026; confirmar Ley 155/2022 y régimen patrimonial; y completar reglas de espectáculos, alcohol, aforo, incendios y seguros. Esta sección es una matriz de clasificación, no una licencia turística, sanitaria, comercial ni patrimonial.
+
+
+## 29. Servicios profesionales, jurídicos, contables, consultoría, arquitectura, ingeniería, diseño y publicidad
+
+**Corte:** 8 de diciembre de 2026. Este módulo distingue servicios de apoyo y consultoría general de actos profesionales que requieren título, habilitación, inscripción, autorización administrativa o ejercicio a través de una entidad regulada. El objeto social, el título académico del prestador y el CNAE no sustituyen la habilitación específica que exija la legislación sectorial.
+
+### 29.1. Regla de clasificación del Decreto 160/2026
+
+El numeral 46 del Anexo Único incluye actividades profesionales, científicas y técnicas que pueden ejercer actores económicos no estatales, condicionadas a la habilitación profesional correspondiente cuando proceda. Su lectura no elimina las reservas de otros numerales ni autoriza a realizar actos que leyes especiales atribuyan a profesionales, entidades o registros determinados.
+
+Clasificar por entregable y responsabilidad: asesoramiento general; informe técnico; dictamen con efectos legales; representación; firma de proyecto; certificación; auditoría; peritaje; defensa judicial; intermediación; gestión de fondos; o ejecución material de obra. Una consultoría no debe comercializarse como certificación, auditoría legal, representación o dictamen oficial si carece de habilitación.
+
+### 29.2. Servicios jurídicos y representación
+
+Separar información jurídica general, investigación documental, traducción jurídica, gestión administrativa y apoyo contractual de la prestación profesional de servicios de abogacía, representación procesal, defensa, asesoramiento reservado, fe pública notarial y funciones registrales.
+
+La Ley 140/2021 «De los Tribunales de Justicia», la Ley 141/2021 «Código de Procesos», la legislación notarial y registral y las normas que regulan la Organización Nacional de Bufetes Colectivos y el ejercicio de la abogacía delimitan quién puede representar, defender, autenticar o emitir determinados instrumentos con efectos legales. No presumir que una sociedad privada de consultoría puede prestar defensa judicial o servicios notariales por incluirlos en su objeto social.
+
+**Bloqueo:** PymeCore debe impedir que un actor sin habilitación se anuncie como bufete, abogado, notario, representante procesal o entidad autorizada para emitir documentos públicos; permitir servicios auxiliares solo si no invaden actos reservados y se describe claramente su alcance.
+
+### 29.3. Contabilidad, auditoría y servicios tributarios
+
+Distinguir teneduría de libros, procesamiento de nóminas, facturación, organización documental, consultoría de gestión, preparación de información financiera, auditoría independiente, certificación de estados financieros y representación ante autoridades tributarias.
+
+La Ley 159/2022 «De la Auditoría» y sus normas complementarias regulan la actividad de auditoría y los requisitos de auditores y sociedades de auditoría. No debe presentarse una revisión contable, compilación o asesoría tributaria como auditoría independiente si no se cumplen las condiciones de habilitación, independencia y registro. La externalización de la contabilidad tampoco transfiere al proveedor la responsabilidad legal del contribuyente por declaraciones, tributos o conservación de documentos.
+
+Registrar el alcance del encargo, normas aplicadas, independencia, profesional responsable, inscripción/autorización, responsabilidad por firma, acceso a datos y conservación. Para auditorías de entidades o sectores sujetos a reglas especiales, verificar además la autoridad supervisora y el régimen sectorial.
+
+### 29.4. Arquitectura, ingeniería y diseño técnico
+
+Separar diseño gráfico, diseño industrial, modelado visual, delineación, levantamientos, consultoría técnica, cálculo estructural, proyecto ejecutivo, dirección facultativa, supervisión, certificación y firma de proyectos de construcción o instalaciones.
+
+La Ley 150/2022 ambiental, el Decreto 327/2014 del proceso inversionista, las normas de construcción y las disposiciones de vivienda y ordenamiento territorial pueden exigir licencia, autorización, proyecto aprobado, firma de profesionales competentes, dictámenes técnicos y supervisión. La habilitación del prestador no sustituye la licencia de obra ni la aprobación del proyecto.
+
+Para arquitectura e ingeniería, registrar título, especialidad, experiencia, inscripción profesional si aplica, alcance de firma, responsabilidad técnica, seguro si resulta exigible, titular del proyecto, localización, uso y categoría de obra. No permitir que un servicio de diseño visual se anuncie como proyecto constructivo aprobado, cálculo estructural certificado o dirección técnica si no cuenta con habilitación.
+
+### 29.5. Consultoría de gestión, economía y recursos humanos
+
+Consultoría empresarial, planificación, organización, estudios de mercado, gestión de proyectos, selección de personal, formación corporativa y asesoramiento administrativo pueden ser servicios distintos de auditoría, intermediación financiera, asesoría jurídica reservada, agencia de empleo regulada o certificación.
+
+La contratación de servicios de selección o gestión de personal no convierte al consultor en empleador ni le transfiere las obligaciones del empleador. Si la empresa suministra trabajadores, intermedia colocaciones, administra nóminas, maneja datos sensibles o representa a terceros, comprobar el régimen laboral, tributario y de datos aplicable.
+
+Para consultoría económica y financiera, no confundir análisis general o planificación con captación de depósitos, concesión de crédito, intermediación de inversiones, gestión de carteras, seguros o servicios de pago, que se evalúan en la sección 22 y pueden requerir licencia del BCC u otra autoridad.
+
+### 29.6. Publicidad, comunicación, diseño y producción de contenidos
+
+Distinguir diseño gráfico, identidad visual, marketing, publicidad comercial, fotografía, producción audiovisual, relaciones públicas, gestión de redes y creación de contenidos, de agencia noticiosa, radiodifusión, televisión y servicios de telecomunicaciones sujetos a restricciones específicas del Decreto 160.
+
+La publicidad debe ser veraz, identificable y no engañosa; comprobar reglas sectoriales para alimentos, medicamentos, servicios de salud, bebidas alcohólicas, servicios financieros y actividades reguladas. La autorización para diseñar o producir un anuncio no implica autorización para comercializar el producto anunciado ni para difundir noticias por canales reservados.
+
+Verificar derechos de autor, derechos conexos, imagen, música, marcas, bases de datos, fotografías y contenidos de terceros. En campañas que recopilen datos o segmenten usuarios, aplicar la Ley 149/2022 y las obligaciones contractuales de tratamiento.
+
+### 29.7. Servicios inmobiliarios, tasación y corretaje
+
+Separar administración de inmuebles, mantenimiento, fotografía, publicidad de propiedades, asesoría documental, tasación, intermediación inmobiliaria y representación en compraventa o arrendamiento. La publicidad de un inmueble o la gestión de citas no equivale necesariamente a corretaje; la negociación, representación, cobro de comisiones o intermediación contractual debe analizarse bajo la legislación civil, inmobiliaria y económica aplicable.
+
+No declarar a un actor habilitado para tasar bienes con efectos judiciales, bancarios, fiscales o administrativos sin acreditar los requisitos de perito o tasador que correspondan. La administración de un inmueble no concede derechos de propiedad, facultades notariales ni capacidad para realizar actos registrales.
+
+### 29.8. Profesiones sanitarias y otras profesiones especialmente reguladas
+
+Los servicios profesionales relacionados con salud, farmacia, psicología clínica, diagnóstico, rehabilitación, veterinaria, seguridad, transporte, energía, minería, ambiente y telecomunicaciones se rigen además por los módulos sectoriales respectivos. El numeral 46 no desplaza la Ley 165/2023 de Salud Pública, las licencias MINSAP, las reglas de ejercicio profesional ni las restricciones de los numerales 39–41 y otros del Decreto 160.
+
+Si el servicio puede afectar vida, salud, seguridad estructural, patrimonio público, fondos de terceros o derechos procesales, exigir clasificación reforzada, verificación documental de profesional habilitado y revisión de la autoridad competente.
+
+### 29.9. Datos que debe capturar PymeCore y bloqueos
+
+Por cada servicio profesional registrar: (1) actor y forma jurídica; (2) actividad y CNAE; (3) entregable y efectos jurídicos/técnicos; (4) profesión y especialidad; (5) título, homologación e inscripción; (6) licencia/autorización individual y de entidad; (7) firma o certificación que se emite; (8) representación de terceros; (9) independencia y conflicto de interés; (10) datos y documentación a los que accede; (11) responsabilidad contractual y seguro; (12) cliente y sector regulado; (13) permisos de obra/ambiente/salud/finanzas; (14) propiedad intelectual y publicidad; y (15) subcontratistas y personal responsable.
+
+**Bloqueos:** (a) no convertir el numeral 46 en autorización general para actos profesionales reservados; (b) no permitir defensa judicial, fe pública o representación procesal sin habilitación; (c) no anunciar auditoría independiente o certificación financiera sin requisitos legales; (d) no firmar proyectos, cálculos o dictámenes técnicos sin competencia y habilitación; (e) no confundir consultoría financiera con intermediación o actividad bancaria; (f) no confundir marketing con agencia noticiosa o radiodifusión; (g) exigir licencias sectoriales para actos sanitarios, mineros, ambientales, transporte o telecomunicaciones; y (h) aplicar protección de datos a expedientes de clientes y trabajadores.
+
+### 29.10. Fuentes y reservas
+
+- Decreto 160/2026, GOC-2026-412-O62, especialmente numeral 46 del Anexo Único y numerales sectoriales relacionados: https://www.directoriocubano.com/servicios/gaceta-oficial/2026/ordinaria/62/
+- Ley 159/2022 «De la Auditoría»: texto oficial y disposiciones complementarias pendientes de cotejo integral.
+- Ley 140/2021 «De los Tribunales de Justicia» y Ley 141/2021 «Código de Procesos»: verificar texto vigente y reglas de representación.
+- Normativa de Organización Nacional de Bufetes Colectivos, ejercicio de abogacía, notariado y registros: inventario y cotejo pendientes.
+- Decreto 327/2014, proceso inversionista: https://www.directoriocubano.com/servicios/gaceta-oficial/norma/decreto-327-de-2014-de-consejo-de-ministros/
+- Ley 150/2022, GOC-2023-771-O87: https://www.directoriocubano.com/servicios/gaceta-oficial/2023/ordinaria/87/
+- Ley 149/2022, GOC-2022-832-O90: https://www.directoriocubano.com/servicios/gaceta-oficial/norma/goc-2022-832-o90/
+
+**Pendiente antes de cerrar el módulo:** cotejar literalmente todos los numerales profesionales del Anexo y sus códigos CNAE; verificar texto, vigencia y reglamentos de la Ley 159/2022; completar régimen de ejercicio de abogacía, notariado, representación y tasación; identificar reglas de habilitación de arquitectura/ingeniería y firma de proyectos; inventariar normas de publicidad y servicios inmobiliarios; y confirmar los requisitos de auditoría, contabilidad y consultoría por sector. Esta sección es una matriz de clasificación, no una habilitación profesional ni una autorización para emitir certificaciones oficiales.
