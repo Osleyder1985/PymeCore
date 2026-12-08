@@ -205,3 +205,64 @@ La Resolución 57/2026, GOC-2026-551-O78, ya identificada en el diagnóstico, re
 La revisión del texto íntegro del DL 133/2026 (GOC-2026-475-O71), artículo 2, y del DL 88/2024 concordado (GOC-2026-496-ES12), artículo 4, obliga a precisar la redacción anterior: el artículo 4 utiliza el indicador de personas ocupadas, incluidos los socios, para clasificar tanto las MIPYMES como la categoría de empresa privada de mayor dimensión (más de cien). La expresión «más de cien trabajadores» aparece en la denominación y delimitación del ámbito legal, pero no debe llevar a ignorar el indicador de clasificación que el propio artículo 4 establece. Se mantienen separados únicamente los umbrales laborales específicos (trabajadores por centro, plantilla aprobada, etc.) previstos en otras normas.
 
 Esta precisión corrige cualquier formulación previa del diagnóstico que presentara «trabajadores» y «personas ocupadas» como dos umbrales independientes para clasificar la dimensión societaria.
+
+## 11. Cotejo ampliado de fuentes aportadas: DL 133/2026, DL 140/2026 y Presupuesto 2026
+
+**Fuentes primarias aportadas al expediente documental:** Gaceta Oficial Ordinaria No. 71/2026 (GOC-2026-475-O71), No. 97/2026 (GOC-2026-655-O97) y No. 99/2025 (GOC-2025-594-O99), adjuntas por el responsable al Issue #13. Sus enlaces están registrados en el índice de la rama del PR #14. La lectura jurídica de esta actualización se contrasta además con reproducciones digitales consultables de los textos; la herramienta disponible no ha permitido descargar los binarios adjuntos para cotejo página por página ni verificar SHA-256.
+
+### 11.1. Decreto-Ley 133/2026: alcance, clasificación y obligaciones comunes
+
+El texto publicado como GOC-2026-475-O71 confirma:
+- Artículo 1.1: nueva denominación del DL 88, que incluye a las empresas privadas con más de cien trabajadores.
+- Artículo 1.2: sustitución de las referencias a «MIPYMES» en el DL 88 y en el resto del ordenamiento por la fórmula ampliada que incluye MIPYMES y empresas privadas con más de cien trabajadores.
+- Artículo 2: reforma, entre otros, de los artículos 3, 4, 7, 9, 12, 16–24, 33–34, 50, 54–55, 57, 83, 88 y 100 del DL 88.
+- Artículo 4 reformado: la clasificación de todas las categorías se realiza por personas ocupadas, incluidos los socios: micro 1–10; pequeña 11–35; mediana 36–100; empresas privadas con más de cien, más de 100 personas ocupadas.
+- Artículo 7.1 reformado: obligaciones comunes de operar por cuentas bancarias corrientes, comercializar en CUP salvo excepción, observar reglas energéticas, implementar control interno adaptado a características, cumplir la legislación de comercio electrónico, rendir información estadística y mantener actualizada la información registral.
+- Artículo 9 reformado: facultades de autonomía, entre ellas administrar patrimonio, definir productos/servicios dentro del objeto, operar cuentas, fijar precios dentro de las reglas, definir estructura y plantilla, establecer ingresos laborales respetando el mínimo, e invertir/operar conforme a autorizaciones legales.
+- Artículo 12 reformado: relaciones laborales sujetas a legislación laboral y de seguridad social vigente y deber de facilitar participación sindical.
+
+La cláusula del artículo 1.2 tiene alcance general, pero su aplicación a cada norma sectorial requiere verificar vigencia, contexto, objeto y posibles reglas especiales posteriores. No debe interpretarse como eliminación de umbrales específicos de trabajadores o plantilla establecidos por otras normas.
+
+### 11.2. Decreto-Ley 140/2026: régimen especial de seguridad social de socios
+
+El GOC-2026-655-O97 modifica el DL 92/2024 y otros regímenes especiales. Para los socios de MIPYMES y empresas privadas con más de cien trabajadores:
+- DL 92, artículo 1 reformado: incluye expresamente a socios de ambas categorías en el régimen especial.
+- Artículo 5.1 reformado: afiliación obligatoria, salvo las excepciones del apartado 2.
+- Artículo 5.2: excepción de afiliación obligatoria para mujeres de 60 años o más y hombres de 65 años o más; pueden afiliarse voluntariamente y contribuir para recibir los beneficios correspondientes.
+- Artículo 5.4: el socio que además sea nombrado administrador o contratado para otro cargo se afilia por el régimen especial debido a su condición de socio.
+- Artículo 9 reformado: contribución individual del 20 % de la base definida por el afiliado según sus ingresos, no inferior al salario mínimo; la base puede modificarse en el último trimestre y se aplica desde enero siguiente, con restricción de modificación en los cinco años previos a la edad de jubilación.
+- Disposición Transitoria Única: actualización de la base en el último trimestre de 2026 y contribución por la nueva base desde enero de 2027.
+- Artículos 4 y 5 añadidos a la Ley 105: en pluriactividad se afilia y contribuye por los regímenes que correspondan; las contribuciones se realizan independientemente por régimen, aunque determinadas bases se agregan para el cálculo de pensiones y los períodos simultáneos no se duplican.
+
+La entrada en vigor general del DL 140 es siete días después de su publicación el 18 de noviembre de 2026: 25 de noviembre de 2026. La disposición transitoria fija el calendario específico de actualización de bases 2026–2027.
+
+### 11.3. Ley 181/2025: reglas presupuestarias y tributarias de 2026
+
+La Ley 181/2025 (GOC-2025-594-O99) rige el ejercicio fiscal 2026. Para el análisis de obligaciones empresariales:
+- Artículo 53.1: tipo general del Impuesto sobre Utilidades del 35 %, salvo excepciones previstas en la Ley 113, la Ley 118 y el Decreto 316. Esta regla confirma el tipo general del ejercicio 2026, pero no debe fijarse de modo permanente en los estatutos.
+- Artículo 19.1: tipo del 14 % de la Contribución a la Seguridad Social para entidades, actores económicos no estatales y trabajadores por cuenta propia que empleen beneficiarios del régimen general; la base y pago se determinan conforme al artículo 289 de la Ley 113.
+- Artículo 19.2: del 14 %, el 12,5 % se aporta al Presupuesto del Estado y el 1,5 % queda a disposición de la entidad o actor económico obligado para prestaciones de seguridad social a corto plazo de sus trabajadores.
+
+La contribución patronal del artículo 19 (14 %) no debe confundirse con la contribución individual del socio al régimen especial del DL 92, modificada por DL 140 (20 % de la base seleccionada). Se trata de sujetos, bases y regímenes distintos. La aplicación concreta requiere comprobar la condición del trabajador y las reglas de cálculo de la Ley 113.
+
+### 11.4. Modificación posterior imprescindible: Decreto-Ley 142/2026
+
+La revisión de normas posteriores a la Ley 181 identificó el Decreto-Ley 142/2026, publicado en la Gaceta Oficial Ordinaria No. 98 de 24 de noviembre de 2026, código GOC-2026-666-O98. Modifica únicamente los artículos 3.1 y 41 de la Ley 181:
+- el déficit máximo del Presupuesto del Estado 2026 pasa a 137 998,1 millones de CUP;
+- la deuda pública contraída en 2026 queda con máximo de 187 270,3 millones de CUP.
+
+No se identificó en el DL 142 una modificación del artículo 53.1 (tipo general del 35 %) ni del artículo 19 (contribución patronal del 14 %). Por tanto, ambos continúan siendo las reglas presupuestarias localizadas para 2026, sin perjuicio de otras disposiciones tributarias posteriores o excepciones particulares.
+
+**Nuevo pendiente documental:** incorporar al Issue #13 el PDF auténtico de la Gaceta Ordinaria No. 98/2026 (GOC-2026-666-O98), que publica el DL 142/2026, para cerrar la cadena documental de la Ley 181.
+
+### 11.5. Efectos para la matriz y para PymeCore
+
+1. Separar en el sistema la contribución patronal del 14 % por trabajadores del régimen general y la contribución individual del 20 % del socio sujeto al DL 92.
+2. Incorporar alertas para afiliación de socios, excepciones de edad, pluriactividad y actualización de base en el último trimestre; la nueva base rige desde enero de 2027.
+3. Mantener parametrizables los tipos tributarios y previsionales y registrar el año fiscal y la norma fuente.
+4. No presentar la modificación presupuestaria del DL 142 como un cambio de tipos impositivos: sus artículos modificativos son el 3.1 y el 41 de la Ley 181.
+5. Mantener la conclusión de que la dimensión por sí sola no establece un tipo general diferente de impuesto sobre utilidades o contribución patronal; los hechos imponibles, condición del sujeto y excepciones deben examinarse individualmente.
+
+**Fuentes de contraste digital:** DL 133/2026 (GOC-2026-475-O71): https://www.cibercuba.com/s/gacetaoficial/decreto-ley-133-de-2026-de-consejo-de-estado ; DL 140/2026 (GOC-2026-655-O97): https://www.cibercuba.com/s/gacetaoficial/decreto-ley-140-de-2026-de-consejo-de-estado ; Ley 181/2025 (GOC-2025-594-O99): https://www.cibercuba.com/s/gacetaoficial/ley-181-de-2025-de-asamblea-nacional-del-poder-popular ; DL 142/2026 (GOC-2026-666-O98): https://www.cibercuba.com/s/gacetaoficial/decreto-ley-142-de-2026-de-consejo-de-estado .
+
+**Reserva documental:** los PDF auténticos de las Gacetas 71, 97 y 99 ya fueron adjuntados al Issue #13 y registrados en el índice. No se afirma cotejo binario ni comprobación SHA-256 posterior a la carga. El PDF de la Gaceta 98 sigue pendiente de aportación.
