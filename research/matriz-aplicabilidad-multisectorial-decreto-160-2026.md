@@ -1085,3 +1085,84 @@ Por servicio educativo/científico, registrar: (1) actor y forma jurídica; (2) 
 - Ley 38/1982 de Innovaciones y Racionalizaciones: antecedente normativo; no usar como única base del régimen actual de I+D.
 
 **Pendiente antes de cerrar el módulo:** cotejar el texto literal de los numerales educativos y científicos del Anexo del Decreto 160/2026 y sus códigos CNAE; verificar la vigencia, modificaciones y normas complementarias de las leyes educacionales, especialmente la Ley 129/2019; identificar el procedimiento actual de autorización y reconocimiento de instituciones, programas, títulos y certificados; completar el inventario del régimen de entidades de ciencia, tecnología e innovación; y revisar requisitos sectoriales de investigación con seres humanos, muestras, animales, agentes biológicos, radiaciones y laboratorios. Esta sección es una matriz de clasificación preliminar, no una autorización para impartir enseñanza oficial ni para realizar investigación regulada.
+
+
+## 28. Turismo, alojamiento, gastronomía, recreación, cultura y actividades artísticas
+
+**Corte:** 8 de diciembre de 2026. Este módulo distingue servicios turísticos sujetos a habilitación y registro, alojamiento, restauración y transporte turístico, de actividades culturales, artísticas y recreativas que pueden tener regímenes distintos. El nombre comercial del negocio no determina por sí solo la actividad jurídica: clasificar cada servicio, instalación, canal de venta y público atendido.
+
+### 28.1. Decreto 160/2026: regla de lectura del Anexo
+
+El Anexo Único del Decreto 160/2026 contiene actividades con restricciones y condiciones sectoriales. Para turismo, gastronomía, alojamiento, cultura y recreación, no se debe presumir que toda actividad de ocio está prohibida ni que toda actividad que atienda turistas queda automáticamente habilitada como servicio turístico. Deben cotejarse el numeral literal, código CNAE y categoría aplicable para cada línea.
+
+Separar como mínimo: (a) alojamiento turístico; (b) alquiler de habitaciones o viviendas; (c) restauración y cafetería; (d) servicios de guía y excursiones; (e) agencias de viajes y operadores; (f) transporte turístico; (g) alquiler de vehículos; (h) recreación, parques y actividades deportivas; (i) espectáculos y producción artística; (j) enseñanza artística; (k) gestión de patrimonio cultural; y (l) venta de artesanía, publicaciones y productos culturales.
+
+La autorización para una actividad no se extiende automáticamente a las demás: alojamiento no implica agencia de viajes; restaurante no implica venta mayorista; guía no implica transporte; producción artística no implica explotación de un medio de radiodifusión; y alquiler de vehículo no equivale a transportación turística.
+
+### 28.2. Alojamiento turístico y arrendamiento
+
+Distinguir alojamiento turístico, arrendamiento de vivienda, hospedaje de corta duración, habitaciones en vivienda particular, hostal, hotel, villa, casa de renta y otros establecimientos. El alojamiento comercial puede exigir inscripción o habilitación turística, autorización de la vivienda/local, condiciones higiénico-sanitarias, seguridad, protección contra incendios, registro de huéspedes y obligaciones tributarias.
+
+La inscripción del inmueble o del titular en un registro no debe presumirse equivalente a licencia turística ni a autorización de obra, cambio de uso o capacidad. Verificar por separado: titularidad/uso legal del inmueble; compatibilidad urbanística; autorización de actividad; capacidad y condiciones de alojamiento; servicios incluidos; registro turístico; requisitos sanitarios; y obligaciones sobre huéspedes.
+
+Para arrendamiento de vivienda, revisar además la legislación de vivienda y arrendamiento, sin asumir que toda renta temporal es actividad hotelera ni que la etiqueta «alquiler» excluye la normativa turística cuando el servicio ofrecido es efectivamente alojamiento turístico con prestaciones accesorias.
+
+### 28.3. Restauración, cafeterías y servicios gastronómicos
+
+Restaurantes, cafeterías, bares, servicios de comida preparada, catering y establecimientos gastronómicos deben analizarse junto con las secciones 14 (comercio interior), 21 (alimentos e inocuidad) y 19 (transporte y logística) de esta matriz.
+
+Separar: preparación y expendio inmediato; elaboración para terceros; catering y banquetes; venta minorista; venta mayorista; suministro a hoteles y otros establecimientos; entrega a domicilio; y venta de bebidas alcohólicas. La autorización para elaborar y vender al consumidor final no concede automáticamente autorización para comercio mayorista, producción industrial, importación o distribución.
+
+Requisitos transversales: licencia o habilitación comercial aplicable; licencia sanitaria; condiciones del local; manipuladores capacitados; agua potable; cadena de frío; control de plagas; trazabilidad; etiquetado cuando corresponda; gestión de residuos; y requisitos de protección contra incendios. Si se comercializan bebidas alcohólicas, comprobar el régimen específico de autorización, horarios, venta y consumo, sin inferirlo de la licencia gastronómica general.
+
+### 28.4. Agencias, operadores, guías y excursiones
+
+Diferenciar agencia de viajes, operador turístico, receptivo, intermediario de reservas, guía turístico, organizador de excursiones, prestador de experiencias y plataforma de comercialización. La intermediación, organización y venta de paquetes pueden exigir autorización e inscripción en el Registro Nacional de Agencias de Viajes u otros registros turísticos según el tipo de servicio.
+
+Una plataforma que publica ofertas o procesa reservas no necesariamente es agencia de viajes; pero si organiza, combina, vende o responde contractualmente por servicios turísticos, debe evaluarse la función real y no solo su denominación tecnológica. Registrar quién contrata con el viajero, quién cobra, quién presta cada servicio, quién responde por cancelaciones y qué licencias tiene cada proveedor.
+
+Los guías deben cumplir requisitos de acreditación o habilitación que correspondan a la modalidad y destino. No asumir que una persona que presta acompañamiento cultural o traducción queda habilitada para vender excursiones, operar como agencia o transportar pasajeros.
+
+### 28.5. Transporte turístico y alquiler de vehículos
+
+La Resolución 70/2026 del MINTUR regula aspectos del transporte turístico terrestre y diferencia esta actividad del alquiler de vehículos. Debe leerse junto a la Resolución 140/2024 MINTRANS y al Decreto-Ley 168 sobre Licencia de Operación de Transporte, además de la sección 19 de esta matriz.
+
+Separar el alquiler de un vehículo sin conductor, la transportación remunerada de pasajeros, el traslado turístico, los circuitos/excursiones, el transporte de equipaje y los servicios de intermediación. La licencia para arrendar vehículos no implica habilitación para transportar turistas; la LOT y las condiciones de turismo deben verificarse según el servicio real, el vehículo, el operador y el destino.
+
+### 28.6. Recreación, deportes, parques y actividades de aventura
+
+Clasificar por riesgo y tipo de instalación: parques recreativos, piscinas, gimnasios, instalaciones deportivas, actividades náuticas, buceo, senderismo, escalada, excursiones de naturaleza, turismo rural y actividades de aventura. Pueden concurrir autorizaciones turísticas, ambientales, marítimas, de uso de suelo, sanitarias, de seguridad y de protección civil.
+
+Cuando se utilicen áreas protegidas, zonas costeras, recursos hídricos, cuevas, bosques, especies silvestres o patrimonio natural, revisar la Ley 150/2022 y permisos CITMA/autoridades sectoriales. La autorización turística no sustituye permiso ambiental, concesión, autorización marítima o consentimiento del titular del área. Para actividades con riesgo físico, documentar seguros exigibles, evaluación de riesgos, personal competente, equipos certificados, protocolos de emergencia y límites de capacidad.
+
+### 28.7. Cultura, arte, espectáculos y patrimonio
+
+Distinguir producción artística independiente, presentación en vivo, música, teatro, danza, artes visuales, fotografía, producción audiovisual, artesanía, edición, venta de obras, enseñanza artística, gestión de espacios y explotación de patrimonio cultural. El ejercicio de una actividad artística no implica por sí mismo autorización para explotar bienes patrimoniales, organizar espectáculos en cualquier local, operar medios de comunicación o realizar actividades reservadas.
+
+La Ley 155/2022 «De los Derechos del Autor y del Artista Intérprete» y la legislación de patrimonio cultural, museos, monumentos y protección de bienes culturales deben considerarse en la contratación, reproducción, comunicación pública, distribución y comercialización de obras. Verificar titularidad o licencias de derechos de autor, derechos conexos, imagen, música, obras audiovisuales y contenidos de terceros.
+
+La utilización de inmuebles o bienes declarados patrimonio cultural puede exigir autorización específica para obras, uso, filmación, eventos, explotación comercial o intervención. La licencia de actividad del promotor no sustituye la autorización del titular ni la aprobación de la autoridad patrimonial.
+
+### 28.8. Espectáculos, música y contenidos audiovisuales
+
+Para conciertos, festivales, fiestas, eventos, proyecciones, rodajes y espectáculos, separar productor, promotor, artista, titular del local, proveedor técnico, vendedor de entradas, operador audiovisual y titular de derechos. Verificar autorización del evento, uso del local, aforo, horarios, ruido, seguridad, protección contra incendios, derechos de autor y obligaciones tributarias.
+
+La producción de contenido audiovisual o artístico no debe confundirse con transmisión de radio/televisión o agencia noticiosa, que están sujetas a las restricciones específicas del Decreto 160. La publicación de contenido en Internet tampoco habilita a operar un servicio de telecomunicaciones ni a prestar servicios noticiosos reservados.
+
+### 28.9. Datos y bloqueos de PymeCore
+
+Por cada servicio turístico/cultural registrar: (1) actor y forma jurídica; (2) actividad y CNAE; (3) modalidad y público; (4) local/inmueble y uso autorizado; (5) registro/licencia turística; (6) licencia comercial y sanitaria; (7) capacidad, aforo y horarios; (8) servicios incluidos y prestadores subcontratados; (9) intermediación/paquete y responsable contractual; (10) transporte, vehículo y LOT; (11) permisos ambientales, marítimos o patrimoniales; (12) derechos de autor, intérprete e imagen; (13) seguridad, protección contra incendios y emergencias; (14) tratamiento de datos de huéspedes y clientes; (15) cobros, moneda y medios de pago; y (16) gestión de residuos y alimentos.
+
+**Bloqueos:** (a) no equiparar alojamiento con agencia de viajes; (b) no permitir que la licencia de restaurante cubra comercio mayorista o producción industrial sin autorización; (c) separar alquiler de vehículos de transporte turístico; (d) exigir habilitación de agencia/operador cuando la función real sea intermediación u organización turística regulada; (e) no utilizar áreas protegidas o patrimonio sin autorizaciones; (f) bloquear eventos sin habilitación del local, aforo y condiciones de seguridad; (g) verificar derechos de autor y conexos; (h) no confundir producción audiovisual con radiodifusión o servicios noticiosos; y (i) exigir controles de datos personales para huéspedes y clientes.
+
+### 28.10. Fuentes y reservas
+
+- Decreto 160/2026, GOC-2026-412-O62, Anexo Único: https://www.directoriocubano.com/servicios/gaceta-oficial/2026/ordinaria/62/
+- Resolución 70/2026 MINTUR, Gaceta Ordinaria No. 73, 03/09/2026, transporte turístico terrestre: referencia cruzada con la sección 19; cotejar texto íntegro y anexos antes de automatizar.
+- Resolución 140/2024 MINTRANS y Decreto-Ley 168, Licencia de Operación de Transporte: GOC-2024-O78; referencia cruzada con sección 19.
+- Ley 150/2022, GOC-2023-771-O87: https://www.directoriocubano.com/servicios/gaceta-oficial/2023/ordinaria/87/
+- Ley 155/2022, derechos del autor y del artista intérprete: texto y disposiciones complementarias pendientes de cotejo de vigencia y alcance.
+- Normativa de alojamiento, agencias de viajes, guías y Registro Nacional de Agencias de Viajes: pendiente de inventario de resoluciones MINTUR vigentes y procedimientos de inscripción.
+- Legislación de vivienda, patrimonio cultural, espectáculos públicos, seguridad contra incendios y derechos de autor: pendiente de cotejo integral y consolidación de modificaciones.
+
+**Pendiente antes de cerrar el módulo:** cotejar el texto literal y códigos CNAE de los numerales del Anexo Decreto 160 que afectan alojamiento, gastronomía, agencias, recreación y cultura; inventariar resoluciones MINTUR vigentes para alojamiento, agencias, guías y registros; verificar requisitos territoriales de arrendamiento y compatibilidad urbanística; cotejar íntegramente Resolución 70/2026; confirmar Ley 155/2022 y régimen patrimonial; y completar reglas de espectáculos, alcohol, aforo, incendios y seguros. Esta sección es una matriz de clasificación, no una licencia turística, sanitaria, comercial ni patrimonial.
