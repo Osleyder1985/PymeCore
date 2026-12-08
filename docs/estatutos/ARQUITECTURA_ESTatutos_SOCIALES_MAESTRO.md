@@ -33,12 +33,12 @@ No existe un documento integral de Estatutos Sociales previo. Por tanto, el trab
 5. Utilizar la terminología societaria establecida en el artículo 16 del Decreto-Ley 88/2024, según la modificación introducida por el Decreto-Ley 133/2026: Sociedad de Responsabilidad Limitada (S.R.L.) y Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.), según corresponda. Analizar sus diferencias jurídicas y operativas sin presumir que todos sus procedimientos son idénticos.
 6. Contrastar expresamente el contenido estatutario con los requisitos de los artículos 33 y 34 del Decreto-Ley 88/2024, en su redacción vigente, y verificar sus concordancias, modificaciones y disposiciones complementarias.
 7. No inventar datos ni decisiones de una sociedad concreta. Cuando falten, registrar campos pendientes o alternativas condicionadas.
-6. Preparar para cada artículo la ficha jurídica individual exigida por el apartado 14 del PROMPT MAESTRO.
-7. Mantener la matriz de compatibilidad del apartado 13 y la trazabilidad normativa de cada cláusula.
-8. Crear un Issue y un PR por cada artículo, sin agrupar artículos para sustituir su revisión individual.
-9. Antes de trabajar cada artículo, verificar las últimas versiones disponibles del PROMPT MAESTRO y del documento integral en construcción. Registrar versión, fecha y referencias.
-10. Si falta la última versión aprobada de cualquiera de esos documentos, no declarar el artículo listo para aprobación o fusión.
-11. No modificar `main` directamente. Ningún PR se fusionará sin autorización expresa.
+8. Preparar para cada artículo la ficha jurídica individual exigida por el apartado 14 del PROMPT MAESTRO.
+9. Mantener la matriz de compatibilidad del apartado 13 y la trazabilidad normativa de cada cláusula.
+10. Crear un Issue y un PR por cada artículo, sin agrupar artículos para sustituir su revisión individual.
+11. Antes de trabajar cada artículo, verificar las últimas versiones disponibles del PROMPT MAESTRO y del documento integral en construcción. Registrar versión, fecha y referencias.
+12. Si falta la última versión aprobada de cualquiera de esos documentos, no declarar el artículo listo para aprobación o fusión.
+13. No modificar `main` directamente. Ningún PR se fusionará sin autorización expresa.
 
 ## 4. Secuencia de trabajo
 
