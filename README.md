@@ -44,6 +44,10 @@ La revisión deberá comprobar, como mínimo:
 
 El PR dejará constancia de las versiones maestras consultadas (identificador o número de versión y fecha), de las fuentes normativas verificadas y de cualquier incompatibilidad o incertidumbre detectada. Si no se puede localizar o confirmar la última versión aprobada de cualquiera de los dos documentos, el artículo no se considerará listo para aprobación ni para fusión.
 
+## PROMPT MAESTRO
+
+- [PROMPT MAESTRO 3.1](docs/prompts/PROMPT_MAESTRO_3.1.md): texto íntegro aportado como fuente por el responsable del proyecto. La fecha original no consta; su incorporación al repositorio queda sometida a revisión mediante este Pull Request.
+
 ## Organización documental prevista
 
 La estructura se establecerá progresivamente mediante Issues y Pull Requests. Se prevé organizar, entre otros, los siguientes contenidos:
