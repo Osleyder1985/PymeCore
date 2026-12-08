@@ -16,7 +16,7 @@ Para continuar la investigación sin excluir ningún supuesto relevante, el alca
 
 **Reserva:** esta formulación permite estudiar ambas categorías y diseñar un sistema común con módulos cuando proceda. No debe presentarse como una decisión definitiva y expresamente aprobada por el responsable del proyecto hasta que este la confirme de manera inequívoca.
 
-El artículo 4 del Decreto-Ley 88/2024, en la redacción modificada por el Decreto-Ley 133/2026 y recogida en el texto concordado GOC-2026-496-ES12, utiliza el indicador de **personas ocupadas, incluidos los socios**, para clasificar las MIPYMES. La inclusión de empresas privadas de más de cien se formula en el ámbito del Decreto-Ley 88 mediante la referencia normativa a **más de cien trabajadores**. Son expresiones legales que deben conservarse diferenciadas; no se debe presumir que son magnitudes idénticas sin cotejar las definiciones y el contexto de cada precepto.
+El artículo 4 del Decreto-Ley 88/2024, en la redacción modificada por el Decreto-Ley 133/2026 y recogida en el texto concordado GOC-2026-496-ES12, clasifica las categorías comprendidas en el régimen por el indicador de **personas ocupadas, incluidos los socios**: micro (1–10), pequeña (11–35), mediana (36–100) y empresa privada de mayor dimensión (más de 100). La denominación normativa del ámbito ampliado utiliza la expresión **empresa privada con más de cien trabajadores**, pero para la clasificación de dimensión debe respetarse el indicador que el artículo 4 formula expresamente como personas ocupadas. Los umbrales de trabajadores o plantilla de normas laborales específicas se analizan por separado.
 
 La clasificación legal de las MIPYMES queda identificada así:
 
@@ -33,7 +33,7 @@ No debe sustituirse el indicador legal por el número de trabajadores contratado
 
 El Decreto-Ley 133/2026 modificó el título y el ámbito del Decreto-Ley 88/2024 para incluir expresamente a las empresas privadas con más de cien (100) trabajadores. El artículo 1 del texto concordado GOC-2026-496-ES12 utiliza esa expresión para delimitar el ámbito subjetivo ampliado.
 
-Por separado, el artículo 4 clasifica las MIPYMES por personas ocupadas, incluidos los socios. La matriz debe mantener diferenciados ambos criterios —trabajadores para la inclusión de la categoría ampliada y personas ocupadas para la clasificación de las MIPYMES— hasta verificar si una norma definitoria permite equipararlos en algún supuesto concreto. El artículo 5 establece que las entidades comprendidas se rigen por la Constitución, el Decreto-Ley 88, sus normas complementarias, estatutos, reglamentos internos, acuerdos de sus órganos y demás disposiciones aplicables.
+El artículo 4 clasifica todas las categorías comprendidas en el DL 88 reformado por personas ocupadas, incluidos los socios. Por ello, no se deben presentar el umbral de cien personas ocupadas y la categoría de más de cien trabajadores como dos indicadores autónomos para clasificar la dimensión empresarial. Sí deben distinguirse los umbrales específicos de trabajadores o plantilla que otras normas establezcan para obligaciones laborales. El artículo 5 establece que las entidades comprendidas se rigen por la Constitución, el Decreto-Ley 88, sus normas complementarias, estatutos, reglamentos internos, acuerdos de sus órganos y demás disposiciones aplicables.
 
 **Conclusión normativa inicial:** las empresas privadas de más de cien personas ocupadas quedan dentro del ámbito del régimen especial del Decreto-Ley 88, según su texto reformado. La superación del umbral no determina, por sí sola, que deba adoptarse una forma societaria distinta. Esta conclusión no excluye que otras normas puedan establecer obligaciones específicas por dimensión, actividad, volumen, plantilla o condición del sujeto.
 
@@ -173,3 +173,8 @@ Referencias digitales de localización:
 - https://www.cibercuba.com/s/gacetaoficial/decreto-ley-140-de-2026-de-consejo-de-estado
 
 **Advertencia:** las bases y reproducciones digitales facilitan la localización, pero la matriz normativa definitiva debe cotejarse con los PDF auténticos de la Gaceta Oficial. No se declara cerrada la investigación ni verificada toda la normativa complementaria.
+
+
+## 13. Corrección interpretativa del indicador de clasificación
+
+La revisión del artículo 4 del DL 88/2024 concordado (GOC-2026-496-ES12), en relación con el artículo 2 del DL 133/2026 (GOC-2026-475-O71), confirma que la clasificación de todas las categorías del régimen utiliza el número de personas ocupadas, incluidos los socios. La categoría privada de mayor dimensión comprende más de cien personas ocupadas; el rótulo legal del ámbito utiliza la expresión «empresas privadas con más de cien trabajadores». Esta diferencia terminológica no autoriza a manejar dos umbrales independientes para la clasificación. La plantilla y el número de trabajadores por centro se registran aparte solo cuando una norma laboral los utilice para activar una obligación concreta.
