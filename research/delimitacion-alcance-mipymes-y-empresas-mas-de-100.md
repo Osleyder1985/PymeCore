@@ -178,3 +178,23 @@ Referencias digitales de localización:
 ## 13. Corrección interpretativa del indicador de clasificación
 
 La revisión del artículo 4 del DL 88/2024 concordado (GOC-2026-496-ES12), en relación con el artículo 2 del DL 133/2026 (GOC-2026-475-O71), confirma que la clasificación de todas las categorías del régimen utiliza el número de personas ocupadas, incluidos los socios. La categoría privada de mayor dimensión comprende más de cien personas ocupadas; el rótulo legal del ámbito utiliza la expresión «empresas privadas con más de cien trabajadores». Esta diferencia terminológica no autoriza a manejar dos umbrales independientes para la clasificación. La plantilla y el número de trabajadores por centro se registran aparte solo cuando una norma laboral los utilice para activar una obligación concreta.
+
+## 10. Decisión expresa del responsable del proyecto — 8 de diciembre de 2026
+
+El responsable de PymeCore confirma expresamente las siguientes decisiones de alcance y diseño:
+
+1. **Cobertura empresarial:** PymeCore comprenderá tanto las MIPYMES privadas como las empresas privadas con más de cien (100) personas ocupadas. La clasificación se realizará conforme al indicador legal de personas ocupadas, incluidos los socios, según el artículo 4 del Decreto-Ley 88/2024 en su redacción vigente. Cuando otra norma utilice trabajadores contratados, plantilla, centros de trabajo u otro indicador, se registrará por separado y solo para la obligación concreta que active.
+2. **Arquitectura societaria:** se utilizará un único Estatuto Maestro, con núcleo común y variantes jurídicas y operativas para S.R.L. y S.U.R.L. Se producirán versiones formalizables separadas para cada configuración, sin presentar como aplicables a una forma las cláusulas que correspondan exclusivamente a la otra. La equivalencia entre ambas configuraciones nunca se presumirá: competencias, decisiones, representación, administración, control, derechos, transmisión y demás procedimientos se verificarán de forma diferenciada.
+3. **Actividades económicas:** la cobertura será multisectorial y comprenderá todos los sectores. Se incorporarán módulos especiales cuando la actividad, licencia, autorización, riesgo, regulación técnica o régimen sectorial lo exija. La inclusión de un sector en el alcance no significa que toda actividad esté permitida ni que exista una cláusula universal suficiente para cumplir sus requisitos.
+
+### Consecuencias metodológicas obligatorias
+
+- Mantener una matriz de aplicabilidad que cruce dimensión empresarial, forma societaria, número y condición de socios, actividad, autorizaciones, plantilla y regímenes especiales.
+- Separar el núcleo estatutario común de las variantes S.R.L./S.U.R.L., los módulos por dimensión y los módulos sectoriales.
+- Para cada módulo, identificar si su contenido es requisito legal, opción estatutaria, obligación regulatoria externa o recomendación de gobernanza.
+- No crear versiones formalizables hasta verificar que cada cláusula es válida para la configuración correspondiente y que se han resuelto los datos societarios indispensables.
+- No inferir que superar cien personas ocupadas produce automáticamente una forma societaria, órgano, tipo tributario o régimen laboral diferente.
+- El alcance multisectorial exige un inventario de actividades permitidas, prohibidas, condicionadas y sujetas a licencia/autorización, con fuente primaria y fecha de vigencia.
+- Estas decisiones fijan el alcance del producto; no sustituyen la verificación jurídica por artículo ni la confirmación de datos de una sociedad concreta.
+
+**Estado de decisión:** confirmado expresamente por el responsable. La investigación normativa, las matrices comparativas y la redacción estatutaria continúan abiertas y sujetas a sus respectivos controles de Issue/PR.
