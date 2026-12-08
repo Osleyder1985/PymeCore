@@ -383,3 +383,24 @@ La ejecución #4 sustituye, para los doce adjuntos registrados, la reserva técn
 El Decreto 160/2026 deroga expresamente el Decreto 107/2024 y amplía el régimen a las empresas privadas además de las MIPYMES privadas. Los artículos 3–5 y el Anexo Único constituyen la línea base actual para la matriz de actividades de PymeCore. El Anexo establece cuatro categorías: prohibición absoluta, actividad no autorizada a actores económicos no estatales, actividad no autorizada a trabajadores por cuenta propia y actividad autorizable/condicionada. La interpretación de las restricciones es literal y la descripción de la actividad prevalece sobre el código CNAE.
 
 **Instrucción de uso:** el Decreto 107/2024 se conserva como antecedente histórico, no como norma vigente. La matriz de aplicabilidad se desarrolla en el Issue #19 y PR #20. Deben localizarse también las disposiciones ministeriales de implementación previstas en la Disposición Final Segunda del Decreto 160/2026.
+
+
+## Adenda — recepción del PDF de la Gaceta Ordinaria No. 62/2026
+
+**Recepción:** 8 de diciembre de 2026. El archivo fue adjuntado por el responsable del proyecto en el comentario del Issue #13: [comentario de recepción](https://github.com/Osleyder1985/PymeCore/issues/13#issuecomment-7529024109).
+
+- Publicación: Gaceta Oficial de la República de Cuba, Edición Ordinaria No. 62.
+- Fecha: 28 de julio de 2026.
+- Identificador: GOC-2026-412-O62.
+- Disposición: Decreto 160/2026, relativo a actividades no autorizadas o condicionadas para empresas privadas, MIPYMES privadas, cooperativas no agropecuarias y trabajadores por cuenta propia.
+- Archivo: `goc-2026-o62.pdf`.
+- URL del adjunto: https://github.com/user-attachments/files/36060366/goc-2026-o62.pdf
+- Estado: **recibido y enlazado; verificación técnica automatizada pendiente**. No se asignan todavía tamaño, número de páginas ni SHA-256.
+
+### Actualización del flujo de verificación
+
+Se añadió el adjunto a la lista predeterminada del workflow y al conjunto de respaldo del script en la rama del PR #15. Los cambios quedaron en los commits `a8d17e047179fc2bfd2f42938cdda18ebe08a263` (workflow) y `235018e28e83d4ae761c1db0be4aadf33ec586ba` (script). La ejecución automática posterior al push aún debe confirmarse. Cuando termine, se registrarán bytes, páginas, SHA-256, extracción por página y cualquier error de descarga o validación.
+
+**Límite probatorio:** la recepción del adjunto y su identificación bibliográfica no prueban por sí solas la validez técnica ni la autenticidad jurídica. El hash identificará los bytes descargados en la ejecución; deberá mantenerse separado del cotejo visual y de la comparación con la publicación del portal oficial.
+
+Esta adenda sustituye la afirmación anterior de que el PDF no estaba adjuntado al Issue #13. Hasta que concluya el workflow, sigue pendiente la verificación binaria y visual del ejemplar.
