@@ -575,3 +575,69 @@ La Resolución 60/2011 no debe usarse aisladamente como si su ámbito originario
 - Ley 158/2022, GOC-2023-181-O21: https://cuba.vlex.com/vid/ley-no-158-2022-923833790
 
 **Reserva:** los textos consultados son reproducciones digitales o copias de Gaceta alojadas por terceros, no el portal oficial cubano. Antes de cerrar la matriz deben cotejarse los PDF auténticos, las modificaciones posteriores al corte de la Ley 113, las normas MFP/ONAT de declaración y pago y la compatibilidad actual de la Resolución 60/2011 con la Ley 158/2022.
+
+
+## 34. Cotejo ampliado de Gacetas aportadas y actualización de obligaciones 2026–2027
+
+**Fuentes primarias aportadas al Issue #13:** Gaceta Ordinaria No. 71/2026 (GOC-2026-475-O71), No. 97/2026 (GOC-2026-655-O97) y No. 99/2025 (GOC-2025-594-O99). Los enlaces están registrados en el índice de fuentes del PR #14. La revisión de contenido se contrastó con reproducciones digitales de los textos normativos. La herramienta disponible no ha permitido descargar los binarios adjuntos para cotejo página por página o cálculo SHA-256.
+
+### 34.1. DL 133/2026: reglas comunes y clasificación
+
+El GOC-2026-475-O71 confirma que:
+- El artículo 1.2 del DL 133 ordena sustituir referencias a «MIPYMES» en el DL 88 y en el resto del ordenamiento por la fórmula que comprende MIPYMES y empresas privadas con más de cien trabajadores.
+- El artículo 4 reformado clasifica por personas ocupadas, incluidos socios: micro 1–10; pequeña 11–35; mediana 36–100; empresas privadas de mayor dimensión, más de 100.
+- El artículo 7.1 impone obligaciones comunes sobre cuentas bancarias corrientes, comercialización en CUP salvo excepción, energía, control interno adaptado a las características, comercio electrónico, información estadística y actualización registral.
+- El artículo 9 reconoce facultades de autonomía para administrar patrimonio, definir productos/servicios dentro del objeto, operar cuentas, fijar precios conforme a las reglas, definir estructura y plantilla, determinar ingresos laborales respetando el mínimo e invertir/operar con arreglo a autorizaciones.
+- El artículo 12 somete las relaciones laborales a la legislación laboral y de seguridad social y exige facilitar participación sindical.
+
+La cláusula de sustitución general es un mandato legal relevante, pero cada extensión a una norma sectorial debe comprobarse según su vigencia, contexto, objeto y posibles reglas posteriores. No elimina umbrales de trabajadores/plantilla que otras normas establezcan para obligaciones concretas.
+
+### 34.2. DL 140/2026: contribución individual de socios
+
+El GOC-2026-655-O97 modifica el DL 92/2024:
+- Artículo 1 reformado: incluye expresamente a socios de MIPYMES y empresas privadas con más de cien trabajadores.
+- Artículo 5.1: afiliación obligatoria al régimen especial.
+- Artículo 5.2: excepción para mujeres de 60 años o más y hombres de 65 años o más, con posibilidad de afiliación voluntaria.
+- Artículo 5.4: el socio que también sea administrador o contratado en otro cargo se afilia por su condición de socio al régimen especial.
+- Artículo 9: contribución individual del 20 % de la base seleccionada por el afiliado, según sus ingresos, nunca inferior al salario mínimo. La base se puede modificar en el último trimestre y surte efecto en enero siguiente, salvo restricción en los cinco años previos a la edad de jubilación.
+- Disposición Transitoria Única: actualizar la base en el último trimestre de 2026 y comenzar a contribuir por la nueva base en enero de 2027.
+- Las nuevas reglas de pluriactividad exigen afiliación y contribución por los regímenes que correspondan; las contribuciones se hacen independientemente, aunque las bases pueden agregarse para calcular determinadas pensiones y los períodos simultáneos no se duplican.
+
+El DL 140 entra en vigor siete días después de su publicación, el 25 de noviembre de 2026.
+
+### 34.3. Ley 181/2025: dos contribuciones distintas
+
+La Ley 181/2025 (GOC-2025-594-O99) establece para el ejercicio 2026:
+- Artículo 53.1: tipo general del Impuesto sobre Utilidades del 35 %, salvo excepciones de la Ley 113, Ley 118 y Decreto 316.
+- Artículo 19.1: contribución patronal a la Seguridad Social del 14 % para entidades y actores económicos no estatales que empleen beneficiarios del régimen general, con base y pago según el artículo 289 de la Ley 113.
+- Artículo 19.2: del 14 %, el 12,5 % se aporta al Presupuesto del Estado y el 1,5 % queda a disposición del empleador obligado para prestaciones de seguridad social a corto plazo.
+
+**Distinción obligatoria para la matriz:** el 14 % del artículo 19 es contribución patronal asociada a trabajadores del régimen general; el 20 % del artículo 9 del DL 92, reformado por DL 140, es contribución individual del socio afiliado al régimen especial. No son tipos alternativos ni deben sumarse mecánicamente a una misma base.
+
+### 34.4. DL 142/2026: modificación posterior de la Ley 181
+
+Se identificó el Decreto-Ley 142/2026, GOC-2026-666-O98, publicado en Gaceta Ordinaria No. 98 de 24 de noviembre de 2026. Modifica los artículos 3.1 y 41 de la Ley 181:
+- déficit máximo del Presupuesto 2026: 137 998,1 millones de CUP;
+- deuda pública máxima contraída en 2026: 187 270,3 millones de CUP.
+
+El DL 142 no modifica los artículos 19 ni 53 de la Ley 181. En consecuencia, en las fuentes revisadas se mantienen para el ejercicio 2026 el tipo general del 35 % del Impuesto sobre Utilidades y la contribución patronal del 14 %, sujetos a excepciones y a la comprobación de otras normas tributarias.
+
+**Pendiente documental nuevo:** solicitar el PDF auténtico de la Gaceta Ordinaria No. 98/2026 (GOC-2026-666-O98), que contiene el DL 142, y registrarlo en el Issue #13 y el índice documental.
+
+### 34.5. Consecuencias comparativas
+
+| Obligación | MIPYMES privadas | Empresa privada de mayor dimensión | Criterio |
+|---|---|---|---|
+| Control interno | Sí | Sí | DL 88, art. 7.1 reformado; adaptado a características |
+| Impuesto sobre Utilidades | Regla general 35 % en 2026, salvo excepciones | Igual regla general | Ley 181, art. 53.1; persona jurídica y utilidad imponible |
+| Contribución patronal por trabajadores del régimen general | 14 % en 2026, si emplea sujetos comprendidos | Igual | Ley 181, art. 19; condición del trabajador y base legal |
+| Contribución individual del socio al régimen especial | 20 % de base seleccionada, no inferior al mínimo | Igual | DL 92, art. 9 reformado por DL 140 |
+| Afiliación de socios | Obligatoria salvo excepción de edad | Igual | DL 92, art. 5 reformado |
+| Actualización de base 2026–2027 | Último trimestre 2026; nueva base desde enero 2027 | Igual | Transitoria única DL 140 |
+| Pluriactividad | Afiliación/contribución según regímenes que correspondan | Igual | Ley 105, arts. 4 y 5 adicionados por DL 140 |
+
+La dimensión societaria por sí sola no genera, según estas normas, un tipo general distinto de Impuesto sobre Utilidades o una tasa patronal distinta. Los umbrales laborales, las características del empleo, la actividad y el estatus personal del socio se deben seguir evaluando por separado.
+
+**Fuentes de contraste digital:** DL 133/2026: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-133-de-2026-de-consejo-de-estado ; DL 140/2026: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-140-de-2026-de-consejo-de-estado ; Ley 181/2025: https://www.cibercuba.com/s/gacetaoficial/ley-181-de-2025-de-asamblea-nacional-del-poder-popular ; DL 142/2026: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-142-de-2026-de-consejo-de-estado .
+
+**Reserva:** los PDF auténticos de las Gacetas 71, 97 y 99 están adjuntos al Issue #13, pero no se ha podido descargar el binario para cotejo y SHA-256. La Gaceta 98 sigue pendiente de aportación.
