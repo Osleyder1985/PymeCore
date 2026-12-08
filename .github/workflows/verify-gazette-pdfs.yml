@@ -1,6 +1,9 @@
 name: Verify Gazette PDF attachments
 
 on:
+  push:
+    branches:
+      - tools/pdf-attachment-verification-issue-15
   workflow_dispatch:
     inputs:
       files:
