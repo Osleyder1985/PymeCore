@@ -1,0 +1,223 @@
+# Matriz inicial de aplicabilidad multisectorial — PymeCore
+
+**Versión:** 0.1.0  
+**Fecha de corte:** 8 de diciembre de 2026  
+**Estado:** línea base normativa inicial; no es una matriz completa ni una certificación de habilitación.  
+**Issue:** #19  
+**Rama:** `research/multisector-activity-matrix-issue-19`
+
+## 1. Alcance y decisiones rectoras
+
+Esta matriz se construye para:
+
+- MIPYMES privadas y empresas privadas con más de cien personas ocupadas.
+- Un Estatuto Maestro con núcleo común, variantes S.R.L./S.U.R.L. y versiones formalizables separadas.
+- Todos los sectores económicos, con módulos especiales cuando sean necesarios.
+
+La dimensión se determina con el indicador legal aplicable de personas ocupadas, incluidos los socios, sin confundirlo con umbrales específicos de trabajadores contratados, plantilla o centros de trabajo que otras normas establezcan. La forma S.R.L./S.U.R.L. se analiza por separado cuando afecte capacidad, competencias, responsabilidad o formalidades.
+
+## 2. Hallazgo normativo crítico: Decreto 160/2026
+
+La línea base que debe utilizar PymeCore **no es el Decreto 107/2024**. El Decreto 160/2026, identificado como **GOC-2026-412-O62**, fue publicado en la Gaceta Oficial Ordinaria No. 62 de 28 de julio de 2026 y derogó expresamente el Decreto 107/2024. Su ámbito comprende empresas privadas, MIPYMES privadas, cooperativas no agropecuarias y trabajadores por cuenta propia. La norma entró en vigor siete días después de su publicación.
+
+Los artículos 3 a 5 establecen:
+
+1. Los actores económicos no estatales pueden ejercer actividades lícitas, excepto las identificadas como no autorizadas o condicionadas en el Anexo Único.
+2. Las actividades no incluidas en el Anexo se consideran permitidas **sin perjuicio** de licencias, autorizaciones, certificaciones y límites previstos en otras disposiciones.
+3. El Anexo distingue cuatro categorías:
+   - **PA — Prohibición absoluta:** no autorizada a ningún actor económico no estatal.
+   - **NE — No autorizada a actores económicos no estatales:** reserva estatal, sin perjuicio de los mecanismos de concesión/asociación/inversión que el propio texto contempla.
+   - **TCP — No autorizada a trabajadores por cuenta propia:** admisible para empresas privadas, MIPYMES privadas y cooperativas no agropecuarias, cuando así lo expresa la norma.
+   - **AC — Autorizable o condicionada:** exige autorización, licencia o certificación de la institución competente y cumplimiento de sus condiciones.
+4. La interpretación de las actividades restringidas es literal, sin analogía ni extensión.
+5. La descripción literal del Anexo prevalece sobre el código del Clasificador Nacional de Actividades Económicas (CNAE), que es referencia estadística e interpretativa.
+
+**Regla de parametrización:** no clasificar una actividad únicamente por su código CNAE; guardar siempre la descripción literal, el numeral y la categoría del Anexo. No extender una prohibición por analogía a actividades no descritas.
+
+## 3. Inventario inicial de los 79 numerales del Anexo Único
+
+La siguiente tabla es una transcripción-resumen de trabajo. Antes de usarla para decisiones de admisibilidad o generar cláusulas estatutarias, cada fila debe cotejarse con el PDF de la Gaceta, su descripción íntegra, excepciones, autoridad habilitante y normas sectoriales. La categoría se expresa con las siglas definidas arriba.
+
+| N.º | Sector / actividad descrita en el Anexo | CNAE referencial | Categoría inicial y alcance |
+|---:|---|---|---|
+| 1 | Caza ordinaria y mediante trampas con fines comerciales | 0170 | AC; autorización ambiental y cuotas |
+| 2 | Pesca de especies protegidas, amenazadas, en peligro, tóxicas o restringidas | 0311 | PA |
+| 3 | Extracción de petróleo crudo y gas natural | 0610, 0620 | AC; concesión/asociación/inversión; aprobación estatal para ejercicio directo |
+| 4 | Extracción de minerales metalíferos | 0710, 0721, 0722, 0729 | TCP para TCP; AC para pequeña minería en zonas controladas; gran minería por asociación/inversión |
+| 5 | Explotación de otras minas y canteras | 0891, 0892, 0893, 0899 | AC; autorizaciones y licencias |
+| 6 | Elaboración de productos de tabaco | 1200 | NE |
+| 7 | Fabricación de calzado ortopédico especializado a la medida | 1520 | NE; requerimientos MINSAP/regulatorios |
+| 8 | Impresión o emisión de moneda, sellos, timbres, títulos, cheques, cuños oficiales y documentos de garantía | 1811 | PA |
+| 9 | Fabricación de productos de la refinación del petróleo | 1920 | NE |
+| 10 | Fabricación de sustancias químicas básicas | 2011 | AC; autorización y certificación de seguridad/ambiental |
+| 11 | Fabricación de pólvoras, productos pirotécnicos, detonadores, fósforos y otros explosivos no autorizados | 2029 | PA |
+| 12 | Fabricación de productos farmacéuticos | 2100 | AC; permiso MINSAP/autoridad reguladora; excepciones expresas |
+| 13 | Fabricación de metales comunes | 2410, 2420, 2421 | NE; concesión/asociación/inversión |
+| 14 | Fabricación, reparación y mantenimiento de armas de fuego, neumáticas, accesorios y municiones | 2520, 3311 | PA |
+| 15 | Fabricación de uniformes e insignias militares | 2599, 3290 | NE; excepción de contratación exclusiva por MININT/FAR |
+| 16 | Fabricación y ensamblaje de vehículos automotores | 2910 | TCP para TCP; AC para MIPYMES/CNA con certificación técnica |
+| 17 | Construcción de buques y embarcaciones | 3011, 3012 | AC; supuestos de pesca comercial no estatal y recreación autorizada |
+| 18 | Fabricación y ensamblaje de aeronaves y medios no tripulados | 3030 | NE; medios no tripulados civiles sujetos a norma especial |
+| 19 | Fabricación de vehículos militares | 3040 | NE; excepción de contratación exclusiva MININT/FAR |
+| 20 | Fabricación y ensamblaje de ciclomotores, motocicletas, triciclos, remolques y semirremolques | 3091 | TCP para TCP; AC para MIPYMES/CNA con certificación técnica |
+| 21 | Transmisión, distribución y comercialización de energía eléctrica por la red nacional | 3510 | AC; límites a gestión de red; generación renovable y comercialización habilitables |
+| 22 | Fabricación de gas y distribución de combustibles gaseosos por tuberías | 3520 | NE |
+| 23 | Recogida y manejo de desechos peligrosos | 3812, 3822 | NE |
+| 24 | Descontaminación y otros servicios de gestión de desechos | 3900 | AC; autorización/certificación ambiental; excepciones para residuos aprovechables |
+| 25 | Comercio mayorista de productos autorizados; venta de armas y otros productos restringidos | No único | TCP para comercio mayorista por TCP; PA para armas; AC para productos restringidos conforme a normas especiales |
+| 26 | Venta al por mayor de tabaco torcido y en rama | — | NE |
+| 27 | Transporte por tuberías, incluida explotación de gasolineras | 4930 | TCP para TCP; AC para empresas privadas/MIPYMES/CNA mediante los instrumentos indicados y normas especiales |
+| 28 | Transporte marítimo internacional, de crucero y turístico | 5011, 5012 | NE; concesión/asociación/inversión |
+| 29 | Explotación de terminales, estaciones ferroviarias, carreteras, peajes, puentes y túneles | 5221 | TCP para TCP; empresas privadas/MIPYMES/CNA mediante concesión, arrendamiento u otros derechos sobre activos |
+| 30 | Servicios vinculados al transporte acuático | 5222 | AC; salvamento de embarcaciones menores y marinas autorizadas bajo condiciones |
+| 31 | Servicios vinculados al transporte aéreo | 5223 | TCP para TCP; AC para servicios no críticos con autorización/asociación |
+| 32 | Servicios transitarios, agentes de aduanas y de buques, y documentos de transporte | 5229 | NE |
+| 33 | Servicio postal universal y emisión de sello postal | 5310 | NE |
+| 34 | Publicación de periódicos, libros y revistas; editoriales y sellos editoriales | 5811, 5812, 5813 | NE |
+| 35 | Producción audiovisual y cinematográfica profesional | 5911 | AC; marco del DL 373 y habilitaciones previstas |
+| 36 | Creación de sellos discográficos/editoras musicales/comercialización de soportes fonográficos | 5920 | AC; ciertas actividades técnicas expresamente habilitadas; no nuevas licencias de vendedores de discos |
+| 37 | Transmisiones de radio | 6010 | NE; servicios técnicos/de producción habilitables cuando se autoricen |
+| 38 | Programación y transmisiones de televisión | 6020 | NE; servicios técnicos/de producción habilitables cuando se autoricen |
+| 39 | Telecomunicaciones por satélite, acceso público a Internet, conducción de señales, infraestructura, centros de datos críticos, radiocomunicación y televisión por suscripción | 6110, 6120, 6130 | NE |
+| 40 | Estaciones terminales satelitales, reventa de telecomunicaciones sin acuerdo y aplicaciones especializadas de telecomunicaciones | 6190 | NE |
+| 41 | Servicios de ciberseguridad, investigación de incidentes y análisis de redes en redes públicas, estatales o infraestructuras críticas, incluido hacking ético en los supuestos descritos | 6203 | NE en el alcance literal descrito; delimitar servicios informáticos no comprendidos |
+| 42 | Agencia de noticias y servicios de información noticiosa | 6391, 6399 | NE; prensa especializada y contenidos no noticiosos habilitables cuando se autoricen |
+| 43 | Seguros de vida, generales y reaseguros | 6511, 6512, 6520 | NE |
+| 44 | Fondos de pensiones | 6530 | NE |
+| 45 | Actividades auxiliares de seguros y fondos de pensiones; agentes de seguros | 6621, 6629 | NE para actividades auxiliares; AC para agentes solo TCP |
+| 46 | Actividades profesionales y técnicas reguladas | 6910, 6920, 7010, 7020, 7110, 7120, 7210, 7220, 7310, 7320, 7490, 7500, 8211 | AC; habilitación profesional; el propio numeral identifica servicios permitidos |
+| 47 | Arrendamiento de propiedad intelectual y productos similares | 7740 | AC; exclusiones de obras protegidas por derecho de autor/propiedad industrial según literal |
+| 48 | Actividades de empleo | 7810, 7820, 7830 | NE |
+| 49 | Seguridad y protección física | 8010 | NE para empresas privadas/MIPYMES/CNA; ciertas funciones de portero/cuidador/sereno solo TCP; prohibiciones expresas |
+| 50 | Servicios de sistemas de seguridad | 8020 | AC; certificación/aprobación para detección de incendios; reglas diferenciadas para alarmas/CCTV |
+| 51 | Seguridad y protección de sustancias peligrosas controladas | — | NE; excepción limitada para empresas privadas/MIPYMES en sustancias de bajo riesgo y pequeñas cantidades con autorización MININT |
+| 52 | Centros de llamadas y centros de contacto | 8220 | AC; autorización |
+| 53 | Convocatoria y organización de eventos internacionales | 8230 | AC; participación a solicitud de institución estatal convocante |
+| 54 | Servicios de apoyo: actas, registros y transcripciones empresariales | 8299 | NE |
+| 55 | Administración pública | 8411 | NE; función estatal indelegable |
+| 56 | Regulación de servicios sanitarios, educativos, culturales y sociales | 8412 | NE; función estatal indelegable |
+| 57 | Regulación y facilitación de la actividad económica | 8413 | NE; función estatal indelegable |
+| 58 | Censos de población y viviendas | 8415 | NE; servicios técnicos/logísticos de apoyo habilitables cuando se autoricen |
+| 59 | Relaciones exteriores, misiones diplomáticas y organismos internacionales | 8421, 9900 | NE |
+| 60 | Defensa | 8422 | PA |
+| 61 | Orden público y seguridad | 8423 | PA |
+| 62 | Seguridad social obligatoria | 8430 | NE |
+| 63 | Enseñanza formal y titulación oficial; cuidado infantil y actividades educativas no formales descritas | 8510, 8511, 8513, 8521, 8522, 8523, 8530, 8549, 8562 | NE para enseñanza formal/titulación; AC para cuidado infantil; ciertas clases limitadas a TCP sin contratar trabajadores |
+| 64 | Actividades técnicas y profesionales de atención médica y social; servicios farmacéuticos, ópticos, cuidado y rehabilitación | 8610 | NE para atención médica/social descrita; AC para servicios farmacéuticos, ópticos, cuidado y rehabilitación |
+| 65 | Investigaciones médicas y científicas en seres humanos | 8620 | NE; entidades autorizadas/certificadas por comité de ética en asociación descrita |
+| 66 | Atención institucional a personas con trastornos psicosociales y adicciones | 8720 | NE |
+| 67 | Actividades de periodistas | 9000 | NE |
+| 68 | Actividades literarias, artísticas y programación cultural en espacios públicos | 9000 | AC; autorización de instituciones facultadas |
+| 69 | Gestión de salas de conciertos, salas de video, librerías, casas de cultura, teatros y similares | 9000 | NE; excepción de venta de libros de uso |
+| 70 | Actividades de grupos, circos, compañías, orquestas o bandas y comercialización/representación descritas | 9000 | NE con excepciones expresas del DL 373 y para artes visuales |
+| 71 | Bibliotecas físicas/digitales, archivos, centros de información, museos y gestión de lugares/edificios históricos | 9101, 9102 | NE |
+| 72 | Gestión de reservas naturales y preservación de flora/fauna; ecoturismo, agroturismo y servicios ambientales | 9103 | NE para gestión/reservas; AC cuando se habiliten las actividades expresamente exceptuadas |
+| 73 | Juegos de azar y apuestas | 9200 | PA |
+| 74 | Gestión de instalaciones deportivas | 9311 | AC; asociación con entidad estatal propietaria; excepciones expresas para determinadas instalaciones |
+| 75 | Clubes deportivos | 9312 | NE |
+| 76 | Otras actividades deportivas y actividades de productores/promotores/árbitros/jueces/cronometradores | 9319 | NE |
+| 77 | Asociaciones empresariales y profesionales | 9411, 9412 | NE |
+| 78 | Actividades de sindicatos | 9420 | NE como actividad económica; preservar la distinción con el derecho de asociación sindical reconocido en el propio numeral |
+| 79 | Otras asociaciones | 9491, 9492, 9499 | NE |
+
+**Importante:** en las filas mixtas, la sigla resume solo la clasificación inicial del numeral. La fila no sustituye la lectura de sus excepciones, sujetos, condiciones ni remisiones. Las actividades de una misma fila pueden tener tratamientos diferentes según el actor o el servicio concreto.
+
+## 4. Lectura transversal para el diseño estatutario
+
+### 4.1 Cuatro preguntas distintas
+
+Para cada actividad propuesta, PymeCore debe contestar en este orden:
+
+1. **Admisibilidad del actor:** ¿la actividad está permitida a una empresa privada/MIPYME privada, o el numeral la reserva, prohíbe o condiciona?
+2. **Admisibilidad de la forma:** ¿existe alguna regla específica que afecte S.R.L. o S.U.R.L., o la limitación es independiente de la forma?
+3. **Habilitación de la actividad:** ¿se exige licencia, autorización, concesión, certificación, inscripción, habilitación profesional, contrato con entidad estatal o aprobación previa?
+4. **Condiciones de operación:** ¿qué requisitos técnicos, ambientales, sanitarios, laborales, de seguridad, infraestructura, trazabilidad, información, inspección o supervisión se aplican?
+
+Una respuesta positiva a la primera pregunta no resuelve las otras tres.
+
+### 4.2 No confundir objeto social y licencia
+
+La inclusión de una actividad en el objeto social no otorga licencia ni sustituye una autorización administrativa. A la inversa, la existencia de una licencia no permite ampliar el objeto social más allá de lo jurídicamente admisible. Las versiones formalizables deben describir actividades de manera precisa y compatible con el régimen de habilitación.
+
+### 4.3 Tratamiento diferenciado por dimensión
+
+El Decreto 160 menciona expresamente a empresas privadas y MIPYMES privadas, pero algunos numerales reservan habilitaciones a un tipo de actor, usan excepciones particulares o remiten a normas sectoriales. Por ello, la matriz no debe trasladar automáticamente a empresas de más de cien personas ocupadas una excepción escrita solo para MIPYMES, ni negarles una posibilidad cuando el propio texto las incluya. Cada fila debe registrar literalmente los sujetos nombrados y resolver la aplicación a la categoría empresarial concreta con fuente y criterio jurídico.
+
+## 5. Disposiciones transversales que afectan la matriz
+
+- **Arrendamiento a residentes en el exterior:** la Disposición Especial Primera establece deber de informar al órgano facultado del MININT datos de identificación del arrendatario y acompañantes.
+- **Zona Priorizada para la Conservación:** la Disposición Especial Segunda requiere consulta a la Oficina del Historiador o del Conservador a través de la institución legalmente facultada.
+- **CNAE:** sirve de referencia, pero la descripción literal del Anexo prevalece.
+- **Revisión normativa:** el Consejo de Ministros revisa como mínimo cada dos años el Decreto; los organismos rectores debían emitir disposiciones de implementación en siete días. Hay que localizar y verificar esas normas de desarrollo, no presumir que fueron emitidas ni que su texto es uniforme.
+
+## 6. Prioridades de investigación sectorial
+
+| Prioridad | Bloque | Verificaciones pendientes esenciales |
+|---|---|---|
+| Crítica | Constitución, objeto social y registro | Correspondencia entre actividad, objeto social, forma S.R.L./S.U.R.L., autorización constitutiva y registro |
+| Crítica | Decreto 160 y actos de implementación | Localizar normas ministeriales posteriores, procedimientos, autoridades, plazos, formularios y supervisión basada en riesgo |
+| Alta | Salud, medicamentos, óptica, rehabilitación y productos sanitarios | Autoridad reguladora, registros, habilitación de establecimientos, profesionales, importación, fabricación, distribución y publicidad |
+| Alta | Educación y cuidado infantil | Resolución 30/2026 MINED y demás disposiciones de desarrollo; diferenciar cuidado infantil, clases no formales y enseñanza oficial |
+| Alta | Energía, minería y recursos naturales | Concesiones, permisos, autoridad minera/energética, evaluación ambiental, seguridad industrial y régimen de inversión |
+| Alta | Alimentos, agricultura, pesca y veterinaria | Inocuidad, sanidad animal/vegetal, permisos de pesca, trazabilidad, transporte, almacenamiento y comercialización |
+| Alta | Transporte, logística, terminales y turismo | Licencias de transporte, seguridad operacional, concesiones, activos estatales, aduanas y transporte internacional |
+| Alta | Finanzas, seguros, pagos y cambio | Reserva de actividad, licencia del BCC, entidades autorizadas y límites a intermediación |
+| Alta | Química, sustancias peligrosas y residuos | Autorizaciones MININT, ambientales, almacenamiento, transporte, gestión y certificaciones |
+| Media-alta | Telecomunicaciones, software y ciberseguridad | Delimitar servicios prohibidos frente a desarrollo de software, soporte, consultoría y servicios TIC no incluidos |
+| Media-alta | Construcción e instalaciones técnicas | Licencias de construcción, proyectos, certificación, responsabilidad profesional, seguridad y uso del suelo |
+| Media | Comercio y manufactura | Productos restringidos, importación, distribución mayorista, etiquetado, metrología, calidad y protección al consumidor |
+| Media | Cultura, audiovisual, deporte y eventos | Autorizaciones culturales, derechos de autor, representación artística, espacios públicos y contratos con entidades estatales |
+| Media | Servicios profesionales y administrativos | Habilitación profesional, certificación, independencia, incompatibilidades y alcance de cada servicio |
+
+## 7. Registro de normas sectoriales detectadas inicialmente
+
+| Norma | Materia | Estado de la verificación |
+|---|---|---|
+| Decreto 160/2026, GOC-2026-412-O62 | Actividades no autorizadas o condicionadas | Texto íntegro del ejemplar de Gaceta localizado; pendiente incorporar el PDF al repositorio y completar cotejo visual/huella |
+| Decreto 107/2024, GOC-2024-446-O78 | Listado anterior de actividades no autorizadas | Derogado expresamente por Decreto 160; conservar solo como antecedente |
+| Decreto-Ley 373 | Creador audiovisual y cinematográfico independiente | Remisión expresa en el numeral 35 y excepciones del 70; revisar texto vigente y desarrollo |
+| Resolución 30/2026 del MINED, GOC-2026-540-O78 | Procedimiento de atención y control de actividades de actores no estatales en educación | Detectada; requiere cotejo del PDF primario, requisitos por actividad y alcance subjetivo |
+
+La Resolución 30/2026 se detectó en la Gaceta Ordinaria No. 78/2026 (GOC-2026-540-O78), publicada el 18 de septiembre de 2026. No se da por verificado su contenido íntegro en esta versión.
+
+## 8. Modelo de datos que tendrá cada fila de la matriz final
+
+Campos mínimos:
+
+- Identificador interno y numeral normativo.
+- Sector y actividad en descripción literal.
+- Código CNAE referencial.
+- Norma base, artículo/numeral, Gaceta, página y URL del PDF.
+- Categoría (PA/NE/TCP/AC/permitida bajo otras normas).
+- Sujetos expresamente incluidos y excluidos.
+- Aplicabilidad a MIPYME privada / empresa privada >100 personas ocupadas / S.R.L. / S.U.R.L.
+- Autoridad competente y fundamento de competencia.
+- Instrumento requerido: licencia, autorización, certificación, concesión, inscripción, habilitación profesional, contrato u otro.
+- Condiciones previas y de operación.
+- Normas complementarias y modificaciones/derogaciones.
+- Evidencia documental y estado de verificación.
+- Riesgo de interpretación y cuestiones pendientes.
+- Regla de configuración estatutaria: excluir, permitir condicionado, módulo especial o cláusula de objeto.
+- Fecha de última comprobación y responsable de revisión.
+
+## 9. Bloqueos para declarar una actividad apta
+
+Una actividad no podrá marcarse como habilitada o lista para incorporarse a una versión formalizable si concurre cualquiera de estos supuestos:
+
+- No se ha cotejado la descripción literal del Anexo o existe discrepancia entre texto y código.
+- No está identificada la autoridad competente o el instrumento habilitante.
+- La habilitación depende de una norma de desarrollo que no se ha localizado.
+- La excepción se refiere a otro tipo de actor y no se ha fundamentado su extensión.
+- Se desconoce si la licencia es previa a la constitución, previa al inicio o exigible durante la operación.
+- Falta verificación de requisitos técnicos, ambientales, sanitarios, de seguridad, profesionales o de infraestructura.
+- Existe conflicto entre la actividad descrita en el objeto social y el régimen de autorización.
+
+## 10. Fuentes y reservas
+
+**Fuente primaria de referencia:** Decreto 160/2026, GOC-2026-412-O62, Gaceta Oficial Ordinaria No. 62, 28 de julio de 2026. PDF oficial anunciado por el portal de la Gaceta: https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-o62.pdf
+
+Se localizó el texto íntegro del PDF de diez páginas mediante una copia digital del ejemplar de Gaceta. La URL oficial indicada debe descargarse y cotejarse; si no resulta accesible, se conservará el PDF alternativo identificando claramente su procedencia y limitaciones. No se afirmará autenticidad criptográfica hasta calcular SHA-256 sobre el archivo descargado y comparar metadatos/visuales.
+
+**Fuente de detección secundaria:** https://www.cibercuba.com/s/gacetaoficial/decreto-160-de-2026-de-consejo-de-ministros — útil para localizar texto y referencias, no sustituye la Gaceta oficial.
+
+**Reserva general:** esta versión no constituye dictamen jurídico definitivo ni acredita que todas las normas sectoriales hayan sido localizadas. El inventario es un punto de partida para una revisión normativa por bloques. Ninguna fila autoriza por sí sola a ejercer una actividad.
