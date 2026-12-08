@@ -17,6 +17,33 @@ Todo cambio posterior deberá cumplir este procedimiento:
 
 No se fusionarán Pull Requests automáticamente ni se considerará el silencio como aprobación.
 
+## Control individual de los artículos de los Estatutos Sociales
+
+Cada artículo estatutario deberá tramitarse de manera individual antes de incorporarse a `main`:
+
+1. Abrir un Issue específico para el artículo, indicando su objeto, alcance, fundamento, relaciones con otras disposiciones y criterios de aceptación.
+2. Crear una rama de trabajo y preparar exclusivamente el artículo y los materiales de revisión comprendidos en ese Issue.
+3. Abrir un Pull Request propio para ese artículo, vinculado al Issue. No se sustituirá esta revisión individual agrupando artículos distintos en un único PR.
+4. Someter el artículo a revisión jurídica y de coherencia documental. El PR deberá describir las comprobaciones realizadas, sus resultados, las fuentes normativas pertinentes y las cuestiones pendientes.
+5. Esperar la revisión y aprobación expresa antes de fusionar. La apertura del PR no autoriza su incorporación a `main`.
+
+### Verificación obligatoria de las versiones maestras
+
+Antes de redactar, revisar o proponer la incorporación de cada artículo, se identificarán y consultarán las versiones más recientes **aprobadas** de ambos documentos de referencia:
+
+- El documento integral de los Estatutos Sociales.
+- El PROMPT MAESTRO.
+
+La revisión deberá comprobar, como mínimo:
+
+- Coherencia del artículo con el sistema estatutario completo y con el PROMPT MAESTRO vigente.
+- Compatibilidad con la legislación cubana vigente y con las decisiones jurídicas ya aprobadas.
+- Consistencia de términos, definiciones, numeración y remisiones internas.
+- Correspondencia de competencias, órganos, procedimientos, plazos y mayorías.
+- Ausencia de contradicciones, duplicidades, vacíos o efectos no previstos.
+
+El PR dejará constancia de las versiones maestras consultadas (identificador o número de versión y fecha), de las fuentes normativas verificadas y de cualquier incompatibilidad o incertidumbre detectada. Si no se puede localizar o confirmar la última versión aprobada de cualquiera de los dos documentos, el artículo no se considerará listo para aprobación ni para fusión.
+
 ## Organización documental prevista
 
 La estructura se establecerá progresivamente mediante Issues y Pull Requests. Se prevé organizar, entre otros, los siguientes contenidos:
@@ -38,6 +65,7 @@ La estructura se establecerá progresivamente mediante Issues y Pull Requests. S
 - Mantener historial de cambios y versiones; no sobrescribir silenciosamente documentos relevantes.
 - No presentar borradores como documentos jurídicamente validados o formalizables sin la revisión correspondiente.
 
-## Issue de gobernanza inicial
+## Issues de gobernanza
 
-La regla de trabajo y el alcance inicial están registrados en [Issue #1](https://github.com/Osleyder1985/PymeCore/issues/1).
+- [Issue #1 — Establecer flujo de trabajo y gobernanza documental](https://github.com/Osleyder1985/PymeCore/issues/1).
+- [Issue #2 — Establecer revisión y control individual de cada artículo](https://github.com/Osleyder1985/PymeCore/issues/2).
