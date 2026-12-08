@@ -1004,3 +1004,84 @@ Por cada servicio o producto digital, registrar: (1) actor y forma jurídica; (2
 - Acuerdo 10216/2025, GOC-2026-183-EX32: https://cuba.vlex.com/vid/diario-oficial-republica-cuba-1112550866
 
 **Pendiente antes de cerrar el módulo:** cotejar el texto íntegro y anexos del Decreto 359/2019 y su vigencia; revisar modificaciones del DL 370, Decreto 360 y reglamentos de telecomunicaciones posteriores a 2021; verificar los procedimientos de autorización de redes, estaciones, frecuencias, terminales satelitales y proveedores; identificar la regulación específica vigente de centros de datos y servicios cloud; cotejar el Acuerdo 10216/2025 y sus normas complementarias; e inventariar normas de protección de datos, transferencias, incidentes y conservación de información. Este módulo no constituye autorización de telecomunicaciones, licencia de ciberseguridad ni dictamen de cumplimiento de datos personales.
+
+
+## 27. Educación, capacitación, formación profesional, investigación y servicios científicos
+
+**Corte:** 8 de diciembre de 2026. Este módulo distingue la enseñanza formal conducente a títulos o certificaciones reconocidas, la educación no formal, tutorías y capacitación empresarial, de la investigación científica, los ensayos, laboratorios y servicios técnicos. No debe confundirse impartir cursos o vender contenidos didácticos con operar una institución educativa reconocida por el Estado.
+
+### 27.1. Decreto 160/2026: clasificación del Anexo Único
+
+Los numerales del Anexo relacionados con educación, investigación y servicios profesionales deben leerse por actividad efectiva y alcance institucional. La matriz debe prestar especial atención a las descripciones relativas a:
+
+- enseñanza y actividades de educación formal, incluidas las que requieren reconocimiento, autorización o control del MINED o del MES;
+- servicios de capacitación, adiestramiento, tutorías, preparación para exámenes y enseñanza de idiomas;
+- investigación y desarrollo experimental en ciencias naturales, ingeniería, ciencias sociales y humanidades;
+- ensayos, análisis técnicos, certificación, laboratorios y actividades de inspección;
+- servicios profesionales que exigen título, habilitación, inscripción o autorización sectorial.
+
+No se debe atribuir a un numeral una prohibición que no aparezca literalmente en el Anexo. Antes de declarar libre una actividad educativa o científica, verificar el texto y el código CNAE exactos, así como las condiciones de habilitación que el propio numeral establezca. En particular, la prestación privada de capacitación no equivale por sí sola a emitir títulos oficiales ni a crear un centro autorizado para impartir enseñanza formal.
+
+### 27.2. Enseñanza formal y reconocimiento oficial
+
+La Constitución y la legislación educacional reservan al Estado la dirección y control del sistema nacional de educación. La Ley 1306/1976 de Organización del Sistema Nacional de Educación y la legislación posterior del MINED/MES regulan instituciones, niveles, planes de estudio, docentes, evaluación y títulos. La Ley 129/2019 «De Educación» constituye una referencia esencial del régimen general de educación; la Ley 1307/1976 organiza la educación superior, junto con las disposiciones posteriores que regulan el MES.
+
+**Regla de clasificación:** separar (a) impartir educación formal dentro del sistema nacional; (b) crear o gestionar centros escolares o instituciones de educación superior; (c) impartir cursos privados no conducentes a títulos oficiales; y (d) prestar apoyo académico complementario. La autorización para una actividad de capacitación o tutoría no concede reconocimiento estatal a los estudios ni facultad para expedir títulos, grados, certificados oficiales o equivalencias.
+
+La publicidad debe describir fielmente la naturaleza del curso y la entidad que emite cualquier certificado. Bloquear expresiones como «título oficial», «carrera reconocida», «licenciatura», «diploma estatal» o equivalentes cuando no exista autorización y reconocimiento documentalmente acreditados.
+
+### 27.3. Capacitación empresarial, tutorías e idiomas
+
+Los servicios de formación para empresas, capacitación en software, idiomas, habilidades laborales, preparación para pruebas, tutorías y cursos de actualización deben clasificarse según su contenido y resultado anunciado. No se debe asumir que todo curso requiere autorización del MINED o MES; tampoco que el carácter no formal exime de obligaciones generales, fiscales, laborales, de protección al consumidor, publicidad y seguridad del local.
+
+Registrar para cada curso: entidad que lo imparte; público objetivo; programa; duración; modalidad; lugar; docente y cualificación; evaluación; certificado ofrecido; relación con profesiones reguladas; y afirmaciones comerciales. Si el curso habilita para ejercer una profesión regulada o sustituye una acreditación legal, exigir prueba de reconocimiento por la autoridad competente. Si solo acredita asistencia o aprovechamiento privado, debe identificarse como tal y no presentarse como título oficial.
+
+### 27.4. Educación superior, posgrado e investigación universitaria
+
+La formación de pregrado, posgrado, especialidades, maestrías y doctorados forma parte del régimen del MES y de sus instituciones autorizadas. Las instituciones extranjeras o privadas no pueden presumir reconocimiento automático de programas, títulos o créditos en Cuba. La homologación, convalidación y reconocimiento de estudios y títulos debe tramitarse ante la autoridad competente conforme al procedimiento vigente.
+
+Las empresas pueden contratar investigación, desarrollo de software, análisis, consultoría técnica y capacitación especializada, siempre que el objeto real no sea impartir programas oficiales sin autorización ni ejecutar actos profesionales reservados. Los convenios con universidades o centros públicos deben delimitar propiedad intelectual, acceso a instalaciones, uso de datos, publicaciones, confidencialidad, financiación y responsabilidad por resultados.
+
+### 27.5. Investigación y desarrollo (I+D)
+
+La investigación científica no es una categoría uniforme. Diferenciar investigación básica, investigación aplicada, desarrollo experimental, consultoría, pruebas de concepto, servicios de laboratorio y actividades que utilizan recursos genéticos, biodiversidad, muestras humanas, animales, radiaciones, sustancias controladas o instalaciones especiales.
+
+La Ley 38/1982 de Innovaciones y Racionalizaciones, el Decreto-Ley 323/2014 de las entidades de ciencia, tecnología e innovación y sus disposiciones complementarias constituyen antecedentes del sistema nacional de ciencia, tecnología e innovación. La Ley 150/2022 de Recursos Naturales y del Medio Ambiente y la normativa sanitaria, bioética, veterinaria, de bioseguridad y de protección de datos pueden imponer autorizaciones adicionales dependiendo del objeto de estudio.
+
+No inferir que toda investigación requiere crear una entidad de ciencia y tecnología reconocida; tampoco que una empresa de software puede realizar sin permisos ensayos clínicos, investigación con seres humanos, manipulación de agentes biológicos, experimentación animal, toma de muestras clínicas o actividades en áreas protegidas.
+
+### 27.6. Laboratorios, ensayos y certificación
+
+Los laboratorios de ensayo, calibración, análisis clínico, inspección y certificación deben separarse de la consultoría y de la investigación. Identificar si el resultado se utiliza para emitir certificados obligatorios, dictámenes oficiales, resultados clínicos, certificaciones de producto o documentos con efectos regulatorios. La acreditación de competencia técnica bajo normas cubanas o internacionales no sustituye una licencia sectorial que sea obligatoria; a su vez, una licencia de actividad no prueba por sí sola la competencia técnica del laboratorio.
+
+Para laboratorios clínicos y pruebas de diagnóstico, aplicar el régimen sanitario y de autorización del MINSAP. Para laboratorios ambientales, químicos, veterinarios, metrológicos o de materiales, identificar autoridad técnica, alcance acreditado, métodos, trazabilidad metrológica y requisitos de muestreo. No ofrecer «certificación oficial» si la entidad no está habilitada para emitirla.
+
+### 27.7. Profesiones reguladas y docentes
+
+La prestación de servicios profesionales requiere comprobar si la actividad exige título, inscripción, licencia o autorización individual. La contratación de un docente o consultor con título universitario no convierte automáticamente al proveedor en institución educativa reconocida. De igual forma, una persona con formación técnica no queda habilitada para realizar actos reservados a profesiones reguladas en salud, ingeniería, arquitectura, derecho u otras áreas.
+
+Registrar: título y entidad expedidora; reconocimiento u homologación cuando corresponda; inscripción profesional; licencia individual; alcance permitido; vigencia; y vínculo contractual. El sistema debe separar la habilitación del individuo de la autorización del establecimiento o entidad que comercializa el servicio.
+
+### 27.8. Datos, menores y educación digital
+
+Las plataformas de enseñanza y tutoría que recojan nombres, imágenes, voz, calificaciones, datos de contacto, datos familiares o información de menores deben incorporar controles de protección de datos conforme a la Ley 149/2022. Identificar responsable y encargado del tratamiento, finalidad, base y alcance de la recogida, destinatarios, conservación, acceso, seguridad, publicación de imágenes y mecanismos de atención de derechos.
+
+Para educación en línea, distinguir proveedor de contenidos, tutor, plataforma, hosting, procesador de pagos y operador de telecomunicaciones. La prestación de cursos por Internet no habilita a prestar conectividad pública, revender acceso o explotar infraestructura de telecomunicaciones reservada. Si la plataforma aloja datos de instituciones públicas o infraestructura crítica, revisar los numerales 39 y 41 del Decreto 160 y la regulación de seguridad TIC de la sección 26.
+
+### 27.9. Datos que debe capturar PymeCore y bloqueos
+
+Por servicio educativo/científico, registrar: (1) actor y forma jurídica; (2) actividad y CNAE; (3) enseñanza formal/no formal; (4) nivel educativo; (5) reconocimiento oficial pretendido; (6) entidad emisora del certificado; (7) plan y programa; (8) docentes y títulos; (9) profesión regulada relacionada; (10) investigación o ensayo ejecutado; (11) participantes, muestras y datos; (12) menores y datos personales; (13) laboratorio, métodos y acreditaciones; (14) uso de animales, muestras humanas, agentes biológicos, radiaciones o sustancias controladas; (15) permisos MINSAP/MINED/MES/CITMA u otra autoridad; y (16) modalidad presencial/remota y plataforma tecnológica.
+
+**Bloqueos:** (a) no anunciar ni emitir títulos oficiales sin reconocimiento; (b) no presentar certificados privados de asistencia como títulos estatales; (c) exigir autorización sectorial cuando se imparta enseñanza formal o programa oficial; (d) bloquear actos de profesiones reguladas sin habilitación individual; (e) exigir autorización sanitaria, bioética, ambiental o de bioseguridad para investigaciones que la requieran; (f) no tratar acreditación de laboratorio como sustituto de licencia sectorial; (g) aplicar la Ley 149/2022 cuando se traten datos personales, especialmente de menores; y (h) mantener separadas enseñanza digital, hosting y servicios de telecomunicaciones.
+
+### 27.10. Fuentes y reservas
+
+- Decreto 160/2026, GOC-2026-412-O62, Anexo Único: https://www.directoriocubano.com/servicios/gaceta-oficial/2026/ordinaria/62/
+- Ley 129/2019 «De Educación» y disposiciones complementarias: pendiente de cotejo de publicación oficial y texto consolidado.
+- Ley 1307/1976 de la Educación Superior y normas posteriores del MES: pendiente de inventario y cotejo de vigencia.
+- Decreto-Ley 323/2014, de las entidades de ciencia, tecnología e innovación: pendiente de cotejo de publicación, modificaciones y régimen de autorización.
+- Ley 150/2022, GOC-2023-771-O87: https://www.directoriocubano.com/servicios/gaceta-oficial/2023/ordinaria/87/
+- Ley 149/2022, GOC-2022-832-O90: https://www.directoriocubano.com/servicios/gaceta-oficial/norma/goc-2022-832-o90/
+- Ley 38/1982 de Innovaciones y Racionalizaciones: antecedente normativo; no usar como única base del régimen actual de I+D.
+
+**Pendiente antes de cerrar el módulo:** cotejar el texto literal de los numerales educativos y científicos del Anexo del Decreto 160/2026 y sus códigos CNAE; verificar la vigencia, modificaciones y normas complementarias de las leyes educacionales, especialmente la Ley 129/2019; identificar el procedimiento actual de autorización y reconocimiento de instituciones, programas, títulos y certificados; completar el inventario del régimen de entidades de ciencia, tecnología e innovación; y revisar requisitos sectoriales de investigación con seres humanos, muestras, animales, agentes biológicos, radiaciones y laboratorios. Esta sección es una matriz de clasificación preliminar, no una autorización para impartir enseñanza oficial ni para realizar investigación regulada.
