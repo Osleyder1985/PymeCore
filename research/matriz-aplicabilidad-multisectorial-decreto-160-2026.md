@@ -626,3 +626,61 @@ Para cada actividad alimentaria, producto, local y vehículo, registrar de forma
 - Decreto 161/2026, GOC-2026-506-O75, Gaceta Ordinaria No. 75, 09/09/2026: https://faolex.fao.org/docs/pdf/cub247630.pdf.
 
 **Reservas pendientes:** incorporar al corpus los PDF de las Gacetas No. 9/2026, 35/2026 y 78/2024, así como los ejemplares de 2020 si no están ya en el repositorio; cotejar los textos íntegros y anexos de la Resolución 245/2024 y de las normas de higiene específicas; revisar procedimientos actuales del Registro Sanitario y licencias sanitarias/veterinarias; identificar normas sectoriales de sanidad vegetal y animal, producción industrial, mataderos, lácteos, pesca, agua y envases; y comprobar modificaciones posteriores al Decreto 18/2020 y Resolución 245/2024. El módulo es una base de cumplimiento, no una certificación sanitaria ni una autorización para comercializar productos.
+
+## 22. Módulo financiero, pagos, fintech, divisas y seguros
+
+**Corte:** 8 de diciembre de 2026. Se distingue entre el uso de servicios bancarios para la tesorería propia y la prestación de servicios financieros a terceros. Utilizar cuentas, transferencias o pasarelas autorizadas no convierte por sí solo a una sociedad en institución financiera; captar fondos, intermediar, conceder crédito como negocio, emitir fondos de pago electrónico, operar billeteras, procesar pagos de terceros, transferir remesas o prestar servicios cambiarios sí exige análisis regulatorio específico.
+
+### 22.1. Marco normativo general
+
+El Decreto-Ley 362/2018 regula la constitución, funcionamiento, supervisión y licencia de instituciones del Sistema Bancario y Financiero, así como de entidades no financieras que prestan servicios de apoyo, cobranza o pago. La licencia del Banco Central de Cuba (BCC) define la clase de institución y las operaciones autorizadas.
+
+El Decreto-Ley 100/2024 «Sobre el Sistema de Pagos», publicado en Gaceta Ordinaria No. 2 de 12/01/2026, regula instrumentos, canales, servicios y supervisión del sistema de pagos. La obligación de una empresa de bancarizar cobros/pagos no le confiere derecho a operar infraestructura o servicios de pago para terceros.
+
+El Decreto-Ley 363/2018, concordado como GOC-2026-321-ES3 (Gaceta Edición Especial No. 3, 20/05/2026), y el Decreto-Ley 118/2026 (GOC-2026-300-O41, Gaceta Ordinaria No. 41, 08/05/2026) contienen el régimen sancionador bancario, financiero y cambiario. Se contemplan multas, vigilancia, cese de la conducta y congelación temporal de cuentas; el texto concordado fija máximos generales de hasta 50.000 CUP para personas naturales y 5.000.000 CUP para personas jurídicas, sin perjuicio de rangos especiales.
+
+### 22.2. Resoluciones 113 y 114/2026 BCC — novedad de Gaceta No. 100
+
+La Gaceta Oficial Ordinaria No. 100, publicada el 7 de diciembre de 2026, contiene dos normas decisivas:
+
+- **Resolución 113/2026 — Agente de Pago de Última Milla.** Una persona natural o jurídica puede actuar mediante contrato de agencia con una institución financiera, en nombre y por cuenta de esta, para entregar efectivo, pagar remesas/giros y recaudar servicios públicos, impuestos y tasas. El agente privado no adquiere licencia para operar un banco, captar depósitos, emitir dinero electrónico ni prestar servicios de pago autónomos. Debe actuar mediante la plataforma y bajo el control de la institución contratante, con verificación de identidad, comprobantes, conciliación y atención de reclamaciones.
+- **Resolución 114/2026 — Instituciones Financieras no Bancarias Tecnológicas (IFNBT).** Establece autorización y supervisión de modelos fintech, incluidos fondos de pago electrónico, financiamiento colectivo, agregadores/facilitadores de pago y otras categorías tecnológicas. La clasificación depende de las funciones reales, no del nombre comercial de una aplicación. La constitución de una MIPYME tecnológica no sustituye la licencia del BCC.
+
+Ambas disposiciones entran en vigor siete días después de su publicación. Deben mantenerse separadas la fecha de publicación y la fecha de eficacia. El texto íntegro, anexos y requisitos de capital, gobierno, salvaguarda de fondos, ciberseguridad, prevención de lavado y supervisión deben cotejarse en el PDF de la Gaceta No. 100 antes de parametrizar cada categoría; la síntesis disponible no basta para cerrar esos requisitos.
+
+### 22.3. Pagos electrónicos y proveedores tecnológicos
+
+Una empresa que recibe pagos de sus propios clientes mediante bancos o pasarelas autorizadas no es automáticamente agregador, facilitador, adquirente o procesador. Si enruta pagos de terceros, liquida fondos a comercios, agrega vendedores, custodia saldos, administra instrumentos o procesa operaciones para instituciones, debe detenerse la clasificación automática y exigirse análisis de licencia BCC.
+
+La Resolución 74/2025 BCC (GOC-2026-212-EX38, Gaceta Extraordinaria No. 38, 26/02/2026) modificó la licencia de SERVICIOS DE PAGO RED S.A. y enumera operaciones concretas autorizadas a esa entidad. Es evidencia de que las licencias son individualizadas y no transferibles a otras sociedades.
+
+### 22.4. Divisas y activos virtuales
+
+Deben diferenciarse cuentas en CUP/divisas, operaciones nacionales, operaciones transfronterizas, cuentas en bancos extranjeros, compraventa/intermediación cambiaria, uso de activos virtuales en pagos y prestación de servicios sobre activos virtuales.
+
+La Resolución 4/2026 BCC (Gaceta Extraordinaria No. 46, 23/03/2026) autorizó bajo condiciones a determinadas personas jurídicas a utilizar activos virtuales en pagos transfronterizos vinculados a su objeto social, mediante proveedores licenciados y con obligaciones de reporte. No constituye libertad general para custodiar, intercambiar, transferir o intermediar activos virtuales.
+
+Se detectaron además las Resoluciones 100, 102 y 103/2026 en Gaceta Ordinaria No. 76 y la Resolución 118/2026 BCC en Gaceta Ordinaria No. 87. Sus textos íntegros deben revisarse para cuentas en bancos extranjeros, cuentas denominadas en divisas, asignación de divisas y financiamiento de proyectos de desarrollo local; no se infiere su alcance solo por el título.
+
+### 22.5. Seguros
+
+La contratación de pólizas por una empresa para cubrir activos, responsabilidad civil, vehículos, carga, trabajadores o instalaciones es distinta de desarrollar el negocio asegurador. Emitir pólizas, asumir riesgos de terceros, intermediar, distribuir profesionalmente seguros o gestionar reaseguros exige verificar la legislación especial, autoridad supervisora y licencia.
+
+La investigación de esta iteración no ha permitido cerrar un inventario consolidado y vigente del régimen cubano de aseguradores, corredores, agentes y reaseguro. Por tanto, no se declara la actividad aseguradora permitida ni prohibida en general. **Bloqueo provisional:** todo proyecto cuyo ingreso provenga de asumir riesgos, emitir pólizas, intermediar seguros o cobrar primas por cuenta de aseguradoras requiere dictamen y cotejo de licencia sectorial.
+
+### 22.6. Controles de PymeCore
+
+Registrar separadamente: (1) tesorería propia o servicio a terceros; (2) titularidad y recorrido de fondos; (3) instrumento, canal y moneda; (4) categoría institucional; (5) licencia BCC, titular, operaciones y vigencia; (6) contrato de agencia/proveedor; (7) salvaguarda de fondos de clientes; (8) conciliación, reversos y reclamaciones; (9) controles AML/CFT y conocimiento del cliente; (10) ciberseguridad y continuidad; (11) reportes y auditoría; (12) activos virtuales y pagos transfronterizos; (13) pólizas contratadas por la sociedad; y (14) licencia de asegurador/intermediario cuando corresponda.
+
+**Bloqueos:** no permitir captación de depósitos, crédito al público, billeteras, remesas, cambio, procesamiento/agregación de pagos o custodia de fondos sin análisis de licencia; no asumir que el agente de última milla opera por cuenta propia; no confundir autorización de pago transfronterizo con licencia general de activos virtuales; no extrapolar licencias concedidas a otras entidades; no ofrecer seguros ni asumir riesgos como asegurador sin comprobar habilitación.
+
+### 22.7. Fuentes y tareas pendientes
+
+- Decreto-Ley 100/2024, Gaceta Ordinaria No. 2: https://www.directoriocubano.com/servicios/gaceta-oficial/2026/ordinaria/2/
+- Decreto-Ley 118/2026, GOC-2026-300-O41: https://www.directoriocubano.com/servicios/gaceta-oficial/norma/goc-2026-300-o41/
+- Decreto-Ley 363/2018 concordado, GOC-2026-321-ES3: https://www.directoriocubano.com/servicios/gaceta-oficial/2026/edicion-especial/3/
+- Resolución 74/2025 BCC, GOC-2026-212-EX38: https://www.directoriocubano.com/servicios/gaceta-oficial/2026/extraordinaria/38/
+- Resolución 136/2025 BCC, Reglamento de supervisión, GOC-2026-237-EX45: https://www.directoriocubano.com/servicios/gaceta-oficial/2026/extraordinaria/45/
+- Resoluciones 113 y 114/2026 BCC, Gaceta Ordinaria No. 100, 07/12/2026; PDF y anexos pendientes de incorporación/cotejo.
+
+Prioridades: lectura integral y concordada de DL 362 y DL 100; cotejo íntegro de Resoluciones 113/114 y sus reglas transitorias; análisis de Resoluciones 100, 102, 103 y 118/2026; identificar régimen vigente de seguros y su autoridad; revisar AML/CFT, activos virtuales, protección de datos, ciberseguridad y capital mínimo. Este módulo es una clasificación de riesgo regulatorio, no una licencia ni un dictamen de admisibilidad de una actividad concreta.
