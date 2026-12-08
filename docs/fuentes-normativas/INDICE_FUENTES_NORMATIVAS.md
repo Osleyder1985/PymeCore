@@ -26,7 +26,7 @@ Esta biblioteca conserva las fuentes normativas utilizadas en el análisis jurí
 | Archivo recibido | `goc-2026-es12(1).pdf` |
 | Tamaño | 451 KiB aprox. (461,810 bytes) |
 | SHA-256 | `9419e6b11012c44cf9add2b6161b3b152b04c828977dfce4406e45e6111805cd` |
-| Estado | Adjuntar al comentario del Issue #13; enlace GitHub y hash por reconfirmar |
+| Estado | Adjunto registrado y descargado en la ejecución #48130171476; metadatos y SHA-256 constan en el manifiesto técnico |
 | Páginas | 57 |
 
 | Campo | Registro |
@@ -41,7 +41,7 @@ Esta biblioteca conserva las fuentes normativas utilizadas en el análisis jurí
 | Archivo recibido | `goc-2026-o71_0.pdf` |
 | Tamaño | 390 KiB (399,360 bytes) |
 | SHA-256 | `d6172a4efc7f8ed4d5ca029a832bc8f977e55fe302cc640728fcd40c7456fe4c` |
-| Estado | Adjuntar al comentario del Issue #13; enlace GitHub y hash por reconfirmar |
+| Estado | Adjunto registrado y descargado en la ejecución #48130171476; metadatos y SHA-256 constan en el manifiesto técnico |
 | Páginas | 34 |
 
 ### Gaceta Oficial de 2024
@@ -58,7 +58,7 @@ Esta biblioteca conserva las fuentes normativas utilizadas en el análisis jurí
 | Archivo recibido | `goc-2024-o78_0.pdf` |
 | Tamaño | 1,004 KiB aprox. (1,028,038 bytes) |
 | SHA-256 | `2d5365f29bda9f22e46024626e4eead9bd8b3966b9db8e0e85d8ccae1e887089` |
-| Estado | Adjuntar al comentario del Issue #13; enlace GitHub y hash por reconfirmar |
+| Estado | Adjunto registrado y descargado en la ejecución #48130171476; metadatos y SHA-256 constan en el manifiesto técnico |
 | Páginas | 167 |
 
 
@@ -307,3 +307,20 @@ El presente barrido amplía la revisión sustantiva, pero no constituye certific
 Se generó y examinó una lámina de contacto con la primera página de cada uno de los once PDF descargados en la ejecución #48130171476. Las portadas y primeras páginas corresponden visualmente a publicaciones de la Gaceta Oficial, con encabezados, edición/número/fecha y sumarios o inicio de disposiciones legibles en los ejemplares examinados. Esta inspección visual confirma la discrepancia de la Ley 181/2025 en la propia primera página de la Gaceta No. 99: el sumario identifica la Ley como `GOC-2025-594-O99`, pero el encabezamiento inmediatamente anterior a su texto imprime `GOC-2025-594-O98`. El encabezado de página siguiente usa la referencia general `GOC-2025-O99`.
 
 **Límite de esta inspección:** no se ha hecho una revisión visual página por página de los 1.022 folios ni una comprobación visual completa de todas las tablas, anexos, firmas, sellos o elementos gráficos. La lámina de contacto es una comprobación de portadas, no una certificación paleográfica ni de autenticidad. Se mantienen pendientes los folios interiores que contienen tablas/anexos y el cotejo con copias descargadas directamente del portal oficial del Ministerio de Justicia.
+
+
+## Adenda — incorporación de la Gaceta Ordinaria No. 95/2026
+
+**Recepción documental:** 8 de diciembre de 2026. El PDF `goc-2026-o95.pdf` fue adjuntado en el comentario del PR #14 [issuecomment-7527401156](https://github.com/Osleyder1985/PymeCore/pull/14#issuecomment-7527401156).
+
+- Publicación: Gaceta Oficial de la República de Cuba, Edición Ordinaria No. 95.
+- Fecha: 16 de noviembre de 2026.
+- Identificador: GOC-2026-653-O95.
+- Contenido de interés: Resolución 208/2026 del Ministerio de Finanzas y Precios, relativa a incentivos fiscales para actores económicos estatales y no estatales.
+- Archivo: `goc-2026-o95.pdf`.
+- URL del adjunto: https://github.com/user-attachments/files/36055967/goc-2026-o95.pdf
+- Tamaño, páginas y SHA-256: **pendientes de ejecución de verificación automatizada**. No se asigna hash ni se declara validación PDF hasta que el workflow descargue y procese este adjunto.
+
+**Estado del corpus:** doce PDF recibidos y enlazados; once cuentan con verificación técnica en la ejecución #48130171476. El duodécimo, GOC-2026-653-O95, queda registrado pero pendiente de descarga automatizada, validación de firma PDF, conteo de páginas, extracción por página y cálculo SHA-256. La recepción del adjunto y la identificación de su contenido no sustituyen ese control técnico ni el cotejo jurídico del texto oficial.
+
+La referencia anterior que indicaba que el PDF oficial de la Gaceta No. 95 aún no estaba incorporado queda superada por esta adenda: el archivo ya está adjunto al PR #14. Sigue pendiente su verificación técnica y el cotejo primario de la Resolución 208/2026.
