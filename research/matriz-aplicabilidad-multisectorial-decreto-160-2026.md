@@ -842,3 +842,85 @@ Registrar por separado: (1) autoconsumo o actividad económica energética para 
 - Actos particulares mineros de 2026: https://www.cibercuba.com/s/gacetaoficial/organismo/ministerio-de-energia-y-minas
 
 **Pendiente antes de cerrar el módulo:** cotejar en PDF oficial la Ley 76 y el Decreto 222 con sus modificaciones; verificar el texto íntegro y vigencia de las Resoluciones 76/2025 y 180/2026; inventariar normas técnicas de conexión, seguridad eléctrica, generación distribuida, almacenamiento en baterías y comercialización; revisar las concesiones y actos particulares relevantes para cada proyecto; y cotejar integralmente las normas de hidrocarburos ya registradas en la sección 17. La revisión web de actos concesionales es un mapa de fuentes, no un registro exhaustivo ni una certificación de titularidad.
+
+
+## 25. Industria manufacturera, química, materiales de construcción y sustancias peligrosas
+
+**Corte:** 8 de diciembre de 2026. Este módulo conecta el Anexo Único del Decreto 160/2026 con la seguridad química, la protección ambiental, la salud pública y la seguridad industrial. La clasificación debe hacerse por producto, proceso, escala, instalación y actor económico; la denominación comercial de una fábrica no basta para determinar su admisibilidad.
+
+### 25.1. Numerales relevantes del Decreto 160/2026
+
+La sección C del Anexo Único incluye, entre otras, las siguientes actividades que requieren clasificación expresa:
+
+- **Numeral 9 — fabricación de productos de la refinación del petróleo (1920):** no autorizada a actores económicos no estatales, por tratarse de instalación crítica y recurso estratégico; el Anexo contempla vías de inversión extranjera, asociación económica, servicios técnicos o financiamiento.
+- **Numeral 10 — fabricación de sustancias químicas básicas (2011):** actividad autorizable o condicionada; requiere autorización y certificación de seguridad y ambiental.
+- **Numeral 11 — fabricación de pólvoras, productos pirotécnicos, detonadores, fósforos y otros explosivos no autorizados (2029):** prohibición absoluta en los términos literales del numeral.
+- **Numeral 12 — fabricación de productos farmacéuticos (2100):** actividad autorizable o condicionada, con permiso del MINSAP y de la autoridad reguladora; el texto contiene una excepción para elaboración de sustancias químicas medicinales y productos naturales, que no debe ampliarse por analogía.
+- **Numeral 51 — seguridad y protección a sustancias peligrosas controladas:** no autorizada a actores económicos no estatales, con excepción expresa para empresas privadas y MIPYMES privadas en importación, almacenamiento, transporte, comercialización y empleo de sustancias de riesgo bajo y pequeñas cantidades, en instalaciones que requieran seguridad razonable o gestión prudente, previa autorización del órgano competente del MININT.
+
+Los numerales deben aplicarse por su descripción literal y categoría. En particular, no se debe convertir el numeral 10 en una prohibición general de toda actividad que use químicos, ni convertir la excepción del numeral 51 en autorización para custodiar o prestar servicios de seguridad a sustancias de alto riesgo o cantidades no comprendidas.
+
+La producción de materiales de construcción no queda automáticamente incluida en el numeral 10 por utilizar aditivos, resinas, pinturas o reactivos. Debe clasificarse el proceso manufacturero concreto, comprobar los numerales pertinentes del Anexo y verificar además permisos ambientales, industriales, sanitarios y de construcción. El código CNAE sirve como referencia, pero prevalece la descripción literal del Anexo.
+
+### 25.2. Seguridad química: Decreto-Ley 309/2013
+
+El Decreto-Ley 309/2013 «De la Seguridad Química», Gaceta Oficial Ordinaria No. 15 de 20/03/2013, se aplica a personas naturales y jurídicas nacionales o extranjeras que realicen o pretendan realizar actividades relacionadas con productos químicos peligrosos durante todo su ciclo de vida y con instalaciones que los manejan. Define el ciclo desde la obtención/fabricación hasta importación, exportación, transporte, almacenamiento, comercialización, uso, tratamiento y disposición final.
+
+El sistema incluye el Registro Nacional de Productos Químicos Peligrosos, autorizaciones para las fases del ciclo de vida y las instalaciones, inspección estatal e información pública. Los operadores que manejen productos químicos peligrosos deben inscribirlos en el Registro conforme a los términos reglamentarios; el artículo 12 establece que la inscripción constituye autorización para realizar actividades relacionadas con esos productos y tiene naturaleza de licencia ambiental. Además, las autorizaciones específicas de los artículos 14–17 no eximen de proteger la salud y el ambiente ni de responsabilidad civil, penal o administrativa.
+
+**Control de PymeCore:** clasificar cada sustancia mediante composición, concentración, número CAS cuando exista, propiedades de peligrosidad, cantidad máxima, estado físico, uso y fase del ciclo de vida. No inferir que un producto está exento porque se comercialice como materia prima, aditivo o producto terminado.
+
+### 25.3. Reglamento de seguridad química y licencia ambiental
+
+La Resolución  pi/2013? No debe parametrizarse una licencia por umbral sin verificar el texto reglamentario vigente y sus anexos. La Gaceta No. 87/2023 contiene reglas ambientales sobre productos químicos peligrosos y licencia ambiental: la documentación localizada establece, entre otros supuestos, la solicitud de licencia para el manejo de más de 30 toneladas anuales de productos químicos peligrosos, para cualquier cantidad de productos sometidos a régimen diferenciado y para determinados productos PSF sujetos a la Convención sobre Armas Químicas, con umbrales específicos de producción.
+
+Estos umbrales son supuestos de aplicación de licencia ambiental; no son límites generales de almacenamiento seguro, no sustituyen la inscripción en el Registro Nacional ni dispensan de autorizaciones del MININT u otras autoridades. Antes de automatizar el umbral de 30 toneladas, el equipo jurídico debe confirmar en el PDF íntegro la resolución reglamentaria, sus anexos y el cronograma de aplicación vigente. La clasificación de productos bajo régimen diferenciado prevalece sobre cualquier regla basada solo en volumen.
+
+### 25.4. Sustancias peligrosas controladas: excepción estrecha del numeral 51
+
+El numeral 51 del Decreto 160 regula la actividad de seguridad y protección de sustancias peligrosas controladas asociadas a fabricación, importación, exportación, almacenamiento, empleo, transporte, comercio y venta pública. La actividad se declara no autorizada a actores no estatales, pero establece una excepción expresa para empresas privadas y MIPYMES privadas en ciertas operaciones sobre sustancias de riesgo bajo y pequeñas cantidades, en instalaciones que requieren nivel razonable de seguridad o gestión prudente, previa autorización del órgano competente del MININT.
+
+Esta excepción debe modelarse con todos sus elementos acumulativos: tipo de actor permitido; operación concreta; sustancia incluida; nivel de riesgo bajo; pequeña cantidad; tipo de instalación; y autorización previa del MININT. No se extiende a cooperativas no agropecuarias ni TCP si el texto no los incluye en la excepción; tampoco habilita servicios de guardia, custodia o seguridad privada para terceros. La lista de sustancias controladas y el criterio de cantidad deben obtenerse de la autoridad competente y no deducirse por PymeCore.
+
+### 25.5. Obligaciones ambientales y de seguridad laboral
+
+La Ley 150/2022 se aplica a personas naturales y jurídicas en el territorio nacional y a establecimientos donde se desarrollan actividades laborales, cualquiera que sea su forma de gestión económica. Sus artículos 97–99 obligan al empleador a prevenir riesgos ambientales para trabajadores y población circundante, asegurar medios de protección, capacitación, almacenamiento y manipulación adecuados de productos peligrosos, así como control de residuos y condiciones de las instalaciones.
+
+Los artículos 87–89 regulan los desechos peligrosos. La importación, exportación, tránsito y disposición requieren autorización previa del CITMA; los generadores deben disponer de facilidades y financiamiento para su gestión. Por tanto, una planta que genere residuos químicos peligrosos debe contar con inventario, segregación, almacenamiento seguro, trazabilidad, gestor o destino autorizado y registros de entrega; no puede asumir que el permiso para fabricar el producto incluye permiso para transportar o disponer sus residuos.
+
+### 25.6. Materiales de construcción: clasificación por proceso y producto
+
+Para cemento, cal, yeso, hormigón, morteros, áridos, cerámica, ladrillos, vidrio, prefabricados, pinturas, adhesivos, impermeabilizantes, aislantes y productos bituminosos, la matriz debe evaluar separadamente:
+
+1. Extracción y suministro de materias primas minerales, que puede activar los numerales 4 o 5 del Anexo y el régimen concesional minero.
+2. Molienda, trituración, clasificación, mezclado, cocción, fundición, polimerización o reacción química, que determina si existe fabricación de sustancias químicas básicas u otra actividad manufacturera.
+3. Combustibles, calderas, hornos, emisiones atmosféricas, polvo, ruido, aguas residuales y residuos industriales, que activan obligaciones ambientales y de seguridad industrial.
+4. Uso y almacenamiento de aditivos, solventes, catalizadores, resinas, pinturas y otros productos químicos peligrosos, sujetos al Decreto-Ley 309 y su reglamentación.
+5. Ensayos, certificación de calidad, normalización y control de producto, que pueden requerir laboratorios, personal competente y acreditaciones específicas.
+6. Instalación en obra y comercialización, que son actividades distintas de la fabricación y deben cruzarse con los permisos de construcción, comercio y transporte.
+
+No se ha identificado en esta revisión una prohibición general de fabricación privada de todos los materiales de construcción. Tampoco debe interpretarse esa ausencia como exención de licencias ambientales, concesiones para materias primas, normas técnicas, requisitos de calidad o autorizaciones industriales. Cada línea de producto necesita un expediente regulatorio propio.
+
+### 25.7. Medicamentos, explosivos y productos con régimen especial
+
+La fabricación farmacéutica debe bloquearse hasta comprobar autorización del MINSAP y de la autoridad reguladora, además de los requisitos de buenas prácticas, registro sanitario, calidad, farmacovigilancia y control de sustancias. La excepción textual del numeral 12 debe analizarse de manera estricta y no convierte en libre la fabricación de medicamentos terminados.
+
+El numeral 11 establece prohibición absoluta para la fabricación de los explosivos y productos allí descritos. No se deben crear reglas de admisibilidad para fabricación privada de pólvoras, detonadores, pirotecnia o explosivos por la vía de una licencia ambiental o industrial: una autorización sectorial no desplaza la prohibición del Anexo.
+
+La fabricación de productos derivados del petróleo queda sujeta al numeral 9 y a la legislación estratégica de hidrocarburos. No se debe confundir fabricación de productos químicos básicos, fabricación farmacéutica y refinación de petróleo: cada actividad tiene una clasificación propia.
+
+### 25.8. Datos y bloqueos del sistema
+
+Registrar por planta y línea de producción: (1) actor y forma jurídica; (2) actividad principal y secundaria; (3) producto y composición; (4) proceso productivo y capacidad instalada; (5) sustancias peligrosas, CAS, concentración, riesgo y cantidad; (6) inscripción en Registro Nacional de Productos Químicos Peligrosos; (7) autorizaciones de ciclo de vida e instalación; (8) licencias ambientales y evaluación de impacto; (9) permisos MININT del numeral 51 cuando proceda; (10) seguridad industrial, prevención de accidentes mayores y planes de emergencia; (11) emisiones, vertimientos y residuos; (12) almacenamiento, transporte y trazabilidad; (13) certificaciones de calidad y requisitos sanitarios; (14) concesiones de materias primas; y (15) inspecciones, incidentes, medidas correctivas y vencimientos.
+
+**Bloqueos:** (a) impedir fabricación de los productos del numeral 11; (b) bloquear fabricación de refinados de petróleo por actores no estatales conforme al numeral 9; (c) exigir autorización y certificación ambiental/seguridad para numeral 10; (d) exigir permisos MINSAP y autoridad reguladora para numeral 12; (e) aplicar la excepción del numeral 51 solo si se cumplen todos sus requisitos acumulativos y existe autorización MININT; (f) impedir manejo de químicos peligrosos sin inscripción/autorización aplicable; (g) no tratar el umbral de 30 toneladas como exención general; (h) exigir trazabilidad de residuos peligrosos y autorización de disposición; e (i) no inferir que fabricación de materiales de construcción está prohibida o permitida sin clasificar el proceso y revisar permisos.
+
+### 25.9. Fuentes y reservas
+
+- Decreto 160/2026, GOC-2026-412-O62, especialmente numerales 9–12 y 51 del Anexo Único: https://www.directoriocubano.com/servicios/gaceta-oficial/2026/ordinaria/62/
+- Decreto-Ley 309/2013, «De la Seguridad Química», Gaceta Ordinaria No. 15, 20/03/2013: https://faolex.fao.org/docs/pdf/cub125866.pdf
+- Gaceta Ordinaria No. 15/2013, texto de DL 309: https://www.directoriocubano.com/servicios/gaceta-oficial/2013/ordinaria/15/
+- Ley 150/2022, GOC-2023-771-O87, y Resoluciones CITMA 90–96/2023: https://www.directoriocubano.com/servicios/gaceta-oficial/2023/ordinaria/87/
+- Gaceta No. 87/2023, PDF con Reglamento de licencia ambiental para manejo de productos químicos peligrosos: https://www.cibercuba.com/s/gacetaoficial/pdf/goc-2023-o87.pdf
+
+**Pendiente antes de cerrar el módulo:** identificar por número, fecha y órgano emisor la resolución reglamentaria sobre licencia ambiental para productos químicos peligrosos localizada en Gaceta No. 87/2023; extraer íntegramente sus anexos, sustancias de régimen diferenciado y cronograma; verificar el Reglamento del Registro Nacional de Productos Químicos Peligrosos y sus modificaciones; cotejar las normas de seguridad industrial, almacenamiento, transporte, accidentes mayores, etiquetado y fichas de datos de seguridad; inventariar normas de calidad y certificación para materiales de construcción; y validar los numerales manufactureros restantes del Anexo contra el PDF de Gaceta No. 62. Este módulo no equivale a una licencia industrial, química, sanitaria ni ambiental.
