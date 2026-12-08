@@ -924,3 +924,83 @@ Registrar por planta y línea de producción: (1) actor y forma jurídica; (2) a
 - Gaceta No. 87/2023, PDF con Reglamento de licencia ambiental para manejo de productos químicos peligrosos: https://www.cibercuba.com/s/gacetaoficial/pdf/goc-2023-o87.pdf
 
 **Pendiente antes de cerrar el módulo:** identificar por número, fecha y órgano emisor la resolución reglamentaria sobre licencia ambiental para productos químicos peligrosos localizada en Gaceta No. 87/2023; extraer íntegramente sus anexos, sustancias de régimen diferenciado y cronograma; verificar el Reglamento del Registro Nacional de Productos Químicos Peligrosos y sus modificaciones; cotejar las normas de seguridad industrial, almacenamiento, transporte, accidentes mayores, etiquetado y fichas de datos de seguridad; inventariar normas de calidad y certificación para materiales de construcción; y validar los numerales manufactureros restantes del Anexo contra el PDF de Gaceta No. 62. Este módulo no equivale a una licencia industrial, química, sanitaria ni ambiental.
+
+
+## 26. Telecomunicaciones, software, servicios informáticos, ciberseguridad y datos
+
+**Corte:** 8 de diciembre de 2026. Este módulo separa la prestación de servicios públicos de telecomunicaciones y la operación de infraestructura, del desarrollo de software, la programación, la integración de sistemas y otros servicios informáticos. La palabra «tecnología» o el código CNAE por sí solos no determinan la categoría jurídica: se debe identificar el servicio realmente ofrecido, la red utilizada, el cliente, el tipo de dato tratado y si se accede a sistemas o infraestructuras críticas.
+
+### 26.1. Decreto 160/2026: numerales 37–42 y 46
+
+- **Numeral 37 — transmisiones de radio (6010):** actividad no autorizada a actores económicos no estatales. Los servicios técnicos y de producción pueden ser habilitables cuando se autoricen.
+- **Numeral 38 — programación y transmisiones de televisión (6020):** actividad no autorizada a actores económicos no estatales; los servicios técnicos y de producción pueden habilitarse cuando se autoricen.
+- **Numeral 39 — servicios de telecomunicaciones e infraestructura (6110, 6120, 6130):** actividad no autorizada a actores no estatales. Incluye expresamente acceso público a Internet, conducción de señales, centros de datos que alojen plataformas de infraestructuras críticas, radiocomunicación móvil troncalizada, explotación/mantenimiento/facilitación de servicios de voz, datos, texto, sonido y video sobre infraestructura de telecomunicaciones, provisión de infraestructura, televisión por suscripción y soporte a transmisión de radiodifusión.
+- **Numeral 40 — estaciones terminales satelitales, reventa y aplicaciones especializadas (6190):** actividad no autorizada a actores no estatales. Comprende explotación de estaciones terminales satelitales e instalaciones conexas, suministro o reventa de telecomunicaciones sin acuerdo previo con el operador, y aplicaciones especializadas como detección satelital, telemetría de comunicaciones y uso de estaciones de radar.
+- **Numeral 41 — ciberseguridad en ámbitos expresamente enumerados (6203):** actividad no autorizada a actores no estatales cuando se trate de servicios de ciberseguridad, investigación de incidentes y análisis de redes en la red pública de telecomunicaciones o en redes privadas de los órganos y entidades públicas enumerados, el Banco Central, órganos locales del Poder Popular e infraestructuras críticas TIC; también incluye pruebas simuladas de ciberataques y técnicas de detección de vulnerabilidades («hacking ético») sobre sistemas soportados en redes públicas de telecomunicaciones.
+- **Numeral 42 — agencias y servicios de información noticiosa (6391, 6399):** actividad no autorizada a actores no estatales; la prensa especializada y contenidos no noticiosos pueden ser habilitables cuando se autoricen.
+- **Numeral 46 — actividades profesionales y técnicas reguladas:** actividad autorizable o condicionada a la habilitación profesional correspondiente. El texto incluye expresamente la programación entre las actividades que pueden ejercer actores económicos no estatales.
+
+**Lectura esencial:** el numeral 46 reconoce expresamente la programación como actividad ejercible por actores no estatales, mientras que los numerales 39–41 reservan servicios específicos de telecomunicaciones, infraestructura crítica y ciberseguridad en determinados entornos. No debe ampliarse la prohibición del numeral 41 a todo desarrollo de software, mantenimiento ordinario, soporte informático, auditoría privada o capacitación, sin comprobar si el servicio concreto cae en su descripción literal. A la inversa, denominar «consultoría informática» a la operación de una red pública, reventa de conectividad o intervención en infraestructura crítica no evita el numeral 39 o 40.
+
+### 26.2. Marco general de telecomunicaciones: Decreto-Ley 35/2021 y reglamentos
+
+El Decreto-Ley 35/2021 «De las Telecomunicaciones, las Tecnologías de la Información y la Comunicación y el Uso del Espectro Radioeléctrico» establece el marco de planificación, instalación, operación, explotación, mantenimiento y comercialización de redes y prestación de servicios, incluida su seguridad. El Decreto 42/2021 contiene el Reglamento General de Telecomunicaciones y TIC; el Decreto 43/2021 regula el uso del espectro radioeléctrico.
+
+Para PymeCore, separar como actividades y expedientes diferentes: (a) desarrollo de software o aplicaciones; (b) integración de software con redes o plataformas; (c) acceso a Internet como servicio público; (d) transporte/conducción de señales; (e) operación o provisión de infraestructura; (f) instalación y operación de estaciones radioeléctricas; (g) servicios satelitales; (h) reventa o comercialización de conectividad; e (i) servicios técnicos contratados por un operador habilitado.
+
+No se debe asumir que una licencia comercial o un objeto social de informática habilita a instalar estaciones, usar frecuencias, explotar infraestructura, prestar acceso público a Internet o revender servicios. Cuando una solución se despliega sobre infraestructura de un operador, registrar el contrato, el rol de cada parte, la titularidad de equipos y red, y la autorización sectorial que cubre el servicio.
+
+### 26.3. Software e industria cubana de programas y aplicaciones
+
+El Decreto 359/2019 «Sobre el Desarrollo de la industria cubana de programas y aplicaciones informáticas» integra el marco de desarrollo de la industria de software. El Decreto-Ley 370/2018 «Sobre la Informatización de la Sociedad en Cuba» establece principios y obligaciones generales para el desarrollo y utilización de las TIC. Ambos deben leerse junto al Decreto 160/2026: la regulación sectorial de software no desplaza las prohibiciones expresas de telecomunicaciones, radiodifusión, noticias o ciberseguridad.
+
+El numeral 46 del Decreto 160 incluye expresamente la programación como actividad que pueden ejercer actores no estatales, dentro del marco de habilitación profesional que resulte aplicable. En consecuencia, desarrollo a medida, programación, mantenimiento evolutivo de aplicaciones, pruebas funcionales, diseño de sistemas y consultoría de software no deben marcarse como prohibidos en bloque. Sin embargo, cada proyecto debe revisar si incorpora servicios reservados, datos personales, información oficial, infraestructura crítica, pagos, salud u otro sector regulado.
+
+**Clasificación funcional recomendada:** desarrollo/venta de licencias; SaaS y alojamiento; hosting/centro de datos; integración; soporte y mantenimiento; administración de redes; ciberseguridad; pruebas de penetración; respuesta a incidentes; analítica; publicidad/medios; agencia noticiosa; y procesamiento de datos personales. Cada función debe registrarse por separado, incluso si se comercializa en un único paquete.
+
+### 26.4. Ciberseguridad y seguridad de las TIC
+
+El Decreto 360/2019 «Sobre la Seguridad de las Tecnologías de la Información y la Comunicación y la Defensa del Ciberespacio Nacional» establece el marco de seguridad de las TIC. La Resolución 105/2021 MINCOM aprueba el Modelo de Actuación Nacional para la respuesta a incidentes de ciberseguridad. El Decreto-Ley 35/2021 incorpora la seguridad de redes y servicios al marco de telecomunicaciones.
+
+El numeral 41 del Decreto 160 es específico por el tipo de cliente/entorno y por el servicio. Antes de ofrecer monitoreo SOC, respuesta a incidentes, análisis de tráfico, auditoría de redes, pruebas de penetración, hacking ético, escaneo de vulnerabilidades o investigación forense, el sistema debe preguntar: ¿se usa red pública de telecomunicaciones? ¿el cliente es uno de los órganos/entidades expresamente enumerados? ¿se trata de infraestructura crítica TIC? ¿el trabajo incluye ataques simulados o técnicas de detección de vulnerabilidades en sistemas soportados sobre redes públicas? Si la respuesta sitúa el servicio dentro del numeral 41, bloquear la prestación por actor no estatal.
+
+No extrapolar el numeral 41 a tareas distintas que no están descritas, como programación segura, corrección de errores, capacitación general o mantenimiento de aplicaciones empresariales privadas desconectadas de esos entornos; tampoco declarar estas tareas automáticamente exentas de cualquier otra regulación. Requieren clasificación y contrato que delimite alcance, sistemas, permisos, datos y responsabilidades.
+
+### 26.5. Protección de datos personales: Ley 149/2022
+
+La Ley 149/2022 «De Protección de Datos Personales» regula el tratamiento de datos personales por personas y entidades públicas y privadas, incluidos los datos contenidos en registros, ficheros, archivos y bases de datos físicos o digitales. El hecho de que un proveedor de software sea una MIPYME, TCP o cooperativa no elimina las obligaciones de protección de datos.
+
+En cada servicio que trate datos personales, identificar quién decide los fines y medios del tratamiento y quién lo ejecuta por cuenta de otro; documentar finalidad, categorías de datos, personas afectadas, origen, destinatarios, acceso, conservación, medidas de seguridad, incidentes y ejercicio de derechos. El contrato tecnológico debe especificar instrucciones del cliente, confidencialidad, controles de acceso, subcontratación, devolución o eliminación de datos, gestión de incidentes y cooperación con el responsable.
+
+No se debe importar automáticamente terminología, bases jurídicas, plazos o mecanismos del RGPD europeo como si fueran texto cubano. La matriz debe reflejar la Ley 149 y sus normas complementarias vigentes, cuyo inventario y cotejo integral queda pendiente. Evitar declarar que una base de datos o un servicio cloud es lícito solo porque el usuario aceptó términos contractuales.
+
+### 26.6. Alojamiento, centros de datos y nube
+
+El numeral 39 incluye de manera expresa la operación de centros de datos que alojen plataformas de infraestructuras críticas. No se debe extender automáticamente esa prohibición a cualquier servidor, hosting de páginas comerciales, almacenamiento de archivos o alojamiento de aplicaciones de clientes privados; pero tampoco debe inferirse que todo centro de datos es libre.
+
+Clasificar cada instalación por: operador; ubicación física; titularidad y control de infraestructura; conectividad; clientes y sectores atendidos; criticidad de las plataformas alojadas; funciones de operación/mantenimiento; prestación de acceso o transporte de señales; y posible tratamiento de datos personales. Un proveedor de software que alquila capacidad a un tercero no necesariamente opera el centro de datos; la sustancia contractual y operativa determina la función real.
+
+Si se aloja infraestructura crítica, presta conectividad pública, conduce señales o explota infraestructura de telecomunicaciones, activar revisión sectorial de los numerales 39 y 40 y del Decreto-Ley 35/2021. Para centros de datos generales y servicios cloud no críticos, mantener estado «pendiente de dictamen» hasta cotejar la normativa específica de licenciamiento, alojamiento y seguridad aplicable al tipo de instalación.
+
+### 26.7. Comercio electrónico y servicios digitales
+
+La venta por Internet de software, licencias, soporte, cursos o productos no equivale por sí sola a prestar telecomunicaciones. El Decreto-Ley 370 contiene disposiciones sobre comercio electrónico; el marco de pagos y divisas se analiza separadamente en la sección 22. Para cada plataforma, separar: titular de la tienda; proveedor del software; proveedor de hosting; operador de pagos; vendedor contractual; custodio de datos; y prestador de conectividad.
+
+El Acuerdo 10216/2025, publicado en Gaceta Extraordinaria No. 32 de 25/02/2026, se relaciona con el comercio electrónico y el artículo 38 del Decreto-Ley 370; su texto debe cotejarse íntegramente antes de convertirlo en reglas de alta, cobro, facturación o registro. No parametrizar sus condiciones a partir de resúmenes secundarios.
+
+### 26.8. Datos que debe capturar PymeCore y reglas de bloqueo
+
+Por cada servicio o producto digital, registrar: (1) actor y forma jurídica; (2) actividad y CNAE; (3) descripción funcional del servicio; (4) si programa, integra, aloja, opera red o presta conectividad; (5) red pública/privada y titular del operador; (6) uso de frecuencias o terminales satelitales; (7) tipo de cliente y sector; (8) condición de infraestructura crítica; (9) si ejecuta pruebas de intrusión o investigación de incidentes; (10) datos personales tratados, rol contractual y subencargados; (11) ubicación de servidores y flujos de acceso; (12) licencias/contratos sectoriales; (13) medidas de seguridad y respuesta a incidentes; (14) propiedad intelectual y licencias de terceros; y (15) pagos, comercio electrónico y tratamiento de datos de transacción.
+
+**Bloqueos:** (a) no autorizar a actores no estatales las actividades de los numerales 37–42 cuando su descripción se cumpla; (b) distinguir programación permitida conforme al numeral 46 de telecomunicaciones reservadas; (c) bloquear reventa de conectividad sin acuerdo previo con el operador; (d) bloquear prestación de servicios comprendidos en el numeral 41 en los entornos allí enumerados; (e) exigir revisión de espectro, estación satelital y autorizaciones de red cuando proceda; (f) no clasificar todo hosting como centro de datos de infraestructura crítica, ni todo centro de datos como libre; (g) exigir expediente de protección de datos cuando haya tratamiento de datos personales; y (h) no usar el RGPD como sustituto del derecho cubano.
+
+### 26.9. Fuentes y reservas
+
+- Decreto 160/2026, GOC-2026-412-O62, numerales 37–42 y 46 del Anexo Único: https://www.directoriocubano.com/servicios/gaceta-oficial/2026/ordinaria/62/
+- Decreto-Ley 35/2021, Decreto 42/2021, Decreto 43/2021 y Resoluciones MINCOM 105, 107 y 108/2021, GOC-2021-759-O92 a GOC-2021-764-O92: https://www.directoriocubano.com/servicios/gaceta-oficial/2021/ordinaria/92/
+- Decreto-Ley 370/2018 y Decreto 360/2019, Gaceta Ordinaria No. 45/2019: https://www.directoriocubano.com/servicios/gaceta-oficial/2019/ordinaria/45/
+- Decreto 359/2019, «Sobre el Desarrollo de la industria cubana de programas y aplicaciones informáticas»: identificado en el prontuario jurídico de la guía de digitalización del PNUD; se requiere cotejo de su Gaceta de publicación y texto íntegro antes de usarlo para reglas operativas: https://www.undp.org/sites/g/files/zskgke326/files/2024-12/pnud-cuba-guia-digitalizacion-gobierno.pdf
+- Ley 149/2022, GOC-2022-832-O90: https://www.directoriocubano.com/servicios/gaceta-oficial/norma/goc-2022-832-o90/
+- Acuerdo 10216/2025, GOC-2026-183-EX32: https://cuba.vlex.com/vid/diario-oficial-republica-cuba-1112550866
+
+**Pendiente antes de cerrar el módulo:** cotejar el texto íntegro y anexos del Decreto 359/2019 y su vigencia; revisar modificaciones del DL 370, Decreto 360 y reglamentos de telecomunicaciones posteriores a 2021; verificar los procedimientos de autorización de redes, estaciones, frecuencias, terminales satelitales y proveedores; identificar la regulación específica vigente de centros de datos y servicios cloud; cotejar el Acuerdo 10216/2025 y sus normas complementarias; e inventariar normas de protección de datos, transferencias, incidentes y conservación de información. Este módulo no constituye autorización de telecomunicaciones, licencia de ciberseguridad ni dictamen de cumplimiento de datos personales.
