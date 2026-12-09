@@ -494,9 +494,42 @@ El PDF `goc-2026-o99.pdf` fue adjuntado al Issue #13 en el comentario de recepci
 - SHA-256: `9319dda038112b1e881cd1330d45236584b93b4480c03493a5abba93861c7f60`.
 - Extracción: **12/12** archivos de texto por página; cero archivos de texto vacíos.
 - Inspección visual general: las 12 páginas se renderizaron y revisaron en hoja de contacto; no se observaron páginas en blanco ni anomalías evidentes de composición. Esta revisión general no sustituye el cotejo línea por línea ni una pericia de autenticidad.
-- Corpus consolidado: **15 PDF, 1.092 páginas, 15. (sic)**
+- Corpus consolidado: **15 PDF, 1.092 páginas y 1.092 archivos de texto por página**.
 - Artefacto `gazette-pdf-verification`: ID `16233817484`, 15.143.721 bytes; digest ZIP SHA-256 `eae931103a15808e58d4cf960ea1bfc88e677586d1fa95162ea1a5ec7abf02cf`; retención hasta el 23/12/2026.
 
 **Relevancia jurídica preliminar:** el Decreto 185/2026 regula específicamente las relaciones laborales de funcionarios y trabajadores designados de la Aduana General de la República. No debe tratarse como régimen laboral general aplicable a PymeCore ni a empleadores privados ordinarios. Sus disposiciones especiales remiten a la legislación laboral general en lo que no se oponga al régimen especial, y la Ley 189/2026 (Código de Trabajo) aparece como norma supletoria. Su impacto directo en la estructura societaria y operación ordinaria de PymeCore parece limitado; se conserva como fuente contextual para delimitar regímenes especiales de empleo público/aduanero.
 
 **Alcance de la evidencia:** el SHA-256 identifica los bytes descargados del adjunto. La procedencia oficial se mantiene conforme a la declaración expresa del responsable del proyecto registrada en el Issue #13. El hash no es una objeción a esa procedencia ni sustituye la revisión jurídica de vigencia y ámbito de aplicación.
+
+
+## Adenda de actualización y conciliación de estados — 9 de diciembre de 2026
+
+Esta adenda prevalece sobre las reservas históricas anteriores que no reflejen el estado alcanzado en la ejecución #10.
+
+### Estado consolidado del corpus
+
+- **15 PDF** descargados desde los adjuntos registrados en el Issue #13.
+- **1.092 páginas** identificadas por `pdfinfo`.
+- **1.092 extracciones por página** generadas; ninguna quedó vacía en la ejecución #10.
+- Ejecución: [GitHub Actions run #10](https://github.com/Osleyder1985/PymeCore/actions/runs/48196035366), conclusión `success`.
+- Artefacto: `gazette-pdf-verification`, ID `16233817484`; digest ZIP SHA-256 `eae931103a15808e58d4cf960ea1bfc88e677586d1fa95162ea1a5ec7abf02cf`; expiración indicada por GitHub: 23/12/2026.
+- Gaceta Ordinaria No. 99/2026: 373.385 bytes, 12 páginas, SHA-256 `9319dda038112b1e881cd1330d45236584b93b4480c03493a5abba93861c7f60`. Las 12 páginas se extrajeron y se revisaron visualmente en hoja de contacto; no se observaron páginas vacías ni anomalías evidentes de composición.
+
+### Conciliación de reservas anteriores
+
+1. Las menciones anteriores a 11, 12, 13 o 14 PDF describen ejecuciones históricas. El estado técnico más reciente de este expediente es el corpus de 15 PDF/1.092 páginas de la ejecución #10.
+2. La reserva de que la Gaceta No. 95/2026 estaba pendiente de verificación quedó superada por las ejecuciones posteriores; su registro histórico se conserva para trazabilidad.
+3. La Gaceta No. 99/2026 dejó de estar pendiente: fue descargada, validada estructuralmente, extraída por página y sometida a inspección visual general según el registro de la ejecución #10.
+4. Las notas históricas que indiquen que no se ha revisado visualmente ningún PDF deben leerse como registros del estado de aquella fecha, no como descripción de la revisión posterior de la Gaceta No. 99/2026.
+5. La revisión visual de la Gaceta No. 99/2026 no equivale a una inspección página por página exhaustiva de los 15 documentos ni a una pericia de autenticidad. Las revisiones visuales adicionales se priorizarán para las páginas que sustenten cláusulas, cálculos o decisiones jurídicas concretas.
+6. La declaración del responsable de que los PDF compartidos son originales y auténticos, descargados del sitio oficial de la Gaceta Oficial de Cuba, se mantiene como declaración de procedencia del expediente. Los hashes registran la identidad de los bytes descargados; no se utilizan para cuestionar esa declaración.
+
+### Pendientes que permanecen abiertos
+
+- Incorporar nuevas Gacetas oficiales cuando se aporten y se determine su relevancia.
+- Completar el cotejo jurídico de modificaciones, derogaciones, disposiciones transitorias y ámbitos de aplicación.
+- Mantener sin normalizar la discrepancia impresa O99/O98 en la identificación de la Ley 181/2025 hasta obtener aclaración oficial.
+- Completar la revisión visual de páginas interiores, anexos y tablas de los PDF antiguos cuando se utilicen como fundamento de una cláusula o cálculo.
+- Confirmar con MFP/ONEI el estado de nomencladores, modelos contables y certificación de sistemas relacionados con la Resolución 351/2021.
+
+**Criterio de cierre del PR #14:** el índice y la auditoría preliminar pueden revisarse y fusionarse como biblioteca documental con reservas y pendientes visibles. No se condiciona la fusión del artefacto documental al cierre de toda la investigación normativa ni al cierre del Issue #13.
