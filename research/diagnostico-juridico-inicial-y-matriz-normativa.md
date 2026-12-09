@@ -299,3 +299,60 @@ Esta sección identifica como históricas y superadas las formulaciones iniciale
 También queda superada cualquier referencia de este documento que indique que el PDF de la Gaceta Ordinaria No. 98/2026 está pendiente de aportación. La Gaceta 98 está incorporada al corpus y su discrepancia editorial O98/O99 se conserva como reserva de aclaración oficial en la auditoría documental de `main`.
 
 La sección 36 no elimina el carácter preliminar del diagnóstico ni convierte las cuestiones jurídicas y administrativas pendientes en conclusiones definitivas.
+
+
+## 37. Incorporación de la Gaceta Ordinaria No. 94/2026 y No. 96/2026 — Ciencia, tecnología, innovación y transformación digital
+
+Esta actualización incorpora los dos adjuntos del Issue #13 procesados por el workflow #16. La Gaceta Ordinaria No. 94/2026 (GOC-2026-O94, publicada el 9 de noviembre de 2026) contiene la Ley 182/2025, el Decreto-Ley 139/2026, el Decreto 154/2026 y el Decreto 155/2026. La Gaceta Ordinaria No. 96/2026 (GOC-2026-O96, publicada el 17 de noviembre de 2026) contiene la Resolución 24/2026 del Ministerio de Comunicaciones.
+
+### 37.1. Ley 182/2025 y participación empresarial en el Sistema de CTI
+
+- El artículo 2 delimita la aplicación de la Ley a personas naturales y jurídicas que participen en el Sistema de Ciencia, Tecnología e Innovación, cubanas o extranjeras. No debe transformarse esta regla en una obligación indiferenciada para toda persona jurídica, sin comprobar su participación y la disposición concreta aplicable.
+- El artículo 13.2 incorpora al sistema empresarial cubano entre los actores del Sistema. En el ejemplar impreso, el inciso e) contiene literalmente la expresión «empresas estatales privadas», sin conjunción entre ambos términos. Se conserva esa peculiaridad textual y no se corrige por inferencia; para una conclusión que dependa de esa frase aislada deberá cotejarse con una aclaración o publicación oficial. El artículo 2 y el artículo 5 del Decreto 155 ofrecen reglas de alcance complementarias expresas.
+- El artículo 32 asigna al Instituto Nacional de Actores Económicos no Estatales la función de propiciar capacidades para su participación creciente en actividades de CTI.
+- Los artículos 78 y 94–98 son relevantes para empresas que transfieran tecnología, exploten intangibles o desarrollen innovación empresarial. La transferencia debe instrumentarse mediante contratos o acuerdos que incluyan cláusulas sobre propiedad intelectual, conocimientos técnicos y flujos de tecnología (art. 78). La innovación empresarial comprende productos, servicios, procesos, gestión y organización (art. 94).
+- El reconocimiento como Empresa Innovadora, la categorización como Entidad de CTI y los beneficios fiscales previstos en los artículos 94–97 son vías de reconocimiento o incentivos condicionados, no beneficios automáticos para toda MIPYME. El artículo 96 requiere autorización del MFP a propuesta del CITMA; el artículo 97 se refiere a entidades categorizadas como Entidades de CTI.
+- Los artículos 102–105 identifican fuentes de financiamiento y actores públicos y privados. El artículo 103 permite que los contratos de entidades que realizan actividades de CTI incluyan venta de paquetes tecnológicos, regalías y aportes al conocimiento a cargo de empresas privadas y cooperativas beneficiarias. El artículo 106.1 impone la responsabilidad específica de inversión en CTI a las empresas estatales; no debe extenderse automáticamente esa obligación concreta a todas las empresas privadas. El artículo 107 establece un indicador directivo para empresas que ingresen divisas.
+- Los artículos 88–90 de la Ley y 64–67 y 180–197 del Decreto 154 desarrollan categorías como Empresa de Base Tecnológica, Empresa de Alta Tecnología, empresas en incubación y Empresa Innovadora. Son categorías sujetas a requisitos y procedimientos, no condiciones que toda sociedad privada deba obtener.
+
+### 37.2. Decreto 154/2026: categorías y requisitos especiales
+
+El Reglamento desarrolla el funcionamiento del Sistema de CTI y sus instrumentos. Para PymeCore resultan especialmente relevantes:
+
+- Artículos 64–67: la Empresa de Base Tecnológica exige actividad en campos de tecnología avanzada y requisitos de especialización, activos intangibles, potencial exportador y colaboración con universidades o centros científicos. El artículo 67 considera obligatorios, para esa clasificación, los requisitos de sus incisos a), b) y e). No se presume que una empresa tecnológica ordinaria reúna la categoría.
+- Artículos 180–197: la condición de Empresa Innovadora se solicita y evalúa mediante elementos básicos, indicadores y evidencias. El artículo 181 permite optar a empresas creadas conforme a la legislación vigente y excluye a las UEB independientes y a las OSDE. Los artículos 183–186 establecen solicitud y evaluación; el artículo 187.2 protege la confidencialidad de cifras oficiales y secretos empresariales del expediente mediante compromiso de confidencialidad. La condición se otorga por tres años y puede retirarse si dejan de cumplirse los indicadores o concurren los supuestos del artículo 193.
+- El Anexo VIII contempla expresamente, entre otros tipos, sociedades mercantiles de capital ciento por ciento cubano y empresas mixtas. El Anexo IX contiene indicadores y rangos de referencia para evaluar la condición; deben tratarse como requisitos de una vía voluntaria de reconocimiento, no como umbrales generales de operación de todas las empresas.
+
+### 37.3. Decreto 155/2026: innovación y racionalización en entidades no estatales
+
+El artículo 5 define «entidad» de forma amplia e incluye expresamente sociedades civiles y mercantiles de capital ciento por ciento cubano, cooperativas, formas de gestión no estatal, empresas mixtas, contratos de asociación económica internacional y empresas de capital totalmente extranjero, entre otras. Por tanto, el régimen no queda limitado a entidades estatales cuando en ellas se presentan, aplican o reconocen innovaciones y racionalizaciones.
+
+- El artículo 3 exige que la solución sea útil para la entidad y que no se relacione con el contenido de trabajo y las condiciones de idoneidad de sus autores.
+- El artículo 8 describe la organización de esta actividad mediante responsable administrativo, responsable del Libro de Inscripción y Registro y Comisión Técnica Evaluadora. Su implementación debe analizarse en relación con la actividad efectivamente organizada y las disposiciones procedimentales del CITMA; no se afirma aquí que toda empresa, por el solo hecho de existir, deba crear inmediatamente una comisión permanente.
+- Los artículos 14 y 15 obligan a las entidades comprendidas a proteger y cumplir el régimen, responder las propuestas en el plazo reglamentario y prestar asistencia técnico-material gratuita para documentar, presentar y tramitar la solicitud.
+- El artículo 31 hace indispensable la inscripción para el reconocimiento registral. Los artículos 54–55 regulan la evaluación del efecto económico real y la remuneración del autor cuando se aplica la innovación o racionalización.
+- El artículo 73 se refiere a las entidades que realizan el aporte del 4 % a la ANIR. No se parametriza como tasa universal o contribución general de todas las MIPYMES: debe verificarse el supuesto de sujeción y la normativa complementaria antes de automatizarlo.
+- Los artículos 74–75 prevén intercambio mediante acuerdos o contratos y permiten que los contratos de prestación de servicios asignen responsabilidades de registro de propuestas creadas durante el servicio.
+
+### 37.4. Decreto-Ley 139/2026 y Resolución 24/2026
+
+El Decreto-Ley 139/2026 regula la Academia de Ciencias de Cuba y su estructura y funciones institucionales. Se incorpora como parte del marco institucional del Sistema de CTI, pero no se identifica en su contenido una obligación empresarial general autónoma para todas las sociedades privadas.
+
+La Resolución 24/2026 del MINCOM aprueba una metodología de transformación digital e introducción de inteligencia artificial cuyo destinatario expreso es la Administración Pública. Entró en vigor siete días después de su publicación en la Gaceta Ordinaria No. 96/2026 (17 de noviembre de 2026), es decir, el 24 de noviembre de 2026 según el cómputo calendario. No debe presentarse como obligación general de transformación digital o adopción de IA para toda empresa privada. Puede generar requisitos indirectos para proveedores privados cuando se incorporen a contratos, proyectos, integraciones o reglas sectoriales concretas.
+
+### 37.5. Vigencia y transición
+
+La Ley 182/2025, el Decreto-Ley 139/2026, el Decreto 154/2026 y el Decreto 155/2026 establecen entrada en vigor a los sesenta días posteriores a la publicación de la Gaceta Ordinaria No. 94/2026, del 9 de noviembre de 2026. El cómputo calendario sitúa esa fecha en el 8 de enero de 2027; hasta entonces deben identificarse como publicados con vigencia diferida, sin aplicar anticipadamente sus obligaciones como si ya estuvieran en vigor. Antes de parametrizar fechas en producción se comprobará cualquier aclaración oficial sobre el cómputo o modificación posterior.
+
+### 37.6. Consecuencias para PymeCore
+
+1. Incorporar un módulo condicional de CTI e innovación que se active por participación real en el Sistema, actividad de I+D+i, transferencia tecnológica, presentación/aplicación de innovaciones o solicitud de una categoría especial.
+2. En contratos de transferencia tecnológica, prever revisión de titularidad, licencias, confidencialidad, información no divulgada, know-how, regalías y explotación comercial de intangibles.
+3. Diferenciar las categorías de Empresa de Base Tecnológica, Empresa de Alta Tecnología y Empresa Innovadora de las obligaciones ordinarias de cualquier sociedad. Mantener los requisitos y beneficios como flujos de solicitud/autorización, no como derechos automáticos.
+4. Incluir un flujo de innovación laboral/empresarial que registre autoría, fecha de revelación, fecha de presentación, evaluación, inscripción, aplicación, impacto económico y remuneración; considerar el papel de la entidad empleadora y los contratos de prestación de servicios.
+5. No cargar el 4 % del artículo 73 del Decreto 155 como obligación general sin confirmar previamente el supuesto de contribución.
+6. Mantener la Resolución 24/2026 como referencia para relaciones contractuales con la Administración Pública y proyectos de transformación digital pública, no como mandato universal para clientes privados.
+
+### 37.7. Reserva documental y técnica
+
+El workflow #16 procesó 17 PDF, 1.218 páginas y 1.218 extracciones, sin páginas carentes de texto extraíble. Para GOC-2026-O94 se registraron 677.086 bytes y SHA-256 fea346130e031fb6ef6d75c439c82a7c965c14c061be16450417cc0c401fc2c6; para GOC-2026-O96, 314.580 bytes y SHA-256 ad245a6490385954f4acef6b37a8e7a122c53751f0f37759a52b99e6216c72e4. La extracción automatizada no sustituye revisión visual completa ni acredita por sí sola autenticidad jurídica, vigencia o interpretación. Se mantiene la declaración del responsable sobre la procedencia oficial de los PDF.
