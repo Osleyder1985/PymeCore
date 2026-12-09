@@ -1,6 +1,7 @@
 import unittest
 
 from scripts.verify_gazette_pdfs import (
+    DEFAULT_FILES,
     parse_entries,
     validate_attachment_url,
     validate_filename,
@@ -8,6 +9,12 @@ from scripts.verify_gazette_pdfs import (
 
 
 class ManifestValidationTests(unittest.TestCase):
+    def test_default_manifest_includes_issue_13_attachments(self):
+        entries = parse_entries(DEFAULT_FILES)
+        self.assertEqual(len(entries), 17)
+        self.assertIn(("goc-2026-o94.pdf", "https://github.com/user-attachments/files/36070006/goc-2026-o94.pdf"), entries)
+        self.assertIn(("gaceta.pdf", "https://github.com/user-attachments/files/36070098/gaceta.pdf"), entries)
+
     def test_accepts_github_attachment_url(self):
         validate_attachment_url(
             "https://github.com/user-attachments/files/123456/example.pdf"
