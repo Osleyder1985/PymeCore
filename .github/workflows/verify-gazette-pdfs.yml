@@ -3,7 +3,12 @@ name: Verify Gazette PDF attachments
 on:
   push:
     branches:
+      - main
       - tools/pdf-attachment-verification-issue-15
+    paths:
+      - ".github/workflows/verify-gazette-pdfs.yml"
+      - "scripts/verify_gazette_pdfs.py"
+      - "tests/test_verify_gazette_pdfs.py"
   workflow_dispatch:
     inputs:
       files:
