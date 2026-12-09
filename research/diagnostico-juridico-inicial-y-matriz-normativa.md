@@ -535,3 +535,26 @@ La Resolución MFP 218/2020 modificó la Resolución 1006/2015 y fijó el 30 % d
 **Resolución CITMA 166/2014.** Se mantiene como antecedente regulatorio del funcionamiento del FONCI. Su existencia no acredita por sí sola que instrumente la nueva deducción tributaria del artículo 109 ni que toda su regulación continúe compatible con Ley 182/2025. Requiere confirmación de vigencia y concordancia por CITMA/MFP.
 
 **Conclusión de implementación:** no automatizar 30 %, 4 %, 10 % ni una tasa del artículo 107 sin resolver, para cada uno, sujeto, hecho generador, base, período, norma de ejecución y vigencia. El antiguo 2 % provincial queda excluido como parámetro vigente por la derogación de la Resolución 514/2019.
+
+
+## Adenda de ejecución normativa — Decreto 155/2026: metodologías CITMA y disposiciones pendientes del MFP
+
+La revisión íntegra de los artículos 54–73 y de las disposiciones finales del Decreto 155/2026 permite precisar qué normas complementarias deben existir y cuáles aún no pueden exigirse como publicadas:
+
+1. **Metodología del efecto económico (art. 56).** Corresponde al CITMA establecerla en coordinación con MFP, MTSS, BCC, ANIR y BTJ. Es la metodología que determina el resultado económico favorable y, por remisión del art. 54, incide en el cálculo del Fondo, la remuneración y el aporte a ANIR.
+2. **Remuneración con resultado favorable (art. 58).** El CITMA debe regular la cuantía en función del efecto económico del primer año de aplicación.
+3. **Remuneración sin resultado económico (art. 59).** El CITMA debe establecer metodología coordinada con MFP, MTSS, BCC, ANIR y BTJ, así como los límites mínimos y máximos.
+4. **Aporte ANIR (art. 72).** El 4 % está fijado en el Decreto, pero su ejecución remite a lo que establezca el MFP. El art. 54 conecta su cálculo al efecto económico real evaluado al término del año y el art. 73 exige el certificado/listado justificativo.
+5. **Fondo (art. 69).** El MFP debe disponer la cuantía porcentual, la creación de la cuenta y su utilización. La Resolución 218/2020 (30 %) no puede tratarse como porcentaje vigente definitivamente confirmado bajo el nuevo régimen sin una disposición posterior o confirmación formal del MFP.
+6. **Normas de implementación territorial/sectorial.** La Disposición Final Cuarta ordena a los jefes de los organismos de la Administración Central del Estado y a las administraciones locales elaborar, dentro de los treinta días hábiles posteriores a la entrada en vigor, las normas necesarias para implementar el Reglamento en sus ámbitos. La Disposición Final Quinta atribuye al CITMA las metodologías de los arts. 56 y 59. La Disposición Final Primera habilita al CITMA a dictar otras disposiciones de cumplimiento.
+7. **Entrada en vigor y plazo.** El Decreto se publicó el 9/11/2026 y entra en vigor sesenta días después. El plazo de treinta días hábiles de la Disposición Final Cuarta comienza después de esa entrada en vigor; por tanto, al corte de esta revisión (8/12/2026) todavía no había vencido ni cabía calificar como incumplimiento la ausencia de esas normas.
+
+### Consecuencia para PymeCore
+
+Crear un registro de instrumentos pendientes con autoridad emisora, habilitación normativa, materia, fecha de publicación, entrada en vigor y estado de verificación. No activar cálculo automático del 30 %, 4 % ni remuneración a autores hasta disponer de metodología y reglas de ejecución vigentes. El 4 % debe conservarse como tasa legal expresa con ejecución condicionada; el 30 % como antecedente de la Resolución 218/2020, sin validación actual definitiva. Mantener separado el antiguo 2 % provincial, excluido por derogación de la Resolución 514/2019.
+
+## Adenda Ley 182/2025, artículo 109 — alcance del 10 % FONCI
+
+El texto del artículo 109.2 identifica como aportantes a empresas de Alta Tecnología, parques científico-tecnológicos, empresas de interfaz, empresas de Base Tecnológica y todas las estructuras dinamizadoras de la innovación, a partir de una deducción del 10 % del impuesto sobre utilidades, «cuando corresponda». No es una deducción general para todas las empresas privadas ni equivale a un beneficio fiscal voluntario para cualquier contribuyente. La aplicación exige determinar qué sujetos están formalmente comprendidos en esas categorías, qué autoridad reconoce tal condición, cómo se calcula y acredita la deducción y cómo se transfiere/contabiliza el aporte al FONCI. No se localizó en esta revisión una norma MFP/ONAT que cierre esos extremos. La Resolución CITMA 166/2014 es antecedente de organización y administración del FONCI, pero fue dictada bajo el marco del Decreto-Ley 323/2014 y no basta por sí sola para acreditar la ejecución tributaria del nuevo art. 109.2.
+
+**Fuentes de contraste:** GOC-2026-641-O94, Decreto 155/2026, arts. 54–59, 61, 69 y 72–73 y Disposiciones Finales Primera, Cuarta y Quinta; GOC-2026-638-O94, Ley 182/2025, arts. 107–109; GOC-2026-171-O19, Resolución MFP 375/2025, que deroga la Resolución 514/2019. La búsqueda pública no localizó todavía las resoluciones CITMA/MFP/ONAT de ejecución; la ausencia en esta búsqueda no demuestra inexistencia.
