@@ -706,3 +706,74 @@ La Resolución MINCOM 24/2026 entra en vigor a los siete días posteriores a su 
 6. La frase «empresas estatales privadas» del artículo 13.2(e) de la Ley 182 se conserva como anomalía textual de la publicación; no se corrige por inferencia ni se utiliza aisladamente para resolver el alcance subjetivo.
 
 **Verificación técnica de fuentes:** workflow #16, 17 PDF, 1.218 páginas, 1.218 páginas extraídas y cero páginas sin texto extraíble. SHA-256 GOC-2026-O94: fea346130e031fb6ef6d75c439c82a7c965c14c061be16450417cc0c401fc2c6; GOC-2026-O96: ad245a6490385954f4acef6b37a8e7a122c53751f0f37759a52b99e6216c72e4. Hash y extracción acreditan identidad técnica de los bytes procesados, no por sí solos autenticidad jurídica, vigencia o interpretación.
+
+
+## 36. Matriz artículo por artículo — Ley 182/2025 y reglamentos CTI
+
+| Fuente / artículos | Sujeto o hecho activador | Naturaleza | Regla PymeCore / evidencia |
+|---|---|---|---|
+| Ley 182, arts. 1–2 | Persona natural/jurídica que participa en el Sistema CTI | Alcance condicional | Identificar participación/actividad; no activar por mera existencia de empresa |
+| Ley 182, arts. 3–4 | Todos como principios/objetivos del sistema | Marco interpretativo | No crear obligaciones independientes sin supuesto concreto |
+| Ley 182, arts. 5–10 | Participación, conocimiento, PI, ética; art. 10 contempla ética de IA en investigación | Condicional | Si investiga o crea resultados: expediente ético, PI, confidencialidad y datos |
+| Ley 182, art. 11 | Investigación con animales vivos | Sectorial/autorización | Solo actividad de investigación con animales y centro autorizado |
+| Ley 182, arts. 12–14 | Actores del Sistema; incluye sistema empresarial, cooperativas y TCP; art. 13.2(e) contiene anomalía «empresas estatales privadas» | Alcance | No corregir anomalía; determinar alcance por lectura sistemática con art. 2 y normas reglamentarias |
+| Ley 182, arts. 15–30 | Gobernanza, órganos y movimientos CTI | Institucional/participación | Activar por participación en programas, redes, órganos o procedimientos |
+| Ley 182, arts. 31–44 | Potencial humano y formación | Condicional | Solo programas, categorías o personal efectivamente vinculados |
+| Ley 182, arts. 45–59 | Estrategia, planes, programas, proyectos e información | Condicional | Control de convocatoria, contrato, presupuesto, entregables, PI y reportes |
+| Ley 182, arts. 60–77 | Premios, cooperación e inserción internacional | Condicional | Por participación; revisar autorizaciones y reglas de cooperación/inversión/exportación |
+| Ley 182, art. 78 | Transferencia de tecnología | Obligación contractual cuando se transfiere | Contrato/acuerdo con PI, know-how y flujos de transferencia incorporada/no incorporada |
+| Ley 182, arts. 79–86 | Interfaz y estructuras de innovación | Condicional | Solo si presta servicios de interfaz o integra estructura CTI |
+| Ley 182, arts. 87–90 | EBT, EAT, empresas en incubación | Categorías voluntarias/condicionadas | Requisitos, autorización, registro y vigencia; no requisito universal de operación |
+| Ley 182, arts. 91–93 | Alianza público-privada e inversión en alta tecnología | Condicional | Valorar aportes públicos y privados; pactar participación, PI, gobierno y beneficios |
+| Ley 182, arts. 94–98 | Innovación empresarial, Empresa Innovadora, ECTI e incentivos | Gestión + beneficio condicionado | Separar actividad innovadora de reconocimiento formal; beneficio fiscal art. 96 requiere autorización MFP a propuesta CITMA |
+| Ley 182, arts. 99–101 | Objetivos y estrategia de financiamiento | Marco | No implica aporte universal |
+| Ley 182, art. 102 | Fuentes de financiamiento | Catálogo | Clasificar fondos, utilidades, créditos, inversión, donaciones y carácter retornable |
+| Ley 182, art. 103 | Entidades CTI que contratan servicios/resultados | Contractual | Paquetes tecnológicos, regalías y aportes al conocimiento cuando procedan |
+| Ley 182, arts. 104–105 | Financiación de innovación y actores | Marco/participación | Clasificar proyecto y fuente |
+| Ley 182, art. 106 | Empresas estatales | Obligación específica estatal | No extrapolar a empresa privada |
+| Ley 182, art. 107 | Empresas que ingresan divisas | Indicador directivo | Activar solo ante ingresos de divisas; metodología pendiente |
+| Ley 182, art. 108 | Empresas EAT/EBT | Obligación específica por categoría | Vincular a normativa específica, sin porcentaje inventado |
+| Ley 182, art. 109 | EAT, parques CT, interfaz, EBT y estructuras dinamizadoras | Aporte/deducción condicionado | Deducción del 10 % del impuesto sobre utilidades «cuando corresponda»; requiere validar sujeto/base/regla fiscal |
+| Ley 182, arts. 110–115 | Beneficiarios de fondos y esquemas específicos | Beneficio/condición | Financiamiento retornable/no retornable; art. 115 solo esquema cerrado de divisas |
+| Ley 182, art. 116 | Empresa que incurre en gastos CTI | Contable | Clasificar como inversión o gasto corriente según NCIF |
+| Ley 182, art. 117 | Empresa Vehículo de Propósito Especial | Figura especial | Solo si adopta/participa en la figura; control de intangibles e inversión extranjera |
+| Ley 182, arts. 118–119 | Órganos públicos/OSDE/gobiernos y actores de proyectos | Planificación | No imputar a pyme la obligación anual propia de autoridades/OSDE |
+| Ley 182, art. 120 | Persona natural/jurídica receptora de fondos públicos CTI | Obligación expresa | Transparencia y rendición de cuentas de recursos |
+| Ley 182, art. 121 | Supervisión estatal | Institucional | Atender verificaciones/requerimientos válidos |
+| Ley 182, arts. 122–125 | Aseguramiento material público | Institucional/beneficiario | Aplicar condiciones de contrato/proyecto si recibe recursos |
+| Ley 182, arts. 126–130 | Autoridades territoriales y actores de sistemas locales | Participación | Empresa puede participar; no asumir funciones de gobierno |
+| Ley 182, arts. 131–134 | Evaluación e indicadores | Condicional | Preparar información cuando corresponda; no inventar formato |
+| Ley 182, art. 135 | Empresas y entidades a las que se solicite información CTI | Obligación expresa ante requerimiento | Registrar solicitante, fundamento, alcance, plazo, respuesta y confidencialidad |
+| Ley 182, arts. 136–141 | Indicadores, seguimiento, controles y auditorías | Condicional/institucional | Responder controles dentro de competencia y alcance de CTI |
+| Ley 182, art. 142 | Incumplimientos | Consecuencia legal | Vincular incumplimiento con norma sancionadora específica |
+| DL 139, arts. 1–16 | Academia de Ciencias de Cuba | Organización institucional | No activar deber general de empresa privada; aplicar por colaboración/convenio |
+| Decreto 154, arts. 1–46 | Órganos asesores y consejos científicos | Institucional/ECTI | No imponer Consejo Científico a MIPYME ordinaria |
+| Decreto 154, arts. 47–56 | Entidades CTI, centros de investigación/servicios | Categoría especial | Clasificación/registro solo si se pretende operar bajo esa modalidad |
+| Decreto 154, arts. 57–58 | Unidad de Desarrollo e Innovación en cualquier empresa | Facultad organizativa | Opcional; requisitos de clasificación si se crea |
+| Decreto 154, arts. 59–63 | EAT, parques, interfaz, fundaciones | Categoría especial | Activar solo por clasificación, constitución o participación |
+| Decreto 154, arts. 64–67 | Empresa de Base Tecnológica | Categoría condicionada | Requisitos obligatorios 67(a), (b) y (e); autoridad constituyente y opinión CITMA |
+| Decreto 154, arts. 68–83 | Registro y clasificación CTI | Procedimiento | Solicitud, expediente, evaluación, dictamen, inscripción y modificación |
+| Decreto 154, arts. 84–117 | Fórum por la Innovación | Participación/procedimiento | Activar solo si la empresa participa o está comprendida por el procedimiento |
+| Decreto 154, arts. 118–158 | Reserva Científica e investigadores | Personal/entidades CTI | Aplicar por incorporación de personal o participación en programas |
+| Decreto 154, arts. 159–179 | Gestión y evaluación tecnológica | Condicional | Activar ante evaluación, vigilancia, desarrollo o transferencia tecnológica |
+| Decreto 154, arts. 180–197 | Empresa Innovadora | Categoría voluntaria/condicionada | Solicitud/evaluación in situ; mínimos no garantizan otorgamiento; vigencia 3 años; confidencialidad y uso intransferible |
+| Decreto 154, arts. 198 en adelante | Estrategia, programas, información y ciencia abierta | Participación | Obligaciones por proyecto, datos, repositorios o participación efectiva |
+| Decreto 155, art. 5 | Entidades con propuestas de innovación/racionalización | Alcance expreso no estatal | Incluye sociedades civiles/mercantiles cubanas, cooperativas, formas no estatales, mixtas y capital extranjero |
+| Decreto 155, arts. 8, 14–15 | Entidad donde se organiza/presenta propuesta | Obligación procedimental | Designaciones conforme al supuesto; respuesta en plazo y asistencia gratuita |
+| Decreto 155, arts. 16–17 | Autor/propuesta | Requisito de novedad | Control de divulgación previa y relación con contenido de trabajo |
+| Decreto 155, art. 31 | Reconocimiento registral | Requisito | Sin inscripción no reconocer formalmente como innovación/racionalización |
+| Decreto 155, arts. 54–59 | Aplicación y resultado económico | Evaluación/remuneración | Calcular con efecto económico real y regla completa |
+| Decreto 155, art. 73 | Entidades que realizan aporte ANIR | Condicionado | No aplicar 4 % universalmente; validar sujeto y base |
+| Decreto 155, arts. 83–93 | Nulidad, impugnación y recursos | Procedimental | Alertas de 2 años y recurso de alzada de 30 días naturales |
+| Resolución MINCOM 24/2026 | Administración Pública; proveedores cuando contrato/sector lo incorpore | Alcance público/contractual | No crear obligación universal de IA para privados |
+
+### 36.1. Parámetros bloqueados hasta validación complementaria
+
+- Art. 109 de Ley 182: sujeto y mecánica exacta de deducción del 10 % del impuesto sobre utilidades «cuando corresponda».
+- Art. 107: metodología/umbral del indicador para empresas que ingresen divisas.
+- Art. 73 del Decreto 155: universo obligado y base del aporte del 4 % a ANIR.
+- Art. 135 de Ley 182: formato, autoridad competente, alcance y plazos concretos de requerimientos de información.
+- Remuneración y evaluación económica de innovaciones: fórmulas completas, reglas laborales y transitorias.
+- Normas complementarias de CITMA/MFP y vigencia efectiva de categorías y beneficios.
+
+**Vigencia:** Ley 182, DL 139, Decreto 154 y Decreto 155: cómputo calendario de 60 días desde 9/11/2026 = 8/1/2027. Resolución 24/2026: 7 días desde 17/11/2026 = 24/11/2026. Verificar aclaración oficial posterior antes de parametrizar.
