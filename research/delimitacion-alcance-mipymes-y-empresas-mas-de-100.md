@@ -198,3 +198,16 @@ El responsable de PymeCore confirma expresamente las siguientes decisiones de al
 - Estas decisiones fijan el alcance del producto; no sustituyen la verificación jurídica por artículo ni la confirmación de datos de una sociedad concreta.
 
 **Estado de decisión:** confirmado expresamente por el responsable. La investigación normativa, las matrices comparativas y la redacción estatutaria continúan abiertas y sujetas a sus respectivos controles de Issue/PR.
+
+
+## 11. Actualización editorial y cierre de la decisión de alcance — 9 de diciembre de 2026
+
+Esta sección prevalece sobre cualquier formulación anterior del documento que describa la aprobación del alcance como pendiente, provisional o sujeta a una confirmación futura.
+
+El responsable confirmó expresamente el 8 de diciembre de 2026 que PymeCore abarcará: (1) MIPYMES privadas; (2) empresas privadas con más de cien personas ocupadas; (3) un Estatuto Maestro con variantes S.R.L. y S.U.R.L. y versiones formalizables separadas; y (4) cobertura multisectorial mediante módulos especiales cuando la actividad lo requiera. Por tanto, la decisión de alcance está CONFIRMADA; lo que permanece abierto es su validación jurídica detallada y la implementación modular.
+
+La biblioteca y auditoría normativa incorporadas a main mediante PR #14 están en docs/fuentes-normativas/. La auditoría identifica reservas que no deben confundirse con incertidumbre sobre la decisión de producto: entre ellas, el cotejo jurídico exhaustivo de normas sectoriales, la confirmación MFP/ONEI sobre la implementación técnica contable de la Resolución 351/2021 y la actualización de parámetros fiscales cuando se publique el Presupuesto 2027. El verificador técnico incorporado mediante PR #15 permite registrar bytes, hashes, páginas y extracciones; SHA-256 acredita identidad del archivo procesado, no por sí solo autenticidad ni vigencia jurídica.
+
+Criterio operativo actualizado: mantener el alcance como requisito aprobado; gestionar cada cuestión normativa pendiente como reserva trazable en la matriz de aplicabilidad. No reabrir la decisión de alcance por la existencia de verificaciones jurídicas todavía pendientes.
+
+Estado: decisión de alcance confirmada; documento comparativo y módulos jurídicos aún sujetos a revisión. Issue #9 no se cierra con esta actualización.
