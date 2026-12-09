@@ -668,3 +668,41 @@ Los tipos y parámetros de la Ley 181/2025 se refieren al ejercicio 2026 y no se
 El alcance de PymeCore está confirmado: MIPYMES privadas y empresas privadas con más de cien personas ocupadas, Estatuto Maestro con variantes S.R.L./S.U.R.L. y cobertura multisectorial mediante módulos de aplicabilidad. La matriz sigue siendo preliminar: cada obligación debe clasificarse por sujeto, actividad, forma societaria, dimensión, trabajadores/plantilla cuando la norma los use, base, fecha, transición, fuente primaria y evidencia. La cobertura de todos los sectores no significa que toda actividad esté autorizada.
 
 La auditoría de fuentes incorporada a main constituye el punto documental común de referencia, pero no convierte esta matriz en dictamen definitivo ni cierra el Issue #11. Las verificaciones administrativas y sectoriales pendientes deben permanecer visibles como reservas concretas.
+
+## 35. Ciencia, tecnología, innovación y transformación digital — GOC-2026-O94 y GOC-2026-O96
+
+**Fuentes incorporadas:** Ley 182/2025, Decreto-Ley 139/2026, Decreto 154/2026 y Decreto 155/2026, publicados en Gaceta Ordinaria No. 94/2026 de 9 de noviembre de 2026; Resolución 24/2026 del MINCOM, publicada en Gaceta Ordinaria No. 96/2026 de 17 de noviembre de 2026. Los dos PDF adjuntos al Issue #13 fueron procesados en el workflow #16.
+
+| Materia | Aplicabilidad preliminar a MIPYME privada / empresa privada de mayor dimensión | Regla para la matriz |
+|---|---|---|
+| Sistema de Ciencia, Tecnología e Innovación | Condicional a participación en el Sistema y actividad comprendida | Ley 182, arts. 1–2; no asumir obligación universal por mera personalidad jurídica |
+| Participación empresarial | Relevante para empresas que participen en CTI | Ley 182, art. 13.2; conservar nota de literalidad del inciso e), que imprime «empresas estatales privadas» sin conjunción |
+| Innovación empresarial | Relevante como componente de gestión | Ley 182, art. 94; productos, servicios, procesos, gestión y organización |
+| Transferencia tecnológica | Sí, cuando se realice transferencia o colaboración tecnológica | Ley 182, art. 78; contratos/acuerdos con cláusulas de PI, know-how y flujos tecnológicos |
+| Empresa de Base Tecnológica | Voluntaria/condicionada a clasificación | Decreto 154, arts. 64–67; tecnología avanzada, valor/exportabilidad y colaboración científica, con requisitos obligatorios definidos |
+| Empresa Innovadora | Voluntaria/condicionada a solicitud, evaluación y otorgamiento | Decreto 154, arts. 180–197 y anexos VIII–IX; no confundir con requisito de funcionamiento general |
+| Innovaciones y racionalizaciones | Aplicación condicionada cuando se presenten, apliquen o reconozcan propuestas en la entidad | Decreto 155, arts. 3, 5, 8, 14–16 y 31; las formas no estatales están expresamente incluidas en art. 5 |
+| Asistencia y respuesta a propuestas | Obligación de la entidad comprendida ante propuestas bajo el régimen | Decreto 155, arts. 14–15; respuesta en plazo y asistencia técnico-material gratuita para tramitación |
+| Registro y remuneración de innovación | Condicional a la propuesta y su reconocimiento/aplicación | Decreto 155, arts. 31 y 54–55; registrar, evaluar efecto real y remunerar cuando proceda |
+| Aporte del 4 % a ANIR | No marcar como universal | Decreto 155, art. 73, se refiere a entidades que realizan dicho aporte; verificar supuesto de sujeción y normas complementarias |
+| Incentivos fiscales a empresas innovadoras | Beneficio condicionado y sujeto a autorización | Ley 182, art. 96; autorización del MFP a propuesta del CITMA; no asignar automáticamente |
+| Fondos y financiamiento CTI | Oportunidad/condición según actividad, programa y fuente | Ley 182, arts. 102–105 y 109–112; distinguir aportes, fondos y deducciones específicas de categorías CTI |
+| Inversión CTI de empresas estatales | No extrapolar a empresa privada | Ley 182, art. 106.1, obligación expresamente referida a empresas estatales |
+| Metodología de transformación digital de Administración Pública | No es mandato general para empresas privadas | Resolución MINCOM 24/2026; puede trasladar exigencias contractuales/técnicas a proveedores de entidades públicas |
+
+### 35.1. Vigencia
+
+La Ley 182/2025, el Decreto-Ley 139/2026, el Decreto 154/2026 y el Decreto 155/2026 disponen entrada en vigor a los sesenta días posteriores a la publicación de la Gaceta Ordinaria No. 94/2026 (9 de noviembre de 2026); el cómputo calendario sitúa la fecha en el 8 de enero de 2027. Se registran como normas publicadas con vigencia diferida hasta esa fecha, sujeta a comprobación de cualquier aclaración oficial posterior.
+
+La Resolución MINCOM 24/2026 entra en vigor a los siete días posteriores a su publicación en la Gaceta Ordinaria No. 96/2026 (17 de noviembre de 2026), esto es, el 24 de noviembre de 2026 según cómputo calendario. Su objeto expreso es la transformación digital y la introducción de IA en la Administración Pública, no imponer una obligación general a todo empleador privado.
+
+### 35.2. Reglas de implementación y cautelas
+
+1. Cada fila debe registrar sujeto, actividad, hecho activador, condición/categoría, documento contractual o de registro, fecha de publicación, fecha de entrada en vigor, autoridad competente y evidencia.
+2. El régimen del Decreto 155 se activa por propuestas de innovación/racionalización presentadas, aplicadas o reconocidas en entidades incluidas en su artículo 5. No convertir su definición amplia de entidad en una afirmación de que toda empresa debe crear de inmediato una comisión técnica sin revisar los procedimientos aplicables.
+3. La asistencia gratuita y respuesta a propuestas de los artículos 14–15, así como registro, evaluación y remuneración, se vinculan al proceso de innovación/racionalización; no son una tasa general.
+4. El 4 % del artículo 73 del Decreto 155 no se incorpora como parámetro universal. Requiere confirmar qué entidades están obligadas a realizar ese aporte y cómo se determina la base.
+5. Los incentivos de los artículos 93, 96 y 97 de la Ley 182, los fondos de CTI y las categorías empresariales se parametrizan como beneficios o vías condicionadas, sujetos a autorización, clasificación y normas complementarias.
+6. La frase «empresas estatales privadas» del artículo 13.2(e) de la Ley 182 se conserva como anomalía textual de la publicación; no se corrige por inferencia ni se utiliza aisladamente para resolver el alcance subjetivo.
+
+**Verificación técnica de fuentes:** workflow #16, 17 PDF, 1.218 páginas, 1.218 páginas extraídas y cero páginas sin texto extraíble. SHA-256 GOC-2026-O94: fea346130e031fb6ef6d75c439c82a7c965c14c061be16450417cc0c401fc2c6; GOC-2026-O96: ad245a6490385954f4acef6b37a8e7a122c53751f0f37759a52b99e6216c72e4. Hash y extracción acreditan identidad técnica de los bytes procesados, no por sí solos autenticidad jurídica, vigencia o interpretación.
