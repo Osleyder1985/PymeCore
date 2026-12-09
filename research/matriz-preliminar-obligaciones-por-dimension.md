@@ -814,3 +814,19 @@ La Resolución 218/2020 es pertinente para el art. 69 del Decreto 155/2026, que 
 La Resolución CITMA 166/2014 (G.O. 37 Extraordinaria/2014) regula el funcionamiento del FONCI. No se ha demostrado que instrumente la deducción tributaria del 10 % del art. 109 de Ley 182/2025, pues es anterior a esa Ley y se refiere a administración/funcionamiento del Fondo. Se requiere localizar la disposición fiscal posterior MFP/ONAT que precise sujeto, base, período y declaración.
 
 **Regla de implementación:** registrar el 30 % del Fondo de Innovaciones y Racionalizaciones como norma complementaria histórica directamente pertinente al art. 69, sujeto a comprobación de vigencia; mantener el 4 % del art. 72 separado y pendiente de metodología MFP; no incorporar el 2 % provincial sin resolver su compatibilidad; mantener bloqueada la deducción FONCI del 10 % y el indicador CTI del art. 107 hasta hallar sus normas de ejecución.
+
+
+## Adenda de concordancia y corrección — Resolución MFP 375/2025 y Decreto 155/2026
+
+La Gaceta Oficial No. 19 Ordinaria de 16 de febrero de 2026 publicó la Resolución MFP 375/2025, que establece el nuevo procedimiento de verificación presupuestaria y deroga expresamente la Resolución 514/2019, de 30 de diciembre de 2019. En consecuencia, las referencias de la Resolución 514/2019 a comprobar el Fondo ANIR y transferencias del 2 % a ANIR provincial no pueden presentarse como mandato vigente por el solo hecho de aparecer citadas en el texto derogado. No se ha localizado en esta revisión una norma independiente vigente que mantenga ese 2 %; se retira de la lista de cargas potenciales actuales y queda únicamente como antecedente histórico.
+
+El Decreto 155/2026 aporta precisiones adicionales que deben incorporarse a la interpretación financiera:
+- Art. 54: el efecto económico real se evalúa al término del año y sirve de base para calcular el Fondo, la remuneración de autores y el porcentaje de ANIR.
+- Art. 61.2: contempla operaciones contables de traspaso del 30 % y aporte a ANIR al cierre del período, en el supuesto regulado.
+- Art. 69: encomienda al MFP disponer la cuantía porcentual del Fondo, la creación de la cuenta y su uso.
+- Art. 72: fija expresamente el aporte del 4 % a ANIR sobre el efecto económico favorable aplicado, conforme a lo que establezca el MFP.
+- Art. 73: exige certificado/listado justificativo para los aportes efectivamente realizados.
+
+La Resolución MFP 218/2020 modificó la Resolución 1006/2015 y fijó el 30 % del resultado económico favorable para crear el Fondo de Innovaciones y Racionalizaciones, incluyendo formas de gestión no estatal. Es la norma complementaria localizada para el Fondo, pero debe leerse ahora junto al art. 69 del Decreto 155, que atribuye al MFP la determinación de la cuantía, cuenta y uso. No se ha identificado una derogación expresa de la Resolución 218/2020 en las fuentes consultadas; tampoco se ha localizado una resolución posterior del MFP que confirme o sustituya íntegramente ese porcentaje bajo el nuevo Decreto. Estado: antecedente complementario aplicable provisionalmente, sujeto a confirmación formal de vigencia y concordancia con el art. 69; no declarar cerrado el extremo.
+
+**Resultado corregido:** 30 % para el Fondo de la entidad y 4 % para ANIR aparecen como conceptos separados en la regulación; el antiguo 2 % provincial de la Resolución 514/2019 se elimina como parámetro vigente salvo que aparezca otra fuente independiente. No sumar ni parametrizar cargos sin verificar el hecho generador, período y metodología aplicable.
