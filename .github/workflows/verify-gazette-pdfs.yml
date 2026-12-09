@@ -1,0 +1,59 @@
+name: Verify Gazette PDF attachments
+
+on:
+  push:
+    branches:
+      - tools/pdf-attachment-verification-issue-15
+  workflow_dispatch:
+    inputs:
+      files:
+        description: "One file per line: filename.pdf|https://github.com/user-attachments/files/..."
+        required: true
+        type: string
+        default: |
+          goc-2024-o78_0.pdf|https://github.com/user-attachments/files/36050407/goc-2024-o78_0.pdf
+          goc-2026-es12.pdf|https://github.com/user-attachments/files/36050425/goc-2026-es12.pdf
+          goc-2026-o78.pdf|https://github.com/user-attachments/files/36050426/goc-2026-o78.pdf
+          goc-2026-es1.pdf|https://github.com/user-attachments/files/36050453/goc-2026-es1.pdf
+          goc-2026-o71_0.pdf|https://github.com/user-attachments/files/36052050/goc-2026-o71_0.pdf
+          goc-2026-o97.pdf|https://github.com/user-attachments/files/36052062/goc-2026-o97.pdf
+          goc-2025-o99_1.pdf|https://github.com/user-attachments/files/36052091/goc-2025-o99_1.pdf
+          goc-2026-o98.pdf|https://github.com/user-attachments/files/36052350/goc-2026-o98.pdf
+          goc-2021-o94.pdf|https://github.com/user-attachments/files/36052711/goc-2021-o94.pdf
+          goc-2023-o21.pdf|https://github.com/user-attachments/files/36052710/goc-2023-o21.pdf
+          goc-2023-o90-_0.pdf|https://github.com/user-attachments/files/36052712/goc-2023-o90-_0.pdf
+          goc-2026-o95.pdf|https://github.com/user-attachments/files/36055967/goc-2026-o95.pdf
+          goc-2026-o62.pdf|https://github.com/user-attachments/files/36060366/goc-2026-o62.pdf
+          goc-2026-o69_0.pdf|https://github.com/user-attachments/files/36063135/goc-2026-o69_0.pdf
+          goc-2026-o99.pdf|https://github.com/user-attachments/files/36069396/goc-2026-o99.pdf
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Run verifier unit tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Install PDF utilities
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes poppler-utils
+
+      - name: Download, validate, hash and extract
+        env:
+          GAZETTE_FILES: ${{ inputs.files }}
+        run: python3 scripts/verify_gazette_pdfs.py
+
+      - name: Upload verification package
+        uses: actions/upload-artifact@v4
+        with:
+          name: gazette-pdf-verification
+          path: verification-output/
+          if-no-files-found: error
+          retention-days: 14
