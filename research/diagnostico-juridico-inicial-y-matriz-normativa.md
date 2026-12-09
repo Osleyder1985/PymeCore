@@ -265,7 +265,7 @@ No se identificó en el DL 142 una modificación del artículo 53.1 (tipo genera
 
 **Fuentes de contraste digital:** DL 133/2026 (GOC-2026-475-O71): https://www.cibercuba.com/s/gacetaoficial/decreto-ley-133-de-2026-de-consejo-de-estado ; DL 140/2026 (GOC-2026-655-O97): https://www.cibercuba.com/s/gacetaoficial/decreto-ley-140-de-2026-de-consejo-de-estado ; Ley 181/2025 (GOC-2025-594-O99): https://www.cibercuba.com/s/gacetaoficial/ley-181-de-2025-de-asamblea-nacional-del-poder-popular ; DL 142/2026 (GOC-2026-666-O98): https://www.cibercuba.com/s/gacetaoficial/decreto-ley-142-de-2026-de-consejo-de-estado .
 
-**Reserva documental:** los PDF auténticos de las Gacetas 71, 97 y 99 ya fueron adjuntados al Issue #13 y registrados en el índice. No se afirma cotejo binario ni comprobación SHA-256 posterior a la carga. El PDF de la Gaceta 98 sigue pendiente de aportación.
+**Reserva documental (estado actualizado):** los PDF de las Gacetas 71, 97, 98 y 99 están incorporados al corpus documental del proyecto y su procesamiento técnico se registra en el índice y la auditoría de `docs/fuentes-normativas/` en `main`. La Gaceta 98 presenta la discrepancia editorial O98/O99 descrita en esa auditoría, que se conserva pendiente de aclaración oficial. Los hashes acreditan identidad de bytes del archivo procesado, no por sí solos autenticidad, vigencia ni interpretación jurídica.
 
 
 ## 35. Actualización de consistencia con la biblioteca normativa y el alcance confirmado — 9 de diciembre de 2026
@@ -291,3 +291,11 @@ La auditoría de docs/fuentes-normativas/AUDITORIA_VIGENCIA_2026-12-08.md preval
 Este documento sigue siendo un diagnóstico inicial y no un dictamen jurídico definitivo. El trabajo pendiente se concentra en cotejos por artículo y por sector, lectura de normas complementarias, confirmaciones administrativas contables/fiscales y registro de parámetros con fecha de vigencia. La existencia de reservas específicas no invalida la biblioteca documental ni reabre la decisión de alcance.
 
 El Issue #7 permanece abierto hasta satisfacer sus criterios de aceptación; esta actualización no autoriza la redacción ni formalización de estatutos definitivos.
+ 
+## 36. Corrección editorial de referencias históricas — 9 de diciembre de 2026
+
+Esta sección identifica como históricas y superadas las formulaciones iniciales de las secciones 1 y 2.3 que presentaban el alcance del producto como pendiente o provisional. La decisión de alcance fue confirmada expresamente el 8 de diciembre de 2026 y se desarrolla en la sección 35.1: MIPYMES privadas y empresas privadas con más de cien personas ocupadas; Estatuto Maestro con variantes S.R.L./S.U.R.L. y versiones formalizables separadas; cobertura multisectorial mediante módulos de aplicabilidad. Permanecen pendientes la validación jurídica por configuración y la implementación de módulos, no la decisión de alcance.
+
+También queda superada cualquier referencia de este documento que indique que el PDF de la Gaceta Ordinaria No. 98/2026 está pendiente de aportación. La Gaceta 98 está incorporada al corpus y su discrepancia editorial O98/O99 se conserva como reserva de aclaración oficial en la auditoría documental de `main`.
+
+La sección 36 no elimina el carácter preliminar del diagnóstico ni convierte las cuestiones jurídicas y administrativas pendientes en conclusiones definitivas.
