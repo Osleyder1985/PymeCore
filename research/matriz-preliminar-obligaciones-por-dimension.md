@@ -684,7 +684,7 @@ La auditoría de fuentes incorporada a main constituye el punto documental comú
 | Innovaciones y racionalizaciones | Aplicación condicionada cuando se presenten, apliquen o reconozcan propuestas en la entidad | Decreto 155, arts. 3, 5, 8, 14–16 y 31; las formas no estatales están expresamente incluidas en art. 5 |
 | Asistencia y respuesta a propuestas | Obligación de la entidad comprendida ante propuestas bajo el régimen | Decreto 155, arts. 14–15; respuesta en plazo y asistencia técnico-material gratuita para tramitación |
 | Registro y remuneración de innovación | Condicional a la propuesta y su reconocimiento/aplicación | Decreto 155, arts. 31 y 54–55; registrar, evaluar efecto real y remunerar cuando proceda |
-| Aporte del 4 % a ANIR | No marcar como universal | Decreto 155, art. 73, se refiere a entidades que realizan dicho aporte; verificar supuesto de sujeción y normas complementarias |
+| Aporte del 4 % a ANIR | No marcar como universal | Decreto 155, art. 72, se refiere a entidades que realizan dicho aporte; verificar supuesto de sujeción y normas complementarias |
 | Incentivos fiscales a empresas innovadoras | Beneficio condicionado y sujeto a autorización | Ley 182, art. 96; autorización del MFP a propuesta del CITMA; no asignar automáticamente |
 | Fondos y financiamiento CTI | Oportunidad/condición según actividad, programa y fuente | Ley 182, arts. 102–105 y 109–112; distinguir aportes, fondos y deducciones específicas de categorías CTI |
 | Inversión CTI de empresas estatales | No extrapolar a empresa privada | Ley 182, art. 106.1, obligación expresamente referida a empresas estatales |
@@ -701,7 +701,7 @@ La Resolución MINCOM 24/2026 entra en vigor a los siete días posteriores a su 
 1. Cada fila debe registrar sujeto, actividad, hecho activador, condición/categoría, documento contractual o de registro, fecha de publicación, fecha de entrada en vigor, autoridad competente y evidencia.
 2. El régimen del Decreto 155 se activa por propuestas de innovación/racionalización presentadas, aplicadas o reconocidas en entidades incluidas en su artículo 5. No convertir su definición amplia de entidad en una afirmación de que toda empresa debe crear de inmediato una comisión técnica sin revisar los procedimientos aplicables.
 3. La asistencia gratuita y respuesta a propuestas de los artículos 14–15, así como registro, evaluación y remuneración, se vinculan al proceso de innovación/racionalización; no son una tasa general.
-4. El 4 % del artículo 73 del Decreto 155 no se incorpora como parámetro universal. Requiere confirmar qué entidades están obligadas a realizar ese aporte y cómo se determina la base.
+4. El 4 % del artículo 72 del Decreto 155 no se incorpora como parámetro universal. Requiere confirmar qué entidades están obligadas a realizar ese aporte y cómo se determina la base.
 5. Los incentivos de los artículos 93, 96 y 97 de la Ley 182, los fondos de CTI y las categorías empresariales se parametrizan como beneficios o vías condicionadas, sujetos a autorización, clasificación y normas complementarias.
 6. La frase «empresas estatales privadas» del artículo 13.2(e) de la Ley 182 se conserva como anomalía textual de la publicación; no se corrige por inferencia ni se utiliza aisladamente para resolver el alcance subjetivo.
 
@@ -763,7 +763,7 @@ La Resolución MINCOM 24/2026 entra en vigor a los siete días posteriores a su 
 | Decreto 155, arts. 16–17 | Autor/propuesta | Requisito de novedad | Control de divulgación previa y relación con contenido de trabajo |
 | Decreto 155, art. 31 | Reconocimiento registral | Requisito | Sin inscripción no reconocer formalmente como innovación/racionalización |
 | Decreto 155, arts. 54–59 | Aplicación y resultado económico | Evaluación/remuneración | Calcular con efecto económico real y regla completa |
-| Decreto 155, art. 73 | Entidades que realizan aporte ANIR | Condicionado | No aplicar 4 % universalmente; validar sujeto y base |
+| Decreto 155, art. 72 | Entidades que realizan aporte ANIR | Condicionado | No aplicar 4 % universalmente; validar sujeto y base |
 | Decreto 155, arts. 83–93 | Nulidad, impugnación y recursos | Procedimental | Alertas de 2 años y recurso de alzada de 30 días naturales |
 | Resolución MINCOM 24/2026 | Administración Pública; proveedores cuando contrato/sector lo incorpore | Alcance público/contractual | No crear obligación universal de IA para privados |
 
@@ -777,3 +777,29 @@ La Resolución MINCOM 24/2026 entra en vigor a los siete días posteriores a su 
 - Normas complementarias de CITMA/MFP y vigencia efectiva de categorías y beneficios.
 
 **Vigencia:** Ley 182, DL 139, Decreto 154 y Decreto 155: cómputo calendario de 60 días desde 9/11/2026 = 8/1/2027. Resolución 24/2026: 7 días desde 17/11/2026 = 24/11/2026. Verificar aclaración oficial posterior antes de parametrizar.
+
+
+## 37. Verificación complementaria de artículos 107 y 109 de Ley 182 y 72–73 del Decreto 155
+
+**Corrección de numeración:** el aporte del cuatro por ciento (4 %) a la ANIR se establece en el artículo 72 del Decreto 155/2026. El artículo 73 regula el certificado y listado justificativo que entregan las entidades que realizan ese aporte. Las referencias anteriores al «4 % del artículo 73» quedan corregidas por esta adenda.
+
+### Artículo 107 de la Ley 182/2025
+
+El sujeto descrito es la empresa que ingresa divisas. El artículo califica la inversión CTI como indicador directivo, pero no establece por sí mismo porcentaje, base, periodicidad ni fórmula. Se revisó como norma contextual la Resolución MEP 103/2026 (GOC-2026-520-O76), sobre gestión, control y asignación de divisas. En las fuentes públicas consultadas no se verificó una metodología que permita asignar automáticamente una cuota uniforme de inversión CTI a toda empresa privada que ingrese divisas. Mantenerlo como indicador de planificación sujeto a determinación MEP/CITMA y al Plan aplicable; no inventar porcentaje ni sanción.
+
+### Artículo 109 de la Ley 182/2025
+
+El apartado 3 enumera como aportantes al Fondo a las empresas de Alta Tecnología, parques científico-tecnológicos, empresas de interfaz, empresas de Base Tecnológica y todas las estructuras dinamizadoras de la innovación. La expresión «a partir de una deducción del 10 % del impuesto sobre utilidades, cuando corresponda» no autoriza a tratarlo como impuesto adicional general ni como deducción automática de cualquier empresa privada. La búsqueda pública no permitió verificar la norma complementaria MFP/ONAT que precise sujeto obligado en cada categoría, base, período, procedimiento y contabilización. Mantener bloqueado el parámetro hasta confirmación oficial escrita.
+
+### Artículos 5 y 72–73 del Decreto 155/2026
+
+El artículo 5 incluye entidades no estatales y sociedades mercantiles cuando en ellas se presenten, apliquen o reconozcan innovaciones/racionalizaciones. El artículo 72 dispone que la entidad correspondiente entrega a ANIR el 4 % del valor del efecto económico favorable de las innovaciones/racionalizaciones aplicadas, «conforme a lo establecido por el ministro de Finanzas y Precios». El artículo 73 exige el certificado/listado de soporte a las entidades que realizan el aporte. La inclusión en el ámbito del Reglamento no equivale a una cuota general sobre ventas, ingresos o utilidades de todas las empresas: el supuesto textual se relaciona con una innovación/racionalización aplicada que produzca efecto económico favorable. No se localizó en la búsqueda pública la norma MFP que cierre método, base de cálculo, período, ajustes y liquidación. No activar el parámetro sin identificar y verificar esa disposición y su vigencia.
+
+### Regla operativa para PymeCore
+
+- Art. 107: indicador condicional para empresas que ingresan divisas; sin porcentaje predeterminado.
+- Art. 109: 10 % bloqueado, limitado a las categorías enumeradas y a «cuando corresponda»; requiere validación fiscal.
+- Decreto 155, art. 72: aporte ANIR sujeto al hecho activador y metodología MFP; art. 73: evidencia documental de los aportes efectivamente realizados.
+- No codificar ninguno como obligación fiscal universal de una empresa privada.
+
+**Fuentes contrastadas:** Ley 182/2025 (GOC-2026-638-O94), Decreto 155/2026 (GOC-2026-641-O94) y Resolución MEP 103/2026 (GOC-2026-520-O76). La ausencia de una norma complementaria en la búsqueda pública no acredita que no exista; mantener consulta oficial pendiente a MFP/ONAT, CITMA, MEP y ANIR.
