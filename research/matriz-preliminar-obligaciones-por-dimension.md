@@ -803,3 +803,14 @@ El artículo 5 incluye entidades no estatales y sociedades mercantiles cuando en
 - No codificar ninguno como obligación fiscal universal de una empresa privada.
 
 **Fuentes contrastadas:** Ley 182/2025 (GOC-2026-638-O94), Decreto 155/2026 (GOC-2026-641-O94) y Resolución MEP 103/2026 (GOC-2026-520-O76). La ausencia de una norma complementaria en la búsqueda pública no acredita que no exista; mantener consulta oficial pendiente a MFP/ONAT, CITMA, MEP y ANIR.
+
+
+## 38. Concordancia de normas financieras previas con el Decreto 155/2026
+
+Se localizó la Resolución MFP 1006/2015 (Gaceta Oficial No. 51 Ordinaria de 25/11/2015), modificada en su apartado primero por la Resolución MFP 218/2020 (GOC-2020-601-O64, Gaceta No. 64 Ordinaria de 17/09/2020). La redacción modificada incluye sociedades mercantiles cubanas, cooperativas, otras formas de gestión no estatal, empresas mixtas y empresas de capital extranjero, cuando obtengan resultados económicos favorables por innovaciones/racionalizaciones, y establece la creación del Fondo de Innovaciones y Racionalizaciones con el 30 % del resultado económico favorable realmente obtenido.
+
+La Resolución 218/2020 es pertinente para el art. 69 del Decreto 155/2026, que encomienda al MFP determinar la cuantía porcentual del Fondo de Innovación y Racionalización y la creación/uso de la cuenta. Debe distinguirse: 30 % para el Fondo de la entidad conforme a la Resolución 218/2020; 4 % a ANIR conforme al art. 72 del Decreto 155. Son conceptos y destinatarios distintos. La Resolución 514/2019 (referencias de control reproducidas en G.O. 19 Ordinaria/2026) menciona además 2 % a ANIR provincial; no se debe sumar automáticamente ese 2 % al 4 % nuevo ni afirmar su vigencia actual sin concordancia normativa expresa.
+
+La Resolución CITMA 166/2014 (G.O. 37 Extraordinaria/2014) regula el funcionamiento del FONCI. No se ha demostrado que instrumente la deducción tributaria del 10 % del art. 109 de Ley 182/2025, pues es anterior a esa Ley y se refiere a administración/funcionamiento del Fondo. Se requiere localizar la disposición fiscal posterior MFP/ONAT que precise sujeto, base, período y declaración.
+
+**Regla de implementación:** registrar el 30 % del Fondo de Innovaciones y Racionalizaciones como norma complementaria histórica directamente pertinente al art. 69, sujeto a comprobación de vigencia; mantener el 4 % del art. 72 separado y pendiente de metodología MFP; no incorporar el 2 % provincial sin resolver su compatibilidad; mantener bloqueada la deducción FONCI del 10 % y el indicador CTI del art. 107 hasta hallar sus normas de ejecución.
