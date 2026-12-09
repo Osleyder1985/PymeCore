@@ -472,3 +472,10 @@ Commits del PR #15: script `52b99559b5639c5e4a740864642a3bd9a38bc696`; workflow 
 **Resultado técnico (Actions run #8):** ejecución `48157707090` terminó con `success`. El PDF descargado desde el adjunto tuvo 411.785 bytes, 46 páginas y SHA-256 `e45708f2e634558d709def27162d47c20d651cdba2387b4bd1c441708a85e97f`. Se generaron 46 extracciones por página, todas con contenido no vacío. Se renderizaron y revisaron visualmente las 46 páginas en hojas de contacto; no se observaron páginas vacías ni anomalías evidentes de composición. El corpus procesado en esta ejecución contiene 14 PDF, 1.080 páginas y 1.080 archivos de texto no vacíos. Artefacto `gazette-pdf-verification`, ID `16214711693`, 14.808.392 bytes, digest ZIP SHA-256 `11af2546acdf0ac0b9e81fb9f10e04f642a7cbf5a477cad4aebc0367ac9f9ce3`, retención hasta el 22/12/2026. [Actions run #8](https://github.com/Osleyder1985/PymeCore/actions/runs/48157707090).
 
 El hash identifica los bytes descargados del adjunto y la revisión visual es un control de presentación; ninguno de ambos acredita por sí solo autenticidad jurídica independiente ni cotejo criptográfico con el ejemplar publicado en el portal oficial.
+
+
+## Adenda — recepción de Gaceta Oficial Ordinaria No. 99/2026
+
+El PDF `goc-2026-o99.pdf` fue adjuntado al Issue #13 en el comentario de recepción del 09/12/2026: https://github.com/Osleyder1985/PymeCore/issues/13#issuecomment-7535717316. URL del adjunto: https://github.com/user-attachments/files/36069396/goc-2026-o99.pdf.
+
+**Estado documental:** recibido y enlazado; pendiente de descarga automatizada, validación de estructura PDF, registro de bytes, número de páginas, SHA-256, extracción de texto por página e inspección visual. No se consignan todavía metadatos técnicos ni se declara verificación. La procedencia se rige por la declaración general del responsable del proyecto registrada en este Issue: los PDF compartidos fueron descargados del sitio oficial de la Gaceta Oficial de Cuba y son ejemplares originales y auténticos.
