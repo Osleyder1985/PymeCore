@@ -5,7 +5,7 @@
 **Documento rector consultado:** PROMPT MAESTRO 3.1, `docs/prompts/PROMPT_MAESTRO_3.1.md`, `main`, commit `800766a7b398addb77cfc21886c930e1b72c2d81`.  
 **Documento integral de Estatutos Sociales:** no localizado en `main`; no existe una versión aprobada disponible para esta revisión.
 
-> **Alcance y cautela.** Este documento es un diagnóstico inicial de fuentes y cuestiones jurídicas. No es un dictamen legal definitivo, no acredita por sí solo la vigencia integral de todas las disposiciones y no contiene redacción de artículos estatutarios. La revisión adicional identificó reformas laborales y de seguridad social posteriores a septiembre de 2026, por lo que el inventario inicial se amplía en esta versión. Las referencias de la Gaceta se identifican por sus códigos oficiales; parte de los textos accesibles para esta revisión procede de reproducciones digitales de las publicaciones oficiales. Antes de cerrar la matriz normativa se debe cotejar cada PDF con el portal de la Gaceta Oficial y revisar todas las normas modificativas, derogatorias, complementarias y transitorias.
+> **Alcance y cautela.** Este documento es un diagnóstico inicial de fuentes y cuestiones jurídicas. No es un dictamen legal definitivo, no acredita por sí solo la vigencia integral de todas las disposiciones y no contiene redacción de artículos estatutarios. La revisión adicional identificó reformas laborales y de seguridad social posteriores a septiembre de 2026, por lo que el inventario inicial se amplía en esta versión. Las referencias de la Gaceta se identifican por sus códigos oficiales. El responsable del proyecto ha declarado que todos los PDF aportados son ejemplares originales y auténticos descargados del sitio oficial de la Gaceta Oficial de Cuba; esta procedencia declarada se respeta como base documental del proyecto. La verificación técnica de bytes, páginas, extracción y SHA-256 no sustituye esa procedencia ni constituye por sí sola un dictamen de vigencia o interpretación jurídica. La matriz debe seguir revisando las normas modificativas, derogatorias, complementarias y transitorias.
 
 ## 1. Diagnóstico ejecutivo
 
@@ -253,7 +253,7 @@ La revisión de normas posteriores a la Ley 181 identificó el Decreto-Ley 142/2
 
 No se identificó en el DL 142 una modificación del artículo 53.1 (tipo general del 35 %) ni del artículo 19 (contribución patronal del 14 %). Por tanto, ambos continúan siendo las reglas presupuestarias localizadas para 2026, sin perjuicio de otras disposiciones tributarias posteriores o excepciones particulares.
 
-**Nuevo pendiente documental:** incorporar al Issue #13 el PDF auténtico de la Gaceta Ordinaria No. 98/2026 (GOC-2026-666-O98), que publica el DL 142/2026, para cerrar la cadena documental de la Ley 181.
+**Estado histórico de esta nota:** al redactarse esta sección, el PDF de la Gaceta Ordinaria No. 98/2026 (GOC-2026-666-O98), que publica el DL 142/2026, estaba pendiente de aportación. Posteriormente fue incorporado al corpus documental procesado por el verificador. Se mantiene la necesidad de interpretar conjuntamente la Ley 181 y el DL 142, así como la discrepancia editorial O98/O99 señalada en la auditoría de fuentes.
 
 ### 11.5. Efectos para la matriz y para PymeCore
 
