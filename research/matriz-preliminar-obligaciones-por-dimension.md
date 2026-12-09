@@ -622,7 +622,7 @@ Se identificó el Decreto-Ley 142/2026, GOC-2026-666-O98, publicado en Gaceta Or
 
 El DL 142 no modifica los artículos 19 ni 53 de la Ley 181. En consecuencia, en las fuentes revisadas se mantienen para el ejercicio 2026 el tipo general del 35 % del Impuesto sobre Utilidades y la contribución patronal del 14 %, sujetos a excepciones y a la comprobación de otras normas tributarias.
 
-**Pendiente documental nuevo:** solicitar el PDF auténtico de la Gaceta Ordinaria No. 98/2026 (GOC-2026-666-O98), que contiene el DL 142, y registrarlo en el Issue #13 y el índice documental.
+**Estado histórico de esta nota:** al redactarse esta sección, el PDF de la Gaceta Ordinaria No. 98/2026 (GOC-2026-666-O98), que contiene el DL 142, estaba pendiente. Posteriormente fue incorporado al corpus documental procesado por el verificador. Se mantiene el análisis sustantivo de la modificación y la discrepancia editorial O98/O99 indicada en la auditoría de fuentes.
 
 ### 34.5. Consecuencias comparativas
 
@@ -640,7 +640,7 @@ La dimensión societaria por sí sola no genera, según estas normas, un tipo ge
 
 **Fuentes de contraste digital:** DL 133/2026: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-133-de-2026-de-consejo-de-estado ; DL 140/2026: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-140-de-2026-de-consejo-de-estado ; Ley 181/2025: https://www.cibercuba.com/s/gacetaoficial/ley-181-de-2025-de-asamblea-nacional-del-poder-popular ; DL 142/2026: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-142-de-2026-de-consejo-de-estado .
 
-**Reserva:** los PDF auténticos de las Gacetas 71, 97 y 99 están adjuntos al Issue #13, pero no se ha podido descargar el binario para cotejo y SHA-256. La Gaceta 98 sigue pendiente de aportación.
+**Reserva histórica:** esta observación precede a la incorporación de la Gaceta 98 al corpus documental. El estado técnico actualizado debe consultarse en el índice y la auditoría de `docs/fuentes-normativas/` en `main`; el procesamiento con SHA-256 acredita identidad de bytes, no autenticidad jurídica por sí solo.
 
 
 ## Actualización de consistencia normativa y criterios de aplicabilidad — 9 de diciembre de 2026
