@@ -457,3 +457,27 @@ La resolución aprueba una metodología para la transformación digital y la int
 8. **Vigencia:** Ley 182, Decreto-Ley 139, Decreto 154 y Decreto 155: 60 días posteriores a la publicación de GOC-2026-O94 (9/11/2026), cómputo calendario 8/1/2027. Resolución 24/2026: 7 días después de GOC-2026-O96 (17/11/2026), cómputo 24/11/2026.
 
 **Reserva de revisión:** se ha realizado una primera lectura artículo por artículo por bloques y de los artículos con efecto empresarial directo. Antes de liberar reglas fiscales, financieras, laborales o de propiedad intelectual en producción, se requiere cotejo de normas complementarias, metodologías CITMA/MFP, texto consolidado y revisión jurídica independiente. La extracción del PDF no sustituye revisión visual integral.
+
+
+## 39. Verificación complementaria de financiamiento CTI y aporte ANIR — 8 de diciembre de 2026
+
+### Ley 182/2025, artículo 107 — inversión CTI como indicador directivo
+
+El precepto identifica como sujeto a las empresas que ingresen divisas, pero no fija en su propio texto porcentaje, base monetaria, periodicidad, fórmula de cálculo ni consecuencia por incumplimiento. La Resolución 103/2026 del MEP sobre gestión, control y asignación de divisas es una norma contextual relevante, pero en las fuentes públicas localizadas no se identificó una disposición que convierta por sí sola el indicador del artículo 107 en una cuota uniforme de inversión CTI para toda empresa privada que reciba divisas. No parametrizar porcentaje ni obligación cuantitativa sin la metodología/indicador del Plan de la Economía aplicable al sujeto concreto y el pronunciamiento de MEP/CITMA.
+
+### Ley 182/2025, artículo 109 — Fondo Financiero de Ciencia e Innovación
+
+El apartado 3 delimita los aportantes por categorías: empresas de Alta Tecnología, parques científico-tecnológicos, empresas de interfaz, empresas de Base Tecnológica y las estructuras dinamizadoras de la innovación. La deducción del 10 % se vincula al impuesto sobre utilidades y contiene la reserva «cuando corresponda». No es un gravamen general del 10 % sobre utilidades ni una obligación de toda MIPYME. La búsqueda de normas complementarias públicas no permitió localizar una disposición posterior que detalle de forma concluyente el sujeto exacto dentro de cada categoría, la base fiscal, el momento de deducción, la cuenta presupuestaria, la declaración/pago ni la coordinación con los beneficios fiscales del régimen tributario. Bloquear automatización y exigir confirmación escrita MFP/ONAT y CITMA antes de contabilizar o liquidar.
+
+### Decreto 155/2026, artículos 5 y 72–73 — aporte a ANIR
+
+Corrección de cita: el 4 % está en el artículo 72; el artículo 73 no crea el porcentaje, sino que exige a las entidades que realizan el aporte entregar a ANIR un certificado/listado con innovaciones evaluadas, autores, entidad de aplicación, efecto económico y cálculo del aporte, diferenciando el segundo año cuando corresponda. El artículo 72 remite expresamente a lo que establezca el ministro de Finanzas y Precios. El artículo 5 incluye, para los fines del Reglamento, sociedades civiles y mercantiles cubanas, cooperativas, formas de gestión no estatal, empresas mixtas y empresas de capital totalmente extranjero cuando se presenten, apliquen o reconozcan innovaciones/racionalizaciones. Esto define el ámbito del procedimiento, pero no resuelve por sí solo que toda entidad comprendida deba pagar el 4 %: el hecho generador está conectado a innovaciones/racionalizaciones aplicadas con efecto económico favorable, y la mecánica queda sujeta a la disposición del MFP. No se localizó en las fuentes públicas consultadas la norma MFP complementaria que establezca de manera verificable base de cálculo, período, ajustes, liquidación y pago. No activar el 4 % como tasa general ni como cargo por ingresos/ventas; exigir identificación de la resolución/instrucción MFP vigente y confirmación de ANIR/MFP para el caso concreto.
+
+### Decisión de implementación
+
+1. Art. 107: regla condicional por ingreso de divisas; mantener el indicador en el módulo de planificación/seguimiento, sin porcentaje predeterminado.
+2. Art. 109: mantener el 10 % como parámetro bloqueado y específico de las categorías enumeradas, sujeto a confirmación fiscal.
+3. Decreto 155, art. 72: registrar el aporte potencial únicamente cuando exista innovación/racionalización aplicada con efecto económico favorable y se confirme la metodología MFP; art. 73 es obligación documental accesoria para entidades que efectivamente aporten.
+4. Ninguna de estas tres reglas debe codificarse como obligación fiscal universal de las empresas privadas.
+
+**Fuentes públicas contrastadas:** Ley 182/2025 (GOC-2026-638-O94); Decreto 155/2026 (GOC-2026-641-O94), especialmente arts. 5 y 72–73; Resolución MEP 103/2026 (GOC-2026-520-O76). La búsqueda pública no permitió verificar una norma MFP específica que cierre las metodologías pendientes. La ausencia en esta búsqueda no demuestra inexistencia; requiere consulta oficial a MFP/ONAT, CITMA, MEP y ANIR.
