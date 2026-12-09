@@ -641,3 +641,30 @@ La dimensión societaria por sí sola no genera, según estas normas, un tipo ge
 **Fuentes de contraste digital:** DL 133/2026: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-133-de-2026-de-consejo-de-estado ; DL 140/2026: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-140-de-2026-de-consejo-de-estado ; Ley 181/2025: https://www.cibercuba.com/s/gacetaoficial/ley-181-de-2025-de-asamblea-nacional-del-poder-popular ; DL 142/2026: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-142-de-2026-de-consejo-de-estado .
 
 **Reserva:** los PDF auténticos de las Gacetas 71, 97 y 99 están adjuntos al Issue #13, pero no se ha podido descargar el binario para cotejo y SHA-256. La Gaceta 98 sigue pendiente de aportación.
+
+
+## Actualización de consistencia normativa y criterios de aplicabilidad — 9 de diciembre de 2026
+
+Esta actualización prevalece sobre cualquier afirmación anterior incompatible y debe leerse junto con la auditoría docs/fuentes-normativas/AUDITORIA_VIGENCIA_2026-12-08.md, incorporada a main mediante PR #14.
+
+### Trabajo a distancia y teletrabajo
+
+La Ley 189/2026 regula directamente el trabajo a distancia y el teletrabajo en sus artículos 186–192. La derogación de la Resolución 71/2021 por la Disposición Final Sexta no produjo un vacío regulatorio. La matriz debe tratar la Ley 189 como fuente legal directa y registrar las disposiciones complementarias posteriores que resulten aplicables, sin condicionar el régimen a una futura resolución sustitutiva.
+
+### Seguridad y salud en el trabajo
+
+La Resolución MTSS 57/2026 establece el Comité de Seguridad y Salud en los supuestos y umbrales que define su propio texto, incluido el criterio de más de 25 trabajadores por entidad y centro de trabajo que se ha identificado en la documentación revisada. Este umbral se registra separado del indicador de personas ocupadas del artículo 4 del DL 88 y debe aplicarse por cada supuesto legal, sin extrapolarlo a clasificación empresarial.
+
+### Contabilidad
+
+La Resolución MFP 351/2021 permanece como referencia provisional porque no se identificó derogación expresa en las fuentes examinadas. No debe marcarse como plenamente validada toda su implementación técnica: nomenclador de cuentas, modelos de estados financieros, certificación de sistemas y forma/plazos de información a ONEI requieren confirmación MFP/ONEI y revisión de normas posteriores. La matriz debe mostrar esta reserva y evitar automatizar esos requisitos como definitivos hasta obtener confirmación.
+
+### Parámetros fiscales y seguridad social
+
+Los tipos y parámetros de la Ley 181/2025 se refieren al ejercicio 2026 y no se proyectan automáticamente a 2027. Deben parametrizarse por ejercicio, sujeto, base, norma y fecha de vigencia. Se mantiene la distinción entre la contribución patronal por trabajadores comprendidos en el régimen general y la contribución individual de socios al régimen especial del DL 92/2024, modificado por DL 140/2026; no se suman tasas sobre una misma base sin fundamento normativo.
+
+### Alcance y límites de la matriz
+
+El alcance de PymeCore está confirmado: MIPYMES privadas y empresas privadas con más de cien personas ocupadas, Estatuto Maestro con variantes S.R.L./S.U.R.L. y cobertura multisectorial mediante módulos de aplicabilidad. La matriz sigue siendo preliminar: cada obligación debe clasificarse por sujeto, actividad, forma societaria, dimensión, trabajadores/plantilla cuando la norma los use, base, fecha, transición, fuente primaria y evidencia. La cobertura de todos los sectores no significa que toda actividad esté autorizada.
+
+La auditoría de fuentes incorporada a main constituye el punto documental común de referencia, pero no convierte esta matriz en dictamen definitivo ni cierra el Issue #11. Las verificaciones administrativas y sectoriales pendientes deben permanecer visibles como reservas concretas.
