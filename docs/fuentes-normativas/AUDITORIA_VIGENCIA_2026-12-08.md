@@ -80,3 +80,63 @@ Fuentes de localización:
 - Gaceta 69/2026, comercio: https://www.cibercuba.com/s/gacetaoficial/gaceta-oficial-no-69-ordinaria-de-2026
 
 **Estado final:** auditoría preliminar incorporada como documento de trabajo. No se recomienda cerrar Issue #13 ni aprobar/fusionar PR #14 hasta completar las acciones de prioridad alta y la validación normativa específica del objeto social, actividades, régimen laboral, contable y tributario que finalmente adoptará PymeCore.
+
+
+## 7. Ampliación de auditoría: normas laborales complementarias y teletrabajo
+
+### 7.1 Corrección de la conclusión anterior sobre teletrabajo
+
+La afirmación de que debía localizarse una regulación sustitutiva del teletrabajo como condición para redactar cláusulas era demasiado amplia y debe corregirse. La Ley 189/2026 contiene regulación directa en sus artículos 186 a 192:
+- define trabajo a distancia y teletrabajo y los diferencia;
+- exige que los cargos y la modalidad se determinen según la naturaleza de la actividad, la organización y la infraestructura;
+- prevé formalización en contrato, suplemento o documento de designación y detalla contenido adicional;
+- regula equipos, seguridad de la información, mecanismos de control, distribución del tiempo, gastos asociados y prevención de riesgos;
+- reconoce el derecho a la desconexión digital y protege intimidad y datos.
+
+La Resolución 71/2021 fue derogada por la Disposición Final Sexta de la Ley 189/2026, pero el régimen no quedó sin regulación: su fuente primaria es ahora el propio Código. Las cláusulas de PymeCore deben elaborarse sobre los artículos 186–192 y cualquier disposición complementaria aplicable que se publique posteriormente, sin revivir la Resolución 71/2021.
+
+Fuente de contraste: https://www.cibercuba.com/s/gacetaoficial/ley-189-de-2026-de-asamblea-nacional-del-poder-popular
+
+### 7.2 Paquete laboral complementario de la Gaceta 78/2026
+
+La Gaceta 78/2026 contiene trece disposiciones complementarias del nuevo Código, además de la Ley 189 y el Decreto 179. Entre las identificadas y relevantes para revisar en un empleador privado general están:
+
+| Norma | Materia | Aplicación preliminar a PymeCore |
+|---|---|---|
+| Decreto 179/2026 | Contravenciones y sanciones en materia de trabajo y seguridad social | Relevancia general: matriz de cumplimiento y exposición sancionadora. |
+| Resolución MTSS 57/2026 | Reglamento sobre gestión de seguridad y salud en el trabajo | Relevancia general para empleadores: evaluación y prevención de riesgos, gestión de SST y evidencias. |
+| Resolución MTSS 58/2026 | Planificación de formación, ubicación anticipada y asignación de fuerza de trabajo calificada | Aplicación condicionada a los supuestos de planificación y asignación de fuerza de trabajo calificada; no confundir con la contratación ordinaria privada. |
+| Resolución MTSS 59/2026 | Modelos e informaciones que complementan el Código de Trabajo | Relevancia documental; revisar modelos de plazas vacantes, registro e información exigida. Deroga la Resolución 29/2014. |
+| Resoluciones 28, 29 y 30/2026 del Ministerio de Cultura | Modalidades y remuneración, evaluación y comercialización de presentaciones artísticas | Solo si PymeCore contrata artistas o comercializa espectáculos/presentaciones dentro de esos supuestos. |
+| Resolución 31/2026 del Ministerio de Educación | Evaluación de resultados del trabajo del personal docente | Sectorial; no aplicable a una plantilla empresarial ordinaria salvo actividad comprendida. |
+| Resolución 115/2026 del MINSAP | Contratación, ubicación, reubicación, promoción, suspensión e inhabilitación de profesionales y técnicos de salud | Sectorial; revisar solo si la actividad/plantilla cae en el sector salud y sus reglas específicas. |
+
+La enumeración de esta tabla es una clasificación de aplicabilidad inicial, no una declaración de que todas las normas complementarias se apliquen a cualquier empresa. Deben verificarse los textos íntegros y sus ámbitos subjetivos antes de parametrizar.
+
+Fuentes:
+- Gaceta 78/2026 y sumario: https://www.directoriocubano.com/servicios/gaceta-oficial/2026/ordinaria/78/
+- Decreto 179/2026: https://cuba.vlex.com/vid/decreto-no-179-2026-1134305816
+- Resolución 57/2026: https://cuba.vlex.com/vid/resolucion-no-57-2026-1134305807
+- Resolución 58/2026: https://cuba.vlex.com/vid/resolucion-no-58-2026-1134305809
+- Resolución 59/2026: https://cuba.vlex.com/vid/resolucion-no-59-2026-1134305813
+
+### 7.3 Resolución 351/2021 MFP: conclusión prudente
+
+La búsqueda pública realizada no identificó una derogación expresa de la Resolución 351/2021 en las fuentes consultadas. Su texto dispone que las MIPYMES aplican las Normas Cubanas de Información Financiera, emiten los estados financieros previstos para la actividad empresarial, utilizan el nomenclador e instrumentos contables aprobados para esa actividad y emplean sistemas contables-financieros certificados.
+
+No obstante, la ausencia de una derogación localizada no permite certificar vigencia integral de todos sus instrumentos de ejecución. La Resolución 351 remite a normas cubanas de información financiera, nomencladores y demás instrumentos aprobados para la actividad empresarial; esos instrumentos pueden ser actualizados separadamente. Tampoco se ha confirmado mediante respuesta oficial MFP/ONEI el estado de cada modelo, subcuenta, nomenclador y requisito de certificación al corte.
+
+**Decisión de diseño:** PymeCore debe conservar la Resolución 351/2021 como fundamento normativo provisional para el régimen contable de la empresa privada, pero no codificar de forma rígida un catálogo de cuentas o modelos históricos hasta contrastarlos con la versión vigente de las Normas Cubanas de Información Financiera, las resoluciones MFP y los criterios/instrucciones de la ONEI. Los datos contables deben ser configurables y versionados por fecha de vigencia.
+
+Fuentes de contraste:
+- Texto de Resolución 351/2021: https://pymesgrandesnegocios.org/wp-content/uploads/2021/08/Resolucion-351-2021-del-Ministerio-de-Finanzas-y-Precios.pdf
+- Gaceta 94/2021, texto que contiene la Resolución 351/2021: https://oncubanews.com/wp-content/uploads/2024/03/goc-2021-o94-1.pdf
+
+### 7.4 Prioridades revisadas
+
+1. **Alta:** incorporar y analizar el texto íntegro del Decreto 179/2026 y Resoluciones 57 y 59/2026 para construir el checklist laboral general (sanciones, SST, modelos y registros).
+2. **Alta:** redactar el módulo de teletrabajo directamente desde los artículos 186–192 de la Ley 189/2026; eliminar referencias operativas a la Resolución 71/2021 como norma vigente.
+3. **Alta:** obtener confirmación documental MFP/ONEI sobre nomenclador, modelos y certificación del sistema contable; mantener la Resolución 351/2021 como referencia provisional, no como certificación de cada instrumento técnico.
+4. **Media:** analizar Resolución 58/2026 y normas sectoriales solo si el tamaño, sector o actividad de PymeCore activa sus supuestos.
+5. **Media:** ampliar el barrido de las restantes disposiciones del paquete laboral y de las Gacetas posteriores para comprobar modificaciones o derogaciones ulteriores hasta el corte.
+
