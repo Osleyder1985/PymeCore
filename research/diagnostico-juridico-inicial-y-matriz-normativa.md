@@ -481,3 +481,26 @@ Corrección de cita: el 4 % está en el artículo 72; el artículo 73 no crea el
 4. Ninguna de estas tres reglas debe codificarse como obligación fiscal universal de las empresas privadas.
 
 **Fuentes públicas contrastadas:** Ley 182/2025 (GOC-2026-638-O94); Decreto 155/2026 (GOC-2026-641-O94), especialmente arts. 5 y 72–73; Resolución MEP 103/2026 (GOC-2026-520-O76). La búsqueda pública no permitió verificar una norma MFP específica que cierre las metodologías pendientes. La ausencia en esta búsqueda no demuestra inexistencia; requiere consulta oficial a MFP/ONAT, CITMA, MEP y ANIR.
+
+
+## 40. Normativa complementaria localizada: Fondo de Innovaciones y Racionalizaciones y FONCI — 8 de diciembre de 2026
+
+### Resoluciones MFP 1006/2015 y 218/2020
+
+Se localizó la Resolución 1006/2015 del MFP, publicada en Gaceta Oficial No. 51 Ordinaria de 25 de noviembre de 2015, que regula los aspectos financieros del Fondo para Innovaciones y Racionalizaciones. Su apartado primero fue modificado por la Resolución 218/2020 (GOC-2020-601-O64, Gaceta Oficial No. 64 Ordinaria, 17 de septiembre de 2020). La redacción modificada incluye expresamente sociedades civiles y mercantiles de capital 100 % cubano, cooperativas, otras formas de gestión no estatal, empresas mixtas, contratos de asociación económica internacional y empresas de capital totalmente extranjero, siempre que obtengan resultados económicos favorables por la aplicación de innovaciones/racionalizaciones. Establece la creación del Fondo con el 30 % del resultado económico favorable realmente obtenido, calculado conforme a las metodologías allí citadas.
+
+Esta regla debe distinguirse del aporte del 4 % a ANIR del artículo 72 del Decreto 155/2026. El Decreto 155, art. 69, dispone que el MFP determina la cuantía porcentual correspondiente al Fondo de Innovación y Racionalización, así como la creación y uso de la cuenta; la Resolución 218/2020 es una norma complementaria directamente pertinente para identificar el 30 % del Fondo. No debe confundirse el 30 % destinado al Fondo de la entidad con el 4 % destinado a ANIR. Tampoco se debe sumar automáticamente un 2 % adicional a ANIR provincial sin cotejar la vigencia y compatibilidad de las reglas anteriores.
+
+### Trazas históricas que requieren concordancia
+
+La Resolución 514/2019 del MFP, cuyo procedimiento de verificación presupuestaria aparece reproducido en Gaceta Oficial No. 19 Ordinaria de 2026, conserva referencias de auditoría al Fondo ANIR del 30 % y a una transferencia del 2 % a ANIR provincial. Estas menciones son evidencia de la práctica/regla de control anterior, pero no resuelven por sí solas su compatibilidad con el nuevo Decreto 155/2026 y su artículo 72, ni sustituyen la revisión del texto íntegro y disposiciones derogatorias. Mantener como alerta de concordancia, no parametrizar una acumulación 30 % + 2 % + 4 %.
+
+### Fondo Financiero de Ciencia e Innovación (FONCI)
+
+Se localizó la Resolución 166/2014 del CITMA, publicada en Gaceta Oficial No. 37 Extraordinaria de 29 de agosto de 2014, que aprueba las normas de funcionamiento del FONCI. Es una norma sobre organización y administración del Fondo, pero su texto y su base normativa anteceden a la Ley 182/2025. No se ha acreditado que regule la nueva deducción del 10 % del impuesto sobre utilidades del art. 109. Se requiere concordancia expresa con Ley 182, DL 139 y Decreto 154, y localizar disposición MFP/ONAT que instrumente la deducción tributaria.
+
+### Estado de los artículos 107 y 109
+
+La Resolución MFP 218/2020 no regula el indicador de inversión CTI del art. 107 ni la deducción fiscal del 10 % del art. 109 de Ley 182. Para el art. 107 no se localizó aún disposición pública que fije porcentaje/fórmula uniforme; para el art. 109 la Resolución 166/2014 regula funcionamiento del FONCI, no la mecánica de deducción del impuesto. Ambos parámetros continúan bloqueados hasta localizar la norma de ejecución específica.
+
+**Fuentes identificadas:** Resolución MFP 1006/2015 (G.O. 51 Ordinaria/2015); Resolución MFP 218/2020 (GOC-2020-601-O64); Resolución MFP 514/2019 (referencias reproducidas en G.O. 19 Ordinaria/2026); Resolución CITMA 166/2014 (G.O. 37 Extraordinaria/2014); Decreto 155/2026, arts. 69 y 72–73. La vigencia y compatibilidad de cada disposición histórica debe terminarse de verificar contra derogaciones expresas y texto oficial íntegro.
