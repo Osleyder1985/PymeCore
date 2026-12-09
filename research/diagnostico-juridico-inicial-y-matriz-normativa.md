@@ -266,3 +266,28 @@ No se identificó en el DL 142 una modificación del artículo 53.1 (tipo genera
 **Fuentes de contraste digital:** DL 133/2026 (GOC-2026-475-O71): https://www.cibercuba.com/s/gacetaoficial/decreto-ley-133-de-2026-de-consejo-de-estado ; DL 140/2026 (GOC-2026-655-O97): https://www.cibercuba.com/s/gacetaoficial/decreto-ley-140-de-2026-de-consejo-de-estado ; Ley 181/2025 (GOC-2025-594-O99): https://www.cibercuba.com/s/gacetaoficial/ley-181-de-2025-de-asamblea-nacional-del-poder-popular ; DL 142/2026 (GOC-2026-666-O98): https://www.cibercuba.com/s/gacetaoficial/decreto-ley-142-de-2026-de-consejo-de-estado .
 
 **Reserva documental:** los PDF auténticos de las Gacetas 71, 97 y 99 ya fueron adjuntados al Issue #13 y registrados en el índice. No se afirma cotejo binario ni comprobación SHA-256 posterior a la carga. El PDF de la Gaceta 98 sigue pendiente de aportación.
+
+
+## 35. Actualización de consistencia con la biblioteca normativa y el alcance confirmado — 9 de diciembre de 2026
+
+Esta sección prevalece sobre cualquier afirmación anterior incompatible y actualiza el estado del diagnóstico a la fecha indicada.
+
+### 35.1. Alcance del producto
+
+El responsable confirmó expresamente el 8 de diciembre de 2026 que PymeCore cubrirá MIPYMES privadas y empresas privadas con más de cien personas ocupadas; utilizará un Estatuto Maestro con variantes S.R.L./S.U.R.L. y versiones formalizables separadas; y tendrá cobertura multisectorial mediante módulos cuando la actividad, licencia o regulación sectorial lo exija. La decisión de alcance ya no está pendiente. Continúan pendientes la validación jurídica por configuración y la implementación de los módulos.
+
+### 35.2. Biblioteca oficial aportada y auditoría
+
+La biblioteca de fuentes y la auditoría preliminar incorporadas a main mediante PR #14 se encuentran en docs/fuentes-normativas/. Se toma como declaración del responsable que los PDF aportados son ejemplares originales y auténticos descargados del sitio oficial de la Gaceta Oficial de Cuba. El inventario técnico registra los documentos procesados, sus bytes, páginas, extracciones y hashes. La huella SHA-256 permite comprobar identidad de bytes, pero no sustituye la procedencia declarada ni certifica por sí sola vigencia o interpretación jurídica.
+
+La auditoría de docs/fuentes-normativas/AUDITORIA_VIGENCIA_2026-12-08.md prevalece sobre las reservas antiguas de este diagnóstico cuando exista contradicción. En particular:
+- La Ley 189/2026 regula directamente el trabajo a distancia y el teletrabajo en sus artículos 186–192. La derogación de la Resolución 71/2021 no dejó un vacío normativo; no debe esperarse una resolución sustitutiva para reconocer el régimen legal.
+- La Resolución 351/2021 se conserva como referencia contable provisional. La falta de una derogación expresa localizada no basta para certificar la vigencia técnica actual de nomencladores, modelos de estados financieros, sistemas certificados o reportes. Se requiere confirmación MFP/ONEI antes de automatizar esos extremos como reglas cerradas.
+- La Ley 181/2025 corresponde al ejercicio 2026; sus tasas no deben proyectarse automáticamente a 2027 sin la ley presupuestaria y normas aplicables de ese ejercicio.
+- La aplicación de la Ley 158/2022 y las acciones de control deben determinarse según su ámbito y los supuestos legales concretos; la condición de empresa privada no crea por sí sola una obligación universal de auditoría externa anual.
+
+### 35.3. Estado del diagnóstico
+
+Este documento sigue siendo un diagnóstico inicial y no un dictamen jurídico definitivo. El trabajo pendiente se concentra en cotejos por artículo y por sector, lectura de normas complementarias, confirmaciones administrativas contables/fiscales y registro de parámetros con fecha de vigencia. La existencia de reservas específicas no invalida la biblioteca documental ni reabre la decisión de alcance.
+
+El Issue #7 permanece abierto hasta satisfacer sus criterios de aceptación; esta actualización no autoriza la redacción ni formalización de estatutos definitivos.
