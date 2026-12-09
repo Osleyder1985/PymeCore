@@ -9,6 +9,13 @@ on:
       - ".github/workflows/verify-gazette-pdfs.yml"
       - "scripts/verify_gazette_pdfs.py"
       - "tests/test_verify_gazette_pdfs.py"
+  pull_request:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/verify-gazette-pdfs.yml"
+      - "scripts/verify_gazette_pdfs.py"
+      - "tests/test_verify_gazette_pdfs.py"
   workflow_dispatch:
     inputs:
       files:
