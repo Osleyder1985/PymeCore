@@ -479,3 +479,24 @@ El hash identifica los bytes descargados del adjunto y la revisión visual es un
 El PDF `goc-2026-o99.pdf` fue adjuntado al Issue #13 en el comentario de recepción del 09/12/2026: https://github.com/Osleyder1985/PymeCore/issues/13#issuecomment-7535717316. URL del adjunto: https://github.com/user-attachments/files/36069396/goc-2026-o99.pdf.
 
 **Estado documental:** recibido y enlazado; pendiente de descarga automatizada, validación de estructura PDF, registro de bytes, número de páginas, SHA-256, extracción de texto por página e inspección visual. No se consignan todavía metadatos técnicos ni se declara verificación. La procedencia se rige por la declaración general del responsable del proyecto registrada en este Issue: los PDF compartidos fueron descargados del sitio oficial de la Gaceta Oficial de Cuba y son ejemplares originales y auténticos.
+
+
+## Resultado de verificación — Gaceta Oficial Ordinaria No. 99/2026 (9 de diciembre de 2026)
+
+**Adjunto recibido:** `goc-2026-o99.pdf`, comentario del Issue #13: https://github.com/Osleyder1985/PymeCore/issues/13#issuecomment-7535717316. URL: https://github.com/user-attachments/files/36069396/goc-2026-o99.pdf.
+
+**Identificación del ejemplar:** Gaceta Oficial de la República de Cuba, Edición Ordinaria No. 99, La Habana, jueves 3 de diciembre de 2026, Año CXXIV. El sumario identifica el Decreto 185/2026, `GOC-2026-668-O99`, «Sobre las relaciones de trabajo de los funcionarios y otros trabajadores designados de la Aduana General de la República».
+
+**Resultado técnico:** GitHub Actions [run #10 — 48196035366](https://github.com/Osleyder1985/PymeCore/actions/runs/48196035366) terminó con `success`.
+- Archivo: `goc-2026-o99.pdf`.
+- Tamaño descargado: **373.385 bytes**.
+- Páginas: **12**.
+- SHA-256: `9319dda038112b1e881cd1330d45236584b93b4480c03493a5abba93861c7f60`.
+- Extracción: **12/12** archivos de texto por página; cero archivos de texto vacíos.
+- Inspección visual general: las 12 páginas se renderizaron y revisaron en hoja de contacto; no se observaron páginas en blanco ni anomalías evidentes de composición. Esta revisión general no sustituye el cotejo línea por línea ni una pericia de autenticidad.
+- Corpus consolidado: **15 PDF, 1.092 páginas, 15. (sic)**
+- Artefacto `gazette-pdf-verification`: ID `16233817484`, 15.143.721 bytes; digest ZIP SHA-256 `eae931103a15808e58d4cf960ea1bfc88e677586d1fa95162ea1a5ec7abf02cf`; retención hasta el 23/12/2026.
+
+**Relevancia jurídica preliminar:** el Decreto 185/2026 regula específicamente las relaciones laborales de funcionarios y trabajadores designados de la Aduana General de la República. No debe tratarse como régimen laboral general aplicable a PymeCore ni a empleadores privados ordinarios. Sus disposiciones especiales remiten a la legislación laboral general en lo que no se oponga al régimen especial, y la Ley 189/2026 (Código de Trabajo) aparece como norma supletoria. Su impacto directo en la estructura societaria y operación ordinaria de PymeCore parece limitado; se conserva como fuente contextual para delimitar regímenes especiales de empleo público/aduanero.
+
+**Alcance de la evidencia:** el SHA-256 identifica los bytes descargados del adjunto. La procedencia oficial se mantiene conforme a la declaración expresa del responsable del proyecto registrada en el Issue #13. El hash no es una objeción a esa procedencia ni sustituye la revisión jurídica de vigencia y ámbito de aplicación.
